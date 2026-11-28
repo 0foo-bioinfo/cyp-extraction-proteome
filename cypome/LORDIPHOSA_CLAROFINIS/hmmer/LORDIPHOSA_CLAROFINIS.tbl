@@ -1,0 +1,129 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Lclarofinis_M00000018822 -          p450                 PF00067.28  6.3e-301  997.9   6.6  6.8e-102  341.7   0.8   3.0   3   0   0   3   3   3   3 gene=gene-G00000015779 stem=LORDIPHOSA_CLAROFINIS line_no=240617
+Lclarofinis_M00000022469 -          p450                 PF00067.28  2.5e-155  517.9   8.1    4e-101  339.2   0.9   3.0   3   0   0   3   3   3   3 gene=gene-G00000018827 stem=LORDIPHOSA_CLAROFINIS line_no=279595
+Lclarofinis_M00000003784 -          p450                 PF00067.28  1.5e-118  396.6   0.1  1.7e-118  396.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003206 stem=LORDIPHOSA_CLAROFINIS line_no=50668
+Lclarofinis_M00000003783 -          p450                 PF00067.28  3.1e-115  385.7   0.0  3.6e-115  385.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003206 stem=LORDIPHOSA_CLAROFINIS line_no=50657
+Lclarofinis_M00000016149 -          p450                 PF00067.28  6.7e-114  381.3   0.2  7.9e-114  381.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013510 stem=LORDIPHOSA_CLAROFINIS line_no=209337
+Lclarofinis_M00000021056 -          p450                 PF00067.28  8.8e-113  377.6   0.1  1.1e-112  377.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017656 stem=LORDIPHOSA_CLAROFINIS line_no=263843
+Lclarofinis_M00000028690 -          p450                 PF00067.28  2.6e-112  376.1   0.2  3.2e-112  375.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000024214 stem=LORDIPHOSA_CLAROFINIS line_no=342924
+Lclarofinis_M00000016146 -          p450                 PF00067.28  5.2e-111  371.8   0.1    6e-111  371.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013508 stem=LORDIPHOSA_CLAROFINIS line_no=209324
+Lclarofinis_M00000023241 -          p450                 PF00067.28  4.6e-109  365.4   0.2  5.6e-109  365.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000019501 stem=LORDIPHOSA_CLAROFINIS line_no=287781
+Lclarofinis_M00000018820 -          p450                 PF00067.28    1e-108  364.2   4.1  1.3e-108  363.9   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015777 stem=LORDIPHOSA_CLAROFINIS line_no=240595
+Lclarofinis_M00000018821 -          p450                 PF00067.28    2e-107  360.0   1.0  2.3e-107  359.8   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015778 stem=LORDIPHOSA_CLAROFINIS line_no=240607
+Lclarofinis_M00000022270 -          p450                 PF00067.28  1.3e-106  357.3   0.0  1.5e-106  357.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018649 stem=LORDIPHOSA_CLAROFINIS line_no=277702
+Lclarofinis_M00000018826 -          p450                 PF00067.28  2.7e-106  356.2   3.3  3.1e-106  356.0   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015783 stem=LORDIPHOSA_CLAROFINIS line_no=240663
+Lclarofinis_M00000018824 -          p450                 PF00067.28  1.4e-105  353.8   3.4  1.6e-105  353.6   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015781 stem=LORDIPHOSA_CLAROFINIS line_no=240646
+Lclarofinis_M00000018823 -          p450                 PF00067.28  7.2e-105  351.5   2.7  8.2e-105  351.3   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015780 stem=LORDIPHOSA_CLAROFINIS line_no=240639
+Lclarofinis_M00000016196 -          p450                 PF00067.28  3.5e-104  349.3   0.2  4.2e-104  349.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013546 stem=LORDIPHOSA_CLAROFINIS line_no=210168
+Lclarofinis_M00000018829 -          p450                 PF00067.28  1.1e-103  347.6   3.8  1.3e-103  347.4   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015786 stem=LORDIPHOSA_CLAROFINIS line_no=240688
+Lclarofinis_M00000018830 -          p450                 PF00067.28  1.2e-103  347.5   3.8  1.5e-103  347.2   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015786 stem=LORDIPHOSA_CLAROFINIS line_no=240696
+Lclarofinis_M00000006221 -          p450                 PF00067.28  1.3e-103  347.4   0.0  1.5e-103  347.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005239 stem=LORDIPHOSA_CLAROFINIS line_no=85956
+Lclarofinis_M00000018828 -          p450                 PF00067.28  8.6e-102  341.4   1.0  1.1e-101  341.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015785 stem=LORDIPHOSA_CLAROFINIS line_no=240684
+Lclarofinis_M00000016150 -          p450                 PF00067.28  7.4e-101  338.3   0.0  9.1e-101  338.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013511 stem=LORDIPHOSA_CLAROFINIS line_no=209359
+Lclarofinis_M00000004668 -          p450                 PF00067.28     5e-98  329.0   0.5   6.6e-98  328.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003926 stem=LORDIPHOSA_CLAROFINIS line_no=62839
+Lclarofinis_M00000000820 -          p450                 PF00067.28   7.4e-97  325.1   4.9   9.7e-97  324.7   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000722 stem=LORDIPHOSA_CLAROFINIS line_no=9812
+Lclarofinis_M00000009834 -          p450                 PF00067.28   8.3e-97  324.9   0.0   2.7e-65  221.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008267 stem=LORDIPHOSA_CLAROFINIS line_no=134273
+Lclarofinis_M00000004664 -          p450                 PF00067.28   1.5e-96  324.1   0.4     2e-96  323.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003922 stem=LORDIPHOSA_CLAROFINIS line_no=62829
+Lclarofinis_M00000005197 -          p450                 PF00067.28   3.9e-96  322.7   2.3   4.9e-96  322.4   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004363 stem=LORDIPHOSA_CLAROFINIS line_no=72005
+Lclarofinis_M00000004669 -          p450                 PF00067.28   4.7e-96  322.5   0.4   6.2e-96  322.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003927 stem=LORDIPHOSA_CLAROFINIS line_no=62849
+Lclarofinis_M00000017741 -          p450                 PF00067.28   7.9e-96  321.7   2.6   9.8e-96  321.4   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014884 stem=LORDIPHOSA_CLAROFINIS line_no=226537
+Lclarofinis_M00000022634 -          p450                 PF00067.28   2.3e-95  320.2   0.3   3.1e-95  319.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000018958 stem=LORDIPHOSA_CLAROFINIS line_no=282177
+Lclarofinis_M00000018827 -          p450                 PF00067.28     1e-94  318.1   0.0   1.2e-94  317.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015784 stem=LORDIPHOSA_CLAROFINIS line_no=240672
+Lclarofinis_M00000004663 -          p450                 PF00067.28   2.6e-94  316.7   0.4   3.2e-94  316.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003921 stem=LORDIPHOSA_CLAROFINIS line_no=62819
+Lclarofinis_M00000000821 -          p450                 PF00067.28   5.9e-94  315.5   5.1   7.6e-94  315.2   5.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000723 stem=LORDIPHOSA_CLAROFINIS line_no=9828
+Lclarofinis_M00000005196 -          p450                 PF00067.28   1.1e-93  314.6   1.6   1.5e-93  314.2   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004362 stem=LORDIPHOSA_CLAROFINIS line_no=71990
+Lclarofinis_M00000023437 -          p450                 PF00067.28   1.3e-93  314.4   0.0   1.6e-93  314.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019667 stem=LORDIPHOSA_CLAROFINIS line_no=290461
+Lclarofinis_M00000003178 -          p450                 PF00067.28   1.9e-93  313.9   0.1   2.1e-93  313.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002714 stem=LORDIPHOSA_CLAROFINIS line_no=42269
+Lclarofinis_M00000021150 -          p450                 PF00067.28   3.2e-93  313.1   0.9     4e-93  312.8   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000017743 stem=LORDIPHOSA_CLAROFINIS line_no=264994
+Lclarofinis_M00000021149 -          p450                 PF00067.28     4e-93  312.8   1.4   4.8e-93  312.5   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000017742 stem=LORDIPHOSA_CLAROFINIS line_no=264975
+Lclarofinis_M00000008660 -          p450                 PF00067.28   1.3e-91  307.8   0.0   1.6e-91  307.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007266 stem=LORDIPHOSA_CLAROFINIS line_no=119154
+Lclarofinis_M00000010252 -          p450                 PF00067.28   7.3e-91  305.4   0.0     1e-90  304.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008609 stem=LORDIPHOSA_CLAROFINIS line_no=140294
+Lclarofinis_M00000015262 -          p450                 PF00067.28   3.7e-88  296.5   0.0   4.6e-88  296.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012768 stem=LORDIPHOSA_CLAROFINIS line_no=198967
+Lclarofinis_M00000019704 -          p450                 PF00067.28   2.4e-87  293.8   0.2   2.9e-87  293.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016533 stem=LORDIPHOSA_CLAROFINIS line_no=250795
+Lclarofinis_M00000000597 -          p450                 PF00067.28   3.3e-87  293.3   0.0   3.9e-87  293.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000533 stem=LORDIPHOSA_CLAROFINIS line_no=6876
+Lclarofinis_M00000023242 -          p450                 PF00067.28   5.5e-86  289.3   0.0   6.4e-86  289.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019502 stem=LORDIPHOSA_CLAROFINIS line_no=287801
+Lclarofinis_M00000019705 -          p450                 PF00067.28   9.1e-86  288.6   0.3   1.1e-85  288.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016534 stem=LORDIPHOSA_CLAROFINIS line_no=250805
+Lclarofinis_M00000025773 -          p450                 PF00067.28   1.2e-85  288.1   0.0   1.7e-85  287.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000021702 stem=LORDIPHOSA_CLAROFINIS line_no=315980
+Lclarofinis_M00000019706 -          p450                 PF00067.28   1.5e-85  287.8   0.6   1.9e-85  287.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000016535 stem=LORDIPHOSA_CLAROFINIS line_no=250815
+Lclarofinis_M00000022470 -          p450                 PF00067.28   9.8e-85  285.2   0.1   1.2e-84  284.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018828 stem=LORDIPHOSA_CLAROFINIS line_no=279638
+Lclarofinis_M00000025774 -          p450                 PF00067.28     1e-84  285.1   0.0   1.4e-84  284.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000021703 stem=LORDIPHOSA_CLAROFINIS line_no=315996
+Lclarofinis_M00000019703 -          p450                 PF00067.28   2.3e-84  283.9   0.3   2.8e-84  283.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016532 stem=LORDIPHOSA_CLAROFINIS line_no=250782
+Lclarofinis_M00000021562 -          p450                 PF00067.28   6.4e-84  282.5   0.3   7.8e-84  282.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000018087 stem=LORDIPHOSA_CLAROFINIS line_no=267511
+Lclarofinis_M00000019023 -          p450                 PF00067.28   1.1e-83  281.7   2.4   1.3e-83  281.4   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015950 stem=LORDIPHOSA_CLAROFINIS line_no=241996
+Lclarofinis_M00000015429 -          p450                 PF00067.28   1.9e-83  280.9   6.1   2.3e-83  280.6   6.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012910 stem=LORDIPHOSA_CLAROFINIS line_no=200157
+Lclarofinis_M00000018825 -          p450                 PF00067.28   4.1e-83  279.8   3.1   1.6e-50  172.3   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000015782 stem=LORDIPHOSA_CLAROFINIS line_no=240653
+Lclarofinis_M00000027948 -          p450                 PF00067.28   5.6e-83  279.4   1.9   6.7e-83  279.1   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000023579 stem=LORDIPHOSA_CLAROFINIS line_no=337559
+Lclarofinis_M00000005381 -          p450                 PF00067.28   6.1e-81  272.6   2.4   7.4e-81  272.4   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004505 stem=LORDIPHOSA_CLAROFINIS line_no=75291
+Lclarofinis_M00000007197 -          p450                 PF00067.28   6.1e-81  272.6   3.0   6.9e-81  272.5   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006043 stem=LORDIPHOSA_CLAROFINIS line_no=99827
+Lclarofinis_M00000022119 -          p450                 PF00067.28     9e-81  272.1   0.4   1.2e-80  271.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000018524 stem=LORDIPHOSA_CLAROFINIS line_no=275464
+Lclarofinis_M00000001392 -          p450                 PF00067.28   1.9e-80  271.0   0.0   2.3e-80  270.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001219 stem=LORDIPHOSA_CLAROFINIS line_no=15417
+Lclarofinis_M00000024544 -          p450                 PF00067.28   2.7e-80  270.5   0.3   3.2e-80  270.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000020629 stem=LORDIPHOSA_CLAROFINIS line_no=301146
+Lclarofinis_M00000009256 -          p450                 PF00067.28   4.8e-80  269.7   2.8   5.5e-80  269.5   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007777 stem=LORDIPHOSA_CLAROFINIS line_no=127136
+Lclarofinis_M00000015430 -          p450                 PF00067.28     9e-80  268.8   8.1   1.1e-79  268.5   8.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012911 stem=LORDIPHOSA_CLAROFINIS line_no=200170
+Lclarofinis_M00000000813 -          p450                 PF00067.28   3.7e-79  266.8   0.2     5e-79  266.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000717 stem=LORDIPHOSA_CLAROFINIS line_no=9682
+Lclarofinis_M00000002439 -          p450                 PF00067.28   1.8e-78  264.5   4.6     2e-78  264.3   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002094 stem=LORDIPHOSA_CLAROFINIS line_no=30697
+Lclarofinis_M00000026069 -          p450                 PF00067.28   2.1e-78  264.3   1.1   2.5e-78  264.0   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000021956 stem=LORDIPHOSA_CLAROFINIS line_no=318979
+Lclarofinis_M00000025775 -          p450                 PF00067.28   2.4e-78  264.1   0.0   3.2e-78  263.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000021704 stem=LORDIPHOSA_CLAROFINIS line_no=316012
+Lclarofinis_M00000022065 -          p450                 PF00067.28   5.6e-78  262.9   0.0   7.4e-78  262.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000018478 stem=LORDIPHOSA_CLAROFINIS line_no=274747
+Lclarofinis_M00000024549 -          p450                 PF00067.28   1.5e-77  261.5   0.1   1.8e-77  261.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000020632 stem=LORDIPHOSA_CLAROFINIS line_no=301243
+Lclarofinis_M00000027775 -          p450                 PF00067.28   1.5e-77  261.4   0.1     2e-77  261.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000023430 stem=LORDIPHOSA_CLAROFINIS line_no=335378
+Lclarofinis_M00000002441 -          p450                 PF00067.28   7.6e-77  259.1   3.4   8.7e-77  258.9   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002096 stem=LORDIPHOSA_CLAROFINIS line_no=30726
+Lclarofinis_M00000024542 -          p450                 PF00067.28     1e-76  258.7   1.4   1.2e-76  258.5   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000020627 stem=LORDIPHOSA_CLAROFINIS line_no=301098
+Lclarofinis_M00000024545 -          p450                 PF00067.28   1.1e-76  258.6   0.6   1.3e-76  258.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000020630 stem=LORDIPHOSA_CLAROFINIS line_no=301170
+Lclarofinis_M00000024538 -          p450                 PF00067.28   1.9e-76  257.8   0.4   2.3e-76  257.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000020624 stem=LORDIPHOSA_CLAROFINIS line_no=301035
+Lclarofinis_M00000022749 -          p450                 PF00067.28   2.1e-76  257.7   0.3   2.6e-76  257.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000019065 stem=LORDIPHOSA_CLAROFINIS line_no=283303
+Lclarofinis_M00000022121 -          p450                 PF00067.28     7e-76  256.0   0.0   9.1e-76  255.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000018526 stem=LORDIPHOSA_CLAROFINIS line_no=275497
+Lclarofinis_M00000012744 -          p450                 PF00067.28   1.9e-75  254.6   0.5   2.2e-75  254.3   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000010756 stem=LORDIPHOSA_CLAROFINIS line_no=163158
+Lclarofinis_M00000024547 -          p450                 PF00067.28   2.1e-75  254.4   0.3   2.5e-75  254.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000020631 stem=LORDIPHOSA_CLAROFINIS line_no=301208
+Lclarofinis_M00000024543 -          p450                 PF00067.28   4.2e-75  253.4   1.0   5.1e-75  253.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020628 stem=LORDIPHOSA_CLAROFINIS line_no=301122
+Lclarofinis_M00000019821 -          p450                 PF00067.28   1.3e-74  251.7   0.1   6.6e-66  223.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016633 stem=LORDIPHOSA_CLAROFINIS line_no=252085
+Lclarofinis_M00000002440 -          p450                 PF00067.28   1.5e-74  251.6   5.0   1.7e-74  251.4   5.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002095 stem=LORDIPHOSA_CLAROFINIS line_no=30713
+Lclarofinis_M00000024541 -          p450                 PF00067.28   1.6e-74  251.5   0.3   1.9e-74  251.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000020626 stem=LORDIPHOSA_CLAROFINIS line_no=301074
+Lclarofinis_M00000022793 -          p450                 PF00067.28   4.4e-74  250.0   0.0   2.7e-56  191.4   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000019102 stem=LORDIPHOSA_CLAROFINIS line_no=284137
+Lclarofinis_M00000022802 -          p450                 PF00067.28   7.5e-74  249.3   0.1   9.1e-74  249.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000019111 stem=LORDIPHOSA_CLAROFINIS line_no=284176
+Lclarofinis_M00000019707 -          p450                 PF00067.28   7.7e-74  249.2   0.0   9.4e-74  248.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016536 stem=LORDIPHOSA_CLAROFINIS line_no=250831
+Lclarofinis_M00000022120 -          p450                 PF00067.28   9.8e-74  248.9   0.5   1.2e-73  248.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000018525 stem=LORDIPHOSA_CLAROFINIS line_no=275482
+Lclarofinis_M00000015218 -          p450                 PF00067.28   1.7e-73  248.1   0.0   1.9e-73  248.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012731 stem=LORDIPHOSA_CLAROFINIS line_no=198132
+Lclarofinis_M00000026821 -          p450                 PF00067.28   2.1e-73  247.8   0.0   2.5e-73  247.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000022624 stem=LORDIPHOSA_CLAROFINIS line_no=326365
+Lclarofinis_M00000024536 -          p450                 PF00067.28   2.1e-73  247.8   1.5   2.6e-73  247.5   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000020622 stem=LORDIPHOSA_CLAROFINIS line_no=300992
+Lclarofinis_M00000007334 -          p450                 PF00067.28   2.7e-73  247.4   0.0   3.3e-73  247.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006168 stem=LORDIPHOSA_CLAROFINIS line_no=101365
+Lclarofinis_M00000026884 -          p450                 PF00067.28   1.6e-72  244.9   0.0   1.8e-72  244.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000022681 stem=LORDIPHOSA_CLAROFINIS line_no=326560
+Lclarofinis_M00000025705 -          p450                 PF00067.28   1.8e-72  244.7   0.2   2.4e-72  244.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000021642 stem=LORDIPHOSA_CLAROFINIS line_no=315415
+Lclarofinis_M00000011990 -          p450                 PF00067.28   2.4e-72  244.3   1.4   2.6e-42  145.3   0.9   2.0   1   1   1   2   2   2   2 gene=gene-G00000010100 stem=LORDIPHOSA_CLAROFINIS line_no=155018
+Lclarofinis_M00000027990 -          p450                 PF00067.28   5.8e-72  243.0   0.2     7e-72  242.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000023618 stem=LORDIPHOSA_CLAROFINIS line_no=337925
+Lclarofinis_M00000020523 -          p450                 PF00067.28   2.1e-71  241.2   0.0   2.6e-71  240.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017207 stem=LORDIPHOSA_CLAROFINIS line_no=258219
+Lclarofinis_M00000004539 -          p450                 PF00067.28   2.6e-69  234.3   0.0   3.3e-69  234.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003809 stem=LORDIPHOSA_CLAROFINIS line_no=61449
+Lclarofinis_M00000012679 -          p450                 PF00067.28     2e-67  228.1   0.6   4.3e-67  227.0   0.6   1.5   1   1   0   1   1   1   1 gene=gene-G00000010698 stem=LORDIPHOSA_CLAROFINIS line_no=162548
+Lclarofinis_M00000000137 -          p450                 PF00067.28     2e-67  228.1   0.0   2.5e-67  227.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000126 stem=LORDIPHOSA_CLAROFINIS line_no=1049
+Lclarofinis_M00000016338 -          p450                 PF00067.28   5.3e-67  226.7   0.0   7.8e-67  226.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013665 stem=LORDIPHOSA_CLAROFINIS line_no=211886
+Lclarofinis_M00000018819 -          p450                 PF00067.28   3.3e-66  224.1   0.3   4.4e-66  223.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015776 stem=LORDIPHOSA_CLAROFINIS line_no=240586
+Lclarofinis_M00000015326 -          p450                 PF00067.28   2.2e-64  218.1   0.0   2.7e-64  217.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012823 stem=LORDIPHOSA_CLAROFINIS line_no=199865
+Lclarofinis_M00000018726 -          p450                 PF00067.28   7.9e-64  216.2   0.0   9.8e-64  215.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015705 stem=LORDIPHOSA_CLAROFINIS line_no=239260
+Lclarofinis_M00000000138 -          p450                 PF00067.28     1e-63  215.8   0.1   1.4e-63  215.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000127 stem=LORDIPHOSA_CLAROFINIS line_no=1071
+Lclarofinis_M00000019346 -          p450                 PF00067.28     6e-63  213.3   1.4   7.8e-63  213.0   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016229 stem=LORDIPHOSA_CLAROFINIS line_no=246206
+Lclarofinis_M00000002172 -          p450                 PF00067.28   2.3e-61  208.1   0.0     3e-61  207.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001880 stem=LORDIPHOSA_CLAROFINIS line_no=26924
+Lclarofinis_M00000022468 -          p450                 PF00067.28   2.8e-60  204.5   0.1   3.3e-60  204.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000018826 stem=LORDIPHOSA_CLAROFINIS line_no=279586
+Lclarofinis_M00000023827 -          p450                 PF00067.28   8.7e-59  199.6   0.0   1.1e-58  199.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000020005 stem=LORDIPHOSA_CLAROFINIS line_no=294414
+Lclarofinis_M00000014237 -          p450                 PF00067.28   4.4e-54  184.1   0.1   7.6e-54  183.3   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000011900 stem=LORDIPHOSA_CLAROFINIS line_no=186728
+Lclarofinis_M00000023240 -          p450                 PF00067.28   4.7e-54  184.0   0.0   6.1e-42  144.1   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000019500 stem=LORDIPHOSA_CLAROFINIS line_no=287763
+Lclarofinis_M00000003492 -          p450                 PF00067.28   1.8e-51  175.5   0.1   2.4e-50  171.8   0.0   2.0   1   1   1   2   2   1   1 gene=gene-G00000002972 stem=LORDIPHOSA_CLAROFINIS line_no=46510
+Lclarofinis_M00000024539 -          p450                 PF00067.28   4.5e-51  174.2   0.7   5.2e-51  174.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000020624 stem=LORDIPHOSA_CLAROFINIS line_no=301060
+Lclarofinis_M00000024548 -          p450                 PF00067.28   1.5e-50  172.4   0.6   1.8e-50  172.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000020631 stem=LORDIPHOSA_CLAROFINIS line_no=301231
+Lclarofinis_M00000026712 -          p450                 PF00067.28     1e-49  169.7  11.8   1.1e-46  159.7  10.3   2.4   1   1   1   2   2   1   1 gene=gene-G00000022533 stem=LORDIPHOSA_CLAROFINIS line_no=325051
+Lclarofinis_M00000005195 -          p450                 PF00067.28   2.4e-45  155.3   0.8     3e-45  155.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004361 stem=LORDIPHOSA_CLAROFINIS line_no=71975
+Lclarofinis_M00000024537 -          p450                 PF00067.28   3.4e-29  102.0   0.0   1.2e-13   50.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000020623 stem=LORDIPHOSA_CLAROFINIS line_no=301016
+Lclarofinis_M00000024546 -          p450                 PF00067.28   2.4e-20   72.9   0.0   2.9e-20   72.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020631 stem=LORDIPHOSA_CLAROFINIS line_no=301194
+Lclarofinis_M00000027900 -          p450                 PF00067.28   5.3e-06   25.6   0.0   6.1e-06   25.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000023539 stem=LORDIPHOSA_CLAROFINIS line_no=337163
+Lclarofinis_M00000027899 -          p450                 PF00067.28   5.5e-06   25.5   0.0   6.1e-06   25.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000023539 stem=LORDIPHOSA_CLAROFINIS line_no=337154
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/LORDIPHOSA_CLAROFINIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/LORDIPHOSA_CLAROFINIS.tbl --domtblout /data/cypome/via-proteome/hmmer/LORDIPHOSA_CLAROFINIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/LORDIPHOSA_CLAROFINIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:12 2026
+# [ok]

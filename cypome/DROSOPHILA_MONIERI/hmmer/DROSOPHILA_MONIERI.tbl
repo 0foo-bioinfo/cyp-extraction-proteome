@@ -1,0 +1,125 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dmonieri_M00000016639 -          p450                 PF00067.28  2.2e-175  584.0  11.5  1.6e-103  347.1   0.4   4.0   2   1   1   4   4   3   3 gene=gene-G00000012619 stem=DROSOPHILA_MONIERI line_no=257539
+Dmonieri_M00000019732 -          p450                 PF00067.28  1.4e-145  485.8   7.6   5.3e-75  253.1   0.3   2.1   2   0   0   2   2   2   2 gene=gene-G00000014877 stem=DROSOPHILA_MONIERI line_no=314101
+Dmonieri_M00000011061 -          p450                 PF00067.28  2.3e-120  402.6   0.0  2.6e-120  402.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008364 stem=DROSOPHILA_MONIERI line_no=157628
+Dmonieri_M00000011060 -          p450                 PF00067.28  4.7e-120  401.6   0.0  5.4e-120  401.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008364 stem=DROSOPHILA_MONIERI line_no=157615
+Dmonieri_M00000011632 -          p450                 PF00067.28  2.4e-117  392.7   0.1  2.8e-117  392.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008756 stem=DROSOPHILA_MONIERI line_no=170205
+Dmonieri_M00000000921 -          p450                 PF00067.28  9.7e-115  384.1   0.6  1.4e-114  383.6   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000000596 stem=DROSOPHILA_MONIERI line_no=21561
+Dmonieri_M00000000920 -          p450                 PF00067.28  1.8e-114  383.2   0.7  2.5e-114  382.7   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000000595 stem=DROSOPHILA_MONIERI line_no=21554
+Dmonieri_M00000016484 -          p450                 PF00067.28  1.4e-107  360.5   0.6  1.7e-107  360.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012502 stem=DROSOPHILA_MONIERI line_no=254263
+Dmonieri_M00000009203 -          p450                 PF00067.28  1.7e-107  360.2   0.2    2e-107  360.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006982 stem=DROSOPHILA_MONIERI line_no=125363
+Dmonieri_M00000005575 -          p450                 PF00067.28  9.2e-107  357.8   0.0  1.1e-106  357.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004208 stem=DROSOPHILA_MONIERI line_no=79551
+Dmonieri_M00000016485 -          p450                 PF00067.28  3.1e-106  356.1   0.6  3.6e-106  355.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012503 stem=DROSOPHILA_MONIERI line_no=254272
+Dmonieri_M00000011095 -          p450                 PF00067.28  6.6e-106  355.0   0.1  8.3e-106  354.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008393 stem=DROSOPHILA_MONIERI line_no=158170
+Dmonieri_M00000016642 -          p450                 PF00067.28  1.7e-105  353.6   0.1  1.9e-105  353.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012622 stem=DROSOPHILA_MONIERI line_no=257577
+Dmonieri_M00000011633 -          p450                 PF00067.28  3.1e-105  352.8   0.2  3.8e-105  352.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008757 stem=DROSOPHILA_MONIERI line_no=170223
+Dmonieri_M00000016643 -          p450                 PF00067.28  7.4e-105  351.5   0.4  9.5e-105  351.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012623 stem=DROSOPHILA_MONIERI line_no=257588
+Dmonieri_M00000016640 -          p450                 PF00067.28  1.9e-104  350.2   0.8  2.6e-104  349.7   0.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000012620 stem=DROSOPHILA_MONIERI line_no=257555
+Dmonieri_M00000005574 -          p450                 PF00067.28  5.4e-104  348.7   0.0  6.6e-104  348.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004208 stem=DROSOPHILA_MONIERI line_no=79523
+Dmonieri_M00000011631 -          p450                 PF00067.28  7.4e-103  344.9   0.0    9e-103  344.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008755 stem=DROSOPHILA_MONIERI line_no=170188
+Dmonieri_M00000022913 -          p450                 PF00067.28  1.9e-102  343.6   0.0  2.3e-102  343.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017320 stem=DROSOPHILA_MONIERI line_no=362705
+Dmonieri_M00000016481 -          p450                 PF00067.28  3.2e-101  339.5   1.4  3.9e-101  339.3   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012500 stem=DROSOPHILA_MONIERI line_no=254240
+Dmonieri_M00000016646 -          p450                 PF00067.28  6.1e-101  338.6   0.0  6.9e-101  338.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012626 stem=DROSOPHILA_MONIERI line_no=257616
+Dmonieri_M00000016644 -          p450                 PF00067.28  1.1e-100  337.7   0.3  1.3e-100  337.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012624 stem=DROSOPHILA_MONIERI line_no=257599
+Dmonieri_M00000021374 -          p450                 PF00067.28  8.3e-100  334.9   0.0     1e-99  334.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016177 stem=DROSOPHILA_MONIERI line_no=333203
+Dmonieri_M00000009300 -          p450                 PF00067.28   5.3e-99  332.2   0.0   1.2e-66  225.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007055 stem=DROSOPHILA_MONIERI line_no=127019
+Dmonieri_M00000009301 -          p450                 PF00067.28   5.3e-99  332.2   0.0   1.2e-66  225.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007055 stem=DROSOPHILA_MONIERI line_no=127044
+Dmonieri_M00000004259 -          p450                 PF00067.28   9.8e-98  328.1   2.0   1.2e-97  327.8   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003253 stem=DROSOPHILA_MONIERI line_no=54952
+Dmonieri_M00000003288 -          p450                 PF00067.28   6.2e-97  325.4   0.1   7.6e-97  325.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002491 stem=DROSOPHILA_MONIERI line_no=38300
+Dmonieri_M00000016501 -          p450                 PF00067.28   1.1e-95  321.3   0.0   1.4e-95  320.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012517 stem=DROSOPHILA_MONIERI line_no=254630
+Dmonieri_M00000016647 -          p450                 PF00067.28   2.1e-95  320.4   0.0   2.5e-95  320.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012627 stem=DROSOPHILA_MONIERI line_no=257627
+Dmonieri_M00000016500 -          p450                 PF00067.28   9.4e-95  318.2   0.2   1.2e-94  317.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012516 stem=DROSOPHILA_MONIERI line_no=254609
+Dmonieri_M00000020851 -          p450                 PF00067.28   1.5e-94  317.5   0.0   1.7e-94  317.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015769 stem=DROSOPHILA_MONIERI line_no=324666
+Dmonieri_M00000004411 -          p450                 PF00067.28   1.6e-94  317.4   0.0   1.8e-94  317.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003369 stem=DROSOPHILA_MONIERI line_no=57952
+Dmonieri_M00000003503 -          p450                 PF00067.28   3.4e-92  309.8   0.0   4.3e-92  309.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002681 stem=DROSOPHILA_MONIERI line_no=40714
+Dmonieri_M00000015380 -          p450                 PF00067.28   3.5e-92  309.7   0.0   4.3e-92  309.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011696 stem=DROSOPHILA_MONIERI line_no=231763
+Dmonieri_M00000004258 -          p450                 PF00067.28     2e-91  307.3   1.5   2.4e-91  307.0   1.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000003252 stem=DROSOPHILA_MONIERI line_no=54935
+Dmonieri_M00000020902 -          p450                 PF00067.28   7.3e-91  305.4   0.1   8.8e-91  305.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015809 stem=DROSOPHILA_MONIERI line_no=325660
+Dmonieri_M00000016503 -          p450                 PF00067.28   3.2e-89  300.0   0.1   3.8e-89  299.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012519 stem=DROSOPHILA_MONIERI line_no=254683
+Dmonieri_M00000013266 -          p450                 PF00067.28   2.3e-88  297.2   0.3   3.3e-88  296.7   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000010046 stem=DROSOPHILA_MONIERI line_no=197333
+Dmonieri_M00000000989 -          p450                 PF00067.28   5.3e-87  292.7   0.1     7e-87  292.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000637 stem=DROSOPHILA_MONIERI line_no=23251
+Dmonieri_M00000015020 -          p450                 PF00067.28   2.1e-86  290.7   0.0   2.5e-86  290.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011428 stem=DROSOPHILA_MONIERI line_no=224866
+Dmonieri_M00000003571 -          p450                 PF00067.28   4.5e-86  289.6   0.0   5.5e-86  289.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002736 stem=DROSOPHILA_MONIERI line_no=41752
+Dmonieri_M00000016483 -          p450                 PF00067.28   5.3e-85  286.1   1.5     6e-85  285.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000012501 stem=DROSOPHILA_MONIERI line_no=254254
+Dmonieri_M00000019730 -          p450                 PF00067.28   6.3e-85  285.8   0.4   7.3e-85  285.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014875 stem=DROSOPHILA_MONIERI line_no=314046
+Dmonieri_M00000017263 -          p450                 PF00067.28   8.5e-85  285.4   0.0   1.1e-84  285.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013071 stem=DROSOPHILA_MONIERI line_no=269473
+Dmonieri_M00000019424 -          p450                 PF00067.28   1.8e-84  284.3   1.0   2.5e-84  283.9   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014679 stem=DROSOPHILA_MONIERI line_no=305462
+Dmonieri_M00000009204 -          p450                 PF00067.28   7.7e-84  282.2   0.0   9.7e-60  202.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000006983 stem=DROSOPHILA_MONIERI line_no=125383
+Dmonieri_M00000017264 -          p450                 PF00067.28   2.7e-83  280.5   0.6   3.1e-83  280.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013072 stem=DROSOPHILA_MONIERI line_no=269487
+Dmonieri_M00000018400 -          p450                 PF00067.28   1.9e-82  277.7   4.8   2.4e-82  277.3   4.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013909 stem=DROSOPHILA_MONIERI line_no=290004
+Dmonieri_M00000019729 -          p450                 PF00067.28   2.2e-82  277.4   0.3   2.7e-82  277.1   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000014874 stem=DROSOPHILA_MONIERI line_no=314017
+Dmonieri_M00000024490 -          p450                 PF00067.28   2.7e-82  277.1   0.0   3.1e-82  276.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018510 stem=DROSOPHILA_MONIERI line_no=387877
+Dmonieri_M00000003572 -          p450                 PF00067.28   3.6e-82  276.7   0.0   4.6e-82  276.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002737 stem=DROSOPHILA_MONIERI line_no=41771
+Dmonieri_M00000016482 -          p450                 PF00067.28   1.1e-81  275.1   1.1   1.3e-81  274.9   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012501 stem=DROSOPHILA_MONIERI line_no=254246
+Dmonieri_M00000005118 -          p450                 PF00067.28   1.2e-81  275.0   0.0   1.4e-81  274.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003888 stem=DROSOPHILA_MONIERI line_no=70737
+Dmonieri_M00000016502 -          p450                 PF00067.28   1.5e-81  274.7   0.0   1.8e-81  274.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012518 stem=DROSOPHILA_MONIERI line_no=254651
+Dmonieri_M00000017510 -          p450                 PF00067.28   2.2e-80  270.8   1.2     3e-80  270.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013246 stem=DROSOPHILA_MONIERI line_no=274834
+Dmonieri_M00000000256 -          p450                 PF00067.28   2.9e-79  267.2   0.1   3.6e-79  266.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000177 stem=DROSOPHILA_MONIERI line_no=5568
+Dmonieri_M00000004265 -          p450                 PF00067.28   2.6e-78  264.0   0.1   3.2e-78  263.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003258 stem=DROSOPHILA_MONIERI line_no=55066
+Dmonieri_M00000023986 -          p450                 PF00067.28   2.9e-78  263.9   0.0   3.6e-78  263.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018155 stem=DROSOPHILA_MONIERI line_no=377209
+Dmonieri_M00000004263 -          p450                 PF00067.28   3.5e-78  263.6   0.1   4.2e-78  263.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003257 stem=DROSOPHILA_MONIERI line_no=55032
+Dmonieri_M00000016787 -          p450                 PF00067.28   3.5e-78  263.6   5.6   4.1e-78  263.4   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012746 stem=DROSOPHILA_MONIERI line_no=259770
+Dmonieri_M00000021899 -          p450                 PF00067.28   5.3e-78  263.0   0.0   7.7e-78  262.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000016561 stem=DROSOPHILA_MONIERI line_no=343274
+Dmonieri_M00000016319 -          p450                 PF00067.28   6.4e-78  262.7   0.7   7.9e-78  262.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012367 stem=DROSOPHILA_MONIERI line_no=251184
+Dmonieri_M00000019731 -          p450                 PF00067.28   7.6e-77  259.2   0.9   8.7e-77  259.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000014876 stem=DROSOPHILA_MONIERI line_no=314074
+Dmonieri_M00000000828 -          p450                 PF00067.28   2.5e-76  257.5   0.0   3.3e-76  257.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000543 stem=DROSOPHILA_MONIERI line_no=19553
+Dmonieri_M00000016786 -          p450                 PF00067.28   3.1e-76  257.2   2.8   3.7e-76  256.9   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012745 stem=DROSOPHILA_MONIERI line_no=259753
+Dmonieri_M00000009641 -          p450                 PF00067.28   2.5e-75  254.2   0.0   3.6e-75  253.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007320 stem=DROSOPHILA_MONIERI line_no=132564
+Dmonieri_M00000002845 -          p450                 PF00067.28   1.2e-74  252.0   0.1   1.4e-74  251.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002133 stem=DROSOPHILA_MONIERI line_no=31599
+Dmonieri_M00000018588 -          p450                 PF00067.28   8.7e-74  249.1   0.0   1.1e-73  248.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014049 stem=DROSOPHILA_MONIERI line_no=294136
+Dmonieri_M00000017812 -          p450                 PF00067.28   9.4e-74  249.0   0.1   1.1e-73  248.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013471 stem=DROSOPHILA_MONIERI line_no=278444
+Dmonieri_M00000023973 -          p450                 PF00067.28   1.2e-73  248.7   0.2   1.4e-73  248.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000018143 stem=DROSOPHILA_MONIERI line_no=377025
+Dmonieri_M00000005639 -          p450                 PF00067.28   1.7e-73  248.1   0.0   2.1e-73  247.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004255 stem=DROSOPHILA_MONIERI line_no=80616
+Dmonieri_M00000000811 -          p450                 PF00067.28   1.9e-73  248.0   0.0   2.3e-73  247.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000530 stem=DROSOPHILA_MONIERI line_no=19200
+Dmonieri_M00000010170 -          p450                 PF00067.28   2.2e-73  247.7   0.1     3e-73  247.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007670 stem=DROSOPHILA_MONIERI line_no=142641
+Dmonieri_M00000023752 -          p450                 PF00067.28   7.9e-73  245.9   0.0     1e-72  245.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017991 stem=DROSOPHILA_MONIERI line_no=371238
+Dmonieri_M00000022245 -          p450                 PF00067.28     8e-73  245.9   0.0     1e-72  245.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016826 stem=DROSOPHILA_MONIERI line_no=349429
+Dmonieri_M00000023969 -          p450                 PF00067.28   2.1e-72  244.5   0.1   2.6e-72  244.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018139 stem=DROSOPHILA_MONIERI line_no=376955
+Dmonieri_M00000016318 -          p450                 PF00067.28   8.2e-72  242.6   0.1     1e-71  242.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012366 stem=DROSOPHILA_MONIERI line_no=251167
+Dmonieri_M00000017265 -          p450                 PF00067.28   1.4e-71  241.8   0.0   1.8e-71  241.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013073 stem=DROSOPHILA_MONIERI line_no=269496
+Dmonieri_M00000010171 -          p450                 PF00067.28   2.2e-71  241.2   0.1   2.8e-71  240.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007671 stem=DROSOPHILA_MONIERI line_no=142657
+Dmonieri_M00000023974 -          p450                 PF00067.28   2.8e-71  240.8   0.1   3.2e-71  240.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018144 stem=DROSOPHILA_MONIERI line_no=377049
+Dmonieri_M00000016638 -          p450                 PF00067.28   4.8e-71  240.0   0.2   6.4e-71  239.7   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000012618 stem=DROSOPHILA_MONIERI line_no=257531
+Dmonieri_M00000017932 -          p450                 PF00067.28   2.5e-69  234.4   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013552 stem=DROSOPHILA_MONIERI line_no=280677
+Dmonieri_M00000023975 -          p450                 PF00067.28   5.5e-69  233.3   0.0   6.7e-69  233.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018145 stem=DROSOPHILA_MONIERI line_no=377073
+Dmonieri_M00000018589 -          p450                 PF00067.28   4.7e-67  226.9   0.0   5.9e-67  226.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014050 stem=DROSOPHILA_MONIERI line_no=294162
+Dmonieri_M00000013482 -          p450                 PF00067.28   1.3e-66  225.4   0.0   1.7e-66  225.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010191 stem=DROSOPHILA_MONIERI line_no=201622
+Dmonieri_M00000023970 -          p450                 PF00067.28   1.4e-66  225.3   0.3   1.7e-66  225.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000018140 stem=DROSOPHILA_MONIERI line_no=376979
+Dmonieri_M00000023968 -          p450                 PF00067.28   1.7e-66  225.1   0.2   2.1e-66  224.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000018139 stem=DROSOPHILA_MONIERI line_no=376935
+Dmonieri_M00000004264 -          p450                 PF00067.28   2.9e-64  217.7   0.1   3.8e-64  217.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003258 stem=DROSOPHILA_MONIERI line_no=55055
+Dmonieri_M00000005924 -          p450                 PF00067.28   5.2e-63  213.6   0.0   1.5e-62  212.0   0.0   1.6   1   1   0   1   1   1   1 gene=gene-G00000004466 stem=DROSOPHILA_MONIERI line_no=85865
+Dmonieri_M00000019178 -          p450                 PF00067.28   1.3e-62  212.2   0.0   1.7e-62  211.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014498 stem=DROSOPHILA_MONIERI line_no=301719
+Dmonieri_M00000004412 -          p450                 PF00067.28   6.1e-62  210.0   0.0     8e-62  209.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003370 stem=DROSOPHILA_MONIERI line_no=57967
+Dmonieri_M00000020541 -          p450                 PF00067.28     7e-61  206.5   0.0   8.7e-61  206.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015550 stem=DROSOPHILA_MONIERI line_no=318159
+Dmonieri_M00000016155 -          p450                 PF00067.28   2.5e-59  201.4   0.0   3.2e-59  201.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012259 stem=DROSOPHILA_MONIERI line_no=247001
+Dmonieri_M00000019180 -          p450                 PF00067.28   1.6e-57  195.5   0.0     2e-57  195.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014499 stem=DROSOPHILA_MONIERI line_no=301765
+Dmonieri_M00000019181 -          p450                 PF00067.28   1.6e-57  195.5   0.0     2e-57  195.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014500 stem=DROSOPHILA_MONIERI line_no=301788
+Dmonieri_M00000023971 -          p450                 PF00067.28   1.1e-56  192.7   0.0   1.4e-56  192.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018141 stem=DROSOPHILA_MONIERI line_no=377003
+Dmonieri_M00000009825 -          p450                 PF00067.28   9.1e-56  189.7   0.0   6.7e-55  186.8   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000007445 stem=DROSOPHILA_MONIERI line_no=136454
+Dmonieri_M00000012865 -          p450                 PF00067.28   2.3e-54  185.0   0.1   2.8e-54  184.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009737 stem=DROSOPHILA_MONIERI line_no=189586
+Dmonieri_M00000019179 -          p450                 PF00067.28   9.5e-54  183.0   0.0   1.3e-53  182.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014499 stem=DROSOPHILA_MONIERI line_no=301740
+Dmonieri_M00000014251 -          p450                 PF00067.28     4e-53  181.0   0.3   1.1e-52  179.6   0.3   1.7   1   1   0   1   1   1   1 gene=gene-G00000010806 stem=DROSOPHILA_MONIERI line_no=211952
+Dmonieri_M00000013267 -          p450                 PF00067.28   4.7e-52  177.4   0.1   7.2e-52  176.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010047 stem=DROSOPHILA_MONIERI line_no=197347
+Dmonieri_M00000021375 -          p450                 PF00067.28   2.3e-51  175.2   0.2   2.9e-51  174.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016178 stem=DROSOPHILA_MONIERI line_no=333219
+Dmonieri_M00000013268 -          p450                 PF00067.28   7.4e-47  160.3   0.1   1.1e-46  159.7   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000010047 stem=DROSOPHILA_MONIERI line_no=197358
+Dmonieri_M00000016788 -          p450                 PF00067.28   5.9e-43  147.5   2.7   4.9e-25   88.4   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000012747 stem=DROSOPHILA_MONIERI line_no=259786
+Dmonieri_M00000010169 -          p450                 PF00067.28   4.5e-36  124.8   0.0   7.9e-36  124.0   0.0   1.3   2   0   0   2   2   1   1 gene=gene-G00000007669 stem=DROSOPHILA_MONIERI line_no=142624
+Dmonieri_M00000017259 -          p450                 PF00067.28   2.5e-30  105.8   0.1   3.2e-30  105.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013067 stem=DROSOPHILA_MONIERI line_no=269433
+Dmonieri_M00000020320 -          p450                 PF00067.28   3.2e-25   89.0   0.0     9e-12   44.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015366 stem=DROSOPHILA_MONIERI line_no=316406
+Dmonieri_M00000020540 -          p450                 PF00067.28   5.8e-25   88.1   0.0   7.7e-25   87.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015550 stem=DROSOPHILA_MONIERI line_no=318140
+Dmonieri_M00000020539 -          p450                 PF00067.28   8.7e-20   71.1   0.0   9.7e-20   70.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015550 stem=DROSOPHILA_MONIERI line_no=318127
+Dmonieri_M00000020321 -          p450                 PF00067.28   9.6e-19   67.6   0.1   1.2e-18   67.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015367 stem=DROSOPHILA_MONIERI line_no=316421
+Dmonieri_M00000016789 -          p450                 PF00067.28   3.4e-11   42.8   0.6   4.1e-11   42.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012748 stem=DROSOPHILA_MONIERI line_no=259801
+Dmonieri_M00000016645 -          p450                 PF00067.28   7.6e-08   31.7   0.0   7.7e-08   31.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012625 stem=DROSOPHILA_MONIERI line_no=257610
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_MONIERI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_MONIERI.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_MONIERI.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_MONIERI.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:36 2026
+# [ok]

@@ -1,0 +1,102 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dbifasciata_M00000013217 -          p450                 PF00067.28  1.1e-190  634.5   0.6     1e-94  318.1   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000009818 stem=DROSOPHILA_BIFASCIATA line_no=218130
+Dbifasciata_M00000002055 -          p450                 PF00067.28  8.9e-115  384.3   0.0  1.1e-114  384.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001482 stem=DROSOPHILA_BIFASCIATA line_no=39473
+Dbifasciata_M00000000816 -          p450                 PF00067.28  1.9e-113  379.9   0.1  2.4e-113  379.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000587 stem=DROSOPHILA_BIFASCIATA line_no=17903
+Dbifasciata_M00000010726 -          p450                 PF00067.28  3.8e-111  372.3   0.3  4.4e-111  372.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008211 stem=DROSOPHILA_BIFASCIATA line_no=162003
+Dbifasciata_M00000004777 -          p450                 PF00067.28  6.5e-109  364.9   0.2  7.7e-109  364.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003640 stem=DROSOPHILA_BIFASCIATA line_no=72620
+Dbifasciata_M00000010198 -          p450                 PF00067.28  1.1e-107  360.8   0.2  1.4e-107  360.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007876 stem=DROSOPHILA_BIFASCIATA line_no=148875
+Dbifasciata_M00000010197 -          p450                 PF00067.28  1.2e-107  360.8   0.2  1.4e-107  360.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007876 stem=DROSOPHILA_BIFASCIATA line_no=148867
+Dbifasciata_M00000018787 -          p450                 PF00067.28    3e-107  359.4   0.0  3.5e-107  359.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013713 stem=DROSOPHILA_BIFASCIATA line_no=323583
+Dbifasciata_M00000001183 -          p450                 PF00067.28  2.9e-106  356.2   0.1    4e-106  355.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000843 stem=DROSOPHILA_BIFASCIATA line_no=24656
+Dbifasciata_M00000010200 -          p450                 PF00067.28  1.5e-102  343.9   0.2  1.8e-102  343.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007878 stem=DROSOPHILA_BIFASCIATA line_no=148895
+Dbifasciata_M00000002054 -          p450                 PF00067.28  2.7e-102  343.1   0.1  3.2e-102  342.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001481 stem=DROSOPHILA_BIFASCIATA line_no=39456
+Dbifasciata_M00000010199 -          p450                 PF00067.28  1.8e-100  337.1   0.3  2.7e-100  336.5   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000007877 stem=DROSOPHILA_BIFASCIATA line_no=148884
+Dbifasciata_M00000000795 -          p450                 PF00067.28  2.9e-100  336.4   0.1   4.6e-76  256.6   0.0   2.8   3   0   0   3   3   2   2 gene=gene-G00000000570 stem=DROSOPHILA_BIFASCIATA line_no=17577
+Dbifasciata_M00000003763 -          p450                 PF00067.28     2e-98  330.3   0.0     2e-66  224.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002935 stem=DROSOPHILA_BIFASCIATA line_no=53529
+Dbifasciata_M00000010201 -          p450                 PF00067.28   1.9e-97  327.1   0.0   2.3e-97  326.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007879 stem=DROSOPHILA_BIFASCIATA line_no=148909
+Dbifasciata_M00000005890 -          p450                 PF00067.28   8.3e-96  321.7   1.3   9.6e-96  321.5   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004428 stem=DROSOPHILA_BIFASCIATA line_no=93180
+Dbifasciata_M00000002056 -          p450                 PF00067.28   3.6e-95  319.6   0.0   4.4e-95  319.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001483 stem=DROSOPHILA_BIFASCIATA line_no=39496
+Dbifasciata_M00000017284 -          p450                 PF00067.28   7.1e-95  318.6   0.0   8.6e-95  318.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012687 stem=DROSOPHILA_BIFASCIATA line_no=292238
+Dbifasciata_M00000005891 -          p450                 PF00067.28   4.3e-94  316.1   1.8     5e-94  315.9   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004429 stem=DROSOPHILA_BIFASCIATA line_no=93199
+Dbifasciata_M00000014764 -          p450                 PF00067.28   7.9e-94  315.2   0.0   8.9e-94  315.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010988 stem=DROSOPHILA_BIFASCIATA line_no=242089
+Dbifasciata_M00000001301 -          p450                 PF00067.28   1.9e-93  313.9   0.0   2.2e-93  313.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000928 stem=DROSOPHILA_BIFASCIATA line_no=26826
+Dbifasciata_M00000016982 -          p450                 PF00067.28   7.7e-93  311.9   1.2   9.5e-93  311.6   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012485 stem=DROSOPHILA_BIFASCIATA line_no=286243
+Dbifasciata_M00000013119 -          p450                 PF00067.28   7.8e-92  308.6   0.0   9.4e-92  308.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009752 stem=DROSOPHILA_BIFASCIATA line_no=215936
+Dbifasciata_M00000000581 -          p450                 PF00067.28     3e-91  306.7   0.0     4e-91  306.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000409 stem=DROSOPHILA_BIFASCIATA line_no=14278
+Dbifasciata_M00000012788 -          p450                 PF00067.28   2.8e-90  303.5   0.1   3.3e-90  303.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009518 stem=DROSOPHILA_BIFASCIATA line_no=209858
+Dbifasciata_M00000013071 -          p450                 PF00067.28   2.2e-88  297.3   0.0   2.8e-88  296.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009718 stem=DROSOPHILA_BIFASCIATA line_no=215028
+Dbifasciata_M00000020536 -          p450                 PF00067.28     9e-87  291.9   0.1   1.7e-86  291.0   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000014969 stem=DROSOPHILA_BIFASCIATA line_no=358870
+Dbifasciata_M00000020539 -          p450                 PF00067.28   2.1e-86  290.7   0.1   3.2e-86  290.1   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000014972 stem=DROSOPHILA_BIFASCIATA line_no=358897
+Dbifasciata_M00000013216 -          p450                 PF00067.28   5.5e-86  289.3   0.0   6.9e-86  289.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009817 stem=DROSOPHILA_BIFASCIATA line_no=218098
+Dbifasciata_M00000019769 -          p450                 PF00067.28   3.6e-83  280.1   4.6   4.4e-83  279.8   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014407 stem=DROSOPHILA_BIFASCIATA line_no=344387
+Dbifasciata_M00000006422 -          p450                 PF00067.28   3.8e-83  280.0   0.0   4.6e-83  279.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004829 stem=DROSOPHILA_BIFASCIATA line_no=103434
+Dbifasciata_M00000020221 -          p450                 PF00067.28   3.8e-83  280.0   0.0   5.2e-83  279.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014733 stem=DROSOPHILA_BIFASCIATA line_no=352930
+Dbifasciata_M00000011237 -          p450                 PF00067.28   2.6e-82  277.2   1.0   3.4e-82  276.9   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008506 stem=DROSOPHILA_BIFASCIATA line_no=174882
+Dbifasciata_M00000011433 -          p450                 PF00067.28     6e-82  276.0   0.0   7.4e-82  275.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008626 stem=DROSOPHILA_BIFASCIATA line_no=178965
+Dbifasciata_M00000019529 -          p450                 PF00067.28   1.6e-81  274.6   0.0   1.8e-81  274.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014218 stem=DROSOPHILA_BIFASCIATA line_no=340434
+Dbifasciata_M00000008715 -          p450                 PF00067.28   3.8e-80  270.1   0.0   4.5e-80  269.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006808 stem=DROSOPHILA_BIFASCIATA line_no=122989
+Dbifasciata_M00000004778 -          p450                 PF00067.28   5.5e-80  269.6   0.0   3.5e-78  263.6   0.0   2.1   1   1   0   1   1   1   1 gene=gene-G00000003641 stem=DROSOPHILA_BIFASCIATA line_no=72640
+Dbifasciata_M00000004779 -          p450                 PF00067.28     2e-79  267.7   0.0   1.4e-57  195.7   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000003641 stem=DROSOPHILA_BIFASCIATA line_no=72654
+Dbifasciata_M00000015474 -          p450                 PF00067.28   6.4e-79  266.1   0.1   7.4e-79  265.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011480 stem=DROSOPHILA_BIFASCIATA line_no=255797
+Dbifasciata_M00000019351 -          p450                 PF00067.28   1.6e-77  261.4   0.0   1.9e-77  261.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014100 stem=DROSOPHILA_BIFASCIATA line_no=336694
+Dbifasciata_M00000000796 -          p450                 PF00067.28   5.2e-77  259.8   0.0   6.7e-77  259.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000570 stem=DROSOPHILA_BIFASCIATA line_no=17604
+Dbifasciata_M00000020733 -          p450                 PF00067.28   4.8e-76  256.6   0.2   6.1e-76  256.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015112 stem=DROSOPHILA_BIFASCIATA line_no=362631
+Dbifasciata_M00000019350 -          p450                 PF00067.28   5.5e-76  256.4   0.1   6.7e-76  256.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014099 stem=DROSOPHILA_BIFASCIATA line_no=336668
+Dbifasciata_M00000010202 -          p450                 PF00067.28   5.9e-76  256.3   0.7   7.4e-76  256.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000007880 stem=DROSOPHILA_BIFASCIATA line_no=148920
+Dbifasciata_M00000010871 -          p450                 PF00067.28   9.2e-76  255.6   0.0   1.1e-75  255.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008275 stem=DROSOPHILA_BIFASCIATA line_no=167566
+Dbifasciata_M00000000667 -          p450                 PF00067.28   9.3e-76  255.6   0.0   1.1e-75  255.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000473 stem=DROSOPHILA_BIFASCIATA line_no=15415
+Dbifasciata_M00000020732 -          p450                 PF00067.28   3.6e-75  253.7   0.4   4.5e-75  253.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015111 stem=DROSOPHILA_BIFASCIATA line_no=362614
+Dbifasciata_M00000004322 -          p450                 PF00067.28   6.7e-75  252.8   0.3   9.2e-75  252.3   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000003310 stem=DROSOPHILA_BIFASCIATA line_no=64661
+Dbifasciata_M00000013218 -          p450                 PF00067.28   7.6e-75  252.6   2.3   3.8e-64  217.3   0.5   3.0   1   1   1   2   2   2   2 gene=gene-G00000009819 stem=DROSOPHILA_BIFASCIATA line_no=218168
+Dbifasciata_M00000017140 -          p450                 PF00067.28   8.1e-75  252.5   0.0     1e-74  252.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012594 stem=DROSOPHILA_BIFASCIATA line_no=289168
+Dbifasciata_M00000010609 -          p450                 PF00067.28   7.4e-74  249.4   1.3   9.3e-74  249.0   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008150 stem=DROSOPHILA_BIFASCIATA line_no=158278
+Dbifasciata_M00000004480 -          p450                 PF00067.28   9.8e-74  249.0   0.1   1.2e-73  248.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003426 stem=DROSOPHILA_BIFASCIATA line_no=67155
+Dbifasciata_M00000000814 -          p450                 PF00067.28   1.2e-73  248.6   0.4   3.8e-51  174.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000585 stem=DROSOPHILA_BIFASCIATA line_no=17874
+Dbifasciata_M00000010082 -          p450                 PF00067.28   4.2e-73  246.9   0.0   5.1e-73  246.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007819 stem=DROSOPHILA_BIFASCIATA line_no=146126
+Dbifasciata_M00000000812 -          p450                 PF00067.28   9.2e-73  245.7   0.3   1.1e-72  245.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000583 stem=DROSOPHILA_BIFASCIATA line_no=17857
+Dbifasciata_M00000005885 -          p450                 PF00067.28   1.4e-72  245.2   0.1   1.9e-72  244.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004424 stem=DROSOPHILA_BIFASCIATA line_no=93085
+Dbifasciata_M00000010203 -          p450                 PF00067.28   3.2e-72  244.0   0.0   3.7e-72  243.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007881 stem=DROSOPHILA_BIFASCIATA line_no=148928
+Dbifasciata_M00000012790 -          p450                 PF00067.28   5.1e-72  243.3   0.0   6.5e-72  243.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009520 stem=DROSOPHILA_BIFASCIATA line_no=209889
+Dbifasciata_M00000012791 -          p450                 PF00067.28   5.1e-72  243.3   0.0   6.5e-72  243.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009520 stem=DROSOPHILA_BIFASCIATA line_no=209902
+Dbifasciata_M00000010872 -          p450                 PF00067.28   5.3e-72  243.2   0.0   6.3e-72  243.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008275 stem=DROSOPHILA_BIFASCIATA line_no=167609
+Dbifasciata_M00000020731 -          p450                 PF00067.28     2e-71  241.4   0.1   2.6e-71  241.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000015110 stem=DROSOPHILA_BIFASCIATA line_no=362599
+Dbifasciata_M00000023202 -          p450                 PF00067.28   2.1e-71  241.3   0.0   2.5e-71  241.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017014 stem=DROSOPHILA_BIFASCIATA line_no=397438
+Dbifasciata_M00000021569 -          p450                 PF00067.28     2e-70  238.0   0.0   2.3e-70  237.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015675 stem=DROSOPHILA_BIFASCIATA line_no=380632
+Dbifasciata_M00000010195 -          p450                 PF00067.28   2.8e-69  234.3   0.6   3.5e-69  234.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007874 stem=DROSOPHILA_BIFASCIATA line_no=148845
+Dbifasciata_M00000011541 -          p450                 PF00067.28   1.1e-68  232.4   0.1   1.3e-68  232.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008704 stem=DROSOPHILA_BIFASCIATA line_no=181124
+Dbifasciata_M00000008747 -          p450                 PF00067.28   1.6e-68  231.8   0.0   2.1e-68  231.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006831 stem=DROSOPHILA_BIFASCIATA line_no=123650
+Dbifasciata_M00000020751 -          p450                 PF00067.28   4.2e-67  227.1   0.0   5.2e-67  226.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015126 stem=DROSOPHILA_BIFASCIATA line_no=363022
+Dbifasciata_M00000010649 -          p450                 PF00067.28   8.5e-67  226.1   0.0     1e-66  225.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008186 stem=DROSOPHILA_BIFASCIATA line_no=158934
+Dbifasciata_M00000024832 -          p450                 PF00067.28   3.4e-66  224.1   0.0     6e-66  223.3   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000018099 stem=DROSOPHILA_BIFASCIATA line_no=431203
+Dbifasciata_M00000020538 -          p450                 PF00067.28   1.1e-65  222.4   0.3   1.3e-65  222.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014971 stem=DROSOPHILA_BIFASCIATA line_no=358887
+Dbifasciata_M00000000273 -          p450                 PF00067.28   2.1e-62  211.6   0.4   3.4e-62  210.9   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000000171 stem=DROSOPHILA_BIFASCIATA line_no=8947
+Dbifasciata_M00000012789 -          p450                 PF00067.28     2e-61  208.4   0.1   2.7e-61  208.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009519 stem=DROSOPHILA_BIFASCIATA line_no=209875
+Dbifasciata_M00000014442 -          p450                 PF00067.28   2.7e-61  207.9   0.0   3.4e-61  207.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010757 stem=DROSOPHILA_BIFASCIATA line_no=235665
+Dbifasciata_M00000014443 -          p450                 PF00067.28   2.7e-61  207.9   0.0   3.4e-61  207.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010757 stem=DROSOPHILA_BIFASCIATA line_no=235690
+Dbifasciata_M00000020537 -          p450                 PF00067.28   2.8e-61  207.9   0.2   5.3e-42  144.3   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000014970 stem=DROSOPHILA_BIFASCIATA line_no=358880
+Dbifasciata_M00000006936 -          p450                 PF00067.28   5.9e-60  203.5   0.0   7.3e-60  203.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005231 stem=DROSOPHILA_BIFASCIATA line_no=111658
+Dbifasciata_M00000011870 -          p450                 PF00067.28   1.8e-59  201.9   0.0   2.2e-59  201.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008908 stem=DROSOPHILA_BIFASCIATA line_no=188020
+Dbifasciata_M00000005137 -          p450                 PF00067.28   8.1e-52  176.7   0.7     4e-51  174.4   0.7   1.8   1   1   0   1   1   1   1 gene=gene-G00000003877 stem=DROSOPHILA_BIFASCIATA line_no=79905
+Dbifasciata_M00000005136 -          p450                 PF00067.28   1.7e-51  175.6   0.6     9e-51  173.3   0.6   1.9   1   1   0   1   1   1   1 gene=gene-G00000003877 stem=DROSOPHILA_BIFASCIATA line_no=79883
+Dbifasciata_M00000004776 -          p450                 PF00067.28   2.1e-47  162.1   0.0   3.3e-46  158.2   0.0   2.4   1   1   0   1   1   1   1 gene=gene-G00000003639 stem=DROSOPHILA_BIFASCIATA line_no=72603
+Dbifasciata_M00000017283 -          p450                 PF00067.28   9.1e-47  160.1   0.0   1.1e-46  159.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012686 stem=DROSOPHILA_BIFASCIATA line_no=292221
+Dbifasciata_M00000010554 -          p450                 PF00067.28   7.2e-39  134.0   0.0   7.6e-39  133.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008114 stem=DROSOPHILA_BIFASCIATA line_no=157122
+Dbifasciata_M00000008714 -          p450                 PF00067.28   1.5e-32  113.2   0.0   1.8e-32  112.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006808 stem=DROSOPHILA_BIFASCIATA line_no=122979
+Dbifasciata_M00000010555 -          p450                 PF00067.28     4e-29  101.9   0.0   4.9e-29  101.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008115 stem=DROSOPHILA_BIFASCIATA line_no=157128
+Dbifasciata_M00000010204 -          p450                 PF00067.28   2.5e-24   86.1   0.0     3e-24   85.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007882 stem=DROSOPHILA_BIFASCIATA line_no=148937
+Dbifasciata_M00000010196 -          p450                 PF00067.28   2.1e-14   53.4   0.0   2.9e-14   52.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007875 stem=DROSOPHILA_BIFASCIATA line_no=148856
+Dbifasciata_M00000022337 -          p450                 PF00067.28   6.1e-11   41.9   0.0   7.6e-11   41.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016354 stem=DROSOPHILA_BIFASCIATA line_no=386021
+Dbifasciata_M00000022332 -          p450                 PF00067.28   3.3e-09   36.2   0.0   4.2e-09   35.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016349 stem=DROSOPHILA_BIFASCIATA line_no=386015
+Dbifasciata_M00000006935 -          p450                 PF00067.28   1.4e-07   30.9   0.0   1.7e-07   30.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005230 stem=DROSOPHILA_BIFASCIATA line_no=111640
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_BIFASCIATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_BIFASCIATA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_BIFASCIATA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_BIFASCIATA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:30 2026
+# [ok]

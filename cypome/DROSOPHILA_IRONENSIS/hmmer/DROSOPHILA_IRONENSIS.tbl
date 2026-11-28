@@ -1,0 +1,137 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dironensis_M00000007787 -          p450                 PF00067.28  1.6e-147  492.2   0.0   6.8e-73  246.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005915 stem=DROSOPHILA_IRONENSIS line_no=143317
+Dironensis_M00000001171 -          p450                 PF00067.28  1.4e-146  489.1   3.7   2.2e-75  254.4   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000000913 stem=DROSOPHILA_IRONENSIS line_no=20408
+Dironensis_M00000001169 -          p450                 PF00067.28  9.5e-143  476.5   4.0   2.1e-71  241.3   0.3   2.5   2   1   0   2   2   2   2 gene=gene-G00000000911 stem=DROSOPHILA_IRONENSIS line_no=20324
+Dironensis_M00000001170 -          p450                 PF00067.28  9.5e-143  476.5   4.0   2.1e-71  241.3   0.3   2.5   2   1   0   2   2   2   2 gene=gene-G00000000912 stem=DROSOPHILA_IRONENSIS line_no=20366
+Dironensis_M00000007960 -          p450                 PF00067.28  2.3e-142  475.2   4.4   1.3e-86  291.4   0.6   2.0   1   1   1   2   2   2   2 gene=gene-G00000006047 stem=DROSOPHILA_IRONENSIS line_no=146117
+Dironensis_M00000001096 -          p450                 PF00067.28  4.5e-131  438.0  20.2   2.1e-85  287.4   4.5   2.0   1   1   1   2   2   2   2 gene=gene-G00000000859 stem=DROSOPHILA_IRONENSIS line_no=18880
+Dironensis_M00000001172 -          p450                 PF00067.28  2.8e-129  432.1   3.4   4.3e-70  237.0   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000000914 stem=DROSOPHILA_IRONENSIS line_no=20453
+Dironensis_M00000010973 -          p450                 PF00067.28  3.3e-120  402.2   0.1  3.8e-120  402.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008361 stem=DROSOPHILA_IRONENSIS line_no=199881
+Dironensis_M00000021670 -          p450                 PF00067.28  7.6e-120  401.0   8.6   4.6e-72  243.5   1.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000016126 stem=DROSOPHILA_IRONENSIS line_no=411954
+Dironensis_M00000013626 -          p450                 PF00067.28  8.9e-116  387.6   0.4  1.1e-115  387.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010294 stem=DROSOPHILA_IRONENSIS line_no=253480
+Dironensis_M00000016456 -          p450                 PF00067.28    1e-115  387.4   0.4  1.3e-115  387.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012358 stem=DROSOPHILA_IRONENSIS line_no=308355
+Dironensis_M00000010972 -          p450                 PF00067.28  1.2e-115  387.2   0.0  1.4e-115  386.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008361 stem=DROSOPHILA_IRONENSIS line_no=199868
+Dironensis_M00000015837 -          p450                 PF00067.28  2.5e-109  366.3   0.1  3.1e-109  366.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011907 stem=DROSOPHILA_IRONENSIS line_no=297039
+Dironensis_M00000010320 -          p450                 PF00067.28    9e-109  364.5   0.2  1.1e-108  364.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000007890 stem=DROSOPHILA_IRONENSIS line_no=186918
+Dironensis_M00000000725 -          p450                 PF00067.28  2.1e-107  360.0   0.0  2.4e-107  359.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000583 stem=DROSOPHILA_IRONENSIS line_no=11298
+Dironensis_M00000007477 -          p450                 PF00067.28  6.4e-107  358.4   0.5  7.6e-107  358.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005666 stem=DROSOPHILA_IRONENSIS line_no=138541
+Dironensis_M00000013620 -          p450                 PF00067.28  1.8e-106  356.9   0.2  2.1e-106  356.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010288 stem=DROSOPHILA_IRONENSIS line_no=253427
+Dironensis_M00000014209 -          p450                 PF00067.28  8.6e-106  354.7   0.1  1.1e-105  354.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010689 stem=DROSOPHILA_IRONENSIS line_no=267374
+Dironensis_M00000013617 -          p450                 PF00067.28  8.8e-106  354.6   0.2  9.9e-106  354.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010285 stem=DROSOPHILA_IRONENSIS line_no=253396
+Dironensis_M00000000726 -          p450                 PF00067.28  1.3e-104  350.8   0.0  1.6e-104  350.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000583 stem=DROSOPHILA_IRONENSIS line_no=11323
+Dironensis_M00000013621 -          p450                 PF00067.28  4.6e-103  345.7   0.1  5.2e-103  345.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010289 stem=DROSOPHILA_IRONENSIS line_no=253438
+Dironensis_M00000014210 -          p450                 PF00067.28  6.5e-103  345.2   0.2  7.6e-103  344.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010690 stem=DROSOPHILA_IRONENSIS line_no=267383
+Dironensis_M00000013625 -          p450                 PF00067.28  1.1e-102  344.4   0.1  1.3e-102  344.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010293 stem=DROSOPHILA_IRONENSIS line_no=253471
+Dironensis_M00000013619 -          p450                 PF00067.28  1.8e-102  343.7   0.9    2e-102  343.5   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000010287 stem=DROSOPHILA_IRONENSIS line_no=253417
+Dironensis_M00000013623 -          p450                 PF00067.28  5.3e-102  342.2   0.5  6.5e-102  341.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010291 stem=DROSOPHILA_IRONENSIS line_no=253457
+Dironensis_M00000016826 -          p450                 PF00067.28  6.7e-102  341.8   0.0  7.7e-102  341.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012601 stem=DROSOPHILA_IRONENSIS line_no=316885
+Dironensis_M00000013624 -          p450                 PF00067.28    3e-101  339.7   0.4  3.5e-101  339.5   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010292 stem=DROSOPHILA_IRONENSIS line_no=253464
+Dironensis_M00000013618 -          p450                 PF00067.28  4.3e-101  339.2   0.1  4.9e-101  339.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010286 stem=DROSOPHILA_IRONENSIS line_no=253406
+Dironensis_M00000014211 -          p450                 PF00067.28    6e-100  335.4   0.5  7.3e-100  335.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010691 stem=DROSOPHILA_IRONENSIS line_no=267392
+Dironensis_M00000002517 -          p450                 PF00067.28   3.1e-99  333.0   0.2   1.8e-65  221.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001975 stem=DROSOPHILA_IRONENSIS line_no=43079
+Dironensis_M00000013622 -          p450                 PF00067.28   6.1e-98  328.8   0.2   7.6e-98  328.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010290 stem=DROSOPHILA_IRONENSIS line_no=253448
+Dironensis_M00000005172 -          p450                 PF00067.28   9.7e-98  328.1   4.2   1.2e-97  327.9   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003971 stem=DROSOPHILA_IRONENSIS line_no=92856
+Dironensis_M00000005173 -          p450                 PF00067.28   9.7e-98  328.1   4.2   1.2e-97  327.9   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003971 stem=DROSOPHILA_IRONENSIS line_no=92873
+Dironensis_M00000005174 -          p450                 PF00067.28   9.7e-98  328.1   4.2   1.2e-97  327.9   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003971 stem=DROSOPHILA_IRONENSIS line_no=92893
+Dironensis_M00000005175 -          p450                 PF00067.28   9.7e-98  328.1   4.2   1.2e-97  327.9   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003971 stem=DROSOPHILA_IRONENSIS line_no=92910
+Dironensis_M00000005176 -          p450                 PF00067.28   9.7e-98  328.1   4.2   1.2e-97  327.9   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003971 stem=DROSOPHILA_IRONENSIS line_no=92927
+Dironensis_M00000005177 -          p450                 PF00067.28   9.7e-98  328.1   4.2   1.2e-97  327.9   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003971 stem=DROSOPHILA_IRONENSIS line_no=92947
+Dironensis_M00000015351 -          p450                 PF00067.28   4.7e-96  322.5   0.0   5.8e-96  322.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011529 stem=DROSOPHILA_IRONENSIS line_no=288204
+Dironensis_M00000020768 -          p450                 PF00067.28   1.3e-95  321.1   0.0   1.5e-95  320.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015450 stem=DROSOPHILA_IRONENSIS line_no=395171
+Dironensis_M00000018877 -          p450                 PF00067.28   5.1e-95  319.1   0.0   6.1e-95  318.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014109 stem=DROSOPHILA_IRONENSIS line_no=356234
+Dironensis_M00000013616 -          p450                 PF00067.28   5.7e-95  319.0   0.0   6.9e-95  318.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010284 stem=DROSOPHILA_IRONENSIS line_no=253387
+Dironensis_M00000014194 -          p450                 PF00067.28   1.9e-94  317.2   0.1   2.2e-94  317.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010675 stem=DROSOPHILA_IRONENSIS line_no=267079
+Dironensis_M00000005150 -          p450                 PF00067.28   2.7e-94  316.7   0.5   3.4e-94  316.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003959 stem=DROSOPHILA_IRONENSIS line_no=91755
+Dironensis_M00000009358 -          p450                 PF00067.28   4.8e-94  315.9   0.0   5.9e-94  315.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007142 stem=DROSOPHILA_IRONENSIS line_no=169752
+Dironensis_M00000009253 -          p450                 PF00067.28   2.9e-93  313.4   0.0   3.2e-93  313.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007065 stem=DROSOPHILA_IRONENSIS line_no=167971
+Dironensis_M00000010480 -          p450                 PF00067.28   2.1e-92  310.5   0.0   2.5e-92  310.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007994 stem=DROSOPHILA_IRONENSIS line_no=190292
+Dironensis_M00000009066 -          p450                 PF00067.28   6.1e-92  309.0   0.1   7.7e-92  308.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006921 stem=DROSOPHILA_IRONENSIS line_no=164684
+Dironensis_M00000005949 -          p450                 PF00067.28   4.4e-89  299.6   0.1   5.7e-89  299.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004565 stem=DROSOPHILA_IRONENSIS line_no=106794
+Dironensis_M00000005950 -          p450                 PF00067.28   4.4e-89  299.6   0.1   5.7e-89  299.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004566 stem=DROSOPHILA_IRONENSIS line_no=106808
+Dironensis_M00000017320 -          p450                 PF00067.28   7.1e-89  298.9   0.0     9e-89  298.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012985 stem=DROSOPHILA_IRONENSIS line_no=324647
+Dironensis_M00000017319 -          p450                 PF00067.28   1.4e-87  294.6   0.0   1.7e-87  294.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012985 stem=DROSOPHILA_IRONENSIS line_no=324636
+Dironensis_M00000007959 -          p450                 PF00067.28     3e-86  290.2   0.2   3.6e-86  290.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006046 stem=DROSOPHILA_IRONENSIS line_no=146088
+Dironensis_M00000018078 -          p450                 PF00067.28   6.4e-86  289.2   0.1   7.4e-86  288.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013538 stem=DROSOPHILA_IRONENSIS line_no=340251
+Dironensis_M00000001094 -          p450                 PF00067.28   9.2e-86  288.6   2.8   1.1e-85  288.3   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000000859 stem=DROSOPHILA_IRONENSIS line_no=18852
+Dironensis_M00000014374 -          p450                 PF00067.28   1.2e-85  288.3   0.0   1.6e-85  287.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010804 stem=DROSOPHILA_IRONENSIS line_no=271012
+Dironensis_M00000001095 -          p450                 PF00067.28   2.2e-85  287.4   2.6   2.7e-85  287.1   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000859 stem=DROSOPHILA_IRONENSIS line_no=18868
+Dironensis_M00000013167 -          p450                 PF00067.28     1e-84  285.2   0.0   1.4e-84  284.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009943 stem=DROSOPHILA_IRONENSIS line_no=243203
+Dironensis_M00000013168 -          p450                 PF00067.28     1e-84  285.2   0.0   1.4e-84  284.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009944 stem=DROSOPHILA_IRONENSIS line_no=243222
+Dironensis_M00000009708 -          p450                 PF00067.28     3e-84  283.6   0.0   3.5e-84  283.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007427 stem=DROSOPHILA_IRONENSIS line_no=175391
+Dironensis_M00000020276 -          p450                 PF00067.28   3.3e-84  283.5   0.9   4.1e-84  283.2   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000015109 stem=DROSOPHILA_IRONENSIS line_no=385529
+Dironensis_M00000017316 -          p450                 PF00067.28   3.5e-84  283.4   0.2   4.1e-84  283.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012982 stem=DROSOPHILA_IRONENSIS line_no=324611
+Dironensis_M00000010319 -          p450                 PF00067.28   5.7e-84  282.7   0.0   1.9e-59  201.9   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000007889 stem=DROSOPHILA_IRONENSIS line_no=186905
+Dironensis_M00000014193 -          p450                 PF00067.28   2.3e-83  280.7   0.0   2.8e-83  280.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010674 stem=DROSOPHILA_IRONENSIS line_no=267047
+Dironensis_M00000017317 -          p450                 PF00067.28   2.5e-82  277.3   0.1   2.9e-82  277.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012983 stem=DROSOPHILA_IRONENSIS line_no=324618
+Dironensis_M00000016337 -          p450                 PF00067.28   1.7e-81  274.6   0.0   1.9e-81  274.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012262 stem=DROSOPHILA_IRONENSIS line_no=306427
+Dironensis_M00000009000 -          p450                 PF00067.28   4.1e-81  273.3   0.2   4.6e-81  273.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000006866 stem=DROSOPHILA_IRONENSIS line_no=163785
+Dironensis_M00000014192 -          p450                 PF00067.28   1.8e-80  271.2   0.2   2.1e-80  271.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010673 stem=DROSOPHILA_IRONENSIS line_no=267026
+Dironensis_M00000005948 -          p450                 PF00067.28   1.1e-79  268.6   0.2   8.1e-78  262.4   0.2   2.1   1   1   0   1   1   1   1 gene=gene-G00000004564 stem=DROSOPHILA_IRONENSIS line_no=106779
+Dironensis_M00000013166 -          p450                 PF00067.28   2.1e-79  267.6   0.0     3e-79  267.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009942 stem=DROSOPHILA_IRONENSIS line_no=243187
+Dironensis_M00000007962 -          p450                 PF00067.28   2.9e-79  267.2   0.1   3.3e-79  267.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006049 stem=DROSOPHILA_IRONENSIS line_no=146176
+Dironensis_M00000021671 -          p450                 PF00067.28   9.8e-79  265.5   5.8   1.1e-78  265.3   5.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000016127 stem=DROSOPHILA_IRONENSIS line_no=411973
+Dironensis_M00000021672 -          p450                 PF00067.28   9.8e-79  265.5   5.8   1.1e-78  265.3   5.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000016128 stem=DROSOPHILA_IRONENSIS line_no=411990
+Dironensis_M00000012416 -          p450                 PF00067.28   2.2e-78  264.3   0.2   2.7e-78  264.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009392 stem=DROSOPHILA_IRONENSIS line_no=228689
+Dironensis_M00000019464 -          p450                 PF00067.28   3.7e-78  263.6   0.0   4.7e-78  263.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014554 stem=DROSOPHILA_IRONENSIS line_no=366898
+Dironensis_M00000013933 -          p450                 PF00067.28   4.3e-78  263.3   1.0   4.9e-78  263.2   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010490 stem=DROSOPHILA_IRONENSIS line_no=261635
+Dironensis_M00000007803 -          p450                 PF00067.28   7.1e-78  262.6   0.0     1e-77  262.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005929 stem=DROSOPHILA_IRONENSIS line_no=143634
+Dironensis_M00000007961 -          p450                 PF00067.28   4.7e-77  259.9   0.2   5.5e-77  259.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006048 stem=DROSOPHILA_IRONENSIS line_no=146148
+Dironensis_M00000007624 -          p450                 PF00067.28   9.7e-77  258.9   0.0   1.3e-76  258.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005781 stem=DROSOPHILA_IRONENSIS line_no=140760
+Dironensis_M00000007625 -          p450                 PF00067.28   1.7e-76  258.1   0.0   2.4e-76  257.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005781 stem=DROSOPHILA_IRONENSIS line_no=140772
+Dironensis_M00000013405 -          p450                 PF00067.28   1.1e-75  255.4   0.1   1.4e-75  255.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010140 stem=DROSOPHILA_IRONENSIS line_no=247680
+Dironensis_M00000021669 -          p450                 PF00067.28   1.1e-75  255.3   3.1   1.5e-75  255.0   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016126 stem=DROSOPHILA_IRONENSIS line_no=411938
+Dironensis_M00000011446 -          p450                 PF00067.28   1.4e-75  255.1   0.3   1.7e-75  254.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008727 stem=DROSOPHILA_IRONENSIS line_no=207447
+Dironensis_M00000012417 -          p450                 PF00067.28   7.6e-75  252.6   0.2   9.6e-75  252.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009393 stem=DROSOPHILA_IRONENSIS line_no=228705
+Dironensis_M00000007963 -          p450                 PF00067.28     9e-75  252.4   2.1     1e-74  252.2   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006050 stem=DROSOPHILA_IRONENSIS line_no=146203
+Dironensis_M00000020513 -          p450                 PF00067.28   4.3e-74  250.1   0.2   5.3e-74  249.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015284 stem=DROSOPHILA_IRONENSIS line_no=389521
+Dironensis_M00000005166 -          p450                 PF00067.28   5.3e-74  249.8   0.1   6.6e-74  249.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003966 stem=DROSOPHILA_IRONENSIS line_no=92746
+Dironensis_M00000011447 -          p450                 PF00067.28   7.5e-74  249.4   0.1   8.5e-74  249.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008728 stem=DROSOPHILA_IRONENSIS line_no=207463
+Dironensis_M00000011448 -          p450                 PF00067.28   7.6e-74  249.3   0.1   8.6e-74  249.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008728 stem=DROSOPHILA_IRONENSIS line_no=207477
+Dironensis_M00000012415 -          p450                 PF00067.28   1.1e-73  248.8   0.4   1.4e-73  248.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009391 stem=DROSOPHILA_IRONENSIS line_no=228672
+Dironensis_M00000015830 -          p450                 PF00067.28   1.2e-73  248.7   0.0   1.6e-73  248.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011900 stem=DROSOPHILA_IRONENSIS line_no=296930
+Dironensis_M00000005164 -          p450                 PF00067.28   3.5e-73  247.1   0.2   4.3e-73  246.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003964 stem=DROSOPHILA_IRONENSIS line_no=92699
+Dironensis_M00000005165 -          p450                 PF00067.28   3.5e-73  247.1   0.2   4.3e-73  246.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003965 stem=DROSOPHILA_IRONENSIS line_no=92724
+Dironensis_M00000020516 -          p450                 PF00067.28     1e-71  242.4   0.1   1.1e-71  242.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015287 stem=DROSOPHILA_IRONENSIS line_no=389569
+Dironensis_M00000004322 -          p450                 PF00067.28   1.1e-71  242.3   0.0   1.3e-71  241.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003322 stem=DROSOPHILA_IRONENSIS line_no=75701
+Dironensis_M00000017318 -          p450                 PF00067.28   1.3e-71  242.0   0.0   1.6e-71  241.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012984 stem=DROSOPHILA_IRONENSIS line_no=324627
+Dironensis_M00000016846 -          p450                 PF00067.28   1.5e-71  241.8   0.4   1.8e-71  241.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012618 stem=DROSOPHILA_IRONENSIS line_no=317394
+Dironensis_M00000018449 -          p450                 PF00067.28   1.8e-71  241.5   1.3   1.7e-40  139.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013789 stem=DROSOPHILA_IRONENSIS line_no=348334
+Dironensis_M00000021427 -          p450                 PF00067.28   3.8e-71  240.4   0.0   5.3e-71  240.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000015951 stem=DROSOPHILA_IRONENSIS line_no=406955
+Dironensis_M00000013628 -          p450                 PF00067.28   4.1e-71  240.3   0.6   5.4e-71  239.9   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000010296 stem=DROSOPHILA_IRONENSIS line_no=253496
+Dironensis_M00000001173 -          p450                 PF00067.28     9e-71  239.2   0.3   1.1e-70  238.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000915 stem=DROSOPHILA_IRONENSIS line_no=20489
+Dironensis_M00000021216 -          p450                 PF00067.28   3.2e-70  237.4   0.0     4e-70  237.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015814 stem=DROSOPHILA_IRONENSIS line_no=402552
+Dironensis_M00000021633 -          p450                 PF00067.28   6.6e-70  236.4   0.0   8.8e-70  235.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016093 stem=DROSOPHILA_IRONENSIS line_no=411337
+Dironensis_M00000006456 -          p450                 PF00067.28   6.9e-70  236.3   0.1   8.1e-70  236.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004918 stem=DROSOPHILA_IRONENSIS line_no=117649
+Dironensis_M00000021215 -          p450                 PF00067.28   2.1e-68  231.4   0.0   2.9e-68  231.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015813 stem=DROSOPHILA_IRONENSIS line_no=402532
+Dironensis_M00000006231 -          p450                 PF00067.28   2.4e-63  214.7   0.1   9.4e-63  212.8   0.1   1.8   1   1   0   1   1   1   1 gene=gene-G00000004750 stem=DROSOPHILA_IRONENSIS line_no=113211
+Dironensis_M00000019179 -          p450                 PF00067.28   1.2e-62  212.4   0.0   1.5e-62  212.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014337 stem=DROSOPHILA_IRONENSIS line_no=361552
+Dironensis_M00000009252 -          p450                 PF00067.28   1.6e-61  208.7   0.1   2.1e-61  208.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007064 stem=DROSOPHILA_IRONENSIS line_no=167949
+Dironensis_M00000018530 -          p450                 PF00067.28   1.5e-59  202.2   0.0   1.9e-59  201.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013848 stem=DROSOPHILA_IRONENSIS line_no=349943
+Dironensis_M00000021218 -          p450                 PF00067.28   1.8e-59  202.0   0.0   2.4e-59  201.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015815 stem=DROSOPHILA_IRONENSIS line_no=402600
+Dironensis_M00000021219 -          p450                 PF00067.28   1.8e-59  202.0   0.0   2.4e-59  201.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015816 stem=DROSOPHILA_IRONENSIS line_no=402623
+Dironensis_M00000012389 -          p450                 PF00067.28     1e-57  196.2   0.0   1.2e-57  195.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009367 stem=DROSOPHILA_IRONENSIS line_no=228323
+Dironensis_M00000022055 -          p450                 PF00067.28   2.3e-57  195.0   0.2   2.7e-57  194.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016448 stem=DROSOPHILA_IRONENSIS line_no=417278
+Dironensis_M00000021217 -          p450                 PF00067.28   4.3e-56  190.8   0.0   5.9e-56  190.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015815 stem=DROSOPHILA_IRONENSIS line_no=402575
+Dironensis_M00000015658 -          p450                 PF00067.28   2.7e-53  181.6   1.9   5.3e-53  180.6   1.9   1.5   1   1   0   1   1   1   1 gene=gene-G00000011781 stem=DROSOPHILA_IRONENSIS line_no=293558
+Dironensis_M00000021720 -          p450                 PF00067.28   5.5e-53  180.6   0.0   1.2e-52  179.5   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000016170 stem=DROSOPHILA_IRONENSIS line_no=412930
+Dironensis_M00000001174 -          p450                 PF00067.28   6.4e-53  180.4   0.2   6.7e-53  180.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000916 stem=DROSOPHILA_IRONENSIS line_no=20513
+Dironensis_M00000013406 -          p450                 PF00067.28   5.1e-48  164.2   0.1   6.1e-48  163.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010141 stem=DROSOPHILA_IRONENSIS line_no=247705
+Dironensis_M00000018878 -          p450                 PF00067.28   9.3e-45  153.4   0.0   1.1e-44  153.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014110 stem=DROSOPHILA_IRONENSIS line_no=356249
+Dironensis_M00000019178 -          p450                 PF00067.28   7.5e-25   87.8   0.0     1e-24   87.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014337 stem=DROSOPHILA_IRONENSIS line_no=361533
+Dironensis_M00000007476 -          p450                 PF00067.28   7.9e-21   74.6   0.1   8.7e-21   74.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005665 stem=DROSOPHILA_IRONENSIS line_no=138532
+Dironensis_M00000019177 -          p450                 PF00067.28   1.3e-19   70.6   0.0   1.5e-19   70.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014337 stem=DROSOPHILA_IRONENSIS line_no=361520
+Dironensis_M00000016845 -          p450                 PF00067.28   3.1e-12   46.2   0.0   3.8e-12   45.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012617 stem=DROSOPHILA_IRONENSIS line_no=317388
+Dironensis_M00000013627 -          p450                 PF00067.28     1e-11   44.5   0.2   1.2e-11   44.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010295 stem=DROSOPHILA_IRONENSIS line_no=253489
+Dironensis_M00000004178 -          p450                 PF00067.28   5.1e-10   38.9   0.0   5.1e-10   38.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003204 stem=DROSOPHILA_IRONENSIS line_no=73515
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_IRONENSIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_IRONENSIS.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_IRONENSIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_IRONENSIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:21 2026
+# [ok]

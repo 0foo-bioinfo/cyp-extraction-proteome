@@ -1,0 +1,120 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Daffinis_M00000018084 -          p450                 PF00067.28  1.5e-185  617.9   4.2  3.5e-101  339.7   1.9   2.1   2   0   0   2   2   2   2 gene=gene-G00000011750 stem=DROSOPHILA_AFFINIS line_no=344399
+Daffinis_M00000007229 -          p450                 PF00067.28  1.5e-133  446.4   0.2     2e-71  241.6   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000004750 stem=DROSOPHILA_AFFINIS line_no=132047
+Daffinis_M00000012163 -          p450                 PF00067.28  5.4e-117  391.9   0.1  6.1e-117  391.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008001 stem=DROSOPHILA_AFFINIS line_no=224588
+Daffinis_M00000012164 -          p450                 PF00067.28  8.7e-117  391.2   0.0  9.8e-117  391.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008001 stem=DROSOPHILA_AFFINIS line_no=224601
+Daffinis_M00000014968 -          p450                 PF00067.28  3.9e-116  389.0   0.0  4.6e-116  388.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009814 stem=DROSOPHILA_AFFINIS line_no=280888
+Daffinis_M00000020999 -          p450                 PF00067.28  3.8e-112  375.9   0.6  4.4e-112  375.6   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013597 stem=DROSOPHILA_AFFINIS line_no=411424
+Daffinis_M00000018087 -          p450                 PF00067.28  4.2e-111  372.4   0.2  4.8e-111  372.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011752 stem=DROSOPHILA_AFFINIS line_no=344430
+Daffinis_M00000024058 -          p450                 PF00067.28  9.5e-109  364.7   0.2  1.1e-108  364.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016039 stem=DROSOPHILA_AFFINIS line_no=430608
+Daffinis_M00000009431 -          p450                 PF00067.28  2.7e-107  359.9   0.0  3.1e-107  359.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006198 stem=DROSOPHILA_AFFINIS line_no=175848
+Daffinis_M00000018086 -          p450                 PF00067.28  1.5e-106  357.4   0.7  1.8e-106  357.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011751 stem=DROSOPHILA_AFFINIS line_no=344421
+Daffinis_M00000015457 -          p450                 PF00067.28  3.5e-106  356.2   0.1  4.7e-106  355.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010129 stem=DROSOPHILA_AFFINIS line_no=289529
+Daffinis_M00000014967 -          p450                 PF00067.28  6.2e-103  345.5   0.1  7.5e-103  345.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009813 stem=DROSOPHILA_AFFINIS line_no=280871
+Daffinis_M00000018082 -          p450                 PF00067.28    2e-102  343.8   0.1  2.3e-102  343.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011748 stem=DROSOPHILA_AFFINIS line_no=344381
+Daffinis_M00000018075 -          p450                 PF00067.28  2.3e-102  343.6   0.0  2.7e-102  343.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011742 stem=DROSOPHILA_AFFINIS line_no=344325
+Daffinis_M00000018083 -          p450                 PF00067.28  3.9e-102  342.9   1.9  5.6e-102  342.3   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000011749 stem=DROSOPHILA_AFFINIS line_no=344392
+Daffinis_M00000018085 -          p450                 PF00067.28  3.9e-102  342.9   1.9  5.6e-102  342.3   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000011750 stem=DROSOPHILA_AFFINIS line_no=344411
+Daffinis_M00000004268 -          p450                 PF00067.28  4.3e-102  342.7   0.0  5.1e-102  342.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002787 stem=DROSOPHILA_AFFINIS line_no=76261
+Daffinis_M00000018081 -          p450                 PF00067.28  6.7e-102  342.1   0.5  7.6e-102  341.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011747 stem=DROSOPHILA_AFFINIS line_no=344374
+Daffinis_M00000018080 -          p450                 PF00067.28  2.6e-100  336.8   0.1    3e-100  336.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011746 stem=DROSOPHILA_AFFINIS line_no=344363
+Daffinis_M00000022283 -          p450                 PF00067.28   2.3e-99  333.7   0.0   2.6e-99  333.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014604 stem=DROSOPHILA_AFFINIS line_no=422620
+Daffinis_M00000014969 -          p450                 PF00067.28   9.5e-99  331.7   0.0   1.1e-98  331.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009815 stem=DROSOPHILA_AFFINIS line_no=280908
+Daffinis_M00000022280 -          p450                 PF00067.28   5.6e-98  329.1   0.0   2.5e-66  224.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014602 stem=DROSOPHILA_AFFINIS line_no=422587
+Daffinis_M00000020563 -          p450                 PF00067.28   6.8e-98  328.9   0.2   8.3e-98  328.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013320 stem=DROSOPHILA_AFFINIS line_no=402012
+Daffinis_M00000029207 -          p450                 PF00067.28     1e-97  328.3   1.7   1.2e-97  328.0   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000019811 stem=DROSOPHILA_AFFINIS line_no=498049
+Daffinis_M00000005956 -          p450                 PF00067.28   4.2e-97  326.3   0.0   5.1e-97  326.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003856 stem=DROSOPHILA_AFFINIS line_no=110648
+Daffinis_M00000014642 -          p450                 PF00067.28   5.4e-96  322.6   0.1   6.4e-96  322.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009583 stem=DROSOPHILA_AFFINIS line_no=275998
+Daffinis_M00000004017 -          p450                 PF00067.28   6.1e-96  322.4   0.0   6.9e-96  322.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002637 stem=DROSOPHILA_AFFINIS line_no=70123
+Daffinis_M00000018079 -          p450                 PF00067.28   6.1e-95  319.1   0.0   7.3e-95  318.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011745 stem=DROSOPHILA_AFFINIS line_no=344352
+Daffinis_M00000005187 -          p450                 PF00067.28   1.1e-94  318.4   1.5   1.3e-94  318.0   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003355 stem=DROSOPHILA_AFFINIS line_no=94923
+Daffinis_M00000029209 -          p450                 PF00067.28   6.7e-94  315.7   1.3   7.8e-94  315.5   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000019812 stem=DROSOPHILA_AFFINIS line_no=498091
+Daffinis_M00000020565 -          p450                 PF00067.28   4.8e-93  312.9   0.8   5.8e-93  312.6   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013321 stem=DROSOPHILA_AFFINIS line_no=402051
+Daffinis_M00000016491 -          p450                 PF00067.28   3.7e-92  310.0   0.0   4.5e-92  309.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010781 stem=DROSOPHILA_AFFINIS line_no=309019
+Daffinis_M00000017409 -          p450                 PF00067.28   4.1e-92  309.8   0.1   5.1e-92  309.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011353 stem=DROSOPHILA_AFFINIS line_no=328519
+Daffinis_M00000017407 -          p450                 PF00067.28   5.5e-92  309.4   0.1   6.6e-92  309.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011351 stem=DROSOPHILA_AFFINIS line_no=328498
+Daffinis_M00000013476 -          p450                 PF00067.28     5e-91  306.2   0.0   6.6e-91  305.8   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000008796 stem=DROSOPHILA_AFFINIS line_no=256524
+Daffinis_M00000010421 -          p450                 PF00067.28   1.8e-90  304.4   0.1   2.4e-90  304.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000006865 stem=DROSOPHILA_AFFINIS line_no=193420
+Daffinis_M00000017042 -          p450                 PF00067.28   1.3e-88  298.3   0.0   1.7e-88  297.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011126 stem=DROSOPHILA_AFFINIS line_no=321416
+Daffinis_M00000017260 -          p450                 PF00067.28   4.6e-87  293.2   4.7   5.2e-87  293.0   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011277 stem=DROSOPHILA_AFFINIS line_no=325517
+Daffinis_M00000014295 -          p450                 PF00067.28   7.1e-86  289.2   0.1   8.8e-86  288.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009356 stem=DROSOPHILA_AFFINIS line_no=269770
+Daffinis_M00000020562 -          p450                 PF00067.28   7.6e-86  289.2   0.0   9.4e-86  288.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013319 stem=DROSOPHILA_AFFINIS line_no=401980
+Daffinis_M00000017406 -          p450                 PF00067.28   3.3e-85  287.1   0.0   3.8e-85  286.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011350 stem=DROSOPHILA_AFFINIS line_no=328484
+Daffinis_M00000017259 -          p450                 PF00067.28   5.8e-85  286.2   3.7   6.8e-85  286.0   3.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000011276 stem=DROSOPHILA_AFFINIS line_no=325488
+Daffinis_M00000010181 -          p450                 PF00067.28   2.2e-84  284.3   0.0   2.9e-84  284.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006697 stem=DROSOPHILA_AFFINIS line_no=189257
+Daffinis_M00000011024 -          p450                 PF00067.28   1.3e-83  281.8   0.0   1.5e-83  281.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007204 stem=DROSOPHILA_AFFINIS line_no=208582
+Daffinis_M00000029675 -          p450                 PF00067.28   5.4e-83  279.8   0.0   6.6e-83  279.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020136 stem=DROSOPHILA_AFFINIS line_no=506199
+Daffinis_M00000010836 -          p450                 PF00067.28   6.2e-83  279.6   5.0     8e-83  279.2   5.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007121 stem=DROSOPHILA_AFFINIS line_no=201983
+Daffinis_M00000010719 -          p450                 PF00067.28   3.3e-81  273.9   0.4     4e-81  273.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007045 stem=DROSOPHILA_AFFINIS line_no=200115
+Daffinis_M00000018293 -          p450                 PF00067.28     4e-81  273.6   0.0   4.8e-81  273.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011865 stem=DROSOPHILA_AFFINIS line_no=349745
+Daffinis_M00000019467 -          p450                 PF00067.28   1.8e-80  271.5   0.3   2.4e-80  271.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012647 stem=DROSOPHILA_AFFINIS line_no=374700
+Daffinis_M00000010717 -          p450                 PF00067.28   1.8e-79  268.1   0.0   2.2e-79  267.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007044 stem=DROSOPHILA_AFFINIS line_no=200077
+Daffinis_M00000024057 -          p450                 PF00067.28   3.6e-78  263.8   0.0   5.7e-57  194.0   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000016038 stem=DROSOPHILA_AFFINIS line_no=430594
+Daffinis_M00000017751 -          p450                 PF00067.28     9e-78  262.5   0.0   1.1e-77  262.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011564 stem=DROSOPHILA_AFFINIS line_no=335420
+Daffinis_M00000018077 -          p450                 PF00067.28   1.4e-77  261.9   0.5   1.9e-77  261.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011744 stem=DROSOPHILA_AFFINIS line_no=344341
+Daffinis_M00000014260 -          p450                 PF00067.28   1.8e-77  261.6   0.0   2.1e-77  261.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009331 stem=DROSOPHILA_AFFINIS line_no=269045
+Daffinis_M00000014261 -          p450                 PF00067.28   1.8e-77  261.6   0.0   2.1e-77  261.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009331 stem=DROSOPHILA_AFFINIS line_no=269055
+Daffinis_M00000029208 -          p450                 PF00067.28   2.1e-77  261.3   0.2   2.5e-77  261.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000019811 stem=DROSOPHILA_AFFINIS line_no=498068
+Daffinis_M00000013052 -          p450                 PF00067.28   5.5e-77  259.9   0.0   7.2e-77  259.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008511 stem=DROSOPHILA_AFFINIS line_no=248422
+Daffinis_M00000005799 -          p450                 PF00067.28   2.8e-76  257.6   0.0   3.5e-76  257.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003770 stem=DROSOPHILA_AFFINIS line_no=106845
+Daffinis_M00000005257 -          p450                 PF00067.28   6.9e-76  256.3   0.0     8e-76  256.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003406 stem=DROSOPHILA_AFFINIS line_no=96000
+Daffinis_M00000017641 -          p450                 PF00067.28   1.2e-75  255.6   0.1   1.5e-75  255.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011506 stem=DROSOPHILA_AFFINIS line_no=333308
+Daffinis_M00000008667 -          p450                 PF00067.28   1.5e-75  255.2   0.1     2e-75  254.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005667 stem=DROSOPHILA_AFFINIS line_no=160144
+Daffinis_M00000021126 -          p450                 PF00067.28   1.6e-75  255.1   2.5   1.9e-75  254.8   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013663 stem=DROSOPHILA_AFFINIS line_no=414881
+Daffinis_M00000013385 -          p450                 PF00067.28   2.2e-75  254.7   0.0   2.6e-75  254.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008739 stem=DROSOPHILA_AFFINIS line_no=254870
+Daffinis_M00000018556 -          p450                 PF00067.28   2.9e-75  254.3   0.1   3.5e-75  254.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012063 stem=DROSOPHILA_AFFINIS line_no=354010
+Daffinis_M00000008669 -          p450                 PF00067.28   4.4e-75  253.7   0.1   5.6e-75  253.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005669 stem=DROSOPHILA_AFFINIS line_no=160177
+Daffinis_M00000012860 -          p450                 PF00067.28   4.5e-75  253.7   0.3   5.9e-75  253.3   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000008427 stem=DROSOPHILA_AFFINIS line_no=241193
+Daffinis_M00000013386 -          p450                 PF00067.28     6e-75  253.2   0.0   1.2e-74  252.2   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000008740 stem=DROSOPHILA_AFFINIS line_no=254893
+Daffinis_M00000029197 -          p450                 PF00067.28   6.9e-75  253.0   0.6   8.8e-75  252.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000019804 stem=DROSOPHILA_AFFINIS line_no=497915
+Daffinis_M00000008665 -          p450                 PF00067.28   9.7e-75  252.5   0.1   1.4e-74  252.0   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000005666 stem=DROSOPHILA_AFFINIS line_no=160115
+Daffinis_M00000008666 -          p450                 PF00067.28   9.8e-75  252.5   0.1   1.4e-74  252.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005666 stem=DROSOPHILA_AFFINIS line_no=160131
+Daffinis_M00000017752 -          p450                 PF00067.28   3.3e-74  250.8   0.0   3.8e-74  250.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011564 stem=DROSOPHILA_AFFINIS line_no=335463
+Daffinis_M00000004115 -          p450                 PF00067.28     3e-73  247.6   0.0   3.6e-73  247.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002694 stem=DROSOPHILA_AFFINIS line_no=72316
+Daffinis_M00000017405 -          p450                 PF00067.28   1.4e-72  245.4   0.0   1.8e-72  245.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011349 stem=DROSOPHILA_AFFINIS line_no=328470
+Daffinis_M00000008668 -          p450                 PF00067.28   3.2e-72  244.3   0.1     4e-72  243.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005668 stem=DROSOPHILA_AFFINIS line_no=160161
+Daffinis_M00000032236 -          p450                 PF00067.28   4.3e-72  243.8   0.0   1.6e-62  212.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000021857 stem=DROSOPHILA_AFFINIS line_no=556626
+Daffinis_M00000018435 -          p450                 PF00067.28   6.4e-72  243.2   0.0   7.8e-72  243.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011974 stem=DROSOPHILA_AFFINIS line_no=352292
+Daffinis_M00000018078 -          p450                 PF00067.28   1.1e-69  235.9   0.2   1.3e-69  235.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011744 stem=DROSOPHILA_AFFINIS line_no=344346
+Daffinis_M00000007228 -          p450                 PF00067.28   1.2e-69  235.7   0.0   1.5e-69  235.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004749 stem=DROSOPHILA_AFFINIS line_no=132023
+Daffinis_M00000018088 -          p450                 PF00067.28   1.5e-69  235.5   0.5   1.8e-69  235.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011753 stem=DROSOPHILA_AFFINIS line_no=344441
+Daffinis_M00000021127 -          p450                 PF00067.28   7.2e-69  233.2   0.5     8e-69  233.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013663 stem=DROSOPHILA_AFFINIS line_no=414893
+Daffinis_M00000021075 -          p450                 PF00067.28   1.9e-68  231.8   0.0   2.4e-68  231.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013623 stem=DROSOPHILA_AFFINIS line_no=414126
+Daffinis_M00000021076 -          p450                 PF00067.28   1.9e-68  231.8   0.0   2.4e-68  231.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013623 stem=DROSOPHILA_AFFINIS line_no=414139
+Daffinis_M00000021077 -          p450                 PF00067.28   1.9e-68  231.8   0.0   2.4e-68  231.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013623 stem=DROSOPHILA_AFFINIS line_no=414152
+Daffinis_M00000021078 -          p450                 PF00067.28   1.9e-68  231.8   0.0   2.4e-68  231.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013623 stem=DROSOPHILA_AFFINIS line_no=414165
+Daffinis_M00000011472 -          p450                 PF00067.28   6.2e-68  230.1   0.1     8e-68  229.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007505 stem=DROSOPHILA_AFFINIS line_no=216234
+Daffinis_M00000008559 -          p450                 PF00067.28   7.4e-68  229.8   0.0   8.3e-68  229.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005603 stem=DROSOPHILA_AFFINIS line_no=158020
+Daffinis_M00000008688 -          p450                 PF00067.28   3.6e-67  227.6   0.0     4e-67  227.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005684 stem=DROSOPHILA_AFFINIS line_no=160565
+Daffinis_M00000011473 -          p450                 PF00067.28   7.6e-65  219.9   0.0   9.8e-65  219.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007506 stem=DROSOPHILA_AFFINIS line_no=216260
+Daffinis_M00000007980 -          p450                 PF00067.28   5.4e-63  213.8   0.0   9.3e-63  213.0   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000005213 stem=DROSOPHILA_AFFINIS line_no=148313
+Daffinis_M00000012226 -          p450                 PF00067.28   9.1e-62  209.8   0.4   1.6e-61  209.0   0.4   1.3   1   1   0   1   1   1   1 gene=gene-G00000008046 stem=DROSOPHILA_AFFINIS line_no=225441
+Daffinis_M00000004553 -          p450                 PF00067.28   1.3e-60  206.0   0.0   1.5e-60  205.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002951 stem=DROSOPHILA_AFFINIS line_no=82598
+Daffinis_M00000004555 -          p450                 PF00067.28   1.3e-60  206.0   0.0   1.5e-60  205.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002951 stem=DROSOPHILA_AFFINIS line_no=82636
+Daffinis_M00000017973 -          p450                 PF00067.28   2.2e-60  205.2   0.0   2.7e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011672 stem=DROSOPHILA_AFFINIS line_no=342667
+Daffinis_M00000010718 -          p450                 PF00067.28   7.4e-57  193.6   0.6   8.9e-57  193.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007045 stem=DROSOPHILA_AFFINIS line_no=200103
+Daffinis_M00000010715 -          p450                 PF00067.28   7.5e-56  190.3   0.1   9.1e-56  190.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007044 stem=DROSOPHILA_AFFINIS line_no=200045
+Daffinis_M00000010716 -          p450                 PF00067.28   7.8e-56  190.2   0.1   9.6e-56  189.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007044 stem=DROSOPHILA_AFFINIS line_no=200061
+Daffinis_M00000030648 -          p450                 PF00067.28   1.3e-52  179.6   0.6   5.5e-52  177.5   0.6   1.8   1   1   0   1   1   1   1 gene=gene-G00000020776 stem=DROSOPHILA_AFFINIS line_no=526296
+Daffinis_M00000024060 -          p450                 PF00067.28   2.5e-50  172.0   0.0     2e-49  169.1   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000016041 stem=DROSOPHILA_AFFINIS line_no=430637
+Daffinis_M00000005955 -          p450                 PF00067.28   8.8e-49  167.0   0.0   1.1e-48  166.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003855 stem=DROSOPHILA_AFFINIS line_no=110633
+Daffinis_M00000007230 -          p450                 PF00067.28   1.2e-44  153.3   0.0   2.1e-37  129.4   0.0   2.0   1   1   1   2   2   1   1 gene=gene-G00000004751 stem=DROSOPHILA_AFFINIS line_no=132084
+Daffinis_M00000010721 -          p450                 PF00067.28   8.5e-39  134.0   0.0     1e-38  133.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007047 stem=DROSOPHILA_AFFINIS line_no=200147
+Daffinis_M00000007981 -          p450                 PF00067.28   9.5e-39  133.9   0.0   1.6e-38  133.1   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000005213 stem=DROSOPHILA_AFFINIS line_no=148335
+Daffinis_M00000033611 -          p450                 PF00067.28   5.1e-30  105.1   0.0   5.8e-30  104.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000022769 stem=DROSOPHILA_AFFINIS line_no=577140
+Daffinis_M00000020564 -          p450                 PF00067.28   6.9e-26   91.5   0.9   8.1e-26   91.2   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000013321 stem=DROSOPHILA_AFFINIS line_no=402032
+Daffinis_M00000007979 -          p450                 PF00067.28   7.5e-24   84.8   0.0   1.1e-23   84.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005213 stem=DROSOPHILA_AFFINIS line_no=148291
+Daffinis_M00000004554 -          p450                 PF00067.28   4.2e-19   69.1   0.0   5.1e-19   68.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002951 stem=DROSOPHILA_AFFINIS line_no=82623
+Daffinis_M00000018076 -          p450                 PF00067.28   2.6e-12   46.7   0.0     3e-12   46.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011743 stem=DROSOPHILA_AFFINIS line_no=344335
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_AFFINIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_AFFINIS.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_AFFINIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_AFFINIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:15 2026
+# [ok]

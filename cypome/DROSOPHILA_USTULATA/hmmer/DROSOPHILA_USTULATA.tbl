@@ -1,0 +1,134 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dustulata_M00000005518 -          p450                 PF00067.28  1.9e-164  548.1   9.0   5.8e-83  279.4   1.6   2.0   2   0   0   2   2   2   2 gene=gene-G00000003925 stem=DROSOPHILA_USTULATA line_no=95464
+Dustulata_M00000007644 -          p450                 PF00067.28  2.4e-156  521.3  13.4   2.9e-78  264.0   4.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000005337 stem=DROSOPHILA_USTULATA line_no=140420
+Dustulata_M00000006648 -          p450                 PF00067.28    2e-115  386.4   1.2  2.9e-115  385.9   1.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000004641 stem=DROSOPHILA_USTULATA line_no=120641
+Dustulata_M00000006652 -          p450                 PF00067.28  3.9e-115  385.5   0.7    5e-115  385.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004645 stem=DROSOPHILA_USTULATA line_no=120669
+Dustulata_M00000006649 -          p450                 PF00067.28  6.1e-113  378.3   0.5  7.9e-113  377.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004642 stem=DROSOPHILA_USTULATA line_no=120650
+Dustulata_M00000013380 -          p450                 PF00067.28  4.9e-112  375.3   0.1  5.6e-112  375.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009096 stem=DROSOPHILA_USTULATA line_no=255597
+Dustulata_M00000006651 -          p450                 PF00067.28  2.8e-111  372.8   2.3  3.4e-111  372.5   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004644 stem=DROSOPHILA_USTULATA line_no=120662
+Dustulata_M00000007004 -          p450                 PF00067.28  9.4e-110  367.8   0.6  1.2e-109  367.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004897 stem=DROSOPHILA_USTULATA line_no=128233
+Dustulata_M00000011410 -          p450                 PF00067.28  5.2e-109  365.3   0.1  6.3e-109  365.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007811 stem=DROSOPHILA_USTULATA line_no=215328
+Dustulata_M00000012348 -          p450                 PF00067.28  3.5e-108  362.6   0.0  3.9e-108  362.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008416 stem=DROSOPHILA_USTULATA line_no=235830
+Dustulata_M00000018314 -          p450                 PF00067.28  3.1e-106  356.2   0.0  3.5e-106  356.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012420 stem=DROSOPHILA_USTULATA line_no=355137
+Dustulata_M00000007078 -          p450                 PF00067.28  3.7e-106  355.9   0.0  4.6e-106  355.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004963 stem=DROSOPHILA_USTULATA line_no=129478
+Dustulata_M00000022989 -          p450                 PF00067.28  7.1e-105  351.7   0.3  8.4e-105  351.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015731 stem=DROSOPHILA_USTULATA line_no=441021
+Dustulata_M00000007086 -          p450                 PF00067.28  3.7e-104  349.3   0.2  4.2e-104  349.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004971 stem=DROSOPHILA_USTULATA line_no=129553
+Dustulata_M00000007079 -          p450                 PF00067.28    4e-104  349.2   0.1    5e-104  348.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004964 stem=DROSOPHILA_USTULATA line_no=129485
+Dustulata_M00000012099 -          p450                 PF00067.28  8.5e-104  348.1   0.1    1e-103  347.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008250 stem=DROSOPHILA_USTULATA line_no=230728
+Dustulata_M00000007084 -          p450                 PF00067.28  2.5e-103  346.6   0.2  2.9e-103  346.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004969 stem=DROSOPHILA_USTULATA line_no=129531
+Dustulata_M00000008003 -          p450                 PF00067.28  7.8e-103  344.9   0.0    1e-102  344.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005569 stem=DROSOPHILA_USTULATA line_no=148293
+Dustulata_M00000022988 -          p450                 PF00067.28  1.6e-102  343.9   0.6  2.1e-102  343.5   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000015730 stem=DROSOPHILA_USTULATA line_no=441012
+Dustulata_M00000007082 -          p450                 PF00067.28  2.2e-102  343.5   0.1  2.6e-102  343.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004967 stem=DROSOPHILA_USTULATA line_no=129511
+Dustulata_M00000003232 -          p450                 PF00067.28  5.4e-102  342.2   0.0  6.8e-102  341.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002387 stem=DROSOPHILA_USTULATA line_no=48799
+Dustulata_M00000007085 -          p450                 PF00067.28  5.5e-102  342.1   0.4  6.4e-102  341.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004970 stem=DROSOPHILA_USTULATA line_no=129542
+Dustulata_M00000007081 -          p450                 PF00067.28   7.2e-99  331.9   0.3   8.4e-99  331.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004966 stem=DROSOPHILA_USTULATA line_no=129501
+Dustulata_M00000018592 -          p450                 PF00067.28   1.3e-98  331.0   0.1   1.5e-75  255.0   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000012599 stem=DROSOPHILA_USTULATA line_no=361049
+Dustulata_M00000006260 -          p450                 PF00067.28   2.3e-97  326.9   0.3   2.6e-97  326.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004428 stem=DROSOPHILA_USTULATA line_no=110678
+Dustulata_M00000006261 -          p450                 PF00067.28   2.3e-97  326.9   0.3   2.6e-97  326.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004428 stem=DROSOPHILA_USTULATA line_no=110688
+Dustulata_M00000012100 -          p450                 PF00067.28   3.2e-96  323.1   0.0   4.3e-96  322.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008251 stem=DROSOPHILA_USTULATA line_no=230748
+Dustulata_M00000011876 -          p450                 PF00067.28   1.2e-95  321.3   0.9   1.8e-63  215.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008121 stem=DROSOPHILA_USTULATA line_no=224657
+Dustulata_M00000007080 -          p450                 PF00067.28   7.3e-95  318.7   1.2   8.2e-95  318.5   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004965 stem=DROSOPHILA_USTULATA line_no=129495
+Dustulata_M00000012387 -          p450                 PF00067.28   4.1e-94  316.2   0.1   4.9e-94  315.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000008444 stem=DROSOPHILA_USTULATA line_no=236530
+Dustulata_M00000007063 -          p450                 PF00067.28   2.1e-93  313.8   0.4   2.6e-93  313.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004951 stem=DROSOPHILA_USTULATA line_no=129087
+Dustulata_M00000007061 -          p450                 PF00067.28   3.7e-93  313.1   0.5   4.5e-93  312.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004949 stem=DROSOPHILA_USTULATA line_no=129031
+Dustulata_M00000005310 -          p450                 PF00067.28   4.9e-92  309.4   0.0     6e-92  309.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003773 stem=DROSOPHILA_USTULATA line_no=91807
+Dustulata_M00000020763 -          p450                 PF00067.28   8.4e-92  308.6   4.1     1e-91  308.3   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014112 stem=DROSOPHILA_USTULATA line_no=403235
+Dustulata_M00000019295 -          p450                 PF00067.28   4.6e-91  306.1   0.1   6.2e-91  305.7   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013107 stem=DROSOPHILA_USTULATA line_no=374723
+Dustulata_M00000019294 -          p450                 PF00067.28   6.7e-90  302.3   0.1   9.5e-90  301.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013106 stem=DROSOPHILA_USTULATA line_no=374709
+Dustulata_M00000005403 -          p450                 PF00067.28   1.5e-89  301.1   0.1   1.9e-89  300.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003840 stem=DROSOPHILA_USTULATA line_no=93345
+Dustulata_M00000011411 -          p450                 PF00067.28   4.1e-89  299.7   0.0   4.8e-89  299.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007812 stem=DROSOPHILA_USTULATA line_no=215348
+Dustulata_M00000010229 -          p450                 PF00067.28   5.4e-89  299.3   1.5   7.2e-89  298.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006986 stem=DROSOPHILA_USTULATA line_no=197222
+Dustulata_M00000006626 -          p450                 PF00067.28   9.5e-89  298.5   2.2   1.2e-88  298.1   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004626 stem=DROSOPHILA_USTULATA line_no=120080
+Dustulata_M00000008593 -          p450                 PF00067.28   1.2e-88  298.2   1.9   1.5e-88  297.8   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000005929 stem=DROSOPHILA_USTULATA line_no=162115
+Dustulata_M00000009016 -          p450                 PF00067.28   1.3e-88  298.1   0.7   1.6e-88  297.8   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006212 stem=DROSOPHILA_USTULATA line_no=169902
+Dustulata_M00000001852 -          p450                 PF00067.28   2.4e-88  297.2   0.6   2.6e-88  297.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001438 stem=DROSOPHILA_USTULATA line_no=21550
+Dustulata_M00000007970 -          p450                 PF00067.28   5.2e-88  296.1   1.4   6.7e-88  295.7   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005547 stem=DROSOPHILA_USTULATA line_no=147402
+Dustulata_M00000024032 -          p450                 PF00067.28   9.1e-87  292.0   0.0   1.1e-86  291.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016471 stem=DROSOPHILA_USTULATA line_no=459979
+Dustulata_M00000016558 -          p450                 PF00067.28   1.3e-86  291.5   0.0   1.7e-86  291.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011246 stem=DROSOPHILA_USTULATA line_no=319662
+Dustulata_M00000005516 -          p450                 PF00067.28   3.3e-86  290.1   1.6   4.4e-86  289.7   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000003924 stem=DROSOPHILA_USTULATA line_no=95417
+Dustulata_M00000010231 -          p450                 PF00067.28   4.6e-86  289.6   0.1   6.1e-86  289.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006988 stem=DROSOPHILA_USTULATA line_no=197250
+Dustulata_M00000010230 -          p450                 PF00067.28   5.1e-86  289.5   0.0   6.7e-86  289.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006987 stem=DROSOPHILA_USTULATA line_no=197236
+Dustulata_M00000005515 -          p450                 PF00067.28   1.4e-85  288.1   3.8   1.7e-85  287.8   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003923 stem=DROSOPHILA_USTULATA line_no=95393
+Dustulata_M00000009326 -          p450                 PF00067.28   1.7e-85  287.8   0.0   2.1e-85  287.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006423 stem=DROSOPHILA_USTULATA line_no=175346
+Dustulata_M00000007062 -          p450                 PF00067.28   3.5e-85  286.8   0.0   4.2e-85  286.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004950 stem=DROSOPHILA_USTULATA line_no=129055
+Dustulata_M00000009330 -          p450                 PF00067.28   4.9e-84  283.0   0.2   5.9e-84  282.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006425 stem=DROSOPHILA_USTULATA line_no=175397
+Dustulata_M00000005519 -          p450                 PF00067.28   6.5e-84  282.6   1.6   7.5e-84  282.4   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000003925 stem=DROSOPHILA_USTULATA line_no=95508
+Dustulata_M00000012051 -          p450                 PF00067.28     2e-83  281.0   0.0   2.7e-83  280.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008217 stem=DROSOPHILA_USTULATA line_no=229444
+Dustulata_M00000004957 -          p450                 PF00067.28   2.6e-83  280.6   0.0   3.5e-83  280.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003538 stem=DROSOPHILA_USTULATA line_no=82636
+Dustulata_M00000004958 -          p450                 PF00067.28   2.6e-83  280.6   0.0   3.5e-83  280.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003539 stem=DROSOPHILA_USTULATA line_no=82653
+Dustulata_M00000010232 -          p450                 PF00067.28   2.9e-83  280.4   0.0   3.4e-83  280.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006989 stem=DROSOPHILA_USTULATA line_no=197264
+Dustulata_M00000016061 -          p450                 PF00067.28   9.6e-83  278.7   0.2   1.1e-82  278.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010901 stem=DROSOPHILA_USTULATA line_no=310574
+Dustulata_M00000005517 -          p450                 PF00067.28   4.6e-82  276.5   1.0   5.7e-82  276.2   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003925 stem=DROSOPHILA_USTULATA line_no=95441
+Dustulata_M00000016603 -          p450                 PF00067.28   2.3e-81  274.2   1.1     3e-81  273.8   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011268 stem=DROSOPHILA_USTULATA line_no=321693
+Dustulata_M00000016687 -          p450                 PF00067.28   8.3e-81  272.3   0.1   9.5e-81  272.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011330 stem=DROSOPHILA_USTULATA line_no=323151
+Dustulata_M00000016912 -          p450                 PF00067.28     1e-80  272.0   0.0   1.2e-80  271.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011499 stem=DROSOPHILA_USTULATA line_no=326931
+Dustulata_M00000005520 -          p450                 PF00067.28   1.2e-80  271.8   1.0   1.6e-80  271.4   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003926 stem=DROSOPHILA_USTULATA line_no=95532
+Dustulata_M00000018946 -          p450                 PF00067.28   1.5e-80  271.5   1.3   1.9e-80  271.1   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012853 stem=DROSOPHILA_USTULATA line_no=367747
+Dustulata_M00000018948 -          p450                 PF00067.28   1.3e-79  268.4   0.6   1.6e-79  268.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012855 stem=DROSOPHILA_USTULATA line_no=367784
+Dustulata_M00000006625 -          p450                 PF00067.28   8.6e-79  265.7   3.6   1.2e-78  265.3   3.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000004625 stem=DROSOPHILA_USTULATA line_no=120066
+Dustulata_M00000008231 -          p450                 PF00067.28   3.4e-78  263.7   1.2   4.1e-78  263.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005722 stem=DROSOPHILA_USTULATA line_no=153786
+Dustulata_M00000017772 -          p450                 PF00067.28   5.8e-78  262.9   0.0   6.9e-78  262.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012079 stem=DROSOPHILA_USTULATA line_no=343616
+Dustulata_M00000014346 -          p450                 PF00067.28   2.4e-77  260.9   1.8   3.2e-77  260.5   0.7   1.6   2   0   0   2   2   1   1 gene=gene-G00000009769 stem=DROSOPHILA_USTULATA line_no=274029
+Dustulata_M00000018591 -          p450                 PF00067.28   7.7e-77  259.3   0.0   9.2e-77  259.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012598 stem=DROSOPHILA_USTULATA line_no=361025
+Dustulata_M00000004393 -          p450                 PF00067.28   1.5e-76  258.3   0.1   1.7e-76  258.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003163 stem=DROSOPHILA_USTULATA line_no=72052
+Dustulata_M00000008507 -          p450                 PF00067.28   2.7e-76  257.5   0.0   3.4e-76  257.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005863 stem=DROSOPHILA_USTULATA line_no=160782
+Dustulata_M00000008506 -          p450                 PF00067.28   2.7e-76  257.5   0.0   3.4e-76  257.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005863 stem=DROSOPHILA_USTULATA line_no=160766
+Dustulata_M00000009839 -          p450                 PF00067.28   5.4e-76  256.5   0.0   6.4e-76  256.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006751 stem=DROSOPHILA_USTULATA line_no=186175
+Dustulata_M00000021237 -          p450                 PF00067.28   5.7e-76  256.4   0.0     7e-76  256.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014508 stem=DROSOPHILA_USTULATA line_no=407447
+Dustulata_M00000006501 -          p450                 PF00067.28   5.8e-76  256.4   0.0   7.3e-76  256.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004572 stem=DROSOPHILA_USTULATA line_no=115904
+Dustulata_M00000006502 -          p450                 PF00067.28   5.8e-76  256.4   0.0   7.3e-76  256.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004572 stem=DROSOPHILA_USTULATA line_no=115950
+Dustulata_M00000022997 -          p450                 PF00067.28   7.1e-76  256.1   0.4   8.6e-76  255.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015738 stem=DROSOPHILA_USTULATA line_no=441143
+Dustulata_M00000007646 -          p450                 PF00067.28   1.4e-75  255.1   4.9   1.6e-75  254.9   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000005339 stem=DROSOPHILA_USTULATA line_no=140466
+Dustulata_M00000000786 -          p450                 PF00067.28   5.2e-75  253.2   0.2     7e-75  252.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000679 stem=DROSOPHILA_USTULATA line_no=3317
+Dustulata_M00000000787 -          p450                 PF00067.28   5.2e-75  253.2   0.2     7e-75  252.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000679 stem=DROSOPHILA_USTULATA line_no=3330
+Dustulata_M00000000788 -          p450                 PF00067.28   5.2e-75  253.2   0.2     7e-75  252.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000679 stem=DROSOPHILA_USTULATA line_no=3346
+Dustulata_M00000019379 -          p450                 PF00067.28   1.2e-74  252.0   1.0   1.6e-74  251.6   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013149 stem=DROSOPHILA_USTULATA line_no=377231
+Dustulata_M00000018594 -          p450                 PF00067.28     3e-74  250.7   1.4   3.5e-74  250.5   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012601 stem=DROSOPHILA_USTULATA line_no=361120
+Dustulata_M00000006136 -          p450                 PF00067.28   6.2e-74  249.7   0.2     7e-74  249.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004333 stem=DROSOPHILA_USTULATA line_no=108654
+Dustulata_M00000002373 -          p450                 PF00067.28   8.6e-73  245.9   0.0   1.1e-72  245.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001771 stem=DROSOPHILA_USTULATA line_no=32720
+Dustulata_M00000014524 -          p450                 PF00067.28   1.2e-72  245.5   0.0   1.7e-72  244.9   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000009884 stem=DROSOPHILA_USTULATA line_no=277781
+Dustulata_M00000022998 -          p450                 PF00067.28   2.8e-72  244.2   0.0   3.5e-72  243.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015739 stem=DROSOPHILA_USTULATA line_no=441164
+Dustulata_M00000007087 -          p450                 PF00067.28   3.5e-72  243.9   0.3   4.4e-72  243.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004972 stem=DROSOPHILA_USTULATA line_no=129562
+Dustulata_M00000018947 -          p450                 PF00067.28   5.7e-72  243.2   0.2   6.9e-72  242.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012854 stem=DROSOPHILA_USTULATA line_no=367766
+Dustulata_M00000000049 -          p450                 PF00067.28   1.9e-71  241.5   0.0   4.9e-62  210.4   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000000048 stem=DROSOPHILA_USTULATA line_no=211
+Dustulata_M00000020768 -          p450                 PF00067.28     5e-71  240.1   0.1   6.5e-71  239.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014117 stem=DROSOPHILA_USTULATA line_no=403326
+Dustulata_M00000014523 -          p450                 PF00067.28   7.2e-71  239.6   0.0   2.7e-70  237.7   0.0   1.7   1   1   0   1   1   1   1 gene=gene-G00000009884 stem=DROSOPHILA_USTULATA line_no=277756
+Dustulata_M00000018593 -          p450                 PF00067.28   7.5e-71  239.5   1.1     9e-71  239.2   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012600 stem=DROSOPHILA_USTULATA line_no=361096
+Dustulata_M00000016913 -          p450                 PF00067.28   2.2e-70  238.0   0.0   2.7e-70  237.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011499 stem=DROSOPHILA_USTULATA line_no=326947
+Dustulata_M00000013637 -          p450                 PF00067.28     1e-69  235.7   0.0   1.3e-69  235.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009278 stem=DROSOPHILA_USTULATA line_no=260543
+Dustulata_M00000003931 -          p450                 PF00067.28   3.3e-69  234.1   1.2   3.9e-69  233.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002836 stem=DROSOPHILA_USTULATA line_no=63390
+Dustulata_M00000003932 -          p450                 PF00067.28   6.6e-69  233.1   0.9   7.7e-69  232.9   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002837 stem=DROSOPHILA_USTULATA line_no=63407
+Dustulata_M00000009327 -          p450                 PF00067.28   9.2e-69  232.6   0.0   1.2e-68  232.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006424 stem=DROSOPHILA_USTULATA line_no=175360
+Dustulata_M00000009328 -          p450                 PF00067.28   9.2e-69  232.6   0.0   1.2e-68  232.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006424 stem=DROSOPHILA_USTULATA line_no=175373
+Dustulata_M00000009329 -          p450                 PF00067.28   9.2e-69  232.6   0.0   1.2e-68  232.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006424 stem=DROSOPHILA_USTULATA line_no=175386
+Dustulata_M00000022040 -          p450                 PF00067.28     2e-67  228.2   0.0   2.6e-67  227.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015073 stem=DROSOPHILA_USTULATA line_no=421315
+Dustulata_M00000022041 -          p450                 PF00067.28     1e-66  225.9   0.0   1.3e-66  225.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015074 stem=DROSOPHILA_USTULATA line_no=421338
+Dustulata_M00000014325 -          p450                 PF00067.28     2e-66  224.9   0.0   2.3e-66  224.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009752 stem=DROSOPHILA_USTULATA line_no=273606
+Dustulata_M00000015639 -          p450                 PF00067.28   4.7e-64  217.1   0.0   7.1e-64  216.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010637 stem=DROSOPHILA_USTULATA line_no=300217
+Dustulata_M00000004807 -          p450                 PF00067.28   8.7e-63  212.9   0.0   1.1e-62  212.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003436 stem=DROSOPHILA_USTULATA line_no=79943
+Dustulata_M00000004401 -          p450                 PF00067.28   1.9e-62  211.8   0.0   2.4e-62  211.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003169 stem=DROSOPHILA_USTULATA line_no=72191
+Dustulata_M00000004402 -          p450                 PF00067.28   1.9e-62  211.8   0.0   2.4e-62  211.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003169 stem=DROSOPHILA_USTULATA line_no=72216
+Dustulata_M00000013588 -          p450                 PF00067.28   5.4e-59  200.4   3.9     7e-59  200.0   3.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009247 stem=DROSOPHILA_USTULATA line_no=259652
+Dustulata_M00000011409 -          p450                 PF00067.28   5.5e-57  193.8   0.0   1.3e-55  189.2   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000007810 stem=DROSOPHILA_USTULATA line_no=215313
+Dustulata_M00000004400 -          p450                 PF00067.28   9.5e-57  193.0   0.0   1.1e-56  192.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003169 stem=DROSOPHILA_USTULATA line_no=72172
+Dustulata_M00000022986 -          p450                 PF00067.28   2.4e-55  188.4   0.1   2.9e-55  188.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015728 stem=DROSOPHILA_USTULATA line_no=440997
+Dustulata_M00000023263 -          p450                 PF00067.28   4.1e-51  174.4   0.6   1.5e-50  172.5   0.6   1.9   1   1   0   1   1   1   1 gene=gene-G00000015917 stem=DROSOPHILA_USTULATA line_no=445461
+Dustulata_M00000001853 -          p450                 PF00067.28   2.5e-48  165.2   0.1   3.2e-48  164.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001439 stem=DROSOPHILA_USTULATA line_no=21565
+Dustulata_M00000022990 -          p450                 PF00067.28     2e-47  162.3   0.2   2.4e-47  162.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015732 stem=DROSOPHILA_USTULATA line_no=441028
+Dustulata_M00000022992 -          p450                 PF00067.28     6e-44  150.8   0.0   7.1e-44  150.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015734 stem=DROSOPHILA_USTULATA line_no=441040
+Dustulata_M00000019377 -          p450                 PF00067.28   6.3e-39  134.3   4.1   1.9e-24   86.5   0.5   2.4   1   1   1   2   2   2   2 gene=gene-G00000013148 stem=DROSOPHILA_USTULATA line_no=377175
+Dustulata_M00000022987 -          p450                 PF00067.28   3.8e-22   79.0   0.0   4.2e-22   78.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015729 stem=DROSOPHILA_USTULATA line_no=441006
+Dustulata_M00000004403 -          p450                 PF00067.28   2.2e-20   73.1   0.0   2.6e-20   72.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003169 stem=DROSOPHILA_USTULATA line_no=72241
+Dustulata_M00000013379 -          p450                 PF00067.28   1.5e-17   63.8   0.0   1.7e-17   63.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009095 stem=DROSOPHILA_USTULATA line_no=255591
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_USTULATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_USTULATA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_USTULATA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_USTULATA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:54 2026
+# [ok]

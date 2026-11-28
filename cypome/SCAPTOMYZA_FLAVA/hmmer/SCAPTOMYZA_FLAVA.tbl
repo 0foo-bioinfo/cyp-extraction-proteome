@@ -1,0 +1,98 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Sflava_M00000020967  -          p450                 PF00067.28  1.8e-112  376.6   0.1  2.6e-112  376.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000016044 stem=SCAPTOMYZA_FLAVA line_no=319102
+Sflava_M00000014172  -          p450                 PF00067.28  3.7e-110  369.0   0.1  4.6e-110  368.7   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010701 stem=SCAPTOMYZA_FLAVA line_no=228322
+Sflava_M00000021941  -          p450                 PF00067.28  3.3e-109  365.9   1.1    4e-109  365.6   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016757 stem=SCAPTOMYZA_FLAVA line_no=336852
+Sflava_M00000020968  -          p450                 PF00067.28  1.6e-108  363.6   0.5  2.1e-108  363.2   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000016045 stem=SCAPTOMYZA_FLAVA line_no=319109
+Sflava_M00000000399  -          p450                 PF00067.28  9.8e-107  357.7   0.0  1.1e-106  357.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000302 stem=SCAPTOMYZA_FLAVA line_no=6364
+Sflava_M00000014052  -          p450                 PF00067.28  2.8e-106  356.2   0.1  3.6e-106  355.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010611 stem=SCAPTOMYZA_FLAVA line_no=226251
+Sflava_M00000021873  -          p450                 PF00067.28  2.3e-104  349.9   0.8  2.6e-104  349.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000016701 stem=SCAPTOMYZA_FLAVA line_no=335842
+Sflava_M00000015464  -          p450                 PF00067.28  4.7e-104  348.9   0.0  5.7e-104  348.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011790 stem=SCAPTOMYZA_FLAVA line_no=240385
+Sflava_M00000021874  -          p450                 PF00067.28  2.1e-103  346.7   1.6  2.6e-103  346.4   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000016702 stem=SCAPTOMYZA_FLAVA line_no=335856
+Sflava_M00000024070  -          p450                 PF00067.28  6.8e-103  345.1   0.2  8.4e-103  344.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000018228 stem=SCAPTOMYZA_FLAVA line_no=382177
+Sflava_M00000021876  -          p450                 PF00067.28  6.2e-102  341.9   0.2  7.6e-102  341.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016703 stem=SCAPTOMYZA_FLAVA line_no=335875
+Sflava_M00000007519  -          p450                 PF00067.28  2.1e-100  336.9   0.9  2.5e-100  336.6   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000005498 stem=SCAPTOMYZA_FLAVA line_no=135588
+Sflava_M00000007518  -          p450                 PF00067.28   4.2e-99  332.5   0.4   5.9e-99  332.1   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000005497 stem=SCAPTOMYZA_FLAVA line_no=135579
+Sflava_M00000013747  -          p450                 PF00067.28   9.9e-97  324.7   0.3   2.1e-65  221.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010379 stem=SCAPTOMYZA_FLAVA line_no=221020
+Sflava_M00000021877  -          p450                 PF00067.28   7.8e-96  321.8   0.2   9.3e-96  321.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016704 stem=SCAPTOMYZA_FLAVA line_no=335884
+Sflava_M00000021875  -          p450                 PF00067.28   7.9e-96  321.7   0.1   8.9e-96  321.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016703 stem=SCAPTOMYZA_FLAVA line_no=335867
+Sflava_M00000021878  -          p450                 PF00067.28   1.5e-95  320.9   1.1   1.6e-95  320.7   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016705 stem=SCAPTOMYZA_FLAVA line_no=335893
+Sflava_M00000008949  -          p450                 PF00067.28   1.9e-95  320.5   2.2   2.4e-95  320.2   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006513 stem=SCAPTOMYZA_FLAVA line_no=163264
+Sflava_M00000008950  -          p450                 PF00067.28   1.9e-95  320.5   2.2   2.4e-95  320.2   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006513 stem=SCAPTOMYZA_FLAVA line_no=163282
+Sflava_M00000017543  -          p450                 PF00067.28   2.4e-94  316.9   0.1   2.7e-94  316.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013234 stem=SCAPTOMYZA_FLAVA line_no=282510
+Sflava_M00000017544  -          p450                 PF00067.28   2.4e-94  316.9   0.1   2.7e-94  316.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013234 stem=SCAPTOMYZA_FLAVA line_no=282523
+Sflava_M00000012082  -          p450                 PF00067.28   4.7e-94  315.9   0.0   6.2e-94  315.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009153 stem=SCAPTOMYZA_FLAVA line_no=192309
+Sflava_M00000011876  -          p450                 PF00067.28   2.1e-93  313.8   0.1   6.2e-93  312.2   0.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000008999 stem=SCAPTOMYZA_FLAVA line_no=188633
+Sflava_M00000021888  -          p450                 PF00067.28   2.5e-93  313.5   0.2   3.1e-93  313.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016715 stem=SCAPTOMYZA_FLAVA line_no=336076
+Sflava_M00000016878  -          p450                 PF00067.28   4.8e-93  312.6   0.5   5.4e-93  312.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000012771 stem=SCAPTOMYZA_FLAVA line_no=269801
+Sflava_M00000023699  -          p450                 PF00067.28   1.3e-91  307.8   0.0   1.6e-91  307.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017962 stem=SCAPTOMYZA_FLAVA line_no=373919
+Sflava_M00000019079  -          p450                 PF00067.28   5.6e-91  305.8   0.2     7e-91  305.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014391 stem=SCAPTOMYZA_FLAVA line_no=308276
+Sflava_M00000024347  -          p450                 PF00067.28   3.5e-90  303.2   0.0   4.5e-90  302.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018419 stem=SCAPTOMYZA_FLAVA line_no=387579
+Sflava_M00000024348  -          p450                 PF00067.28   2.9e-89  300.1   0.0   3.9e-89  299.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018420 stem=SCAPTOMYZA_FLAVA line_no=387589
+Sflava_M00000024349  -          p450                 PF00067.28   2.9e-89  300.1   0.0   3.9e-89  299.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018420 stem=SCAPTOMYZA_FLAVA line_no=387600
+Sflava_M00000022552  -          p450                 PF00067.28     5e-89  299.3   1.1   7.2e-89  298.8   1.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000017215 stem=SCAPTOMYZA_FLAVA line_no=347961
+Sflava_M00000006291  -          p450                 PF00067.28     2e-88  297.3   0.0   2.3e-88  297.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004577 stem=SCAPTOMYZA_FLAVA line_no=112224
+Sflava_M00000024346  -          p450                 PF00067.28   2.7e-88  296.9   0.0   3.3e-88  296.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018418 stem=SCAPTOMYZA_FLAVA line_no=387569
+Sflava_M00000020944  -          p450                 PF00067.28   1.4e-87  294.6   2.2   1.7e-87  294.3   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016022 stem=SCAPTOMYZA_FLAVA line_no=318892
+Sflava_M00000014173  -          p450                 PF00067.28   3.2e-87  293.4   0.0   3.7e-87  293.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010702 stem=SCAPTOMYZA_FLAVA line_no=228342
+Sflava_M00000000714  -          p450                 PF00067.28   1.7e-86  291.0   0.0   1.9e-86  290.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000535 stem=SCAPTOMYZA_FLAVA line_no=11572
+Sflava_M00000001520  -          p450                 PF00067.28   1.1e-85  288.3   0.0   1.5e-85  287.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001082 stem=SCAPTOMYZA_FLAVA line_no=27764
+Sflava_M00000012102  -          p450                 PF00067.28   3.5e-85  286.7   0.2   3.9e-85  286.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009169 stem=SCAPTOMYZA_FLAVA line_no=192666
+Sflava_M00000023023  -          p450                 PF00067.28   3.6e-84  283.3   1.7   4.3e-84  283.0   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000017491 stem=SCAPTOMYZA_FLAVA line_no=359994
+Sflava_M00000023022  -          p450                 PF00067.28   3.9e-84  283.2   1.7   4.7e-84  282.9   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000017490 stem=SCAPTOMYZA_FLAVA line_no=359964
+Sflava_M00000024341  -          p450                 PF00067.28   4.9e-83  279.6   0.0   5.9e-83  279.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018413 stem=SCAPTOMYZA_FLAVA line_no=387539
+Sflava_M00000023550  -          p450                 PF00067.28   5.3e-83  279.5   0.0   6.9e-83  279.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017864 stem=SCAPTOMYZA_FLAVA line_no=370345
+Sflava_M00000024339  -          p450                 PF00067.28   5.8e-83  279.3   0.0   6.9e-83  279.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018411 stem=SCAPTOMYZA_FLAVA line_no=387514
+Sflava_M00000024344  -          p450                 PF00067.28   1.6e-82  277.9   0.0   2.8e-82  277.1   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000018416 stem=SCAPTOMYZA_FLAVA line_no=387556
+Sflava_M00000024350  -          p450                 PF00067.28   1.9e-82  277.6   0.0   2.3e-82  277.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018421 stem=SCAPTOMYZA_FLAVA line_no=387610
+Sflava_M00000001556  -          p450                 PF00067.28   1.9e-81  274.3   2.3   2.4e-81  274.0   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001108 stem=SCAPTOMYZA_FLAVA line_no=28664
+Sflava_M00000023551  -          p450                 PF00067.28   2.1e-81  274.2   0.0   2.9e-81  273.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017864 stem=SCAPTOMYZA_FLAVA line_no=370357
+Sflava_M00000024337  -          p450                 PF00067.28   2.9e-80  270.5   0.0   3.6e-80  270.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018409 stem=SCAPTOMYZA_FLAVA line_no=387498
+Sflava_M00000021420  -          p450                 PF00067.28   6.3e-79  266.0   1.2   7.2e-79  265.8   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016350 stem=SCAPTOMYZA_FLAVA line_no=328285
+Sflava_M00000002639  -          p450                 PF00067.28   1.3e-76  258.4   0.3   1.5e-76  258.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001870 stem=SCAPTOMYZA_FLAVA line_no=48787
+Sflava_M00000001078  -          p450                 PF00067.28   2.4e-76  257.6   0.0   5.3e-68  230.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000801 stem=SCAPTOMYZA_FLAVA line_no=18389
+Sflava_M00000007511  -          p450                 PF00067.28   5.3e-76  256.4   0.3   6.5e-76  256.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005490 stem=SCAPTOMYZA_FLAVA line_no=135483
+Sflava_M00000013343  -          p450                 PF00067.28   2.2e-75  254.3   0.2   2.9e-75  254.0   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010104 stem=SCAPTOMYZA_FLAVA line_no=213232
+Sflava_M00000024336  -          p450                 PF00067.28   6.6e-75  252.8   0.0     2e-55  188.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000018409 stem=SCAPTOMYZA_FLAVA line_no=387493
+Sflava_M00000021270  -          p450                 PF00067.28   3.5e-74  250.4   6.3     4e-74  250.2   6.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016244 stem=SCAPTOMYZA_FLAVA line_no=325878
+Sflava_M00000003899  -          p450                 PF00067.28   4.1e-74  250.1   0.4   5.5e-74  249.7   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000002719 stem=SCAPTOMYZA_FLAVA line_no=75656
+Sflava_M00000021872  -          p450                 PF00067.28   1.1e-73  248.7   2.5   1.4e-73  248.4   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000016700 stem=SCAPTOMYZA_FLAVA line_no=335835
+Sflava_M00000004573  -          p450                 PF00067.28   1.4e-73  248.4   0.6     2e-73  247.9   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000003206 stem=SCAPTOMYZA_FLAVA line_no=88462
+Sflava_M00000004574  -          p450                 PF00067.28   1.5e-73  248.3   0.5     2e-73  247.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000003207 stem=SCAPTOMYZA_FLAVA line_no=88475
+Sflava_M00000004572  -          p450                 PF00067.28   1.5e-73  248.3   0.6     2e-73  247.9   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000003206 stem=SCAPTOMYZA_FLAVA line_no=88446
+Sflava_M00000020827  -          p450                 PF00067.28   1.6e-73  248.2   0.0   2.3e-73  247.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015950 stem=SCAPTOMYZA_FLAVA line_no=315825
+Sflava_M00000003898  -          p450                 PF00067.28     3e-73  247.3   0.4   4.4e-73  246.8   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000002718 stem=SCAPTOMYZA_FLAVA line_no=75615
+Sflava_M00000009247  -          p450                 PF00067.28   5.6e-73  246.4   0.0   7.2e-73  246.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006733 stem=SCAPTOMYZA_FLAVA line_no=167842
+Sflava_M00000013658  -          p450                 PF00067.28   6.4e-73  246.2   0.0   8.1e-73  245.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010313 stem=SCAPTOMYZA_FLAVA line_no=219603
+Sflava_M00000024340  -          p450                 PF00067.28   1.4e-72  245.1   0.1   9.7e-54  183.0   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000018412 stem=SCAPTOMYZA_FLAVA line_no=387526
+Sflava_M00000017670  -          p450                 PF00067.28   4.5e-72  243.5   0.0   5.5e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013337 stem=SCAPTOMYZA_FLAVA line_no=284632
+Sflava_M00000001127  -          p450                 PF00067.28   5.1e-72  243.3   0.0   6.3e-72  242.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000834 stem=SCAPTOMYZA_FLAVA line_no=19226
+Sflava_M00000017514  -          p450                 PF00067.28   1.2e-71  242.0   1.9   1.4e-71  241.8   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000013213 stem=SCAPTOMYZA_FLAVA line_no=282046
+Sflava_M00000024335  -          p450                 PF00067.28   1.4e-71  241.9   0.0   1.7e-71  241.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018408 stem=SCAPTOMYZA_FLAVA line_no=387484
+Sflava_M00000004610  -          p450                 PF00067.28   9.7e-71  239.0   0.0   1.1e-70  238.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003236 stem=SCAPTOMYZA_FLAVA line_no=88970
+Sflava_M00000023619  -          p450                 PF00067.28   3.8e-69  233.8   0.0   4.3e-69  233.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017908 stem=SCAPTOMYZA_FLAVA line_no=371797
+Sflava_M00000023781  -          p450                 PF00067.28   8.5e-69  232.6   0.0     1e-68  232.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018021 stem=SCAPTOMYZA_FLAVA line_no=375484
+Sflava_M00000023780  -          p450                 PF00067.28   8.9e-69  232.6   0.0   1.1e-68  232.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018021 stem=SCAPTOMYZA_FLAVA line_no=375476
+Sflava_M00000006807  -          p450                 PF00067.28   3.5e-66  224.0   0.0   4.6e-66  223.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004943 stem=SCAPTOMYZA_FLAVA line_no=123015
+Sflava_M00000003851  -          p450                 PF00067.28   7.6e-65  219.6   0.0     1e-64  219.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002688 stem=SCAPTOMYZA_FLAVA line_no=74556
+Sflava_M00000006806  -          p450                 PF00067.28   1.4e-64  218.8   0.0   1.8e-64  218.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004942 stem=SCAPTOMYZA_FLAVA line_no=122992
+Sflava_M00000023738  -          p450                 PF00067.28     2e-62  211.7   0.0   2.5e-62  211.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000017987 stem=SCAPTOMYZA_FLAVA line_no=374724
+Sflava_M00000004184  -          p450                 PF00067.28   2.9e-62  211.1   0.1   2.1e-58  198.4   0.0   2.1   2   0   0   2   2   1   1 gene=gene-G00000002938 stem=SCAPTOMYZA_FLAVA line_no=80942
+Sflava_M00000018328  -          p450                 PF00067.28   1.5e-61  208.7   0.0   1.9e-61  208.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013813 stem=SCAPTOMYZA_FLAVA line_no=296866
+Sflava_M00000011944  -          p450                 PF00067.28   6.9e-56  190.1   4.2   2.7e-55  188.1   4.2   1.7   1   1   0   1   1   1   1 gene=gene-G00000009054 stem=SCAPTOMYZA_FLAVA line_no=189784
+Sflava_M00000016877  -          p450                 PF00067.28   1.1e-52  179.5   0.1   1.4e-52  179.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012770 stem=SCAPTOMYZA_FLAVA line_no=269784
+Sflava_M00000001126  -          p450                 PF00067.28   1.2e-49  169.5   0.0   1.5e-49  169.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000834 stem=SCAPTOMYZA_FLAVA line_no=19210
+Sflava_M00000007023  -          p450                 PF00067.28   1.7e-47  162.4   0.1   2.5e-46  158.6   0.1   2.1   1   1   0   1   1   1   1 gene=gene-G00000005118 stem=SCAPTOMYZA_FLAVA line_no=126669
+Sflava_M00000024338  -          p450                 PF00067.28   2.3e-47  162.0   0.3   2.6e-47  161.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000018410 stem=SCAPTOMYZA_FLAVA line_no=387507
+Sflava_M00000003671  -          p450                 PF00067.28   3.7e-34  118.4   0.0   4.6e-34  118.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002558 stem=SCAPTOMYZA_FLAVA line_no=70862
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/SCAPTOMYZA_FLAVA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/SCAPTOMYZA_FLAVA.tbl --domtblout /data/cypome/via-proteome/hmmer/SCAPTOMYZA_FLAVA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/SCAPTOMYZA_FLAVA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:50 2026
+# [ok]

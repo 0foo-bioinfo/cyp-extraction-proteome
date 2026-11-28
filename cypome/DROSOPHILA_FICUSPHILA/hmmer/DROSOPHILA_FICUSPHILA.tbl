@@ -1,0 +1,126 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dficusphila_M00000011791 -          p450                 PF00067.28  4.5e-260  863.4   5.6   2.8e-98  330.0   0.0   4.0   3   1   1   4   4   4   4 gene=gene-G00000008139 stem=DROSOPHILA_FICUSPHILA line_no=168837
+Dficusphila_M00000012668 -          p450                 PF00067.28  6.7e-225  747.4  17.4   8.7e-83  278.9   0.9   3.0   3   0   0   3   3   3   3 gene=gene-G00000008770 stem=DROSOPHILA_FICUSPHILA line_no=181589
+Dficusphila_M00000006271 -          p450                 PF00067.28  2.9e-218  725.6   0.0  2.6e-115  386.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004221 stem=DROSOPHILA_FICUSPHILA line_no=93057
+Dficusphila_M00000021979 -          p450                 PF00067.28  3.3e-177  590.2   0.2   1.2e-88  298.2   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000015468 stem=DROSOPHILA_FICUSPHILA line_no=312345
+Dficusphila_M00000010691 -          p450                 PF00067.28    8e-171  569.2  12.8   3.4e-94  316.5   3.3   2.1   2   0   0   2   2   2   2 gene=gene-G00000007392 stem=DROSOPHILA_FICUSPHILA line_no=152798
+Dficusphila_M00000006280 -          p450                 PF00067.28  2.5e-119  399.4   0.0  2.8e-119  399.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004225 stem=DROSOPHILA_FICUSPHILA line_no=93158
+Dficusphila_M00000006279 -          p450                 PF00067.28  4.6e-117  391.9   0.0  5.2e-117  391.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004225 stem=DROSOPHILA_FICUSPHILA line_no=93149
+Dficusphila_M00000015254 -          p450                 PF00067.28  1.3e-116  390.4   0.1  1.6e-116  390.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010430 stem=DROSOPHILA_FICUSPHILA line_no=226643
+Dficusphila_M00000011784 -          p450                 PF00067.28  3.6e-113  379.1   0.3  4.3e-113  378.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008134 stem=DROSOPHILA_FICUSPHILA line_no=168776
+Dficusphila_M00000004902 -          p450                 PF00067.28  2.3e-111  373.1   0.1  2.9e-111  372.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003314 stem=DROSOPHILA_FICUSPHILA line_no=73628
+Dficusphila_M00000005325 -          p450                 PF00067.28  2.2e-109  366.6   0.3  2.5e-109  366.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003599 stem=DROSOPHILA_FICUSPHILA line_no=79768
+Dficusphila_M00000006273 -          p450                 PF00067.28  1.3e-107  360.7   0.4  1.6e-107  360.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004222 stem=DROSOPHILA_FICUSPHILA line_no=93088
+Dficusphila_M00000011786 -          p450                 PF00067.28  6.2e-107  358.5   2.1    7e-107  358.4   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008136 stem=DROSOPHILA_FICUSPHILA line_no=168792
+Dficusphila_M00000011787 -          p450                 PF00067.28  1.3e-106  357.5   1.5  1.6e-106  357.2   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008137 stem=DROSOPHILA_FICUSPHILA line_no=168798
+Dficusphila_M00000012489 -          p450                 PF00067.28  3.1e-106  356.2   0.2  3.7e-106  356.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008651 stem=DROSOPHILA_FICUSPHILA line_no=178692
+Dficusphila_M00000023773 -          p450                 PF00067.28  4.9e-106  355.6   0.0  5.6e-106  355.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016659 stem=DROSOPHILA_FICUSPHILA line_no=339372
+Dficusphila_M00000012490 -          p450                 PF00067.28  7.1e-106  355.1   0.0  8.4e-106  354.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008652 stem=DROSOPHILA_FICUSPHILA line_no=178700
+Dficusphila_M00000012491 -          p450                 PF00067.28  1.6e-105  353.8   0.1  1.9e-105  353.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008653 stem=DROSOPHILA_FICUSPHILA line_no=178708
+Dficusphila_M00000011785 -          p450                 PF00067.28    2e-105  353.6   1.2  2.2e-105  353.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008135 stem=DROSOPHILA_FICUSPHILA line_no=168784
+Dficusphila_M00000006272 -          p450                 PF00067.28  1.4e-104  350.8   0.4  1.6e-104  350.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004222 stem=DROSOPHILA_FICUSPHILA line_no=93079
+Dficusphila_M00000009367 -          p450                 PF00067.28  7.3e-104  348.4   0.0  8.9e-104  348.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006340 stem=DROSOPHILA_FICUSPHILA line_no=136484
+Dficusphila_M00000011789 -          p450                 PF00067.28  1.1e-103  347.9   0.2  1.3e-103  347.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008138 stem=DROSOPHILA_FICUSPHILA line_no=168815
+Dficusphila_M00000011790 -          p450                 PF00067.28  1.2e-103  347.7   0.2  1.5e-103  347.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008138 stem=DROSOPHILA_FICUSPHILA line_no=168824
+Dficusphila_M00000009313 -          p450                 PF00067.28    9e-100  334.9   0.3   1.2e-99  334.5   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000006314 stem=DROSOPHILA_FICUSPHILA line_no=135476
+Dficusphila_M00000012492 -          p450                 PF00067.28   5.6e-99  332.3   0.4   7.1e-99  332.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008654 stem=DROSOPHILA_FICUSPHILA line_no=178716
+Dficusphila_M00000011792 -          p450                 PF00067.28   1.4e-98  331.0   0.2   1.6e-98  330.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008139 stem=DROSOPHILA_FICUSPHILA line_no=168852
+Dficusphila_M00000010687 -          p450                 PF00067.28   6.1e-98  328.9   4.1   7.1e-98  328.7   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007391 stem=DROSOPHILA_FICUSPHILA line_no=152741
+Dficusphila_M00000010688 -          p450                 PF00067.28   6.1e-98  328.9   4.1   7.1e-98  328.7   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007391 stem=DROSOPHILA_FICUSPHILA line_no=152754
+Dficusphila_M00000010689 -          p450                 PF00067.28   6.1e-98  328.9   4.1   7.1e-98  328.7   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007391 stem=DROSOPHILA_FICUSPHILA line_no=152769
+Dficusphila_M00000004614 -          p450                 PF00067.28   1.1e-97  328.0   0.0   1.8e-66  225.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003125 stem=DROSOPHILA_FICUSPHILA line_no=68836
+Dficusphila_M00000008411 -          p450                 PF00067.28   1.7e-97  327.4   0.0     2e-97  327.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005680 stem=DROSOPHILA_FICUSPHILA line_no=122602
+Dficusphila_M00000001707 -          p450                 PF00067.28   8.2e-97  325.2   0.1   9.9e-97  324.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001173 stem=DROSOPHILA_FICUSPHILA line_no=23644
+Dficusphila_M00000012479 -          p450                 PF00067.28   4.1e-96  322.9   0.0   4.9e-96  322.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008641 stem=DROSOPHILA_FICUSPHILA line_no=178542
+Dficusphila_M00000012478 -          p450                 PF00067.28   5.6e-96  322.4   0.1   6.5e-96  322.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008640 stem=DROSOPHILA_FICUSPHILA line_no=178526
+Dficusphila_M00000010690 -          p450                 PF00067.28   1.5e-95  321.0   3.8   1.6e-95  320.9   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007391 stem=DROSOPHILA_FICUSPHILA line_no=152784
+Dficusphila_M00000011788 -          p450                 PF00067.28   2.5e-95  320.3   0.5     3e-95  320.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008138 stem=DROSOPHILA_FICUSPHILA line_no=168806
+Dficusphila_M00000024364 -          p450                 PF00067.28   3.1e-94  316.7   0.0   3.8e-94  316.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017140 stem=DROSOPHILA_FICUSPHILA line_no=347665
+Dficusphila_M00000014838 -          p450                 PF00067.28   7.2e-94  315.5   0.0   8.6e-94  315.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010201 stem=DROSOPHILA_FICUSPHILA line_no=218068
+Dficusphila_M00000000595 -          p450                 PF00067.28   4.6e-93  312.8   0.1   5.9e-93  312.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000449 stem=DROSOPHILA_FICUSPHILA line_no=6712
+Dficusphila_M00000006094 -          p450                 PF00067.28   9.1e-93  311.8   0.0   1.2e-92  311.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004102 stem=DROSOPHILA_FICUSPHILA line_no=90751
+Dficusphila_M00000014837 -          p450                 PF00067.28   5.7e-90  302.6   0.0   6.6e-90  302.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010201 stem=DROSOPHILA_FICUSPHILA line_no=218059
+Dficusphila_M00000015340 -          p450                 PF00067.28   2.2e-87  294.1   0.1   2.9e-87  293.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010569 stem=DROSOPHILA_FICUSPHILA line_no=228306
+Dficusphila_M00000004350 -          p450                 PF00067.28   3.5e-87  293.4   0.0   3.9e-87  293.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002967 stem=DROSOPHILA_FICUSPHILA line_no=64577
+Dficusphila_M00000012669 -          p450                 PF00067.28   7.9e-87  292.3   1.5   9.5e-87  292.0   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008771 stem=DROSOPHILA_FICUSPHILA line_no=181637
+Dficusphila_M00000021677 -          p450                 PF00067.28   9.8e-87  291.9   0.0   1.3e-86  291.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015262 stem=DROSOPHILA_FICUSPHILA line_no=308156
+Dficusphila_M00000015829 -          p450                 PF00067.28   1.1e-85  288.5   0.0   1.3e-85  288.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010967 stem=DROSOPHILA_FICUSPHILA line_no=232325
+Dficusphila_M00000012476 -          p450                 PF00067.28   3.2e-85  286.9   0.0   3.9e-85  286.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008639 stem=DROSOPHILA_FICUSPHILA line_no=178483
+Dficusphila_M00000005326 -          p450                 PF00067.28   5.9e-85  286.1   0.0     1e-63  216.0   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000003600 stem=DROSOPHILA_FICUSPHILA line_no=79784
+Dficusphila_M00000012124 -          p450                 PF00067.28   1.2e-84  285.1   0.0   1.5e-84  284.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008396 stem=DROSOPHILA_FICUSPHILA line_no=173275
+Dficusphila_M00000012117 -          p450                 PF00067.28   1.4e-84  284.9   0.1   1.7e-84  284.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008392 stem=DROSOPHILA_FICUSPHILA line_no=173199
+Dficusphila_M00000012118 -          p450                 PF00067.28   1.4e-84  284.9   0.1   1.7e-84  284.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008392 stem=DROSOPHILA_FICUSPHILA line_no=173212
+Dficusphila_M00000012119 -          p450                 PF00067.28   1.4e-84  284.9   0.1   1.7e-84  284.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008392 stem=DROSOPHILA_FICUSPHILA line_no=173225
+Dficusphila_M00000012120 -          p450                 PF00067.28   1.4e-84  284.9   0.1   1.7e-84  284.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008392 stem=DROSOPHILA_FICUSPHILA line_no=173240
+Dficusphila_M00000012121 -          p450                 PF00067.28   1.7e-84  284.5   0.0   2.1e-84  284.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008393 stem=DROSOPHILA_FICUSPHILA line_no=173250
+Dficusphila_M00000012123 -          p450                 PF00067.28   6.3e-84  282.7   0.1   7.9e-84  282.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008395 stem=DROSOPHILA_FICUSPHILA line_no=173267
+Dficusphila_M00000019780 -          p450                 PF00067.28   7.6e-83  279.1   3.5   9.2e-83  278.8   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014020 stem=DROSOPHILA_FICUSPHILA line_no=279491
+Dficusphila_M00000012477 -          p450                 PF00067.28   1.8e-82  277.9   0.0   2.1e-82  277.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008639 stem=DROSOPHILA_FICUSPHILA line_no=178504
+Dficusphila_M00000011827 -          p450                 PF00067.28     6e-82  276.2   7.0   7.4e-82  275.9   7.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008171 stem=DROSOPHILA_FICUSPHILA line_no=169262
+Dficusphila_M00000012115 -          p450                 PF00067.28   8.8e-82  275.6   0.1   1.1e-81  275.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008390 stem=DROSOPHILA_FICUSPHILA line_no=173179
+Dficusphila_M00000021004 -          p450                 PF00067.28   2.1e-81  274.4   0.0   2.3e-81  274.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014776 stem=DROSOPHILA_FICUSPHILA line_no=298829
+Dficusphila_M00000013035 -          p450                 PF00067.28   1.2e-80  271.8   0.3   1.5e-80  271.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009024 stem=DROSOPHILA_FICUSPHILA line_no=186850
+Dficusphila_M00000017401 -          p450                 PF00067.28   1.5e-80  271.5   0.0   1.8e-80  271.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012315 stem=DROSOPHILA_FICUSPHILA line_no=247216
+Dficusphila_M00000010677 -          p450                 PF00067.28   1.6e-79  268.2   0.1     2e-79  267.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007385 stem=DROSOPHILA_FICUSPHILA line_no=152603
+Dficusphila_M00000015184 -          p450                 PF00067.28   2.3e-78  264.4   3.8   2.7e-78  264.1   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010376 stem=DROSOPHILA_FICUSPHILA line_no=225643
+Dficusphila_M00000017802 -          p450                 PF00067.28   2.4e-78  264.3   0.0     3e-78  264.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012688 stem=DROSOPHILA_FICUSPHILA line_no=250886
+Dficusphila_M00000013529 -          p450                 PF00067.28   6.5e-78  262.9   0.0   8.5e-78  262.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009272 stem=DROSOPHILA_FICUSPHILA line_no=197683
+Dficusphila_M00000019718 -          p450                 PF00067.28   1.2e-77  262.0   0.0   1.4e-77  261.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013974 stem=DROSOPHILA_FICUSPHILA line_no=278682
+Dficusphila_M00000006943 -          p450                 PF00067.28   3.9e-77  260.3   0.1   6.3e-77  259.6   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000004676 stem=DROSOPHILA_FICUSPHILA line_no=101851
+Dficusphila_M00000010678 -          p450                 PF00067.28     2e-76  258.0   0.1   2.4e-76  257.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007386 stem=DROSOPHILA_FICUSPHILA line_no=152617
+Dficusphila_M00000000527 -          p450                 PF00067.28   2.2e-76  257.8   0.2   2.6e-76  257.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000388 stem=DROSOPHILA_FICUSPHILA line_no=5885
+Dficusphila_M00000013223 -          p450                 PF00067.28   5.4e-76  256.5   0.0   6.6e-76  256.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009122 stem=DROSOPHILA_FICUSPHILA line_no=189666
+Dficusphila_M00000013224 -          p450                 PF00067.28   5.4e-76  256.5   0.0   6.6e-76  256.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009122 stem=DROSOPHILA_FICUSPHILA line_no=189697
+Dficusphila_M00000013225 -          p450                 PF00067.28   5.4e-76  256.5   0.0   6.6e-76  256.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009122 stem=DROSOPHILA_FICUSPHILA line_no=189728
+Dficusphila_M00000019632 -          p450                 PF00067.28   5.4e-76  256.5   0.1   6.9e-76  256.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013914 stem=DROSOPHILA_FICUSPHILA line_no=277414
+Dficusphila_M00000002113 -          p450                 PF00067.28   5.6e-76  256.5   0.0   7.3e-76  256.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001471 stem=DROSOPHILA_FICUSPHILA line_no=29335
+Dficusphila_M00000004980 -          p450                 PF00067.28   2.1e-75  254.6   0.0   2.7e-75  254.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003357 stem=DROSOPHILA_FICUSPHILA line_no=75245
+Dficusphila_M00000012114 -          p450                 PF00067.28   4.5e-75  253.5   0.0   5.2e-75  253.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008389 stem=DROSOPHILA_FICUSPHILA line_no=173169
+Dficusphila_M00000019812 -          p450                 PF00067.28   8.4e-75  252.6   0.0     1e-74  252.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014046 stem=DROSOPHILA_FICUSPHILA line_no=279794
+Dficusphila_M00000008695 -          p450                 PF00067.28   3.1e-74  250.7   0.0   3.8e-74  250.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005883 stem=DROSOPHILA_FICUSPHILA line_no=126743
+Dficusphila_M00000011513 -          p450                 PF00067.28   1.5e-73  248.5   0.0   1.9e-73  248.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007967 stem=DROSOPHILA_FICUSPHILA line_no=164819
+Dficusphila_M00000003925 -          p450                 PF00067.28   6.8e-73  246.3   0.0   9.1e-73  245.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002709 stem=DROSOPHILA_FICUSPHILA line_no=56579
+Dficusphila_M00000003926 -          p450                 PF00067.28   6.8e-73  246.3   0.0   9.1e-73  245.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002709 stem=DROSOPHILA_FICUSPHILA line_no=56590
+Dficusphila_M00000003927 -          p450                 PF00067.28   6.8e-73  246.3   0.0   9.1e-73  245.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002709 stem=DROSOPHILA_FICUSPHILA line_no=56601
+Dficusphila_M00000003928 -          p450                 PF00067.28   6.8e-73  246.3   0.0   9.1e-73  245.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002709 stem=DROSOPHILA_FICUSPHILA line_no=56612
+Dficusphila_M00000021594 -          p450                 PF00067.28   8.8e-73  245.9   0.1     1e-72  245.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015204 stem=DROSOPHILA_FICUSPHILA line_no=306928
+Dficusphila_M00000011783 -          p450                 PF00067.28   3.7e-72  243.9   0.2   4.7e-72  243.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000008133 stem=DROSOPHILA_FICUSPHILA line_no=168770
+Dficusphila_M00000019814 -          p450                 PF00067.28   4.8e-72  243.5   0.0   5.8e-72  243.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014048 stem=DROSOPHILA_FICUSPHILA line_no=279827
+Dficusphila_M00000019631 -          p450                 PF00067.28   5.2e-72  243.4   0.0   6.6e-72  243.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013913 stem=DROSOPHILA_FICUSPHILA line_no=277402
+Dficusphila_M00000021592 -          p450                 PF00067.28   1.8e-71  241.6   0.2   2.2e-71  241.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015203 stem=DROSOPHILA_FICUSPHILA line_no=306899
+Dficusphila_M00000011991 -          p450                 PF00067.28   4.9e-71  240.2   1.0   6.1e-71  239.9   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008303 stem=DROSOPHILA_FICUSPHILA line_no=171497
+Dficusphila_M00000020750 -          p450                 PF00067.28   2.1e-70  238.1   0.0   2.4e-70  237.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014613 stem=DROSOPHILA_FICUSPHILA line_no=294476
+Dficusphila_M00000014337 -          p450                 PF00067.28   5.9e-69  233.3   0.0   8.1e-69  232.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009834 stem=DROSOPHILA_FICUSPHILA line_no=210798
+Dficusphila_M00000021591 -          p450                 PF00067.28   1.9e-68  231.7   0.1   6.8e-68  229.8   0.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000015203 stem=DROSOPHILA_FICUSPHILA line_no=306884
+Dficusphila_M00000019813 -          p450                 PF00067.28   2.2e-68  231.4   0.9   2.7e-68  231.2   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000014047 stem=DROSOPHILA_FICUSPHILA line_no=279811
+Dficusphila_M00000010227 -          p450                 PF00067.28   2.6e-68  231.2   0.0   3.3e-68  230.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007035 stem=DROSOPHILA_FICUSPHILA line_no=146659
+Dficusphila_M00000015219 -          p450                 PF00067.28   2.2e-66  224.9   0.0   2.7e-66  224.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010406 stem=DROSOPHILA_FICUSPHILA line_no=226073
+Dficusphila_M00000020329 -          p450                 PF00067.28   3.7e-66  224.1   0.0     6e-66  223.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014344 stem=DROSOPHILA_FICUSPHILA line_no=288387
+Dficusphila_M00000023068 -          p450                 PF00067.28   7.9e-65  219.7   0.1   1.1e-64  219.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016210 stem=DROSOPHILA_FICUSPHILA line_no=328214
+Dficusphila_M00000011992 -          p450                 PF00067.28     2e-62  211.8   0.1   4.8e-61  207.2   0.1   2.0   1   1   1   2   2   1   1 gene=gene-G00000008304 stem=DROSOPHILA_FICUSPHILA line_no=171508
+Dficusphila_M00000004351 -          p450                 PF00067.28   5.1e-62  210.5   0.1   6.5e-62  210.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002968 stem=DROSOPHILA_FICUSPHILA line_no=64589
+Dficusphila_M00000010228 -          p450                 PF00067.28   3.6e-61  207.7   0.0   4.6e-61  207.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007036 stem=DROSOPHILA_FICUSPHILA line_no=146675
+Dficusphila_M00000007405 -          p450                 PF00067.28   5.7e-61  207.0   0.0   7.1e-61  206.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005000 stem=DROSOPHILA_FICUSPHILA line_no=108582
+Dficusphila_M00000013127 -          p450                 PF00067.28   2.7e-60  204.8   0.0   3.4e-60  204.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009067 stem=DROSOPHILA_FICUSPHILA line_no=188294
+Dficusphila_M00000005324 -          p450                 PF00067.28   1.9e-59  202.0   0.0   2.4e-59  201.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003598 stem=DROSOPHILA_FICUSPHILA line_no=79757
+Dficusphila_M00000008694 -          p450                 PF00067.28     5e-57  194.0   0.0   6.2e-57  193.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005883 stem=DROSOPHILA_FICUSPHILA line_no=126732
+Dficusphila_M00000007404 -          p450                 PF00067.28   1.5e-55  189.1   0.0   1.7e-55  189.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005000 stem=DROSOPHILA_FICUSPHILA line_no=108567
+Dficusphila_M00000002807 -          p450                 PF00067.28   7.3e-55  186.9   0.9   2.1e-54  185.3   0.9   1.7   1   1   0   1   1   1   1 gene=gene-G00000001937 stem=DROSOPHILA_FICUSPHILA line_no=40240
+Dficusphila_M00000019719 -          p450                 PF00067.28   1.1e-53  183.0   0.1   1.3e-53  182.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013974 stem=DROSOPHILA_FICUSPHILA line_no=278699
+Dficusphila_M00000021593 -          p450                 PF00067.28   6.7e-53  180.4   0.1   8.6e-53  180.0   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000015203 stem=DROSOPHILA_FICUSPHILA line_no=306916
+Dficusphila_M00000001708 -          p450                 PF00067.28     1e-48  166.6   0.0   1.2e-48  166.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001174 stem=DROSOPHILA_FICUSPHILA line_no=23656
+Dficusphila_M00000019717 -          p450                 PF00067.28   5.6e-35  121.3   0.0   6.4e-35  121.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013974 stem=DROSOPHILA_FICUSPHILA line_no=278665
+Dficusphila_M00000023980 -          p450                 PF00067.28   2.8e-27   95.9   1.5   5.4e-14   52.1   0.9   2.4   1   1   1   2   2   2   2 gene=gene-G00000016810 stem=DROSOPHILA_FICUSPHILA line_no=342547
+Dficusphila_M00000007406 -          p450                 PF00067.28   5.3e-25   88.4   0.0   7.3e-25   88.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005000 stem=DROSOPHILA_FICUSPHILA line_no=108599
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_FICUSPHILA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_FICUSPHILA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_FICUSPHILA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_FICUSPHILA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:50 2026
+# [ok]

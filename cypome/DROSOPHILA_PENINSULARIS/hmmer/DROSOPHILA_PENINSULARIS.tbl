@@ -1,0 +1,110 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dpeninsular_M00000019498 -          p450                 PF00067.28  7.1e-291  964.8  13.2  2.9e-103  346.3   1.2   3.0   3   0   0   3   3   3   3 gene=gene-G00000013685 stem=DROSOPHILA_PENINSULARIS line_no=381552
+Dpeninsular_M00000007810 -          p450                 PF00067.28  4.5e-224  744.6   9.6  3.9e-112  375.5   2.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005361 stem=DROSOPHILA_PENINSULARIS line_no=162738
+Dpeninsular_M00000007825 -          p450                 PF00067.28  1.5e-149  498.8  11.0     2e-78  264.4   1.6   3.0   2   1   1   3   3   2   2 gene=gene-G00000005375 stem=DROSOPHILA_PENINSULARIS line_no=162947
+Dpeninsular_M00000019500 -          p450                 PF00067.28  9.7e-140  466.5   1.3   1.5e-90  304.4   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000013687 stem=DROSOPHILA_PENINSULARIS line_no=381588
+Dpeninsular_M00000009995 -          p450                 PF00067.28  1.3e-114  383.7   0.0  1.5e-114  383.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006864 stem=DROSOPHILA_PENINSULARIS line_no=207614
+Dpeninsular_M00000007812 -          p450                 PF00067.28  2.2e-111  373.0   0.7  2.7e-111  372.8   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000005363 stem=DROSOPHILA_PENINSULARIS line_no=162764
+Dpeninsular_M00000007811 -          p450                 PF00067.28  6.2e-111  371.6   0.4  7.9e-111  371.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005362 stem=DROSOPHILA_PENINSULARIS line_no=162753
+Dpeninsular_M00000009994 -          p450                 PF00067.28  3.2e-110  369.2   0.0  3.7e-110  369.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006863 stem=DROSOPHILA_PENINSULARIS line_no=207604
+Dpeninsular_M00000007809 -          p450                 PF00067.28  1.9e-109  366.7   1.3  2.3e-109  366.4   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005361 stem=DROSOPHILA_PENINSULARIS line_no=162730
+Dpeninsular_M00000010694 -          p450                 PF00067.28  2.1e-109  366.5   0.2  2.5e-109  366.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000007371 stem=DROSOPHILA_PENINSULARIS line_no=220791
+Dpeninsular_M00000009208 -          p450                 PF00067.28  2.7e-109  366.2   0.0  3.2e-109  365.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006344 stem=DROSOPHILA_PENINSULARIS line_no=189945
+Dpeninsular_M00000019432 -          p450                 PF00067.28  6.4e-108  361.6   0.3  7.3e-108  361.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013626 stem=DROSOPHILA_PENINSULARIS line_no=380568
+Dpeninsular_M00000003646 -          p450                 PF00067.28  2.1e-107  360.0   0.2  2.5e-107  359.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002514 stem=DROSOPHILA_PENINSULARIS line_no=75771
+Dpeninsular_M00000013087 -          p450                 PF00067.28    9e-107  357.8   0.0    1e-106  357.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009115 stem=DROSOPHILA_PENINSULARIS line_no=264571
+Dpeninsular_M00000019505 -          p450                 PF00067.28  1.3e-106  357.4   0.3  1.4e-106  357.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013692 stem=DROSOPHILA_PENINSULARIS line_no=381630
+Dpeninsular_M00000019501 -          p450                 PF00067.28  1.4e-104  350.6   1.2  1.8e-104  350.3   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013688 stem=DROSOPHILA_PENINSULARIS line_no=381598
+Dpeninsular_M00000019503 -          p450                 PF00067.28  7.5e-104  348.2   0.3  9.2e-104  347.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013690 stem=DROSOPHILA_PENINSULARIS line_no=381612
+Dpeninsular_M00000013086 -          p450                 PF00067.28  1.1e-103  347.7   0.0  1.3e-103  347.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009115 stem=DROSOPHILA_PENINSULARIS line_no=264543
+Dpeninsular_M00000013088 -          p450                 PF00067.28  1.1e-103  347.7   0.0  1.3e-103  347.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009115 stem=DROSOPHILA_PENINSULARIS line_no=264599
+Dpeninsular_M00000018304 -          p450                 PF00067.28  1.1e-103  347.6   0.4  1.3e-103  347.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012819 stem=DROSOPHILA_PENINSULARIS line_no=360597
+Dpeninsular_M00000020071 -          p450                 PF00067.28  3.3e-102  342.8   0.0  3.9e-102  342.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014088 stem=DROSOPHILA_PENINSULARIS line_no=392635
+Dpeninsular_M00000019612 -          p450                 PF00067.28  4.2e-101  339.2   0.1  5.3e-101  338.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013771 stem=DROSOPHILA_PENINSULARIS line_no=383377
+Dpeninsular_M00000019502 -          p450                 PF00067.28  1.3e-100  337.5   0.5  1.6e-100  337.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013689 stem=DROSOPHILA_PENINSULARIS line_no=381605
+Dpeninsular_M00000003647 -          p450                 PF00067.28  3.4e-100  336.2   0.0  4.1e-100  335.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002515 stem=DROSOPHILA_PENINSULARIS line_no=75787
+Dpeninsular_M00000004952 -          p450                 PF00067.28   2.1e-95  320.4   0.1   7.9e-64  216.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003400 stem=DROSOPHILA_PENINSULARIS line_no=101861
+Dpeninsular_M00000019478 -          p450                 PF00067.28   2.4e-95  320.2   0.0   2.8e-95  319.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013665 stem=DROSOPHILA_PENINSULARIS line_no=381282
+Dpeninsular_M00000015873 -          p450                 PF00067.28   2.4e-94  316.9   0.0   2.8e-94  316.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011106 stem=DROSOPHILA_PENINSULARIS line_no=315982
+Dpeninsular_M00000010692 -          p450                 PF00067.28   5.5e-94  315.7   0.0   6.2e-94  315.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007369 stem=DROSOPHILA_PENINSULARIS line_no=220771
+Dpeninsular_M00000010547 -          p450                 PF00067.28   8.7e-94  315.0   0.0   1.2e-93  314.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007266 stem=DROSOPHILA_PENINSULARIS line_no=218401
+Dpeninsular_M00000015360 -          p450                 PF00067.28   5.7e-93  312.4   0.0   7.1e-93  312.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010725 stem=DROSOPHILA_PENINSULARIS line_no=307249
+Dpeninsular_M00000011061 -          p450                 PF00067.28     6e-93  312.3   2.9   7.2e-93  312.0   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007664 stem=DROSOPHILA_PENINSULARIS line_no=225317
+Dpeninsular_M00000019499 -          p450                 PF00067.28   6.5e-92  308.9   0.1   7.8e-92  308.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013686 stem=DROSOPHILA_PENINSULARIS line_no=381578
+Dpeninsular_M00000007266 -          p450                 PF00067.28   3.3e-91  306.5   0.0     4e-91  306.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005011 stem=DROSOPHILA_PENINSULARIS line_no=149287
+Dpeninsular_M00000019487 -          p450                 PF00067.28   3.3e-91  306.5   0.6   4.1e-91  306.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013674 stem=DROSOPHILA_PENINSULARIS line_no=381343
+Dpeninsular_M00000007472 -          p450                 PF00067.28     7e-91  305.5   0.3   9.2e-91  305.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005130 stem=DROSOPHILA_PENINSULARIS line_no=155585
+Dpeninsular_M00000007265 -          p450                 PF00067.28     2e-90  304.0   0.0   2.9e-90  303.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005011 stem=DROSOPHILA_PENINSULARIS line_no=149257
+Dpeninsular_M00000020299 -          p450                 PF00067.28   9.2e-89  298.5   0.2   1.1e-88  298.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014239 stem=DROSOPHILA_PENINSULARIS line_no=397449
+Dpeninsular_M00000013261 -          p450                 PF00067.28     1e-88  298.3   0.0   1.5e-88  297.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009232 stem=DROSOPHILA_PENINSULARIS line_no=268296
+Dpeninsular_M00000011922 -          p450                 PF00067.28     2e-88  297.3   0.0   2.3e-88  297.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008276 stem=DROSOPHILA_PENINSULARIS line_no=242164
+Dpeninsular_M00000007473 -          p450                 PF00067.28   1.4e-87  294.6   0.5   1.8e-87  294.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005131 stem=DROSOPHILA_PENINSULARIS line_no=155609
+Dpeninsular_M00000003494 -          p450                 PF00067.28   2.9e-87  293.5   0.0   3.3e-87  293.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002407 stem=DROSOPHILA_PENINSULARIS line_no=73141
+Dpeninsular_M00000007471 -          p450                 PF00067.28   3.8e-87  293.1   3.0   4.6e-87  292.9   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005129 stem=DROSOPHILA_PENINSULARIS line_no=155559
+Dpeninsular_M00000007596 -          p450                 PF00067.28   4.5e-87  292.9   0.0   5.8e-87  292.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005226 stem=DROSOPHILA_PENINSULARIS line_no=158062
+Dpeninsular_M00000007470 -          p450                 PF00067.28   1.9e-86  290.9   1.1   2.4e-86  290.5   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005128 stem=DROSOPHILA_PENINSULARIS line_no=155533
+Dpeninsular_M00000019486 -          p450                 PF00067.28   1.7e-85  287.7   0.0   2.1e-85  287.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013673 stem=DROSOPHILA_PENINSULARIS line_no=381311
+Dpeninsular_M00000005563 -          p450                 PF00067.28     2e-85  287.5   0.0   2.3e-85  287.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003790 stem=DROSOPHILA_PENINSULARIS line_no=116508
+Dpeninsular_M00000011920 -          p450                 PF00067.28   2.3e-85  287.3   0.0   2.6e-85  287.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008274 stem=DROSOPHILA_PENINSULARIS line_no=242134
+Dpeninsular_M00000011921 -          p450                 PF00067.28   5.4e-85  286.0   0.0   6.1e-85  285.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008275 stem=DROSOPHILA_PENINSULARIS line_no=242147
+Dpeninsular_M00000020298 -          p450                 PF00067.28   1.1e-84  285.0   0.3   1.3e-84  284.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014239 stem=DROSOPHILA_PENINSULARIS line_no=397438
+Dpeninsular_M00000006714 -          p450                 PF00067.28   4.8e-84  282.9   0.0     6e-84  282.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004641 stem=DROSOPHILA_PENINSULARIS line_no=137431
+Dpeninsular_M00000003339 -          p450                 PF00067.28     5e-84  282.9   0.0     6e-84  282.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002295 stem=DROSOPHILA_PENINSULARIS line_no=70043
+Dpeninsular_M00000006713 -          p450                 PF00067.28   7.9e-84  282.2   0.0     1e-83  281.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004640 stem=DROSOPHILA_PENINSULARIS line_no=137424
+Dpeninsular_M00000003306 -          p450                 PF00067.28   1.3e-82  278.2   0.7   1.6e-82  277.9   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002271 stem=DROSOPHILA_PENINSULARIS line_no=69380
+Dpeninsular_M00000019382 -          p450                 PF00067.28   2.6e-82  277.2   0.2   3.2e-82  276.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013589 stem=DROSOPHILA_PENINSULARIS line_no=379626
+Dpeninsular_M00000011168 -          p450                 PF00067.28     3e-82  277.0   0.4   3.5e-82  276.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007727 stem=DROSOPHILA_PENINSULARIS line_no=227315
+Dpeninsular_M00000011169 -          p450                 PF00067.28   2.1e-80  270.9   0.1   2.5e-80  270.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007728 stem=DROSOPHILA_PENINSULARIS line_no=227336
+Dpeninsular_M00000014223 -          p450                 PF00067.28   2.9e-80  270.5   0.1   3.4e-80  270.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009877 stem=DROSOPHILA_PENINSULARIS line_no=290009
+Dpeninsular_M00000014222 -          p450                 PF00067.28   3.3e-80  270.3   0.1   3.9e-80  270.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009877 stem=DROSOPHILA_PENINSULARIS line_no=289986
+Dpeninsular_M00000002926 -          p450                 PF00067.28   2.5e-78  264.1   0.0   4.4e-68  230.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002018 stem=DROSOPHILA_PENINSULARIS line_no=61935
+Dpeninsular_M00000018611 -          p450                 PF00067.28   2.6e-78  264.0   0.0   3.3e-78  263.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013052 stem=DROSOPHILA_PENINSULARIS line_no=365142
+Dpeninsular_M00000018612 -          p450                 PF00067.28   2.6e-78  264.0   0.0   3.3e-78  263.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013052 stem=DROSOPHILA_PENINSULARIS line_no=365161
+Dpeninsular_M00000014225 -          p450                 PF00067.28   3.6e-77  260.2   0.1   4.4e-77  260.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009879 stem=DROSOPHILA_PENINSULARIS line_no=290062
+Dpeninsular_M00000014224 -          p450                 PF00067.28   4.8e-77  259.8   0.4   5.8e-77  259.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009878 stem=DROSOPHILA_PENINSULARIS line_no=290033
+Dpeninsular_M00000013855 -          p450                 PF00067.28   9.9e-77  258.8   0.4   1.3e-76  258.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009637 stem=DROSOPHILA_PENINSULARIS line_no=282498
+Dpeninsular_M00000008483 -          p450                 PF00067.28   1.4e-76  258.4   1.9   1.7e-76  258.0   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000005823 stem=DROSOPHILA_PENINSULARIS line_no=176040
+Dpeninsular_M00000002647 -          p450                 PF00067.28   2.2e-76  257.7   0.0   2.5e-76  257.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001862 stem=DROSOPHILA_PENINSULARIS line_no=53670
+Dpeninsular_M00000002648 -          p450                 PF00067.28   2.3e-76  257.6   0.0   2.7e-76  257.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001862 stem=DROSOPHILA_PENINSULARIS line_no=53686
+Dpeninsular_M00000017045 -          p450                 PF00067.28   4.1e-76  256.8   0.0   4.9e-76  256.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011963 stem=DROSOPHILA_PENINSULARIS line_no=336032
+Dpeninsular_M00000008325 -          p450                 PF00067.28     2e-75  254.5   3.6   2.3e-75  254.3   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005706 stem=DROSOPHILA_PENINSULARIS line_no=173398
+Dpeninsular_M00000007918 -          p450                 PF00067.28   2.1e-75  254.4   0.0   3.3e-75  253.8   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000005431 stem=DROSOPHILA_PENINSULARIS line_no=165666
+Dpeninsular_M00000015338 -          p450                 PF00067.28   2.3e-75  254.3   0.7   2.7e-75  254.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010705 stem=DROSOPHILA_PENINSULARIS line_no=307001
+Dpeninsular_M00000004405 -          p450                 PF00067.28   2.4e-75  254.3   0.6   3.3e-75  253.8   0.6   1.2   1   0   0   1   1   1   1 gene=gene-G00000003071 stem=DROSOPHILA_PENINSULARIS line_no=89442
+Dpeninsular_M00000015339 -          p450                 PF00067.28   8.4e-75  252.4   0.9   9.9e-75  252.2   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000010706 stem=DROSOPHILA_PENINSULARIS line_no=307024
+Dpeninsular_M00000017267 -          p450                 PF00067.28   1.3e-74  251.8   0.9   1.2e-73  248.6   0.9   1.9   1   1   0   1   1   1   1 gene=gene-G00000012124 stem=DROSOPHILA_PENINSULARIS line_no=339880
+Dpeninsular_M00000019506 -          p450                 PF00067.28   4.7e-74  250.0   0.6     6e-74  249.6   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013693 stem=DROSOPHILA_PENINSULARIS line_no=381639
+Dpeninsular_M00000007524 -          p450                 PF00067.28   7.3e-74  249.3   0.0   8.7e-74  249.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005170 stem=DROSOPHILA_PENINSULARIS line_no=156607
+Dpeninsular_M00000011431 -          p450                 PF00067.28   1.5e-73  248.4   0.0   7.9e-65  219.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007913 stem=DROSOPHILA_PENINSULARIS line_no=232696
+Dpeninsular_M00000004724 -          p450                 PF00067.28   6.5e-73  246.2   0.0   8.9e-73  245.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003259 stem=DROSOPHILA_PENINSULARIS line_no=95777
+Dpeninsular_M00000016457 -          p450                 PF00067.28   1.4e-71  241.9   0.0   1.8e-71  241.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011530 stem=DROSOPHILA_PENINSULARIS line_no=326350
+Dpeninsular_M00000011387 -          p450                 PF00067.28   3.3e-71  240.6   0.0   4.1e-71  240.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007881 stem=DROSOPHILA_PENINSULARIS line_no=231937
+Dpeninsular_M00000002673 -          p450                 PF00067.28   5.2e-70  236.6   0.0   5.8e-70  236.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001879 stem=DROSOPHILA_PENINSULARIS line_no=54220
+Dpeninsular_M00000017686 -          p450                 PF00067.28   1.3e-68  232.1   0.0   1.9e-68  231.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000012400 stem=DROSOPHILA_PENINSULARIS line_no=348386
+Dpeninsular_M00000006712 -          p450                 PF00067.28   1.5e-68  231.8   0.0     2e-68  231.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004639 stem=DROSOPHILA_PENINSULARIS line_no=137415
+Dpeninsular_M00000008933 -          p450                 PF00067.28     5e-67  226.8   0.0   6.1e-67  226.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006157 stem=DROSOPHILA_PENINSULARIS line_no=184981
+Dpeninsular_M00000005315 -          p450                 PF00067.28   8.2e-67  226.1   0.0   1.1e-66  225.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003630 stem=DROSOPHILA_PENINSULARIS line_no=110524
+Dpeninsular_M00000005314 -          p450                 PF00067.28   8.4e-66  222.8   0.1   1.1e-65  222.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003629 stem=DROSOPHILA_PENINSULARIS line_no=110501
+Dpeninsular_M00000007230 -          p450                 PF00067.28   2.8e-60  204.5   0.0   3.7e-60  204.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004989 stem=DROSOPHILA_PENINSULARIS line_no=148501
+Dpeninsular_M00000016273 -          p450                 PF00067.28   3.5e-60  204.2   0.0   4.5e-60  203.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011402 stem=DROSOPHILA_PENINSULARIS line_no=322564
+Dpeninsular_M00000016274 -          p450                 PF00067.28   3.5e-60  204.2   0.0   4.5e-60  203.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011402 stem=DROSOPHILA_PENINSULARIS line_no=322586
+Dpeninsular_M00000010775 -          p450                 PF00067.28   1.5e-58  198.9   4.2   2.1e-58  198.4   4.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000007434 stem=DROSOPHILA_PENINSULARIS line_no=222151
+Dpeninsular_M00000020637 -          p450                 PF00067.28   5.7e-58  196.9   0.4   3.4e-42  144.9   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000014473 stem=DROSOPHILA_PENINSULARIS line_no=404195
+Dpeninsular_M00000018532 -          p450                 PF00067.28   4.7e-54  184.0   0.1   6.4e-54  183.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012982 stem=DROSOPHILA_PENINSULARIS line_no=363930
+Dpeninsular_M00000012878 -          p450                 PF00067.28   5.8e-51  173.9   0.1     5e-50  170.8   0.1   2.0   1   1   0   1   1   1   1 gene=gene-G00000008972 stem=DROSOPHILA_PENINSULARIS line_no=260534
+Dpeninsular_M00000020293 -          p450                 PF00067.28   5.9e-48  164.0   0.0   7.1e-48  163.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014234 stem=DROSOPHILA_PENINSULARIS line_no=397392
+Dpeninsular_M00000020294 -          p450                 PF00067.28   5.9e-48  164.0   0.0   7.1e-48  163.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014235 stem=DROSOPHILA_PENINSULARIS line_no=397408
+Dpeninsular_M00000016275 -          p450                 PF00067.28   5.8e-20   71.7   0.0   6.9e-20   71.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011402 stem=DROSOPHILA_PENINSULARIS line_no=322614
+Dpeninsular_M00000019504 -          p450                 PF00067.28   3.9e-10   39.3   0.0   4.2e-10   39.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013691 stem=DROSOPHILA_PENINSULARIS line_no=381624
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_PENINSULARIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PENINSULARIS.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PENINSULARIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_PENINSULARIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:15 2026
+# [ok]

@@ -1,0 +1,118 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dkikkawai_M00000007511 -          p450                 PF00067.28  1.5e-220  733.2   0.0    5e-117  391.9   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000005498 stem=DROSOPHILA_KIKKAWAI line_no=93035
+Dkikkawai_M00000020830 -          p450                 PF00067.28  1.2e-214  713.7   5.8  1.9e-112  376.7   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000014746 stem=DROSOPHILA_KIKKAWAI line_no=270773
+Dkikkawai_M00000020828 -          p450                 PF00067.28  2.4e-209  696.2   3.4  4.9e-109  365.5   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000014744 stem=DROSOPHILA_KIKKAWAI line_no=270748
+Dkikkawai_M00000012017 -          p450                 PF00067.28  3.1e-202  672.8   0.0  5.3e-100  335.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008487 stem=DROSOPHILA_KIKKAWAI line_no=158456
+Dkikkawai_M00000023130 -          p450                 PF00067.28    1e-194  647.9   0.6   2.3e-97  327.0   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000016257 stem=DROSOPHILA_KIKKAWAI line_no=306140
+Dkikkawai_M00000020838 -          p450                 PF00067.28  1.8e-194  647.2   0.1   1.2e-97  328.0   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000014752 stem=DROSOPHILA_KIKKAWAI line_no=270840
+Dkikkawai_M00000012297 -          p450                 PF00067.28  1.6e-181  604.5   1.2   1.5e-90  304.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000008671 stem=DROSOPHILA_KIKKAWAI line_no=162400
+Dkikkawai_M00000024013 -          p450                 PF00067.28  2.4e-172  574.2   8.1   6.8e-86  289.2   1.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000016845 stem=DROSOPHILA_KIKKAWAI line_no=320128
+Dkikkawai_M00000023336 -          p450                 PF00067.28  7.2e-158  526.5   0.0   1.7e-84  284.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016411 stem=DROSOPHILA_KIKKAWAI line_no=309084
+Dkikkawai_M00000007506 -          p450                 PF00067.28  2.7e-117  392.7   0.0  3.1e-117  392.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005494 stem=DROSOPHILA_KIKKAWAI line_no=92985
+Dkikkawai_M00000007507 -          p450                 PF00067.28  1.5e-115  387.0   0.0  1.7e-115  386.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005494 stem=DROSOPHILA_KIKKAWAI line_no=92994
+Dkikkawai_M00000015038 -          p450                 PF00067.28  3.9e-115  385.6   0.8  4.6e-115  385.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010527 stem=DROSOPHILA_KIKKAWAI line_no=201292
+Dkikkawai_M00000009953 -          p450                 PF00067.28  1.5e-108  363.9   0.2  1.7e-108  363.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007047 stem=DROSOPHILA_KIKKAWAI line_no=130072
+Dkikkawai_M00000010574 -          p450                 PF00067.28  2.8e-108  363.0   0.0  3.5e-108  362.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007440 stem=DROSOPHILA_KIKKAWAI line_no=139219
+Dkikkawai_M00000020829 -          p450                 PF00067.28  3.2e-107  359.5   0.1    4e-107  359.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014745 stem=DROSOPHILA_KIKKAWAI line_no=270765
+Dkikkawai_M00000023118 -          p450                 PF00067.28  7.2e-107  358.4   0.3  8.9e-107  358.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016245 stem=DROSOPHILA_KIKKAWAI line_no=305984
+Dkikkawai_M00000001653 -          p450                 PF00067.28  1.9e-106  356.9   0.0  2.2e-106  356.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001370 stem=DROSOPHILA_KIKKAWAI line_no=15848
+Dkikkawai_M00000023120 -          p450                 PF00067.28  4.9e-106  355.6   0.1  5.9e-106  355.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016247 stem=DROSOPHILA_KIKKAWAI line_no=306000
+Dkikkawai_M00000007510 -          p450                 PF00067.28    1e-104  351.2   0.0  1.6e-104  350.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005497 stem=DROSOPHILA_KIKKAWAI line_no=93024
+Dkikkawai_M00000023119 -          p450                 PF00067.28  6.3e-103  345.4   0.2    8e-103  345.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016246 stem=DROSOPHILA_KIKKAWAI line_no=305992
+Dkikkawai_M00000020832 -          p450                 PF00067.28  1.5e-102  344.2   0.4  1.8e-102  343.9   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000014748 stem=DROSOPHILA_KIKKAWAI line_no=270795
+Dkikkawai_M00000016640 -          p450                 PF00067.28  3.5e-102  342.9   2.8  4.1e-102  342.7   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011607 stem=DROSOPHILA_KIKKAWAI line_no=224862
+Dkikkawai_M00000020831 -          p450                 PF00067.28  2.2e-101  340.3   0.4  2.6e-101  340.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014747 stem=DROSOPHILA_KIKKAWAI line_no=270787
+Dkikkawai_M00000020834 -          p450                 PF00067.28  3.3e-100  336.4   0.2    4e-100  336.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014749 stem=DROSOPHILA_KIKKAWAI line_no=270809
+Dkikkawai_M00000015120 -          p450                 PF00067.28  6.2e-100  335.5   0.0    7e-100  335.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010578 stem=DROSOPHILA_KIKKAWAI line_no=202622
+Dkikkawai_M00000008632 -          p450                 PF00067.28   1.4e-97  327.7   0.0   1.1e-65  222.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000006223 stem=DROSOPHILA_KIKKAWAI line_no=109060
+Dkikkawai_M00000011617 -          p450                 PF00067.28   4.5e-96  322.8   0.0   5.4e-96  322.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008205 stem=DROSOPHILA_KIKKAWAI line_no=152886
+Dkikkawai_M00000025328 -          p450                 PF00067.28   8.4e-96  321.9   0.0   9.5e-96  321.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017880 stem=DROSOPHILA_KIKKAWAI line_no=338730
+Dkikkawai_M00000023117 -          p450                 PF00067.28   1.8e-95  320.8   0.1   2.1e-95  320.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016244 stem=DROSOPHILA_KIKKAWAI line_no=305978
+Dkikkawai_M00000021417 -          p450                 PF00067.28   2.1e-95  320.6   0.1   2.6e-95  320.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015123 stem=DROSOPHILA_KIKKAWAI line_no=279793
+Dkikkawai_M00000016041 -          p450                 PF00067.28   1.2e-93  314.8   0.0   1.4e-93  314.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011182 stem=DROSOPHILA_KIKKAWAI line_no=216136
+Dkikkawai_M00000016641 -          p450                 PF00067.28   2.5e-92  310.5   5.5   2.9e-92  310.2   5.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011608 stem=DROSOPHILA_KIKKAWAI line_no=224876
+Dkikkawai_M00000009920 -          p450                 PF00067.28   1.8e-91  307.6   0.0   2.2e-91  307.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007016 stem=DROSOPHILA_KIKKAWAI line_no=129693
+Dkikkawai_M00000001997 -          p450                 PF00067.28   1.3e-90  304.8   0.0   1.7e-90  304.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001602 stem=DROSOPHILA_KIKKAWAI line_no=20918
+Dkikkawai_M00000010072 -          p450                 PF00067.28     2e-90  304.1   0.0   2.3e-90  303.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007120 stem=DROSOPHILA_KIKKAWAI line_no=131799
+Dkikkawai_M00000017144 -          p450                 PF00067.28   4.9e-90  302.9   0.0   6.4e-90  302.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011966 stem=DROSOPHILA_KIKKAWAI line_no=231748
+Dkikkawai_M00000004243 -          p450                 PF00067.28   9.9e-90  301.9   0.0   1.2e-89  301.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003112 stem=DROSOPHILA_KIKKAWAI line_no=54485
+Dkikkawai_M00000003327 -          p450                 PF00067.28     1e-89  301.8   0.0   1.5e-89  301.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002504 stem=DROSOPHILA_KIKKAWAI line_no=40111
+Dkikkawai_M00000003326 -          p450                 PF00067.28   1.1e-89  301.8   0.0   1.5e-89  301.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002503 stem=DROSOPHILA_KIKKAWAI line_no=40101
+Dkikkawai_M00000024014 -          p450                 PF00067.28   6.6e-89  299.1   0.2     8e-89  298.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016846 stem=DROSOPHILA_KIKKAWAI line_no=320166
+Dkikkawai_M00000022119 -          p450                 PF00067.28   9.2e-88  295.4   0.0   1.1e-87  295.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015583 stem=DROSOPHILA_KIKKAWAI line_no=290716
+Dkikkawai_M00000024369 -          p450                 PF00067.28   1.8e-86  291.1   0.3   2.2e-86  290.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000017062 stem=DROSOPHILA_KIKKAWAI line_no=326109
+Dkikkawai_M00000023131 -          p450                 PF00067.28   2.5e-86  290.6   0.0     3e-86  290.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016258 stem=DROSOPHILA_KIKKAWAI line_no=306166
+Dkikkawai_M00000014942 -          p450                 PF00067.28   7.3e-85  285.8   6.2   9.2e-85  285.5   6.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010460 stem=DROSOPHILA_KIKKAWAI line_no=199669
+Dkikkawai_M00000023337 -          p450                 PF00067.28   4.2e-84  283.3   0.7   5.3e-84  283.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000016412 stem=DROSOPHILA_KIKKAWAI line_no=309102
+Dkikkawai_M00000015280 -          p450                 PF00067.28   8.4e-84  282.3   0.0     1e-83  282.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010670 stem=DROSOPHILA_KIKKAWAI line_no=205149
+Dkikkawai_M00000002173 -          p450                 PF00067.28   2.3e-83  280.9   4.9   2.8e-83  280.6   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001726 stem=DROSOPHILA_KIKKAWAI line_no=23380
+Dkikkawai_M00000021639 -          p450                 PF00067.28   1.1e-81  275.3   0.7   1.5e-81  274.9   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015261 stem=DROSOPHILA_KIKKAWAI line_no=283440
+Dkikkawai_M00000002848 -          p450                 PF00067.28   3.3e-81  273.8   0.1   3.8e-81  273.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002176 stem=DROSOPHILA_KIKKAWAI line_no=33337
+Dkikkawai_M00000024442 -          p450                 PF00067.28   1.7e-80  271.4   0.3   2.1e-80  271.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000017104 stem=DROSOPHILA_KIKKAWAI line_no=327053
+Dkikkawai_M00000022878 -          p450                 PF00067.28   5.5e-80  269.7   0.1   6.7e-80  269.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016084 stem=DROSOPHILA_KIKKAWAI line_no=302721
+Dkikkawai_M00000014943 -          p450                 PF00067.28   1.7e-79  268.1   2.7   2.2e-79  267.7   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010461 stem=DROSOPHILA_KIKKAWAI line_no=199681
+Dkikkawai_M00000021978 -          p450                 PF00067.28   2.2e-79  267.7   0.1   2.7e-79  267.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015488 stem=DROSOPHILA_KIKKAWAI line_no=288356
+Dkikkawai_M00000011430 -          p450                 PF00067.28   1.5e-78  265.0   0.0     2e-78  264.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008089 stem=DROSOPHILA_KIKKAWAI line_no=149827
+Dkikkawai_M00000014944 -          p450                 PF00067.28   2.1e-78  264.5   1.8   2.7e-78  264.1   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010462 stem=DROSOPHILA_KIKKAWAI line_no=199693
+Dkikkawai_M00000016632 -          p450                 PF00067.28   2.5e-78  264.2   0.6   3.4e-78  263.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011600 stem=DROSOPHILA_KIKKAWAI line_no=224753
+Dkikkawai_M00000001234 -          p450                 PF00067.28   4.8e-78  263.3   0.1     6e-78  263.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001079 stem=DROSOPHILA_KIKKAWAI line_no=10271
+Dkikkawai_M00000022877 -          p450                 PF00067.28   1.3e-77  262.0   0.2   1.5e-77  261.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016083 stem=DROSOPHILA_KIKKAWAI line_no=302706
+Dkikkawai_M00000005198 -          p450                 PF00067.28   1.4e-77  261.9   0.0   1.5e-77  261.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003727 stem=DROSOPHILA_KIKKAWAI line_no=68967
+Dkikkawai_M00000005048 -          p450                 PF00067.28   1.9e-77  261.4   0.0   2.5e-77  261.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003629 stem=DROSOPHILA_KIKKAWAI line_no=66735
+Dkikkawai_M00000016634 -          p450                 PF00067.28     2e-77  261.3   0.6   2.5e-77  261.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011602 stem=DROSOPHILA_KIKKAWAI line_no=224783
+Dkikkawai_M00000015080 -          p450                 PF00067.28     2e-77  261.3   0.0   2.5e-77  261.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010551 stem=DROSOPHILA_KIKKAWAI line_no=201962
+Dkikkawai_M00000014674 -          p450                 PF00067.28   1.8e-76  258.2   0.0   2.2e-76  257.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010317 stem=DROSOPHILA_KIKKAWAI line_no=194172
+Dkikkawai_M00000024012 -          p450                 PF00067.28   2.4e-76  257.7   2.0   2.7e-76  257.6   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016844 stem=DROSOPHILA_KIKKAWAI line_no=320108
+Dkikkawai_M00000012225 -          p450                 PF00067.28   2.7e-76  257.6   0.1   3.1e-76  257.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008616 stem=DROSOPHILA_KIKKAWAI line_no=161525
+Dkikkawai_M00000016633 -          p450                 PF00067.28   3.6e-76  257.1   0.0   4.8e-76  256.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011601 stem=DROSOPHILA_KIKKAWAI line_no=224767
+Dkikkawai_M00000009954 -          p450                 PF00067.28   9.2e-76  255.8   0.0   8.5e-55  186.7   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000007048 stem=DROSOPHILA_KIKKAWAI line_no=130086
+Dkikkawai_M00000005047 -          p450                 PF00067.28   3.3e-75  254.0   0.3   4.3e-75  253.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003628 stem=DROSOPHILA_KIKKAWAI line_no=66723
+Dkikkawai_M00000022254 -          p450                 PF00067.28   8.8e-75  252.6   1.9   1.1e-74  252.3   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000015658 stem=DROSOPHILA_KIKKAWAI line_no=293141
+Dkikkawai_M00000022256 -          p450                 PF00067.28   2.1e-73  248.0   0.2   2.4e-73  247.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015659 stem=DROSOPHILA_KIKKAWAI line_no=293164
+Dkikkawai_M00000022255 -          p450                 PF00067.28   2.1e-73  248.0   0.2   2.4e-73  247.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015659 stem=DROSOPHILA_KIKKAWAI line_no=293153
+Dkikkawai_M00000008207 -          p450                 PF00067.28   4.4e-73  247.0   0.1   5.8e-73  246.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005950 stem=DROSOPHILA_KIKKAWAI line_no=102931
+Dkikkawai_M00000008208 -          p450                 PF00067.28   4.4e-73  247.0   0.1   5.8e-73  246.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005950 stem=DROSOPHILA_KIKKAWAI line_no=102942
+Dkikkawai_M00000008209 -          p450                 PF00067.28   4.4e-73  247.0   0.1   5.8e-73  246.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005950 stem=DROSOPHILA_KIKKAWAI line_no=102953
+Dkikkawai_M00000008210 -          p450                 PF00067.28   4.4e-73  247.0   0.1   5.8e-73  246.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005950 stem=DROSOPHILA_KIKKAWAI line_no=102964
+Dkikkawai_M00000002932 -          p450                 PF00067.28   4.6e-73  246.9   0.0   5.7e-73  246.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002234 stem=DROSOPHILA_KIKKAWAI line_no=34458
+Dkikkawai_M00000023793 -          p450                 PF00067.28   4.8e-73  246.8   0.0   6.1e-73  246.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016703 stem=DROSOPHILA_KIKKAWAI line_no=316418
+Dkikkawai_M00000023792 -          p450                 PF00067.28   4.9e-73  246.8   0.0   6.2e-73  246.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016703 stem=DROSOPHILA_KIKKAWAI line_no=316403
+Dkikkawai_M00000014672 -          p450                 PF00067.28   6.5e-73  246.4   0.0   8.7e-73  246.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010317 stem=DROSOPHILA_KIKKAWAI line_no=194114
+Dkikkawai_M00000014673 -          p450                 PF00067.28   6.5e-73  246.4   0.0   8.7e-73  246.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010317 stem=DROSOPHILA_KIKKAWAI line_no=194143
+Dkikkawai_M00000001965 -          p450                 PF00067.28   1.2e-72  245.5   0.0   1.4e-72  245.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001586 stem=DROSOPHILA_KIKKAWAI line_no=20381
+Dkikkawai_M00000007541 -          p450                 PF00067.28   3.8e-72  243.9   0.0   4.9e-72  243.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005519 stem=DROSOPHILA_KIKKAWAI line_no=93385
+Dkikkawai_M00000010811 -          p450                 PF00067.28   5.4e-72  243.4   0.0   6.6e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007642 stem=DROSOPHILA_KIKKAWAI line_no=141111
+Dkikkawai_M00000014989 -          p450                 PF00067.28   1.1e-70  239.1   0.0   1.4e-70  238.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010502 stem=DROSOPHILA_KIKKAWAI line_no=200216
+Dkikkawai_M00000006128 -          p450                 PF00067.28   2.5e-68  231.3   0.0   2.9e-68  231.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004331 stem=DROSOPHILA_KIKKAWAI line_no=83491
+Dkikkawai_M00000020836 -          p450                 PF00067.28   2.7e-68  231.2   0.0   3.2e-68  231.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014750 stem=DROSOPHILA_KIKKAWAI line_no=270825
+Dkikkawai_M00000020826 -          p450                 PF00067.28   6.4e-68  230.0   0.5     1e-67  229.3   0.4   1.3   1   1   0   1   1   1   1 gene=gene-G00000014742 stem=DROSOPHILA_KIKKAWAI line_no=270729
+Dkikkawai_M00000020835 -          p450                 PF00067.28     2e-67  228.3   0.0   2.3e-67  228.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014750 stem=DROSOPHILA_KIKKAWAI line_no=270817
+Dkikkawai_M00000015643 -          p450                 PF00067.28   2.6e-65  221.3   0.0   3.4e-65  221.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010940 stem=DROSOPHILA_KIKKAWAI line_no=209697
+Dkikkawai_M00000010073 -          p450                 PF00067.28   5.7e-65  220.2   0.3   7.5e-65  219.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007121 stem=DROSOPHILA_KIKKAWAI line_no=131811
+Dkikkawai_M00000003877 -          p450                 PF00067.28   2.6e-64  218.0   0.0   4.8e-64  217.2   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000002850 stem=DROSOPHILA_KIKKAWAI line_no=48965
+Dkikkawai_M00000015642 -          p450                 PF00067.28   3.8e-62  210.9   0.0   4.8e-62  210.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010939 stem=DROSOPHILA_KIKKAWAI line_no=209681
+Dkikkawai_M00000011047 -          p450                 PF00067.28     1e-60  206.2   0.0   1.3e-60  205.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007812 stem=DROSOPHILA_KIKKAWAI line_no=144406
+Dkikkawai_M00000024156 -          p450                 PF00067.28     2e-60  205.3   0.0   2.5e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016937 stem=DROSOPHILA_KIKKAWAI line_no=322680
+Dkikkawai_M00000019665 -          p450                 PF00067.28   1.7e-58  198.9   0.1     2e-58  198.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013907 stem=DROSOPHILA_KIKKAWAI line_no=258996
+Dkikkawai_M00000020833 -          p450                 PF00067.28   1.6e-55  189.1   0.4   2.1e-55  188.7   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000014748 stem=DROSOPHILA_KIKKAWAI line_no=270802
+Dkikkawai_M00000021977 -          p450                 PF00067.28   5.8e-55  187.2   0.1   7.3e-55  186.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000015488 stem=DROSOPHILA_KIKKAWAI line_no=288345
+Dkikkawai_M00000011618 -          p450                 PF00067.28   2.4e-54  185.2   0.0   2.9e-54  184.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008206 stem=DROSOPHILA_KIKKAWAI line_no=152897
+Dkikkawai_M00000003876 -          p450                 PF00067.28   4.9e-54  184.2   0.0   9.4e-54  183.2   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000002850 stem=DROSOPHILA_KIKKAWAI line_no=48950
+Dkikkawai_M00000009952 -          p450                 PF00067.28   2.8e-53  181.7   0.0   1.8e-52  179.0   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000007046 stem=DROSOPHILA_KIKKAWAI line_no=130060
+Dkikkawai_M00000015062 -          p450                 PF00067.28   6.6e-51  173.9   1.8   1.3e-50  172.9   1.8   1.5   1   1   0   1   1   1   1 gene=gene-G00000010540 stem=DROSOPHILA_KIKKAWAI line_no=201717
+Dkikkawai_M00000002933 -          p450                 PF00067.28   1.5e-48  166.1   0.2   2.9e-47  161.9   0.0   1.9   1   1   1   2   2   1   1 gene=gene-G00000002235 stem=DROSOPHILA_KIKKAWAI line_no=34474
+Dkikkawai_M00000011046 -          p450                 PF00067.28   5.6e-25   88.4   0.0   7.6e-25   87.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007812 stem=DROSOPHILA_KIKKAWAI line_no=144393
+Dkikkawai_M00000011045 -          p450                 PF00067.28   1.4e-19   70.6   0.0   1.7e-19   70.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007812 stem=DROSOPHILA_KIKKAWAI line_no=144383
+Dkikkawai_M00000020837 -          p450                 PF00067.28   2.5e-07   30.2   0.0   2.5e-07   30.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014751 stem=DROSOPHILA_KIKKAWAI line_no=270834
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_KIKKAWAI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_KIKKAWAI.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_KIKKAWAI.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_KIKKAWAI.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:37 2026
+# [ok]

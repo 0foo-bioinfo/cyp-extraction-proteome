@@ -1,0 +1,133 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dsetifemur_M00000001626 -          p450                 PF00067.28  1.2e-220  733.6   0.3  6.5e-116  388.3   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000001031 stem=DROSOPHILA_SETIFEMUR line_no=28709
+Dsetifemur_M00000005104 -          p450                 PF00067.28  1.1e-152  509.5   4.8   4.9e-77  260.1   0.5   2.1   2   0   0   2   2   2   2 gene=gene-G00000003061 stem=DROSOPHILA_SETIFEMUR line_no=100190
+Dsetifemur_M00000002765 -          p450                 PF00067.28  8.3e-119  397.8   0.0  9.6e-119  397.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001616 stem=DROSOPHILA_SETIFEMUR line_no=57733
+Dsetifemur_M00000002766 -          p450                 PF00067.28  3.6e-118  395.7   0.1  4.2e-118  395.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001616 stem=DROSOPHILA_SETIFEMUR line_no=57744
+Dsetifemur_M00000012585 -          p450                 PF00067.28  8.1e-111  371.5   0.6  9.9e-111  371.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007683 stem=DROSOPHILA_SETIFEMUR line_no=242330
+Dsetifemur_M00000001630 -          p450                 PF00067.28  3.9e-110  369.3   0.2  4.8e-110  369.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001035 stem=DROSOPHILA_SETIFEMUR line_no=28780
+Dsetifemur_M00000001052 -          p450                 PF00067.28  2.1e-108  363.5   0.3  2.5e-108  363.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000707 stem=DROSOPHILA_SETIFEMUR line_no=16970
+Dsetifemur_M00000001053 -          p450                 PF00067.28  2.1e-108  363.5   0.3  2.5e-108  363.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000707 stem=DROSOPHILA_SETIFEMUR line_no=16988
+Dsetifemur_M00000012586 -          p450                 PF00067.28  2.6e-108  363.2   0.0    3e-108  363.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007684 stem=DROSOPHILA_SETIFEMUR line_no=242339
+Dsetifemur_M00000013225 -          p450                 PF00067.28  2.9e-107  359.8   0.2  3.6e-107  359.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008076 stem=DROSOPHILA_SETIFEMUR line_no=253994
+Dsetifemur_M00000023825 -          p450                 PF00067.28  7.5e-107  358.4   0.0  9.2e-107  358.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014548 stem=DROSOPHILA_SETIFEMUR line_no=461305
+Dsetifemur_M00000013227 -          p450                 PF00067.28  3.3e-106  356.3   0.0  3.8e-106  356.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008078 stem=DROSOPHILA_SETIFEMUR line_no=254012
+Dsetifemur_M00000017384 -          p450                 PF00067.28  9.8e-106  354.7   0.0  1.1e-105  354.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010613 stem=DROSOPHILA_SETIFEMUR line_no=338665
+Dsetifemur_M00000002814 -          p450                 PF00067.28  1.2e-105  354.5   0.0  1.6e-105  354.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001647 stem=DROSOPHILA_SETIFEMUR line_no=58876
+Dsetifemur_M00000012582 -          p450                 PF00067.28  3.6e-105  352.9   0.5  4.2e-105  352.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007680 stem=DROSOPHILA_SETIFEMUR line_no=242303
+Dsetifemur_M00000013226 -          p450                 PF00067.28  2.3e-104  350.2   0.2  2.8e-104  349.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008077 stem=DROSOPHILA_SETIFEMUR line_no=254003
+Dsetifemur_M00000001627 -          p450                 PF00067.28  2.3e-103  346.9   0.0  2.8e-103  346.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001032 stem=DROSOPHILA_SETIFEMUR line_no=28743
+Dsetifemur_M00000012580 -          p450                 PF00067.28  2.9e-103  346.6   0.3  3.3e-103  346.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007678 stem=DROSOPHILA_SETIFEMUR line_no=242285
+Dsetifemur_M00000012584 -          p450                 PF00067.28  3.3e-103  346.4   0.3  3.7e-103  346.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007682 stem=DROSOPHILA_SETIFEMUR line_no=242321
+Dsetifemur_M00000012583 -          p450                 PF00067.28  4.8e-103  345.9   0.3  6.1e-103  345.5   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000007681 stem=DROSOPHILA_SETIFEMUR line_no=242312
+Dsetifemur_M00000012578 -          p450                 PF00067.28  4.7e-101  339.3   0.2  5.4e-101  339.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007676 stem=DROSOPHILA_SETIFEMUR line_no=242267
+Dsetifemur_M00000012577 -          p450                 PF00067.28  8.6e-101  338.4   0.1    1e-100  338.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007675 stem=DROSOPHILA_SETIFEMUR line_no=242258
+Dsetifemur_M00000012575 -          p450                 PF00067.28  1.8e-100  337.4   0.0    2e-100  337.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007673 stem=DROSOPHILA_SETIFEMUR line_no=242240
+Dsetifemur_M00000020774 -          p450                 PF00067.28  4.8e-100  336.0   0.2  5.4e-100  335.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012712 stem=DROSOPHILA_SETIFEMUR line_no=402670
+Dsetifemur_M00000012579 -          p450                 PF00067.28   1.7e-99  334.2   0.0   2.1e-99  333.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007677 stem=DROSOPHILA_SETIFEMUR line_no=242276
+Dsetifemur_M00000012581 -          p450                 PF00067.28     2e-99  334.0   0.0   2.2e-99  333.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007679 stem=DROSOPHILA_SETIFEMUR line_no=242294
+Dsetifemur_M00000004208 -          p450                 PF00067.28   2.7e-99  333.5   0.2   3.3e-99  333.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002522 stem=DROSOPHILA_SETIFEMUR line_no=84054
+Dsetifemur_M00000004341 -          p450                 PF00067.28   1.4e-98  331.2   1.9   1.6e-98  330.9   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002590 stem=DROSOPHILA_SETIFEMUR line_no=86576
+Dsetifemur_M00000004342 -          p450                 PF00067.28   1.4e-98  331.2   1.9   1.6e-98  330.9   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002591 stem=DROSOPHILA_SETIFEMUR line_no=86594
+Dsetifemur_M00000012576 -          p450                 PF00067.28   2.7e-97  326.9   0.0   3.3e-97  326.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007674 stem=DROSOPHILA_SETIFEMUR line_no=242249
+Dsetifemur_M00000009308 -          p450                 PF00067.28   4.8e-97  326.1   0.0   7.8e-65  219.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005672 stem=DROSOPHILA_SETIFEMUR line_no=178368
+Dsetifemur_M00000009309 -          p450                 PF00067.28   4.8e-97  326.1   0.0   7.8e-65  219.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005672 stem=DROSOPHILA_SETIFEMUR line_no=178390
+Dsetifemur_M00000012573 -          p450                 PF00067.28   1.5e-96  324.4   0.0   1.8e-96  324.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007672 stem=DROSOPHILA_SETIFEMUR line_no=242213
+Dsetifemur_M00000012574 -          p450                 PF00067.28   1.5e-96  324.4   0.0   1.8e-96  324.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007672 stem=DROSOPHILA_SETIFEMUR line_no=242226
+Dsetifemur_M00000013204 -          p450                 PF00067.28   2.2e-95  320.6   0.1     3e-95  320.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008060 stem=DROSOPHILA_SETIFEMUR line_no=253623
+Dsetifemur_M00000013205 -          p450                 PF00067.28   2.2e-95  320.6   0.1     3e-95  320.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008060 stem=DROSOPHILA_SETIFEMUR line_no=253644
+Dsetifemur_M00000013229 -          p450                 PF00067.28   2.3e-95  320.5   0.1   2.7e-95  320.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008080 stem=DROSOPHILA_SETIFEMUR line_no=254022
+Dsetifemur_M00000004209 -          p450                 PF00067.28   1.3e-94  318.1   0.2   1.5e-94  317.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002523 stem=DROSOPHILA_SETIFEMUR line_no=84076
+Dsetifemur_M00000013207 -          p450                 PF00067.28   2.5e-94  317.1   0.0     3e-94  316.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008062 stem=DROSOPHILA_SETIFEMUR line_no=253669
+Dsetifemur_M00000010513 -          p450                 PF00067.28   1.5e-93  314.6   0.0   1.8e-93  314.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006393 stem=DROSOPHILA_SETIFEMUR line_no=202838
+Dsetifemur_M00000015033 -          p450                 PF00067.28   1.9e-93  314.2   0.1   3.1e-93  313.5   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000009188 stem=DROSOPHILA_SETIFEMUR line_no=290485
+Dsetifemur_M00000004343 -          p450                 PF00067.28     2e-93  314.1   3.9   2.4e-93  313.9   3.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002592 stem=DROSOPHILA_SETIFEMUR line_no=86612
+Dsetifemur_M00000025571 -          p450                 PF00067.28   2.8e-92  310.4   0.3   3.4e-92  310.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015678 stem=DROSOPHILA_SETIFEMUR line_no=493460
+Dsetifemur_M00000025895 -          p450                 PF00067.28   1.5e-91  307.9   0.0   1.7e-91  307.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015905 stem=DROSOPHILA_SETIFEMUR line_no=498130
+Dsetifemur_M00000003012 -          p450                 PF00067.28   2.8e-91  307.1   0.0   3.4e-91  306.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001759 stem=DROSOPHILA_SETIFEMUR line_no=62520
+Dsetifemur_M00000008837 -          p450                 PF00067.28   4.7e-91  306.3   0.1   6.3e-91  305.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005391 stem=DROSOPHILA_SETIFEMUR line_no=168621
+Dsetifemur_M00000013885 -          p450                 PF00067.28   2.8e-90  303.8   0.4   3.5e-90  303.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008449 stem=DROSOPHILA_SETIFEMUR line_no=268871
+Dsetifemur_M00000015032 -          p450                 PF00067.28   7.2e-90  302.4   0.0   1.1e-89  301.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009187 stem=DROSOPHILA_SETIFEMUR line_no=290475
+Dsetifemur_M00000002481 -          p450                 PF00067.28     8e-89  299.0   0.0   1.1e-88  298.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001504 stem=DROSOPHILA_SETIFEMUR line_no=47641
+Dsetifemur_M00000016527 -          p450                 PF00067.28     3e-88  297.1   0.0   3.4e-88  296.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010063 stem=DROSOPHILA_SETIFEMUR line_no=321711
+Dsetifemur_M00000008839 -          p450                 PF00067.28   4.2e-88  296.6   0.1   5.8e-88  296.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005393 stem=DROSOPHILA_SETIFEMUR line_no=168633
+Dsetifemur_M00000015940 -          p450                 PF00067.28   4.4e-87  293.2   5.2   5.2e-87  293.0   5.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009730 stem=DROSOPHILA_SETIFEMUR line_no=309507
+Dsetifemur_M00000013202 -          p450                 PF00067.28   5.4e-87  292.9   0.0   6.7e-87  292.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008059 stem=DROSOPHILA_SETIFEMUR line_no=253563
+Dsetifemur_M00000013203 -          p450                 PF00067.28   5.4e-87  292.9   0.0   6.7e-87  292.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008059 stem=DROSOPHILA_SETIFEMUR line_no=253592
+Dsetifemur_M00000002483 -          p450                 PF00067.28   6.2e-86  289.5   0.1   6.2e-86  289.5   0.1   2.5   2   2   0   2   2   1   1 gene=gene-G00000001506 stem=DROSOPHILA_SETIFEMUR line_no=47662
+Dsetifemur_M00000012862 -          p450                 PF00067.28   1.3e-85  288.4   0.0   1.7e-85  288.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007840 stem=DROSOPHILA_SETIFEMUR line_no=247293
+Dsetifemur_M00000013313 -          p450                 PF00067.28   4.2e-84  283.4   0.0   5.3e-84  283.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008133 stem=DROSOPHILA_SETIFEMUR line_no=255698
+Dsetifemur_M00000017796 -          p450                 PF00067.28   1.1e-83  282.0   0.0   1.4e-83  281.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010871 stem=DROSOPHILA_SETIFEMUR line_no=346307
+Dsetifemur_M00000006540 -          p450                 PF00067.28   2.3e-83  281.0   0.0   2.7e-83  280.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003986 stem=DROSOPHILA_SETIFEMUR line_no=125857
+Dsetifemur_M00000012863 -          p450                 PF00067.28   1.1e-82  278.8   0.1   1.4e-82  278.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007841 stem=DROSOPHILA_SETIFEMUR line_no=247305
+Dsetifemur_M00000010919 -          p450                 PF00067.28   2.8e-82  277.4   0.0   3.4e-82  277.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006638 stem=DROSOPHILA_SETIFEMUR line_no=211594
+Dsetifemur_M00000013314 -          p450                 PF00067.28   1.3e-81  275.2   0.0   1.6e-81  274.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008134 stem=DROSOPHILA_SETIFEMUR line_no=255708
+Dsetifemur_M00000010707 -          p450                 PF00067.28   2.8e-81  274.1   0.1   3.4e-81  273.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006493 stem=DROSOPHILA_SETIFEMUR line_no=207808
+Dsetifemur_M00000011304 -          p450                 PF00067.28   5.9e-81  273.0   0.0     7e-81  272.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006861 stem=DROSOPHILA_SETIFEMUR line_no=219568
+Dsetifemur_M00000014133 -          p450                 PF00067.28   5.4e-80  269.9   0.2     7e-80  269.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008589 stem=DROSOPHILA_SETIFEMUR line_no=274063
+Dsetifemur_M00000012854 -          p450                 PF00067.28   6.2e-80  269.7   0.3   8.3e-80  269.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007833 stem=DROSOPHILA_SETIFEMUR line_no=247183
+Dsetifemur_M00000001051 -          p450                 PF00067.28   6.6e-80  269.6   0.0   5.8e-58  197.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000706 stem=DROSOPHILA_SETIFEMUR line_no=16957
+Dsetifemur_M00000010260 -          p450                 PF00067.28   7.3e-80  269.4   0.0   8.9e-80  269.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006233 stem=DROSOPHILA_SETIFEMUR line_no=198398
+Dsetifemur_M00000021880 -          p450                 PF00067.28   1.3e-79  268.6   0.0   1.9e-79  268.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013419 stem=DROSOPHILA_SETIFEMUR line_no=422005
+Dsetifemur_M00000014135 -          p450                 PF00067.28   1.6e-79  268.4   0.3     2e-79  268.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008591 stem=DROSOPHILA_SETIFEMUR line_no=274080
+Dsetifemur_M00000016579 -          p450                 PF00067.28   1.9e-79  268.1   0.0   2.3e-79  267.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010096 stem=DROSOPHILA_SETIFEMUR line_no=322466
+Dsetifemur_M00000009516 -          p450                 PF00067.28   2.8e-78  264.2   0.1   3.2e-78  264.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005790 stem=DROSOPHILA_SETIFEMUR line_no=182740
+Dsetifemur_M00000025630 -          p450                 PF00067.28   5.2e-77  260.0   0.1   5.2e-77  260.0   0.1   1.5   2   0   0   2   2   1   1 gene=gene-G00000015727 stem=DROSOPHILA_SETIFEMUR line_no=494220
+Dsetifemur_M00000017307 -          p450                 PF00067.28   2.8e-76  257.6   0.1   3.4e-76  257.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010568 stem=DROSOPHILA_SETIFEMUR line_no=337134
+Dsetifemur_M00000027485 -          p450                 PF00067.28   8.6e-76  256.0   0.1   1.1e-75  255.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016819 stem=DROSOPHILA_SETIFEMUR line_no=533954
+Dsetifemur_M00000004325 -          p450                 PF00067.28   1.8e-75  255.0   0.3   2.2e-75  254.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002582 stem=DROSOPHILA_SETIFEMUR line_no=86319
+Dsetifemur_M00000026431 -          p450                 PF00067.28   3.5e-75  254.0   3.5   4.3e-75  253.7   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000016222 stem=DROSOPHILA_SETIFEMUR line_no=508578
+Dsetifemur_M00000026432 -          p450                 PF00067.28   3.5e-75  254.0   3.5   4.3e-75  253.7   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000016223 stem=DROSOPHILA_SETIFEMUR line_no=508594
+Dsetifemur_M00000011691 -          p450                 PF00067.28   3.7e-75  253.9   0.0   5.6e-75  253.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007100 stem=DROSOPHILA_SETIFEMUR line_no=227067
+Dsetifemur_M00000011692 -          p450                 PF00067.28   3.7e-75  253.9   0.0   5.6e-75  253.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007100 stem=DROSOPHILA_SETIFEMUR line_no=227113
+Dsetifemur_M00000011693 -          p450                 PF00067.28   3.7e-75  253.9   0.0   5.6e-75  253.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007100 stem=DROSOPHILA_SETIFEMUR line_no=227159
+Dsetifemur_M00000011694 -          p450                 PF00067.28   3.7e-75  253.9   0.0   5.6e-75  253.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007100 stem=DROSOPHILA_SETIFEMUR line_no=227201
+Dsetifemur_M00000013383 -          p450                 PF00067.28   4.7e-75  253.6   0.3   5.8e-75  253.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008166 stem=DROSOPHILA_SETIFEMUR line_no=256910
+Dsetifemur_M00000013887 -          p450                 PF00067.28   5.6e-75  253.3   0.5   6.6e-75  253.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008451 stem=DROSOPHILA_SETIFEMUR line_no=268925
+Dsetifemur_M00000027484 -          p450                 PF00067.28   1.2e-74  252.2   0.2   1.6e-74  251.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016818 stem=DROSOPHILA_SETIFEMUR line_no=533937
+Dsetifemur_M00000009674 -          p450                 PF00067.28   1.4e-74  252.0   0.0   1.9e-74  251.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005878 stem=DROSOPHILA_SETIFEMUR line_no=185953
+Dsetifemur_M00000009675 -          p450                 PF00067.28   1.4e-74  252.0   0.0   1.9e-74  251.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005878 stem=DROSOPHILA_SETIFEMUR line_no=185972
+Dsetifemur_M00000009676 -          p450                 PF00067.28   1.4e-74  252.0   0.0   1.9e-74  251.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005878 stem=DROSOPHILA_SETIFEMUR line_no=185988
+Dsetifemur_M00000004324 -          p450                 PF00067.28   8.8e-74  249.4   0.1   1.1e-73  249.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002581 stem=DROSOPHILA_SETIFEMUR line_no=86300
+Dsetifemur_M00000021562 -          p450                 PF00067.28   9.6e-74  249.3   0.0   1.2e-73  248.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013229 stem=DROSOPHILA_SETIFEMUR line_no=416150
+Dsetifemur_M00000011713 -          p450                 PF00067.28   4.5e-73  247.0   0.0     6e-73  246.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007114 stem=DROSOPHILA_SETIFEMUR line_no=227614
+Dsetifemur_M00000013888 -          p450                 PF00067.28   5.5e-73  246.8   0.6   6.8e-73  246.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008452 stem=DROSOPHILA_SETIFEMUR line_no=268952
+Dsetifemur_M00000008454 -          p450                 PF00067.28   1.4e-72  245.4   0.1   1.7e-72  245.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005137 stem=DROSOPHILA_SETIFEMUR line_no=162335
+Dsetifemur_M00000016902 -          p450                 PF00067.28   1.9e-72  245.0   0.0   2.1e-72  244.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010322 stem=DROSOPHILA_SETIFEMUR line_no=328296
+Dsetifemur_M00000013886 -          p450                 PF00067.28   2.6e-72  244.5   0.3   3.2e-72  244.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008450 stem=DROSOPHILA_SETIFEMUR line_no=268900
+Dsetifemur_M00000015816 -          p450                 PF00067.28   2.1e-71  241.6   0.1   2.4e-71  241.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009655 stem=DROSOPHILA_SETIFEMUR line_no=306748
+Dsetifemur_M00000015817 -          p450                 PF00067.28   2.1e-71  241.6   0.1   2.4e-71  241.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009655 stem=DROSOPHILA_SETIFEMUR line_no=306770
+Dsetifemur_M00000012587 -          p450                 PF00067.28   1.3e-70  239.0   0.3   1.6e-70  238.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007685 stem=DROSOPHILA_SETIFEMUR line_no=242346
+Dsetifemur_M00000026382 -          p450                 PF00067.28   1.3e-70  238.9   0.0   1.7e-70  238.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016186 stem=DROSOPHILA_SETIFEMUR line_no=507861
+Dsetifemur_M00000026383 -          p450                 PF00067.28   1.3e-70  238.9   0.0   1.7e-70  238.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016186 stem=DROSOPHILA_SETIFEMUR line_no=507871
+Dsetifemur_M00000026803 -          p450                 PF00067.28   1.8e-70  238.5   0.4   2.1e-70  238.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016422 stem=DROSOPHILA_SETIFEMUR line_no=519122
+Dsetifemur_M00000026804 -          p450                 PF00067.28   1.8e-70  238.5   0.4   2.1e-70  238.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016422 stem=DROSOPHILA_SETIFEMUR line_no=519137
+Dsetifemur_M00000001300 -          p450                 PF00067.28   8.2e-70  236.3   0.0     1e-69  236.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000847 stem=DROSOPHILA_SETIFEMUR line_no=21965
+Dsetifemur_M00000019685 -          p450                 PF00067.28   8.3e-65  219.8   0.0   1.2e-64  219.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000012029 stem=DROSOPHILA_SETIFEMUR line_no=383277
+Dsetifemur_M00000006258 -          p450                 PF00067.28   1.5e-64  219.0   0.0     2e-64  218.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003803 stem=DROSOPHILA_SETIFEMUR line_no=121087
+Dsetifemur_M00000012864 -          p450                 PF00067.28   1.8e-64  218.7   0.0   2.3e-64  218.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007842 stem=DROSOPHILA_SETIFEMUR line_no=247316
+Dsetifemur_M00000006256 -          p450                 PF00067.28   3.1e-60  204.8   0.0     4e-60  204.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003802 stem=DROSOPHILA_SETIFEMUR line_no=121042
+Dsetifemur_M00000006257 -          p450                 PF00067.28   3.1e-60  204.8   0.0     4e-60  204.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003802 stem=DROSOPHILA_SETIFEMUR line_no=121064
+Dsetifemur_M00000013988 -          p450                 PF00067.28   5.9e-60  203.8   0.0   7.4e-60  203.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008500 stem=DROSOPHILA_SETIFEMUR line_no=271052
+Dsetifemur_M00000021252 -          p450                 PF00067.28   7.6e-60  203.4   0.0   9.4e-60  203.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013033 stem=DROSOPHILA_SETIFEMUR line_no=410698
+Dsetifemur_M00000019684 -          p450                 PF00067.28   3.5e-58  198.0   0.0   1.9e-40  139.5   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000012029 stem=DROSOPHILA_SETIFEMUR line_no=383259
+Dsetifemur_M00000001055 -          p450                 PF00067.28   1.2e-54  186.3   0.0   1.6e-54  185.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000709 stem=DROSOPHILA_SETIFEMUR line_no=17047
+Dsetifemur_M00000007235 -          p450                 PF00067.28   5.5e-52  177.5   1.6   1.6e-51  176.0   1.6   1.7   1   1   0   1   1   1   1 gene=gene-G00000004401 stem=DROSOPHILA_SETIFEMUR line_no=139434
+Dsetifemur_M00000020773 -          p450                 PF00067.28   1.2e-47  163.2   0.1   1.5e-47  162.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012711 stem=DROSOPHILA_SETIFEMUR line_no=402655
+Dsetifemur_M00000003984 -          p450                 PF00067.28     2e-41  142.8   0.7   2.1e-41  142.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002385 stem=DROSOPHILA_SETIFEMUR line_no=80162
+Dsetifemur_M00000014662 -          p450                 PF00067.28   8.8e-40  137.3   0.0   9.6e-40  137.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008943 stem=DROSOPHILA_SETIFEMUR line_no=283284
+Dsetifemur_M00000002478 -          p450                 PF00067.28   4.5e-37  128.4   0.0   5.2e-37  128.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001501 stem=DROSOPHILA_SETIFEMUR line_no=47611
+Dsetifemur_M00000008971 -          p450                 PF00067.28   4.8e-18   65.6   0.0   5.7e-18   65.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005485 stem=DROSOPHILA_SETIFEMUR line_no=170993
+Dsetifemur_M00000013385 -          p450                 PF00067.28   1.6e-12   47.4   0.0   1.7e-12   47.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008168 stem=DROSOPHILA_SETIFEMUR line_no=256937
+Dsetifemur_M00000025321 -          p450                 PF00067.28     3e-06   26.8   0.1     3e-06   26.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015505 stem=DROSOPHILA_SETIFEMUR line_no=489312
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_SETIFEMUR.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SETIFEMUR.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SETIFEMUR.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_SETIFEMUR.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:27 2026
+# [ok]

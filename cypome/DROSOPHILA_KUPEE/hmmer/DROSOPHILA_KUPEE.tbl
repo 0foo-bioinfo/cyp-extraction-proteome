@@ -1,0 +1,111 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dkupee_M00000009977  -          p450                 PF00067.28  2.3e-211  702.6   4.2  9.7e-106  354.4   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000007205 stem=DROSOPHILA_KUPEE line_no=193080
+Dkupee_M00000008401  -          p450                 PF00067.28    4e-209  695.2   0.4  1.1e-104  350.8   0.1   2.1   2   0   0   2   2   2   2 gene=gene-G00000006001 stem=DROSOPHILA_KUPEE line_no=164763
+Dkupee_M00000001085  -          p450                 PF00067.28  1.2e-113  380.5   0.2  1.5e-113  380.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000730 stem=DROSOPHILA_KUPEE line_no=23370
+Dkupee_M00000009277  -          p450                 PF00067.28  1.3e-113  380.3   0.6  1.6e-113  380.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006658 stem=DROSOPHILA_KUPEE line_no=180657
+Dkupee_M00000001087  -          p450                 PF00067.28  1.8e-113  379.9   0.8  2.4e-113  379.5   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000000732 stem=DROSOPHILA_KUPEE line_no=23377
+Dkupee_M00000001088  -          p450                 PF00067.28  4.7e-113  378.5   0.9  6.4e-113  378.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000733 stem=DROSOPHILA_KUPEE line_no=23384
+Dkupee_M00000001089  -          p450                 PF00067.28  1.5e-112  376.9   1.2    2e-112  376.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000734 stem=DROSOPHILA_KUPEE line_no=23391
+Dkupee_M00000001093  -          p450                 PF00067.28  1.8e-112  376.5   0.3  2.3e-112  376.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000738 stem=DROSOPHILA_KUPEE line_no=23417
+Dkupee_M00000001083  -          p450                 PF00067.28  2.1e-112  376.3   0.5  2.8e-112  375.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000728 stem=DROSOPHILA_KUPEE line_no=23351
+Dkupee_M00000001092  -          p450                 PF00067.28  4.3e-112  375.3   0.6  5.8e-112  374.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000737 stem=DROSOPHILA_KUPEE line_no=23410
+Dkupee_M00000009276  -          p450                 PF00067.28  1.2e-111  373.8   0.1  1.4e-111  373.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006658 stem=DROSOPHILA_KUPEE line_no=180644
+Dkupee_M00000005348  -          p450                 PF00067.28  6.1e-110  368.2   0.1  7.7e-110  367.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000003789 stem=DROSOPHILA_KUPEE line_no=106718
+Dkupee_M00000008344  -          p450                 PF00067.28  2.5e-109  366.2   0.1  3.1e-109  365.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005955 stem=DROSOPHILA_KUPEE line_no=163775
+Dkupee_M00000003898  -          p450                 PF00067.28  2.6e-107  359.6   0.0  2.9e-107  359.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002794 stem=DROSOPHILA_KUPEE line_no=78638
+Dkupee_M00000009976  -          p450                 PF00067.28  2.4e-105  353.1   0.6    3e-105  352.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007204 stem=DROSOPHILA_KUPEE line_no=193069
+Dkupee_M00000009978  -          p450                 PF00067.28  2.7e-104  349.6   0.0    4e-104  349.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007206 stem=DROSOPHILA_KUPEE line_no=193093
+Dkupee_M00000008402  -          p450                 PF00067.28  1.6e-103  347.0   0.2  1.8e-103  346.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006002 stem=DROSOPHILA_KUPEE line_no=164780
+Dkupee_M00000009244  -          p450                 PF00067.28  3.1e-103  346.1   0.2  3.7e-103  345.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006632 stem=DROSOPHILA_KUPEE line_no=180121
+Dkupee_M00000009874  -          p450                 PF00067.28  3.1e-102  342.8   0.1  4.1e-102  342.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007128 stem=DROSOPHILA_KUPEE line_no=191373
+Dkupee_M00000001090  -          p450                 PF00067.28  2.3e-101  339.9   2.5    2e-100  336.9   2.5   1.9   1   1   0   1   1   1   1 gene=gene-G00000000735 stem=DROSOPHILA_KUPEE line_no=23398
+Dkupee_M00000017735  -          p450                 PF00067.28   1.2e-97  327.7   0.0   1.4e-97  327.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012726 stem=DROSOPHILA_KUPEE line_no=342458
+Dkupee_M00000010588  -          p450                 PF00067.28   2.9e-97  326.4   0.9   3.5e-97  326.1   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007655 stem=DROSOPHILA_KUPEE line_no=205055
+Dkupee_M00000003318  -          p450                 PF00067.28   4.2e-96  322.6   0.2   1.6e-64  218.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002362 stem=DROSOPHILA_KUPEE line_no=68122
+Dkupee_M00000017741  -          p450                 PF00067.28   1.3e-95  321.0   1.4   1.6e-95  320.7   1.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012731 stem=DROSOPHILA_KUPEE line_no=342547
+Dkupee_M00000008400  -          p450                 PF00067.28   1.6e-95  320.7   0.1   1.9e-95  320.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006000 stem=DROSOPHILA_KUPEE line_no=164752
+Dkupee_M00000018268  -          p450                 PF00067.28   2.4e-95  320.1   0.2   3.2e-95  319.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013106 stem=DROSOPHILA_KUPEE line_no=353537
+Dkupee_M00000017742  -          p450                 PF00067.28     9e-95  318.2   0.7   1.1e-94  317.9   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012731 stem=DROSOPHILA_KUPEE line_no=342569
+Dkupee_M00000008385  -          p450                 PF00067.28   1.8e-94  317.2   0.0   2.5e-94  316.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005987 stem=DROSOPHILA_KUPEE line_no=164422
+Dkupee_M00000014634  -          p450                 PF00067.28   1.4e-93  314.2   0.1   1.6e-93  314.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010561 stem=DROSOPHILA_KUPEE line_no=281943
+Dkupee_M00000014635  -          p450                 PF00067.28   1.4e-93  314.2   0.1   1.6e-93  314.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010561 stem=DROSOPHILA_KUPEE line_no=281953
+Dkupee_M00000008387  -          p450                 PF00067.28   3.8e-93  312.9   0.1   4.6e-93  312.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005989 stem=DROSOPHILA_KUPEE line_no=164479
+Dkupee_M00000001573  -          p450                 PF00067.28   1.6e-92  310.8   0.0   1.9e-92  310.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001065 stem=DROSOPHILA_KUPEE line_no=34260
+Dkupee_M00000009157  -          p450                 PF00067.28   2.6e-92  310.1   0.0     5e-92  309.2   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000006567 stem=DROSOPHILA_KUPEE line_no=178655
+Dkupee_M00000006860  -          p450                 PF00067.28   2.3e-91  307.0   0.0     3e-91  306.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004887 stem=DROSOPHILA_KUPEE line_no=135840
+Dkupee_M00000005702  -          p450                 PF00067.28   7.5e-91  305.3   0.2   9.7e-91  304.9   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000004045 stem=DROSOPHILA_KUPEE line_no=114294
+Dkupee_M00000015462  -          p450                 PF00067.28   3.9e-89  299.6   0.4   4.4e-89  299.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011172 stem=DROSOPHILA_KUPEE line_no=296135
+Dkupee_M00000005700  -          p450                 PF00067.28   9.6e-89  298.3   0.0   1.4e-88  297.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004043 stem=DROSOPHILA_KUPEE line_no=114273
+Dkupee_M00000001155  -          p450                 PF00067.28   4.8e-88  296.0   0.7   6.3e-88  295.6   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000000773 stem=DROSOPHILA_KUPEE line_no=25317
+Dkupee_M00000014309  -          p450                 PF00067.28   1.7e-87  294.2   0.1   2.1e-87  293.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010321 stem=DROSOPHILA_KUPEE line_no=275667
+Dkupee_M00000005347  -          p450                 PF00067.28     2e-87  294.0   0.0   2.6e-87  293.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000003788 stem=DROSOPHILA_KUPEE line_no=106704
+Dkupee_M00000001067  -          p450                 PF00067.28     1e-86  291.7   7.4   1.3e-86  291.3   7.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000715 stem=DROSOPHILA_KUPEE line_no=22991
+Dkupee_M00000008792  -          p450                 PF00067.28   8.9e-86  288.5   0.0   1.1e-85  288.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006288 stem=DROSOPHILA_KUPEE line_no=171843
+Dkupee_M00000008386  -          p450                 PF00067.28   2.3e-85  287.2   0.0   2.9e-85  286.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005988 stem=DROSOPHILA_KUPEE line_no=164447
+Dkupee_M00000018570  -          p450                 PF00067.28   1.1e-84  285.0   0.0   1.3e-84  284.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013324 stem=DROSOPHILA_KUPEE line_no=359800
+Dkupee_M00000018569  -          p450                 PF00067.28   1.1e-83  281.7   0.0   1.4e-83  281.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013323 stem=DROSOPHILA_KUPEE line_no=359786
+Dkupee_M00000006013  -          p450                 PF00067.28   5.7e-83  279.3   0.0   6.6e-83  279.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004254 stem=DROSOPHILA_KUPEE line_no=120888
+Dkupee_M00000012688  -          p450                 PF00067.28   9.4e-83  278.6   2.4   1.1e-82  278.3   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009126 stem=DROSOPHILA_KUPEE line_no=246335
+Dkupee_M00000006012  -          p450                 PF00067.28   9.8e-83  278.5   0.0   1.1e-82  278.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004253 stem=DROSOPHILA_KUPEE line_no=120873
+Dkupee_M00000008303  -          p450                 PF00067.28   1.8e-82  277.7   4.7   2.2e-82  277.3   4.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000005921 stem=DROSOPHILA_KUPEE line_no=163129
+Dkupee_M00000018568  -          p450                 PF00067.28   5.8e-82  276.0   0.1   6.8e-82  275.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013322 stem=DROSOPHILA_KUPEE line_no=359775
+Dkupee_M00000006813  -          p450                 PF00067.28   8.2e-82  275.5   0.1   9.7e-82  275.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004853 stem=DROSOPHILA_KUPEE line_no=135260
+Dkupee_M00000019576  -          p450                 PF00067.28   9.5e-82  275.3   0.0   1.2e-81  275.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014037 stem=DROSOPHILA_KUPEE line_no=379597
+Dkupee_M00000001084  -          p450                 PF00067.28   1.5e-81  274.6   5.9   7.8e-73  245.9   1.3   2.5   1   1   1   2   2   2   2 gene=gene-G00000000729 stem=DROSOPHILA_KUPEE line_no=23360
+Dkupee_M00000020120  -          p450                 PF00067.28   1.8e-81  274.3   2.5   2.2e-81  274.0   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014371 stem=DROSOPHILA_KUPEE line_no=393664
+Dkupee_M00000012721  -          p450                 PF00067.28   1.1e-80  271.8   0.0   1.4e-80  271.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009149 stem=DROSOPHILA_KUPEE line_no=247290
+Dkupee_M00000003599  -          p450                 PF00067.28   2.5e-80  270.6   0.0     3e-80  270.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002576 stem=DROSOPHILA_KUPEE line_no=72702
+Dkupee_M00000003608  -          p450                 PF00067.28   2.8e-79  267.1   0.1   3.4e-79  266.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002584 stem=DROSOPHILA_KUPEE line_no=72819
+Dkupee_M00000020119  -          p450                 PF00067.28   1.2e-78  265.1   2.0   1.5e-78  264.7   2.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014370 stem=DROSOPHILA_KUPEE line_no=393642
+Dkupee_M00000020117  -          p450                 PF00067.28   2.5e-78  264.0   1.6   3.1e-78  263.7   1.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000014368 stem=DROSOPHILA_KUPEE line_no=393596
+Dkupee_M00000003600  -          p450                 PF00067.28   4.2e-78  263.2   0.0   5.2e-78  263.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002577 stem=DROSOPHILA_KUPEE line_no=72723
+Dkupee_M00000001066  -          p450                 PF00067.28   4.2e-77  260.0   3.6   5.3e-77  259.6   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000714 stem=DROSOPHILA_KUPEE line_no=22978
+Dkupee_M00000020118  -          p450                 PF00067.28   1.7e-76  257.9   0.6   2.1e-76  257.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014369 stem=DROSOPHILA_KUPEE line_no=393620
+Dkupee_M00000020116  -          p450                 PF00067.28   1.8e-76  257.9   3.0   2.2e-76  257.6   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014367 stem=DROSOPHILA_KUPEE line_no=393574
+Dkupee_M00000019175  -          p450                 PF00067.28   3.8e-76  256.8   0.3   4.7e-76  256.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013721 stem=DROSOPHILA_KUPEE line_no=372534
+Dkupee_M00000016863  -          p450                 PF00067.28   5.5e-76  256.3   0.1   6.4e-76  256.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012136 stem=DROSOPHILA_KUPEE line_no=324932
+Dkupee_M00000004922  -          p450                 PF00067.28   1.1e-75  255.3   0.0   1.4e-66  225.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003504 stem=DROSOPHILA_KUPEE line_no=98525
+Dkupee_M00000010584  -          p450                 PF00067.28     6e-75  252.9   0.2   7.2e-75  252.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007651 stem=DROSOPHILA_KUPEE line_no=204974
+Dkupee_M00000010102  -          p450                 PF00067.28   6.6e-75  252.7   6.9   7.5e-75  252.5   6.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007293 stem=DROSOPHILA_KUPEE line_no=195571
+Dkupee_M00000008463  -          p450                 PF00067.28     1e-74  252.1   0.0   1.4e-74  251.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006034 stem=DROSOPHILA_KUPEE line_no=166132
+Dkupee_M00000002517  -          p450                 PF00067.28   1.6e-74  251.4   0.2     2e-74  251.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000001786 stem=DROSOPHILA_KUPEE line_no=51524
+Dkupee_M00000010510  -          p450                 PF00067.28   3.9e-74  250.2   0.2   5.6e-74  249.7   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000007598 stem=DROSOPHILA_KUPEE line_no=203760
+Dkupee_M00000008403  -          p450                 PF00067.28   4.3e-74  250.0   0.0   4.6e-74  249.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006003 stem=DROSOPHILA_KUPEE line_no=164791
+Dkupee_M00000000423  -          p450                 PF00067.28   4.6e-74  249.9   0.0   5.5e-74  249.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000304 stem=DROSOPHILA_KUPEE line_no=8229
+Dkupee_M00000014891  -          p450                 PF00067.28     5e-74  249.8   0.0   6.3e-74  249.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010746 stem=DROSOPHILA_KUPEE line_no=286748
+Dkupee_M00000009975  -          p450                 PF00067.28   5.4e-74  249.7   0.8   6.8e-74  249.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007203 stem=DROSOPHILA_KUPEE line_no=193061
+Dkupee_M00000002555  -          p450                 PF00067.28   6.4e-72  242.9   0.0   9.4e-63  212.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001810 stem=DROSOPHILA_KUPEE line_no=52386
+Dkupee_M00000004879  -          p450                 PF00067.28   1.9e-71  241.3   0.1   2.3e-71  241.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003473 stem=DROSOPHILA_KUPEE line_no=97729
+Dkupee_M00000018566  -          p450                 PF00067.28     1e-70  238.9   0.1   1.3e-70  238.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013321 stem=DROSOPHILA_KUPEE line_no=359748
+Dkupee_M00000018567  -          p450                 PF00067.28     1e-70  238.9   0.1   1.3e-70  238.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013321 stem=DROSOPHILA_KUPEE line_no=359761
+Dkupee_M00000003660  -          p450                 PF00067.28   1.2e-70  238.7   4.4   2.6e-67  227.7   4.4   2.0   1   1   0   1   1   1   1 gene=gene-G00000002618 stem=DROSOPHILA_KUPEE line_no=73698
+Dkupee_M00000005612  -          p450                 PF00067.28   1.2e-70  238.7   0.0   1.4e-70  238.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003980 stem=DROSOPHILA_KUPEE line_no=112469
+Dkupee_M00000013555  -          p450                 PF00067.28   1.4e-69  235.2   0.0   2.2e-69  234.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000009740 stem=DROSOPHILA_KUPEE line_no=263475
+Dkupee_M00000008036  -          p450                 PF00067.28   1.5e-69  235.0   0.0   1.8e-69  234.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005724 stem=DROSOPHILA_KUPEE line_no=158517
+Dkupee_M00000003154  -          p450                 PF00067.28   3.6e-66  223.9   0.0   4.6e-66  223.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002231 stem=DROSOPHILA_KUPEE line_no=65255
+Dkupee_M00000012543  -          p450                 PF00067.28   4.2e-66  223.7   0.0   5.8e-66  223.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009041 stem=DROSOPHILA_KUPEE line_no=243602
+Dkupee_M00000001493  -          p450                 PF00067.28   5.7e-66  223.2   0.0   6.7e-66  223.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001011 stem=DROSOPHILA_KUPEE line_no=32573
+Dkupee_M00000003155  -          p450                 PF00067.28   8.7e-63  212.8   0.0   1.1e-62  212.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002232 stem=DROSOPHILA_KUPEE line_no=65278
+Dkupee_M00000001095  -          p450                 PF00067.28   3.1e-62  210.9   0.8   1.9e-38  132.5   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000000740 stem=DROSOPHILA_KUPEE line_no=23430
+Dkupee_M00000001536  -          p450                 PF00067.28   2.6e-61  207.9   0.0   3.3e-61  207.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001043 stem=DROSOPHILA_KUPEE line_no=33464
+Dkupee_M00000013935  -          p450                 PF00067.28   6.2e-61  206.6   0.0   7.9e-61  206.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010043 stem=DROSOPHILA_KUPEE line_no=269670
+Dkupee_M00000008985  -          p450                 PF00067.28   1.2e-56  192.5   4.2   1.9e-56  191.8   4.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000006438 stem=DROSOPHILA_KUPEE line_no=175298
+Dkupee_M00000004880  -          p450                 PF00067.28   3.5e-49  167.9   0.2   4.2e-49  167.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003473 stem=DROSOPHILA_KUPEE line_no=97754
+Dkupee_M00000002084  -          p450                 PF00067.28   3.8e-46  157.9   0.7   1.6e-45  155.9   0.7   2.0   1   1   0   1   1   1   1 gene=gene-G00000001453 stem=DROSOPHILA_KUPEE line_no=43134
+Dkupee_M00000015461  -          p450                 PF00067.28   2.6e-43  148.5   0.5   3.4e-43  148.2   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000011171 stem=DROSOPHILA_KUPEE line_no=296119
+Dkupee_M00000013556  -          p450                 PF00067.28   4.1e-23   81.9   0.0   6.1e-23   81.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000009740 stem=DROSOPHILA_KUPEE line_no=263494
+Dkupee_M00000001094  -          p450                 PF00067.28   2.1e-19   69.7   0.3   2.9e-19   69.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000739 stem=DROSOPHILA_KUPEE line_no=23424
+Dkupee_M00000001895  -          p450                 PF00067.28   5.3e-09   35.4   0.0   5.8e-09   35.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001297 stem=DROSOPHILA_KUPEE line_no=40121
+Dkupee_M00000008399  -          p450                 PF00067.28   7.1e-08   31.7   0.0   9.1e-08   31.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005999 stem=DROSOPHILA_KUPEE line_no=164741
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_KUPEE.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_KUPEE.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_KUPEE.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_KUPEE.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:01 2026
+# [ok]

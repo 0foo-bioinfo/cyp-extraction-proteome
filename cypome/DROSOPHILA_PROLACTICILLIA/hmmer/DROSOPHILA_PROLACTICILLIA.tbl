@@ -1,0 +1,97 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dprolactici_M00000005113 -          p450                 PF00067.28  5.6e-207  688.4   2.2  5.7e-103  345.5   0.1   2.1   2   0   0   2   2   2   2 gene=gene-G00000003862 stem=DROSOPHILA_PROLACTICILLIA line_no=93285
+Dprolactici_M00000003477 -          p450                 PF00067.28  6.6e-115  384.9   0.1  7.5e-115  384.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002482 stem=DROSOPHILA_PROLACTICILLIA line_no=71134
+Dprolactici_M00000003476 -          p450                 PF00067.28  2.8e-112  376.2   0.0  3.2e-112  376.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002482 stem=DROSOPHILA_PROLACTICILLIA line_no=71121
+Dprolactici_M00000005053 -          p450                 PF00067.28  6.4e-110  368.4   0.2  7.8e-110  368.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003812 stem=DROSOPHILA_PROLACTICILLIA line_no=92345
+Dprolactici_M00000013899 -          p450                 PF00067.28  1.5e-109  367.2   0.1  1.9e-109  366.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010367 stem=DROSOPHILA_PROLACTICILLIA line_no=257696
+Dprolactici_M00000005110 -          p450                 PF00067.28    2e-104  350.3   1.0  2.5e-104  350.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003859 stem=DROSOPHILA_PROLACTICILLIA line_no=93257
+Dprolactici_M00000005388 -          p450                 PF00067.28    4e-101  339.4   0.1    5e-101  339.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004060 stem=DROSOPHILA_PROLACTICILLIA line_no=97990
+Dprolactici_M00000010462 -          p450                 PF00067.28   7.8e-98  328.6   0.1   8.9e-98  328.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007881 stem=DROSOPHILA_PROLACTICILLIA line_no=192103
+Dprolactici_M00000010463 -          p450                 PF00067.28   7.8e-98  328.6   0.1   8.9e-98  328.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007881 stem=DROSOPHILA_PROLACTICILLIA line_no=192113
+Dprolactici_M00000005111 -          p450                 PF00067.28   2.8e-97  326.7   0.5   3.4e-97  326.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003860 stem=DROSOPHILA_PROLACTICILLIA line_no=93266
+Dprolactici_M00000000083 -          p450                 PF00067.28   4.9e-97  326.0   0.0     6e-97  325.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000060 stem=DROSOPHILA_PROLACTICILLIA line_no=1463
+Dprolactici_M00000007585 -          p450                 PF00067.28   2.4e-95  320.4   0.1   3.7e-64  217.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005765 stem=DROSOPHILA_PROLACTICILLIA line_no=135738
+Dprolactici_M00000019821 -          p450                 PF00067.28   3.6e-95  319.8   1.5   4.4e-95  319.5   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014951 stem=DROSOPHILA_PROLACTICILLIA line_no=360614
+Dprolactici_M00000003917 -          p450                 PF00067.28   2.7e-94  316.9   1.1   3.4e-94  316.6   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002815 stem=DROSOPHILA_PROLACTICILLIA line_no=78471
+Dprolactici_M00000005112 -          p450                 PF00067.28   3.9e-94  316.4   0.1   4.6e-94  316.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003861 stem=DROSOPHILA_PROLACTICILLIA line_no=93274
+Dprolactici_M00000021683 -          p450                 PF00067.28     1e-92  311.7   0.0   1.3e-92  311.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016474 stem=DROSOPHILA_PROLACTICILLIA line_no=388764
+Dprolactici_M00000008546 -          p450                 PF00067.28     1e-91  308.5   0.0     2e-91  307.5   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000006460 stem=DROSOPHILA_PROLACTICILLIA line_no=156409
+Dprolactici_M00000004951 -          p450                 PF00067.28   1.6e-91  307.8   0.0     2e-91  307.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003731 stem=DROSOPHILA_PROLACTICILLIA line_no=90634
+Dprolactici_M00000014402 -          p450                 PF00067.28   7.6e-91  305.5   0.0   2.4e-67  228.1   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000010706 stem=DROSOPHILA_PROLACTICILLIA line_no=268089
+Dprolactici_M00000003604 -          p450                 PF00067.28   1.5e-90  304.6   0.1   1.9e-90  304.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002581 stem=DROSOPHILA_PROLACTICILLIA line_no=73325
+Dprolactici_M00000007995 -          p450                 PF00067.28   1.7e-90  304.4   0.1   2.2e-90  304.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000006043 stem=DROSOPHILA_PROLACTICILLIA line_no=145644
+Dprolactici_M00000005100 -          p450                 PF00067.28   1.7e-90  304.4   0.5   2.1e-90  304.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003849 stem=DROSOPHILA_PROLACTICILLIA line_no=93055
+Dprolactici_M00000023710 -          p450                 PF00067.28   6.2e-90  302.5   0.1   8.1e-90  302.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018326 stem=DROSOPHILA_PROLACTICILLIA line_no=410049
+Dprolactici_M00000008874 -          p450                 PF00067.28   1.7e-89  301.1   0.5   2.2e-89  300.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006680 stem=DROSOPHILA_PROLACTICILLIA line_no=163517
+Dprolactici_M00000003443 -          p450                 PF00067.28   1.2e-88  298.3   0.2   1.5e-51  176.0   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000002456 stem=DROSOPHILA_PROLACTICILLIA line_no=70568
+Dprolactici_M00000005009 -          p450                 PF00067.28   3.9e-85  286.7   3.5   4.6e-85  286.5   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003776 stem=DROSOPHILA_PROLACTICILLIA line_no=91661
+Dprolactici_M00000005114 -          p450                 PF00067.28   4.7e-85  286.4   1.0   5.2e-85  286.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003863 stem=DROSOPHILA_PROLACTICILLIA line_no=93302
+Dprolactici_M00000019455 -          p450                 PF00067.28   5.7e-85  286.2   0.0   6.6e-85  286.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014651 stem=DROSOPHILA_PROLACTICILLIA line_no=355134
+Dprolactici_M00000005010 -          p450                 PF00067.28   1.1e-84  285.2   3.2   1.3e-84  285.0   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003776 stem=DROSOPHILA_PROLACTICILLIA line_no=91689
+Dprolactici_M00000005099 -          p450                 PF00067.28   1.2e-84  285.1   0.1   1.5e-84  284.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003848 stem=DROSOPHILA_PROLACTICILLIA line_no=93023
+Dprolactici_M00000007786 -          p450                 PF00067.28   2.8e-84  283.9   0.0   3.2e-84  283.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005920 stem=DROSOPHILA_PROLACTICILLIA line_no=139180
+Dprolactici_M00000008804 -          p450                 PF00067.28   2.9e-84  283.8   3.7   3.7e-84  283.5   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006633 stem=DROSOPHILA_PROLACTICILLIA line_no=161817
+Dprolactici_M00000017828 -          p450                 PF00067.28   1.9e-83  281.2   0.0   2.5e-83  280.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013397 stem=DROSOPHILA_PROLACTICILLIA line_no=325329
+Dprolactici_M00000006880 -          p450                 PF00067.28   8.2e-82  275.8   0.3     1e-81  275.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005251 stem=DROSOPHILA_PROLACTICILLIA line_no=122677
+Dprolactici_M00000017310 -          p450                 PF00067.28   8.2e-82  275.8   3.7   1.1e-81  275.3   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000013005 stem=DROSOPHILA_PROLACTICILLIA line_no=316035
+Dprolactici_M00000018079 -          p450                 PF00067.28   1.5e-81  274.9   0.0   1.7e-81  274.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013582 stem=DROSOPHILA_PROLACTICILLIA line_no=330195
+Dprolactici_M00000010004 -          p450                 PF00067.28   2.1e-81  274.4   1.0   2.6e-81  274.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007577 stem=DROSOPHILA_PROLACTICILLIA line_no=180714
+Dprolactici_M00000005226 -          p450                 PF00067.28     1e-79  268.8   0.0   1.2e-79  268.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003938 stem=DROSOPHILA_PROLACTICILLIA line_no=95410
+Dprolactici_M00000006887 -          p450                 PF00067.28   2.1e-78  264.6   0.1   2.5e-78  264.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005257 stem=DROSOPHILA_PROLACTICILLIA line_no=122776
+Dprolactici_M00000000695 -          p450                 PF00067.28   3.9e-77  260.3   0.1   8.1e-68  229.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000457 stem=DROSOPHILA_PROLACTICILLIA line_no=14278
+Dprolactici_M00000006282 -          p450                 PF00067.28   7.5e-77  259.4   0.2   9.1e-77  259.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004708 stem=DROSOPHILA_PROLACTICILLIA line_no=116321
+Dprolactici_M00000006159 -          p450                 PF00067.28   5.3e-76  256.6   0.0   6.8e-76  256.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004641 stem=DROSOPHILA_PROLACTICILLIA line_no=113465
+Dprolactici_M00000008803 -          p450                 PF00067.28   1.1e-75  255.6   3.1   1.4e-75  255.3   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006632 stem=DROSOPHILA_PROLACTICILLIA line_no=161802
+Dprolactici_M00000010663 -          p450                 PF00067.28   1.3e-75  255.3   0.0   1.9e-75  254.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000008030 stem=DROSOPHILA_PROLACTICILLIA line_no=195803
+Dprolactici_M00000018504 -          p450                 PF00067.28     2e-75  254.7   0.3   2.9e-75  254.2   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000013915 stem=DROSOPHILA_PROLACTICILLIA line_no=337694
+Dprolactici_M00000002008 -          p450                 PF00067.28   7.2e-75  252.9   0.2   1.2e-73  248.9   0.1   1.9   1   1   1   2   2   1   1 gene=gene-G00000001423 stem=DROSOPHILA_PROLACTICILLIA line_no=40328
+Dprolactici_M00000002003 -          p450                 PF00067.28   5.3e-74  250.0   0.0   6.4e-74  249.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001418 stem=DROSOPHILA_PROLACTICILLIA line_no=40235
+Dprolactici_M00000013651 -          p450                 PF00067.28   1.2e-73  248.9   0.2   1.4e-73  248.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010188 stem=DROSOPHILA_PROLACTICILLIA line_no=252963
+Dprolactici_M00000013134 -          p450                 PF00067.28   2.4e-73  247.8   0.2     3e-73  247.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009839 stem=DROSOPHILA_PROLACTICILLIA line_no=243077
+Dprolactici_M00000000304 -          p450                 PF00067.28   5.1e-73  246.8   0.6   5.9e-73  246.6   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000000195 stem=DROSOPHILA_PROLACTICILLIA line_no=6552
+Dprolactici_M00000018243 -          p450                 PF00067.28   6.2e-73  246.5   5.6   7.1e-73  246.3   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013711 stem=DROSOPHILA_PROLACTICILLIA line_no=332928
+Dprolactici_M00000006232 -          p450                 PF00067.28   6.9e-73  246.3   0.0   1.3e-63  215.8   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000004689 stem=DROSOPHILA_PROLACTICILLIA line_no=114892
+Dprolactici_M00000008454 -          p450                 PF00067.28   2.1e-72  244.7   0.0   2.9e-72  244.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006382 stem=DROSOPHILA_PROLACTICILLIA line_no=154678
+Dprolactici_M00000005115 -          p450                 PF00067.28   3.1e-72  244.2   1.5     4e-72  243.8   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003864 stem=DROSOPHILA_PROLACTICILLIA line_no=93311
+Dprolactici_M00000005224 -          p450                 PF00067.28   6.4e-72  243.1   0.0   8.4e-72  242.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003937 stem=DROSOPHILA_PROLACTICILLIA line_no=95377
+Dprolactici_M00000005225 -          p450                 PF00067.28   6.4e-72  243.1   0.0   8.4e-72  242.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003937 stem=DROSOPHILA_PROLACTICILLIA line_no=95393
+Dprolactici_M00000000650 -          p450                 PF00067.28   2.3e-71  241.3   0.2   2.8e-71  241.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000424 stem=DROSOPHILA_PROLACTICILLIA line_no=13471
+Dprolactici_M00000008822 -          p450                 PF00067.28   6.7e-71  239.8   0.3   1.6e-68  231.9   0.0   2.0   1   1   1   2   2   1   1 gene=gene-G00000006647 stem=DROSOPHILA_PROLACTICILLIA line_no=162176
+Dprolactici_M00000010223 -          p450                 PF00067.28   1.9e-70  238.3   0.0   2.1e-70  238.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007714 stem=DROSOPHILA_PROLACTICILLIA line_no=186984
+Dprolactici_M00000010224 -          p450                 PF00067.28   1.9e-70  238.3   0.0   2.1e-70  238.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007715 stem=DROSOPHILA_PROLACTICILLIA line_no=187006
+Dprolactici_M00000009062 -          p450                 PF00067.28   3.9e-70  237.3   0.0   5.2e-70  236.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006828 stem=DROSOPHILA_PROLACTICILLIA line_no=166608
+Dprolactici_M00000018563 -          p450                 PF00067.28   7.6e-69  233.0   0.2   1.7e-41  142.8   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000013964 stem=DROSOPHILA_PROLACTICILLIA line_no=338680
+Dprolactici_M00000002004 -          p450                 PF00067.28   2.8e-68  231.2   0.0   5.6e-64  217.0   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000001419 stem=DROSOPHILA_PROLACTICILLIA line_no=40257
+Dprolactici_M00000004877 -          p450                 PF00067.28   3.9e-66  224.1   0.0   4.8e-66  223.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003676 stem=DROSOPHILA_PROLACTICILLIA line_no=89211
+Dprolactici_M00000008823 -          p450                 PF00067.28   6.1e-66  223.4   1.3   7.2e-66  223.2   1.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000006648 stem=DROSOPHILA_PROLACTICILLIA line_no=162189
+Dprolactici_M00000014332 -          p450                 PF00067.28     7e-66  223.2   0.0   9.7e-66  222.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010658 stem=DROSOPHILA_PROLACTICILLIA line_no=266305
+Dprolactici_M00000014403 -          p450                 PF00067.28   4.7e-64  217.2   0.0   5.1e-64  217.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010706 stem=DROSOPHILA_PROLACTICILLIA line_no=268115
+Dprolactici_M00000001430 -          p450                 PF00067.28   8.2e-63  213.1   0.0   1.1e-62  212.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000969 stem=DROSOPHILA_PROLACTICILLIA line_no=29741
+Dprolactici_M00000009195 -          p450                 PF00067.28   8.7e-62  209.7   0.0   1.1e-61  209.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006924 stem=DROSOPHILA_PROLACTICILLIA line_no=169185
+Dprolactici_M00000004916 -          p450                 PF00067.28   2.2e-60  205.1   0.0   2.7e-60  204.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003709 stem=DROSOPHILA_PROLACTICILLIA line_no=89885
+Dprolactici_M00000018106 -          p450                 PF00067.28   5.1e-57  194.0   3.8   9.7e-57  193.1   3.8   1.3   1   1   0   1   1   1   1 gene=gene-G00000013605 stem=DROSOPHILA_PROLACTICILLIA line_no=330524
+Dprolactici_M00000005950 -          p450                 PF00067.28   9.3e-54  183.3   0.0   1.3e-53  182.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004488 stem=DROSOPHILA_PROLACTICILLIA line_no=109876
+Dprolactici_M00000003918 -          p450                 PF00067.28   4.1e-53  181.1   0.3   4.8e-53  180.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002816 stem=DROSOPHILA_PROLACTICILLIA line_no=78486
+Dprolactici_M00000005227 -          p450                 PF00067.28   1.6e-51  175.9   0.2   1.6e-37  129.7   0.0   2.6   1   1   1   2   2   2   2 gene=gene-G00000003939 stem=DROSOPHILA_PROLACTICILLIA line_no=95421
+Dprolactici_M00000007259 -          p450                 PF00067.28   3.3e-50  171.6   0.8   7.1e-50  170.5   0.8   1.6   1   1   0   1   1   1   1 gene=gene-G00000005522 stem=DROSOPHILA_PROLACTICILLIA line_no=129416
+Dprolactici_M00000020140 -          p450                 PF00067.28   3.7e-49  168.1   0.0   4.6e-49  167.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015217 stem=DROSOPHILA_PROLACTICILLIA line_no=364897
+Dprolactici_M00000000651 -          p450                 PF00067.28   3.9e-49  168.0   0.4   4.8e-49  167.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000424 stem=DROSOPHILA_PROLACTICILLIA line_no=13496
+Dprolactici_M00000001431 -          p450                 PF00067.28   1.1e-39  136.9   0.1   1.4e-39  136.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000970 stem=DROSOPHILA_PROLACTICILLIA line_no=29764
+Dprolactici_M00000014502 -          p450                 PF00067.28   1.8e-23   83.4   0.1     2e-23   83.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010781 stem=DROSOPHILA_PROLACTICILLIA line_no=269837
+Dprolactici_M00000009063 -          p450                 PF00067.28     1e-22   80.9   0.0   1.5e-22   80.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000006828 stem=DROSOPHILA_PROLACTICILLIA line_no=166630
+Dprolactici_M00000014401 -          p450                 PF00067.28     1e-21   77.7   0.0   1.2e-21   77.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010706 stem=DROSOPHILA_PROLACTICILLIA line_no=268072
+Dprolactici_M00000016897 -          p450                 PF00067.28   7.7e-21   74.7   0.0   9.5e-21   74.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012706 stem=DROSOPHILA_PROLACTICILLIA line_no=307506
+Dprolactici_M00000013900 -          p450                 PF00067.28   3.3e-19   69.4   0.1   3.7e-19   69.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010368 stem=DROSOPHILA_PROLACTICILLIA line_no=257716
+Dprolactici_M00000016896 -          p450                 PF00067.28   2.9e-10   39.9   0.4   3.3e-10   39.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012705 stem=DROSOPHILA_PROLACTICILLIA line_no=307491
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_PROLACTICILLIA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PROLACTICILLIA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PROLACTICILLIA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_PROLACTICILLIA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:07 2026
+# [ok]

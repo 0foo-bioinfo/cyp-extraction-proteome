@@ -1,0 +1,123 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dsechellia_M00000006149 -          p450                 PF00067.28  3.2e-159  531.1   0.1   3.8e-87  293.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003980 stem=DROSOPHILA_SECHELLIA line_no=95219
+Dsechellia_M00000021200 -          p450                 PF00067.28  2.6e-122  409.3   0.1    3e-122  409.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013365 stem=DROSOPHILA_SECHELLIA line_no=331932
+Dsechellia_M00000021201 -          p450                 PF00067.28  8.9e-118  394.4   0.0    1e-117  394.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013365 stem=DROSOPHILA_SECHELLIA line_no=331941
+Dsechellia_M00000021207 -          p450                 PF00067.28  4.4e-117  392.1   0.4  5.1e-117  391.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000013369 stem=DROSOPHILA_SECHELLIA line_no=332001
+Dsechellia_M00000004722 -          p450                 PF00067.28  2.8e-116  389.5   0.8  3.3e-116  389.3   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003145 stem=DROSOPHILA_SECHELLIA line_no=70413
+Dsechellia_M00000023443 -          p450                 PF00067.28  4.6e-111  372.3   0.1  5.8e-111  372.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014738 stem=DROSOPHILA_SECHELLIA line_no=368936
+Dsechellia_M00000006894 -          p450                 PF00067.28  2.3e-110  370.0   1.1  2.9e-110  369.7   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004401 stem=DROSOPHILA_SECHELLIA line_no=108004
+Dsechellia_M00000019576 -          p450                 PF00067.28  1.4e-109  367.4   0.2  1.6e-109  367.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012447 stem=DROSOPHILA_SECHELLIA line_no=304156
+Dsechellia_M00000024293 -          p450                 PF00067.28  1.7e-109  367.1   0.3  1.9e-109  366.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015222 stem=DROSOPHILA_SECHELLIA line_no=384537
+Dsechellia_M00000021206 -          p450                 PF00067.28  4.8e-106  355.7   0.1  5.7e-106  355.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013368 stem=DROSOPHILA_SECHELLIA line_no=331991
+Dsechellia_M00000020216 -          p450                 PF00067.28  1.7e-105  353.9   0.0    2e-105  353.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012865 stem=DROSOPHILA_SECHELLIA line_no=313768
+Dsechellia_M00000005216 -          p450                 PF00067.28  4.4e-105  352.6   0.2    5e-105  352.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003432 stem=DROSOPHILA_SECHELLIA line_no=79310
+Dsechellia_M00000006884 -          p450                 PF00067.28  2.5e-104  350.1   0.3    3e-104  349.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004391 stem=DROSOPHILA_SECHELLIA line_no=107930
+Dsechellia_M00000010090 -          p450                 PF00067.28  1.3e-101  341.2   0.0  1.5e-101  340.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006508 stem=DROSOPHILA_SECHELLIA line_no=159742
+Dsechellia_M00000001114 -          p450                 PF00067.28  5.5e-101  339.1   0.0  6.3e-101  338.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000744 stem=DROSOPHILA_SECHELLIA line_no=17054
+Dsechellia_M00000006885 -          p450                 PF00067.28  8.7e-101  338.4   0.0  9.8e-101  338.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004392 stem=DROSOPHILA_SECHELLIA line_no=107938
+Dsechellia_M00000006888 -          p450                 PF00067.28  2.2e-100  337.1   0.1  2.4e-100  337.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004395 stem=DROSOPHILA_SECHELLIA line_no=107962
+Dsechellia_M00000001051 -          p450                 PF00067.28   3.1e-99  333.3   2.7   3.6e-99  333.1   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000699 stem=DROSOPHILA_SECHELLIA line_no=16171
+Dsechellia_M00000005219 -          p450                 PF00067.28   6.7e-99  332.2   0.3   8.4e-99  331.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003435 stem=DROSOPHILA_SECHELLIA line_no=79334
+Dsechellia_M00000021208 -          p450                 PF00067.28   3.8e-98  329.7   0.0   4.7e-98  329.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013370 stem=DROSOPHILA_SECHELLIA line_no=332015
+Dsechellia_M00000022780 -          p450                 PF00067.28   5.9e-98  329.1   0.0   1.8e-66  225.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014350 stem=DROSOPHILA_SECHELLIA line_no=357273
+Dsechellia_M00000006883 -          p450                 PF00067.28   1.1e-97  328.1   0.0   1.4e-97  327.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004390 stem=DROSOPHILA_SECHELLIA line_no=107922
+Dsechellia_M00000011082 -          p450                 PF00067.28   5.8e-97  325.8   0.8   6.4e-97  325.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007112 stem=DROSOPHILA_SECHELLIA line_no=175926
+Dsechellia_M00000002043 -          p450                 PF00067.28   9.4e-96  321.8   0.1   1.1e-95  321.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001314 stem=DROSOPHILA_SECHELLIA line_no=31905
+Dsechellia_M00000005202 -          p450                 PF00067.28   4.3e-95  319.6   0.1   5.3e-95  319.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003418 stem=DROSOPHILA_SECHELLIA line_no=79121
+Dsechellia_M00000013563 -          p450                 PF00067.28   9.1e-95  318.6   0.0     1e-94  318.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008664 stem=DROSOPHILA_SECHELLIA line_no=212401
+Dsechellia_M00000001576 -          p450                 PF00067.28   2.4e-94  317.2   0.0   3.1e-94  316.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001023 stem=DROSOPHILA_SECHELLIA line_no=24118
+Dsechellia_M00000013310 -          p450                 PF00067.28   5.9e-94  315.9   0.2   7.1e-94  315.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008468 stem=DROSOPHILA_SECHELLIA line_no=209304
+Dsechellia_M00000020854 -          p450                 PF00067.28   1.9e-92  310.9   0.0   2.7e-92  310.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000013143 stem=DROSOPHILA_SECHELLIA line_no=327134
+Dsechellia_M00000001052 -          p450                 PF00067.28   1.3e-91  308.1   5.2   1.7e-91  307.8   5.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000700 stem=DROSOPHILA_SECHELLIA line_no=16185
+Dsechellia_M00000005426 -          p450                 PF00067.28     2e-91  307.6   2.1   2.6e-91  307.2   2.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000003560 stem=DROSOPHILA_SECHELLIA line_no=83006
+Dsechellia_M00000007150 -          p450                 PF00067.28     3e-91  307.0   0.0   3.7e-91  306.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004518 stem=DROSOPHILA_SECHELLIA line_no=112874
+Dsechellia_M00000022919 -          p450                 PF00067.28   8.4e-91  305.5   0.0   9.5e-91  305.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014431 stem=DROSOPHILA_SECHELLIA line_no=359961
+Dsechellia_M00000004629 -          p450                 PF00067.28     4e-89  300.0   0.2   5.4e-89  299.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003089 stem=DROSOPHILA_SECHELLIA line_no=68557
+Dsechellia_M00000005423 -          p450                 PF00067.28   7.3e-86  289.2   1.7   8.3e-86  289.0   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003559 stem=DROSOPHILA_SECHELLIA line_no=82947
+Dsechellia_M00000005424 -          p450                 PF00067.28   7.3e-86  289.2   1.7   8.3e-86  289.0   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003559 stem=DROSOPHILA_SECHELLIA line_no=82965
+Dsechellia_M00000005425 -          p450                 PF00067.28   7.3e-86  289.2   1.7   8.3e-86  289.0   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003559 stem=DROSOPHILA_SECHELLIA line_no=82985
+Dsechellia_M00000005201 -          p450                 PF00067.28   1.8e-85  287.9   0.0   2.2e-85  287.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003417 stem=DROSOPHILA_SECHELLIA line_no=79099
+Dsechellia_M00000017289 -          p450                 PF00067.28     2e-85  287.8   5.5   2.6e-85  287.4   5.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010987 stem=DROSOPHILA_SECHELLIA line_no=268256
+Dsechellia_M00000017283 -          p450                 PF00067.28   3.9e-85  286.8   5.8   5.1e-85  286.4   5.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010983 stem=DROSOPHILA_SECHELLIA line_no=268184
+Dsechellia_M00000016977 -          p450                 PF00067.28     8e-85  285.8   0.0   1.1e-84  285.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010779 stem=DROSOPHILA_SECHELLIA line_no=263846
+Dsechellia_M00000006368 -          p450                 PF00067.28   1.1e-83  282.0   0.4   1.4e-83  281.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004103 stem=DROSOPHILA_SECHELLIA line_no=98471
+Dsechellia_M00000003203 -          p450                 PF00067.28   6.2e-83  279.5   0.0   7.4e-83  279.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002137 stem=DROSOPHILA_SECHELLIA line_no=48191
+Dsechellia_M00000013370 -          p450                 PF00067.28     1e-81  275.5   0.1   1.2e-81  275.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008518 stem=DROSOPHILA_SECHELLIA line_no=210049
+Dsechellia_M00000024804 -          p450                 PF00067.28   7.2e-80  269.4   0.0   8.4e-80  269.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015553 stem=DROSOPHILA_SECHELLIA line_no=391040
+Dsechellia_M00000006150 -          p450                 PF00067.28   1.5e-79  268.4   0.1     2e-79  268.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003981 stem=DROSOPHILA_SECHELLIA line_no=95237
+Dsechellia_M00000009371 -          p450                 PF00067.28   2.7e-79  267.6   1.7   3.6e-79  267.1   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006035 stem=DROSOPHILA_SECHELLIA line_no=148246
+Dsechellia_M00000024292 -          p450                 PF00067.28   1.3e-78  265.3   0.0   6.3e-77  259.7   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000015221 stem=DROSOPHILA_SECHELLIA line_no=384527
+Dsechellia_M00000014546 -          p450                 PF00067.28   4.5e-78  263.5   0.0   9.9e-67  226.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000009306 stem=DROSOPHILA_SECHELLIA line_no=224828
+Dsechellia_M00000015929 -          p450                 PF00067.28     9e-78  262.5   0.2   1.2e-77  262.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010119 stem=DROSOPHILA_SECHELLIA line_no=247772
+Dsechellia_M00000017223 -          p450                 PF00067.28   3.2e-77  260.7   0.0     4e-77  260.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010934 stem=DROSOPHILA_SECHELLIA line_no=267455
+Dsechellia_M00000017186 -          p450                 PF00067.28   5.3e-77  260.0   0.0     6e-77  259.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010914 stem=DROSOPHILA_SECHELLIA line_no=266990
+Dsechellia_M00000016896 -          p450                 PF00067.28   4.2e-76  257.0   0.1   5.1e-76  256.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010716 stem=DROSOPHILA_SECHELLIA line_no=262813
+Dsechellia_M00000002943 -          p450                 PF00067.28   4.2e-76  257.0   0.1   5.1e-76  256.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001933 stem=DROSOPHILA_SECHELLIA line_no=44368
+Dsechellia_M00000001043 -          p450                 PF00067.28   8.4e-76  256.0   0.2     1e-75  255.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000694 stem=DROSOPHILA_SECHELLIA line_no=16065
+Dsechellia_M00000005804 -          p450                 PF00067.28   9.2e-76  255.9   0.0   1.1e-75  255.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003744 stem=DROSOPHILA_SECHELLIA line_no=90568
+Dsechellia_M00000005805 -          p450                 PF00067.28   9.2e-76  255.9   0.0   1.1e-75  255.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003744 stem=DROSOPHILA_SECHELLIA line_no=90599
+Dsechellia_M00000005806 -          p450                 PF00067.28   9.2e-76  255.9   0.0   1.1e-75  255.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003744 stem=DROSOPHILA_SECHELLIA line_no=90630
+Dsechellia_M00000005807 -          p450                 PF00067.28   9.2e-76  255.9   0.0   1.1e-75  255.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003744 stem=DROSOPHILA_SECHELLIA line_no=90661
+Dsechellia_M00000010721 -          p450                 PF00067.28   1.5e-75  255.2   0.0   1.9e-75  254.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006874 stem=DROSOPHILA_SECHELLIA line_no=170040
+Dsechellia_M00000015928 -          p450                 PF00067.28   3.8e-75  253.9   0.1   4.9e-75  253.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010118 stem=DROSOPHILA_SECHELLIA line_no=247761
+Dsechellia_M00000001042 -          p450                 PF00067.28   4.4e-75  253.7   1.1   5.9e-75  253.2   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000693 stem=DROSOPHILA_SECHELLIA line_no=16049
+Dsechellia_M00000004838 -          p450                 PF00067.28   7.6e-75  252.9   3.1   9.7e-75  252.5   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003203 stem=DROSOPHILA_SECHELLIA line_no=72624
+Dsechellia_M00000004837 -          p450                 PF00067.28   1.5e-74  251.9   3.6   1.9e-74  251.6   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000003202 stem=DROSOPHILA_SECHELLIA line_no=72613
+Dsechellia_M00000005914 -          p450                 PF00067.28   1.7e-74  251.7   0.8   2.2e-74  251.4   0.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000003804 stem=DROSOPHILA_SECHELLIA line_no=92194
+Dsechellia_M00000006892 -          p450                 PF00067.28   2.8e-74  251.0   0.1   3.3e-74  250.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004399 stem=DROSOPHILA_SECHELLIA line_no=107989
+Dsechellia_M00000005422 -          p450                 PF00067.28   6.5e-74  249.8   2.0   7.8e-74  249.5   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003558 stem=DROSOPHILA_SECHELLIA line_no=82928
+Dsechellia_M00000017324 -          p450                 PF00067.28   7.1e-74  249.7   0.1   8.6e-74  249.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011018 stem=DROSOPHILA_SECHELLIA line_no=268583
+Dsechellia_M00000024640 -          p450                 PF00067.28   1.4e-73  248.7   0.1   1.9e-73  248.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000015451 stem=DROSOPHILA_SECHELLIA line_no=389194
+Dsechellia_M00000022859 -          p450                 PF00067.28   1.6e-73  248.5   0.0   1.9e-73  248.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014397 stem=DROSOPHILA_SECHELLIA line_no=358397
+Dsechellia_M00000006895 -          p450                 PF00067.28   5.4e-73  246.8   0.2   6.9e-73  246.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000004402 stem=DROSOPHILA_SECHELLIA line_no=108012
+Dsechellia_M00000005803 -          p450                 PF00067.28   1.8e-72  245.1   0.0   2.1e-72  244.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003744 stem=DROSOPHILA_SECHELLIA line_no=90543
+Dsechellia_M00000007927 -          p450                 PF00067.28   2.3e-72  244.7   0.0   3.1e-72  244.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005009 stem=DROSOPHILA_SECHELLIA line_no=125839
+Dsechellia_M00000018149 -          p450                 PF00067.28     5e-72  243.6   0.1   6.2e-72  243.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011530 stem=DROSOPHILA_SECHELLIA line_no=281111
+Dsechellia_M00000018150 -          p450                 PF00067.28     5e-72  243.6   0.1   6.2e-72  243.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011530 stem=DROSOPHILA_SECHELLIA line_no=281126
+Dsechellia_M00000017323 -          p450                 PF00067.28   5.6e-72  243.4   0.0   6.8e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011017 stem=DROSOPHILA_SECHELLIA line_no=268565
+Dsechellia_M00000006887 -          p450                 PF00067.28   1.5e-70  238.8   0.0   1.6e-70  238.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004394 stem=DROSOPHILA_SECHELLIA line_no=107953
+Dsechellia_M00000010441 -          p450                 PF00067.28   4.4e-70  237.2   0.0   5.3e-70  236.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006705 stem=DROSOPHILA_SECHELLIA line_no=165415
+Dsechellia_M00000004797 -          p450                 PF00067.28   6.6e-70  236.6   0.0   8.1e-70  236.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003169 stem=DROSOPHILA_SECHELLIA line_no=72121
+Dsechellia_M00000016895 -          p450                 PF00067.28   6.7e-70  236.6   0.3   8.4e-70  236.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010716 stem=DROSOPHILA_SECHELLIA line_no=262796
+Dsechellia_M00000017708 -          p450                 PF00067.28   1.6e-69  235.3   0.0     2e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011251 stem=DROSOPHILA_SECHELLIA line_no=274185
+Dsechellia_M00000017412 -          p450                 PF00067.28   5.8e-68  230.2   0.0   8.2e-68  229.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000011071 stem=DROSOPHILA_SECHELLIA line_no=270060
+Dsechellia_M00000021209 -          p450                 PF00067.28   1.4e-67  228.9   0.0   1.6e-67  228.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013370 stem=DROSOPHILA_SECHELLIA line_no=332026
+Dsechellia_M00000016894 -          p450                 PF00067.28   4.4e-67  227.3   0.5   5.6e-67  226.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010716 stem=DROSOPHILA_SECHELLIA line_no=262781
+Dsechellia_M00000000479 -          p450                 PF00067.28   1.4e-65  222.3   0.0   1.8e-65  222.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000334 stem=DROSOPHILA_SECHELLIA line_no=6993
+Dsechellia_M00000022920 -          p450                 PF00067.28   5.4e-62  210.5   0.2   7.1e-62  210.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014432 stem=DROSOPHILA_SECHELLIA line_no=359973
+Dsechellia_M00000012557 -          p450                 PF00067.28   1.1e-61  209.5   0.0   1.3e-61  209.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007983 stem=DROSOPHILA_SECHELLIA line_no=198309
+Dsechellia_M00000012558 -          p450                 PF00067.28   1.1e-61  209.5   0.0   1.3e-61  209.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007983 stem=DROSOPHILA_SECHELLIA line_no=198326
+Dsechellia_M00000000478 -          p450                 PF00067.28   2.2e-60  205.2   0.0   2.8e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000332 stem=DROSOPHILA_SECHELLIA line_no=6972
+Dsechellia_M00000014545 -          p450                 PF00067.28   1.3e-57  196.0   0.2   4.6e-46  158.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000009306 stem=DROSOPHILA_SECHELLIA line_no=224821
+Dsechellia_M00000006279 -          p450                 PF00067.28   6.3e-57  193.8   0.0   7.8e-57  193.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004064 stem=DROSOPHILA_SECHELLIA line_no=97014
+Dsechellia_M00000012560 -          p450                 PF00067.28   2.8e-56  191.7   0.0   3.4e-56  191.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007983 stem=DROSOPHILA_SECHELLIA line_no=198351
+Dsechellia_M00000005915 -          p450                 PF00067.28   3.2e-55  188.2   0.1   3.4e-55  188.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003805 stem=DROSOPHILA_SECHELLIA line_no=92212
+Dsechellia_M00000017224 -          p450                 PF00067.28   3.5e-55  188.1   0.1   4.4e-55  187.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010934 stem=DROSOPHILA_SECHELLIA line_no=267472
+Dsechellia_M00000011081 -          p450                 PF00067.28   3.3e-51  174.9   0.2   4.1e-51  174.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007111 stem=DROSOPHILA_SECHELLIA line_no=175915
+Dsechellia_M00000003559 -          p450                 PF00067.28   1.3e-50  173.0   0.2   4.8e-50  171.1   0.2   1.9   1   1   0   1   1   1   1 gene=gene-G00000002353 stem=DROSOPHILA_SECHELLIA line_no=54652
+Dsechellia_M00000024296 -          p450                 PF00067.28   1.4e-49  169.6   0.0   8.3e-49  167.0   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000015224 stem=DROSOPHILA_SECHELLIA line_no=384574
+Dsechellia_M00000006891 -          p450                 PF00067.28   4.1e-44  151.6   0.5   4.4e-44  151.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004398 stem=DROSOPHILA_SECHELLIA line_no=107981
+Dsechellia_M00000004085 -          p450                 PF00067.28   2.8e-38  132.3   1.0     4e-16   59.3   0.3   3.0   3   0   0   3   3   3   3 gene=gene-G00000002699 stem=DROSOPHILA_SECHELLIA line_no=62378
+Dsechellia_M00000000480 -          p450                 PF00067.28   3.6e-30  105.6   0.0   4.5e-30  105.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000334 stem=DROSOPHILA_SECHELLIA line_no=7008
+Dsechellia_M00000006890 -          p450                 PF00067.28   4.5e-28   98.7   0.2     5e-28   98.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004397 stem=DROSOPHILA_SECHELLIA line_no=107976
+Dsechellia_M00000018469 -          p450                 PF00067.28   2.2e-26   93.1   0.1   2.5e-26   92.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011745 stem=DROSOPHILA_SECHELLIA line_no=285658
+Dsechellia_M00000006893 -          p450                 PF00067.28   2.5e-26   92.9   0.0   2.8e-26   92.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004400 stem=DROSOPHILA_SECHELLIA line_no=107998
+Dsechellia_M00000006886 -          p450                 PF00067.28   9.3e-23   81.2   0.1   1.1e-22   80.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004393 stem=DROSOPHILA_SECHELLIA line_no=107947
+Dsechellia_M00000008790 -          p450                 PF00067.28   4.8e-20   72.2   0.0   6.2e-20   71.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005638 stem=DROSOPHILA_SECHELLIA line_no=139339
+Dsechellia_M00000012559 -          p450                 PF00067.28   2.7e-19   69.7   0.0     3e-19   69.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007983 stem=DROSOPHILA_SECHELLIA line_no=198343
+Dsechellia_M00000005203 -          p450                 PF00067.28   1.5e-18   67.2   0.1   1.7e-18   67.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003419 stem=DROSOPHILA_SECHELLIA line_no=79142
+Dsechellia_M00000006889 -          p450                 PF00067.28   3.8e-08   33.0   0.1   4.4e-08   32.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004396 stem=DROSOPHILA_SECHELLIA line_no=107970
+Dsechellia_M00000024295 -          p450                 PF00067.28     5e-07   29.3   0.0   5.9e-07   29.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015224 stem=DROSOPHILA_SECHELLIA line_no=384565
+Dsechellia_M00000005218 -          p450                 PF00067.28   4.1e-05   23.0   0.0   4.2e-05   23.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003434 stem=DROSOPHILA_SECHELLIA line_no=79328
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_SECHELLIA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SECHELLIA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SECHELLIA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_SECHELLIA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:24 2026
+# [ok]

@@ -1,0 +1,117 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Cprocnemis_M00000005078 -          p450                 PF00067.28  8.3e-193  641.3   2.8   1.9e-97  326.9   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000004086 stem=CHYMOMYZA_PROCNEMIS line_no=90650
+Cprocnemis_M00000003432 -          p450                 PF00067.28  3.3e-153  510.8  13.0     3e-77  260.3   2.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000002818 stem=CHYMOMYZA_PROCNEMIS line_no=60945
+Cprocnemis_M00000009948 -          p450                 PF00067.28  1.7e-142  475.4   7.0     5e-88  295.9   0.4   2.0   1   1   1   2   2   2   2 gene=gene-G00000008107 stem=CHYMOMYZA_PROCNEMIS line_no=169902
+Cprocnemis_M00000006533 -          p450                 PF00067.28  3.2e-113  378.9   0.8  3.6e-113  378.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000005277 stem=CHYMOMYZA_PROCNEMIS line_no=115338
+Cprocnemis_M00000009721 -          p450                 PF00067.28  8.5e-113  377.5   1.0  8.5e-113  377.5   1.0   1.7   2   0   0   2   2   1   1 gene=gene-G00000007928 stem=CHYMOMYZA_PROCNEMIS line_no=165684
+Cprocnemis_M00000006532 -          p450                 PF00067.28  2.2e-110  369.6   0.1  2.5e-110  369.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005277 stem=CHYMOMYZA_PROCNEMIS line_no=115324
+Cprocnemis_M00000000079 -          p450                 PF00067.28  4.8e-110  368.4   0.1  5.8e-110  368.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000068 stem=CHYMOMYZA_PROCNEMIS line_no=1164
+Cprocnemis_M00000006959 -          p450                 PF00067.28  4.8e-110  368.4   0.3  5.9e-110  368.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005634 stem=CHYMOMYZA_PROCNEMIS line_no=121329
+Cprocnemis_M00000003130 -          p450                 PF00067.28  2.8e-108  362.6   0.0  3.3e-108  362.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002565 stem=CHYMOMYZA_PROCNEMIS line_no=56277
+Cprocnemis_M00000008235 -          p450                 PF00067.28  8.5e-108  361.0   0.3  1.1e-107  360.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006730 stem=CHYMOMYZA_PROCNEMIS line_no=141189
+Cprocnemis_M00000009952 -          p450                 PF00067.28  6.9e-107  358.0   1.0  8.5e-107  357.7   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008111 stem=CHYMOMYZA_PROCNEMIS line_no=169941
+Cprocnemis_M00000012786 -          p450                 PF00067.28  7.7e-107  357.9   0.1    9e-107  357.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010248 stem=CHYMOMYZA_PROCNEMIS line_no=228786
+Cprocnemis_M00000009945 -          p450                 PF00067.28  1.3e-105  353.8   0.6  1.6e-105  353.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008104 stem=CHYMOMYZA_PROCNEMIS line_no=169878
+Cprocnemis_M00000014797 -          p450                 PF00067.28  3.5e-105  352.4   0.0    4e-105  352.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011924 stem=CHYMOMYZA_PROCNEMIS line_no=261856
+Cprocnemis_M00000009949 -          p450                 PF00067.28  6.8e-105  351.5   0.5  7.9e-105  351.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008108 stem=CHYMOMYZA_PROCNEMIS line_no=169914
+Cprocnemis_M00000012787 -          p450                 PF00067.28  1.3e-104  350.5   0.1  1.5e-104  350.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010249 stem=CHYMOMYZA_PROCNEMIS line_no=228795
+Cprocnemis_M00000013757 -          p450                 PF00067.28  2.1e-104  349.9   0.2  2.4e-104  349.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011056 stem=CHYMOMYZA_PROCNEMIS line_no=243409
+Cprocnemis_M00000009950 -          p450                 PF00067.28    3e-103  346.0   0.1  3.6e-103  345.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008109 stem=CHYMOMYZA_PROCNEMIS line_no=169923
+Cprocnemis_M00000001418 -          p450                 PF00067.28  9.6e-103  344.4   1.1  1.1e-102  344.2   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001137 stem=CHYMOMYZA_PROCNEMIS line_no=27949
+Cprocnemis_M00000003607 -          p450                 PF00067.28  3.5e-102  342.5   0.3  4.6e-102  342.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002953 stem=CHYMOMYZA_PROCNEMIS line_no=63985
+Cprocnemis_M00000009951 -          p450                 PF00067.28  2.4e-101  339.8   0.1  2.9e-101  339.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008110 stem=CHYMOMYZA_PROCNEMIS line_no=169932
+Cprocnemis_M00000001422 -          p450                 PF00067.28   1.9e-99  333.5   0.8   2.1e-99  333.3   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001141 stem=CHYMOMYZA_PROCNEMIS line_no=27985
+Cprocnemis_M00000001419 -          p450                 PF00067.28   2.9e-99  332.9   1.0   3.2e-99  332.7   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001138 stem=CHYMOMYZA_PROCNEMIS line_no=27958
+Cprocnemis_M00000001427 -          p450                 PF00067.28     4e-99  332.5   2.9   4.4e-99  332.3   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001146 stem=CHYMOMYZA_PROCNEMIS line_no=28033
+Cprocnemis_M00000005081 -          p450                 PF00067.28   5.6e-99  332.0   0.1   6.3e-99  331.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004089 stem=CHYMOMYZA_PROCNEMIS line_no=90698
+Cprocnemis_M00000001426 -          p450                 PF00067.28   5.7e-99  331.9   3.2   6.4e-99  331.8   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001145 stem=CHYMOMYZA_PROCNEMIS line_no=28024
+Cprocnemis_M00000009947 -          p450                 PF00067.28   1.6e-98  330.5   0.1   1.9e-98  330.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008106 stem=CHYMOMYZA_PROCNEMIS line_no=169893
+Cprocnemis_M00000001424 -          p450                 PF00067.28   2.4e-98  329.9   2.5   2.9e-98  329.6   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001143 stem=CHYMOMYZA_PROCNEMIS line_no=28003
+Cprocnemis_M00000001420 -          p450                 PF00067.28   5.2e-98  328.8   1.9   6.4e-98  328.5   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001139 stem=CHYMOMYZA_PROCNEMIS line_no=27967
+Cprocnemis_M00000003914 -          p450                 PF00067.28   7.3e-98  328.3   0.0   8.6e-98  328.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003184 stem=CHYMOMYZA_PROCNEMIS line_no=69423
+Cprocnemis_M00000000067 -          p450                 PF00067.28   7.3e-98  328.3   0.1   1.8e-65  221.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000057 stem=CHYMOMYZA_PROCNEMIS line_no=991
+Cprocnemis_M00000001423 -          p450                 PF00067.28   5.8e-97  325.3   1.7   6.7e-97  325.1   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001142 stem=CHYMOMYZA_PROCNEMIS line_no=27994
+Cprocnemis_M00000001421 -          p450                 PF00067.28   1.7e-96  323.8   2.1   2.2e-96  323.4   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001140 stem=CHYMOMYZA_PROCNEMIS line_no=27976
+Cprocnemis_M00000006948 -          p450                 PF00067.28   3.7e-94  316.1   0.1   5.2e-94  315.6   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000005625 stem=CHYMOMYZA_PROCNEMIS line_no=121079
+Cprocnemis_M00000003642 -          p450                 PF00067.28   4.9e-94  315.7   0.1   5.6e-94  315.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002983 stem=CHYMOMYZA_PROCNEMIS line_no=64455
+Cprocnemis_M00000012865 -          p450                 PF00067.28   1.8e-92  310.5   0.8   2.2e-92  310.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010316 stem=CHYMOMYZA_PROCNEMIS line_no=230040
+Cprocnemis_M00000001953 -          p450                 PF00067.28   3.2e-92  309.7   0.0   3.8e-92  309.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001589 stem=CHYMOMYZA_PROCNEMIS line_no=37357
+Cprocnemis_M00000009932 -          p450                 PF00067.28   3.3e-92  309.6   0.4   4.2e-92  309.3   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000008093 stem=CHYMOMYZA_PROCNEMIS line_no=169661
+Cprocnemis_M00000003605 -          p450                 PF00067.28   7.4e-92  308.5   0.3   9.7e-92  308.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002951 stem=CHYMOMYZA_PROCNEMIS line_no=63946
+Cprocnemis_M00000009946 -          p450                 PF00067.28   1.8e-91  307.2   0.6   2.2e-91  306.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008105 stem=CHYMOMYZA_PROCNEMIS line_no=169887
+Cprocnemis_M00000010729 -          p450                 PF00067.28   6.8e-91  305.3   6.1   8.3e-91  305.0   6.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000008664 stem=CHYMOMYZA_PROCNEMIS line_no=188551
+Cprocnemis_M00000001780 -          p450                 PF00067.28   1.1e-90  304.6   4.3   1.5e-90  304.2   4.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000001444 stem=CHYMOMYZA_PROCNEMIS line_no=34642
+Cprocnemis_M00000001779 -          p450                 PF00067.28   1.2e-90  304.5   4.3   1.6e-90  304.1   4.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000001444 stem=CHYMOMYZA_PROCNEMIS line_no=34625
+Cprocnemis_M00000000080 -          p450                 PF00067.28   1.4e-90  304.3   0.0   1.5e-90  304.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000069 stem=CHYMOMYZA_PROCNEMIS line_no=1184
+Cprocnemis_M00000009930 -          p450                 PF00067.28   4.9e-89  299.2   0.2   6.8e-89  298.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008091 stem=CHYMOMYZA_PROCNEMIS line_no=169600
+Cprocnemis_M00000010730 -          p450                 PF00067.28   1.1e-88  298.1   7.6   1.3e-88  297.8   7.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008665 stem=CHYMOMYZA_PROCNEMIS line_no=188563
+Cprocnemis_M00000014258 -          p450                 PF00067.28   1.5e-88  297.6   0.0     2e-88  297.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011469 stem=CHYMOMYZA_PROCNEMIS line_no=252287
+Cprocnemis_M00000006819 -          p450                 PF00067.28     3e-88  296.6   0.4   3.4e-88  296.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005519 stem=CHYMOMYZA_PROCNEMIS line_no=119240
+Cprocnemis_M00000006818 -          p450                 PF00067.28   3.4e-88  296.4   0.4   3.9e-88  296.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005519 stem=CHYMOMYZA_PROCNEMIS line_no=119226
+Cprocnemis_M00000006958 -          p450                 PF00067.28   1.3e-87  294.5   0.0   1.5e-87  294.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005633 stem=CHYMOMYZA_PROCNEMIS line_no=121314
+Cprocnemis_M00000012469 -          p450                 PF00067.28   5.8e-87  292.4   0.1   6.9e-87  292.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009985 stem=CHYMOMYZA_PROCNEMIS line_no=223973
+Cprocnemis_M00000011300 -          p450                 PF00067.28   2.1e-86  290.5   0.0   2.6e-86  290.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009105 stem=CHYMOMYZA_PROCNEMIS line_no=199848
+Cprocnemis_M00000009931 -          p450                 PF00067.28   9.1e-86  288.4   0.1   1.1e-85  288.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008092 stem=CHYMOMYZA_PROCNEMIS line_no=169630
+Cprocnemis_M00000001168 -          p450                 PF00067.28   7.3e-85  285.4   0.1   8.9e-85  285.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000939 stem=CHYMOMYZA_PROCNEMIS line_no=23270
+Cprocnemis_M00000009880 -          p450                 PF00067.28   7.3e-85  285.4   3.3   8.3e-85  285.2   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008050 stem=CHYMOMYZA_PROCNEMIS line_no=168701
+Cprocnemis_M00000012468 -          p450                 PF00067.28   1.4e-84  284.5   0.6   1.6e-84  284.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009984 stem=CHYMOMYZA_PROCNEMIS line_no=223967
+Cprocnemis_M00000016254 -          p450                 PF00067.28   3.7e-84  283.1   4.2   4.6e-84  282.8   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013112 stem=CHYMOMYZA_PROCNEMIS line_no=287879
+Cprocnemis_M00000001170 -          p450                 PF00067.28   4.1e-83  279.7   0.6     5e-83  279.4   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000000941 stem=CHYMOMYZA_PROCNEMIS line_no=23303
+Cprocnemis_M00000014705 -          p450                 PF00067.28   4.5e-83  279.5   0.0     5e-83  279.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011841 stem=CHYMOMYZA_PROCNEMIS line_no=260554
+Cprocnemis_M00000014948 -          p450                 PF00067.28   1.5e-82  277.8   0.0   2.1e-82  277.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012045 stem=CHYMOMYZA_PROCNEMIS line_no=264000
+Cprocnemis_M00000001171 -          p450                 PF00067.28     4e-82  276.4   0.1     5e-82  276.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000000942 stem=CHYMOMYZA_PROCNEMIS line_no=23318
+Cprocnemis_M00000014947 -          p450                 PF00067.28   6.5e-82  275.7   0.0   8.6e-82  275.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012044 stem=CHYMOMYZA_PROCNEMIS line_no=263982
+Cprocnemis_M00000016255 -          p450                 PF00067.28   2.2e-80  270.6   4.1   2.9e-80  270.3   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013113 stem=CHYMOMYZA_PROCNEMIS line_no=287894
+Cprocnemis_M00000017600 -          p450                 PF00067.28   9.5e-80  268.6   0.0   1.1e-79  268.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014210 stem=CHYMOMYZA_PROCNEMIS line_no=311415
+Cprocnemis_M00000001172 -          p450                 PF00067.28   3.2e-79  266.8   0.1   4.2e-79  266.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000000943 stem=CHYMOMYZA_PROCNEMIS line_no=23333
+Cprocnemis_M00000015706 -          p450                 PF00067.28   2.7e-78  263.8   0.0   3.3e-78  263.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012651 stem=CHYMOMYZA_PROCNEMIS line_no=278440
+Cprocnemis_M00000003431 -          p450                 PF00067.28   3.1e-78  263.6   2.2   3.7e-78  263.3   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002818 stem=CHYMOMYZA_PROCNEMIS line_no=60931
+Cprocnemis_M00000015712 -          p450                 PF00067.28   4.2e-78  263.1   1.0   5.7e-78  262.7   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012657 stem=CHYMOMYZA_PROCNEMIS line_no=278525
+Cprocnemis_M00000010663 -          p450                 PF00067.28   4.6e-78  263.0   0.0   5.3e-78  262.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008611 stem=CHYMOMYZA_PROCNEMIS line_no=187133
+Cprocnemis_M00000015711 -          p450                 PF00067.28   1.1e-77  261.8   0.1   1.3e-77  261.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012656 stem=CHYMOMYZA_PROCNEMIS line_no=278510
+Cprocnemis_M00000015707 -          p450                 PF00067.28   1.6e-77  261.3   1.5   1.9e-77  261.0   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000012652 stem=CHYMOMYZA_PROCNEMIS line_no=278458
+Cprocnemis_M00000017598 -          p450                 PF00067.28   2.2e-77  260.8   0.1   2.8e-67  227.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014208 stem=CHYMOMYZA_PROCNEMIS line_no=311367
+Cprocnemis_M00000003433 -          p450                 PF00067.28   2.2e-77  260.8   2.8   2.7e-77  260.5   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000002818 stem=CHYMOMYZA_PROCNEMIS line_no=60971
+Cprocnemis_M00000013582 -          p450                 PF00067.28   2.8e-77  260.4   0.0   3.5e-77  260.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010908 stem=CHYMOMYZA_PROCNEMIS line_no=240653
+Cprocnemis_M00000013581 -          p450                 PF00067.28   4.3e-77  259.8   0.0   5.4e-77  259.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010908 stem=CHYMOMYZA_PROCNEMIS line_no=240642
+Cprocnemis_M00000011445 -          p450                 PF00067.28   7.9e-77  258.9   0.7   9.8e-77  258.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000009224 stem=CHYMOMYZA_PROCNEMIS line_no=202485
+Cprocnemis_M00000015710 -          p450                 PF00067.28   2.1e-76  257.5   1.1   2.9e-76  257.1   1.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000012655 stem=CHYMOMYZA_PROCNEMIS line_no=278495
+Cprocnemis_M00000017710 -          p450                 PF00067.28   3.4e-76  256.9   0.3   4.1e-76  256.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014296 stem=CHYMOMYZA_PROCNEMIS line_no=313009
+Cprocnemis_M00000006593 -          p450                 PF00067.28   4.3e-76  256.5   3.4     6e-76  256.0   3.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000005330 stem=CHYMOMYZA_PROCNEMIS line_no=116191
+Cprocnemis_M00000008120 -          p450                 PF00067.28   4.4e-76  256.5   0.3   5.2e-76  256.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006629 stem=CHYMOMYZA_PROCNEMIS line_no=139235
+Cprocnemis_M00000001169 -          p450                 PF00067.28   5.6e-76  256.1   0.3   7.1e-76  255.8   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000000940 stem=CHYMOMYZA_PROCNEMIS line_no=23285
+Cprocnemis_M00000015704 -          p450                 PF00067.28   2.7e-75  253.9   0.3   3.4e-75  253.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012649 stem=CHYMOMYZA_PROCNEMIS line_no=278404
+Cprocnemis_M00000005275 -          p450                 PF00067.28   3.5e-75  253.5   0.2     4e-75  253.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004239 stem=CHYMOMYZA_PROCNEMIS line_no=94072
+Cprocnemis_M00000015709 -          p450                 PF00067.28     4e-75  253.3   0.5   6.4e-75  252.6   0.5   1.3   1   0   0   1   1   1   1 gene=gene-G00000012654 stem=CHYMOMYZA_PROCNEMIS line_no=278480
+Cprocnemis_M00000006872 -          p450                 PF00067.28   3.2e-74  250.4   0.0   3.9e-74  250.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005560 stem=CHYMOMYZA_PROCNEMIS line_no=119893
+Cprocnemis_M00000010871 -          p450                 PF00067.28   1.2e-73  248.4   0.0   1.4e-73  248.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008774 stem=CHYMOMYZA_PROCNEMIS line_no=191595
+Cprocnemis_M00000005298 -          p450                 PF00067.28   2.8e-73  247.2   0.0   3.3e-73  247.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004253 stem=CHYMOMYZA_PROCNEMIS line_no=94694
+Cprocnemis_M00000003434 -          p450                 PF00067.28     5e-73  246.4   4.6     6e-73  246.1   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002819 stem=CHYMOMYZA_PROCNEMIS line_no=60986
+Cprocnemis_M00000002976 -          p450                 PF00067.28   1.3e-72  245.0   0.0   1.7e-72  244.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002438 stem=CHYMOMYZA_PROCNEMIS line_no=53506
+Cprocnemis_M00000016482 -          p450                 PF00067.28     2e-72  244.4   0.1   3.1e-72  243.8   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000013316 stem=CHYMOMYZA_PROCNEMIS line_no=291639
+Cprocnemis_M00000015705 -          p450                 PF00067.28   2.6e-71  240.7   0.0   3.3e-71  240.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012650 stem=CHYMOMYZA_PROCNEMIS line_no=278422
+Cprocnemis_M00000003606 -          p450                 PF00067.28   1.7e-70  238.0   1.8   2.2e-70  237.7   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000002952 stem=CHYMOMYZA_PROCNEMIS line_no=63958
+Cprocnemis_M00000005080 -          p450                 PF00067.28   2.1e-70  237.8   0.2   2.6e-70  237.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004088 stem=CHYMOMYZA_PROCNEMIS line_no=90686
+Cprocnemis_M00000009953 -          p450                 PF00067.28   1.1e-67  228.8   0.1   1.4e-67  228.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008112 stem=CHYMOMYZA_PROCNEMIS line_no=169957
+Cprocnemis_M00000000753 -          p450                 PF00067.28   1.2e-67  228.6   0.0   1.6e-67  228.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000592 stem=CHYMOMYZA_PROCNEMIS line_no=15867
+Cprocnemis_M00000000754 -          p450                 PF00067.28   1.4e-66  225.2   0.0   1.8e-66  224.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000593 stem=CHYMOMYZA_PROCNEMIS line_no=15888
+Cprocnemis_M00000012467 -          p450                 PF00067.28   3.2e-66  224.0   0.1   3.9e-66  223.7   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000009983 stem=CHYMOMYZA_PROCNEMIS line_no=223958
+Cprocnemis_M00000015727 -          p450                 PF00067.28   1.6e-65  221.7   0.0   2.1e-65  221.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012671 stem=CHYMOMYZA_PROCNEMIS line_no=278741
+Cprocnemis_M00000004606 -          p450                 PF00067.28   6.3e-65  219.7   0.0   7.6e-65  219.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003718 stem=CHYMOMYZA_PROCNEMIS line_no=81830
+Cprocnemis_M00000018190 -          p450                 PF00067.28   1.6e-64  218.3   0.0   2.6e-64  217.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014652 stem=CHYMOMYZA_PROCNEMIS line_no=322377
+Cprocnemis_M00000011699 -          p450                 PF00067.28   3.7e-61  207.3   0.0   4.7e-61  206.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009389 stem=CHYMOMYZA_PROCNEMIS line_no=208681
+Cprocnemis_M00000007932 -          p450                 PF00067.28   8.6e-55  186.3   1.1   2.5e-54  184.8   1.6   1.4   2   0   0   2   2   1   1 gene=gene-G00000006468 stem=CHYMOMYZA_PROCNEMIS line_no=136467
+Cprocnemis_M00000005082 -          p450                 PF00067.28   1.4e-49  169.1   0.1   1.7e-49  168.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004090 stem=CHYMOMYZA_PROCNEMIS line_no=90713
+Cprocnemis_M00000001173 -          p450                 PF00067.28   4.4e-42  144.4   1.1   1.1e-41  143.1   1.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000000944 stem=CHYMOMYZA_PROCNEMIS line_no=23348
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/CHYMOMYZA_PROCNEMIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_PROCNEMIS.tbl --domtblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_PROCNEMIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/CHYMOMYZA_PROCNEMIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:20 2026
+# [ok]

@@ -1,0 +1,116 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dserrata_M00000018504 -          p450                 PF00067.28  8.2e-221  733.9   0.0  2.3e-113  379.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012758 stem=DROSOPHILA_SERRATA line_no=357658
+Dserrata_M00000004136 -          p450                 PF00067.28    2e-214  712.9   6.8  3.8e-109  365.8   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000002903 stem=DROSOPHILA_SERRATA line_no=73790
+Dserrata_M00000008565 -          p450                 PF00067.28  1.4e-159  532.0   0.0   1.2e-87  294.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005911 stem=DROSOPHILA_SERRATA line_no=162273
+Dserrata_M00000018510 -          p450                 PF00067.28    3e-117  392.5   0.1  3.4e-117  392.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012763 stem=DROSOPHILA_SERRATA line_no=357758
+Dserrata_M00000018509 -          p450                 PF00067.28  4.5e-117  391.9   0.0  5.1e-117  391.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012763 stem=DROSOPHILA_SERRATA line_no=357745
+Dserrata_M00000019961 -          p450                 PF00067.28  5.1e-116  388.5   1.1  6.6e-116  388.1   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013682 stem=DROSOPHILA_SERRATA line_no=391871
+Dserrata_M00000004137 -          p450                 PF00067.28  8.1e-110  368.0   0.1  9.8e-110  367.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002904 stem=DROSOPHILA_SERRATA line_no=73810
+Dserrata_M00000004139 -          p450                 PF00067.28  2.7e-109  366.3   0.5  3.1e-109  366.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002906 stem=DROSOPHILA_SERRATA line_no=73831
+Dserrata_M00000017108 -          p450                 PF00067.28  2.7e-109  366.3   0.2  3.2e-109  366.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011830 stem=DROSOPHILA_SERRATA line_no=331404
+Dserrata_M00000008785 -          p450                 PF00067.28  8.9e-108  361.3   0.1    1e-107  361.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006073 stem=DROSOPHILA_SERRATA line_no=166305
+Dserrata_M00000008789 -          p450                 PF00067.28  4.7e-107  358.9   0.6  5.9e-107  358.6   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006076 stem=DROSOPHILA_SERRATA line_no=166389
+Dserrata_M00000008784 -          p450                 PF00067.28  9.1e-107  358.0   0.4  1.1e-106  357.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006072 stem=DROSOPHILA_SERRATA line_no=166294
+Dserrata_M00000022786 -          p450                 PF00067.28  3.8e-106  355.9   0.0  4.4e-106  355.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015659 stem=DROSOPHILA_SERRATA line_no=449215
+Dserrata_M00000003132 -          p450                 PF00067.28  7.4e-106  355.0   0.1  9.1e-106  354.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002263 stem=DROSOPHILA_SERRATA line_no=49928
+Dserrata_M00000004138 -          p450                 PF00067.28  8.9e-105  351.4   0.1    1e-104  351.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002905 stem=DROSOPHILA_SERRATA line_no=73821
+Dserrata_M00000018505 -          p450                 PF00067.28  1.5e-104  350.6   0.0  1.8e-104  350.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012759 stem=DROSOPHILA_SERRATA line_no=357693
+Dserrata_M00000012046 -          p450                 PF00067.28  1.1e-103  347.8   3.4  1.3e-103  347.6   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008347 stem=DROSOPHILA_SERRATA line_no=231482
+Dserrata_M00000004134 -          p450                 PF00067.28  4.1e-103  345.9   0.4  5.2e-103  345.6   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000002902 stem=DROSOPHILA_SERRATA line_no=73769
+Dserrata_M00000004135 -          p450                 PF00067.28  4.1e-103  345.9   0.4  5.2e-103  345.6   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000002902 stem=DROSOPHILA_SERRATA line_no=73779
+Dserrata_M00000007519 -          p450                 PF00067.28    6e-102  342.1   0.0  6.9e-102  341.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005158 stem=DROSOPHILA_SERRATA line_no=143470
+Dserrata_M00000004133 -          p450                 PF00067.28  1.4e-100  337.5   0.1  1.6e-100  337.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002901 stem=DROSOPHILA_SERRATA line_no=73758
+Dserrata_M00000018110 -          p450                 PF00067.28  2.5e-100  336.7   0.0  2.8e-100  336.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012493 stem=DROSOPHILA_SERRATA line_no=350924
+Dserrata_M00000004131 -          p450                 PF00067.28   1.3e-98  331.1   0.1   1.5e-98  330.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002899 stem=DROSOPHILA_SERRATA line_no=73740
+Dserrata_M00000008772 -          p450                 PF00067.28   1.3e-98  331.0   0.1   1.7e-98  330.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006060 stem=DROSOPHILA_SERRATA line_no=166052
+Dserrata_M00000007520 -          p450                 PF00067.28   2.4e-98  330.2   0.0   2.7e-98  330.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005159 stem=DROSOPHILA_SERRATA line_no=143486
+Dserrata_M00000020728 -          p450                 PF00067.28     5e-98  329.1   0.0   5.8e-66  223.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014225 stem=DROSOPHILA_SERRATA line_no=406201
+Dserrata_M00000008786 -          p450                 PF00067.28   2.5e-97  326.8   0.2   3.1e-97  326.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006074 stem=DROSOPHILA_SERRATA line_no=166316
+Dserrata_M00000004132 -          p450                 PF00067.28   3.2e-97  326.5   0.1   3.8e-97  326.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002900 stem=DROSOPHILA_SERRATA line_no=73749
+Dserrata_M00000004130 -          p450                 PF00067.28   1.2e-96  324.6   0.0   1.4e-96  324.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002898 stem=DROSOPHILA_SERRATA line_no=73731
+Dserrata_M00000008773 -          p450                 PF00067.28   5.7e-96  322.4   0.1     7e-96  322.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006061 stem=DROSOPHILA_SERRATA line_no=166073
+Dserrata_M00000013035 -          p450                 PF00067.28   6.4e-96  322.2   0.1   7.7e-96  321.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009036 stem=DROSOPHILA_SERRATA line_no=250995
+Dserrata_M00000018997 -          p450                 PF00067.28   1.9e-95  320.6   0.0   2.3e-95  320.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013102 stem=DROSOPHILA_SERRATA line_no=366747
+Dserrata_M00000012045 -          p450                 PF00067.28   1.1e-94  318.2   2.4   1.3e-94  317.9   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008346 stem=DROSOPHILA_SERRATA line_no=231462
+Dserrata_M00000007267 -          p450                 PF00067.28   1.9e-94  317.4   0.0   2.1e-94  317.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004988 stem=DROSOPHILA_SERRATA line_no=139132
+Dserrata_M00000009355 -          p450                 PF00067.28   2.3e-94  317.1   0.0   2.8e-94  316.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006467 stem=DROSOPHILA_SERRATA line_no=177724
+Dserrata_M00000021907 -          p450                 PF00067.28   3.8e-92  309.8   0.0   4.7e-92  309.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015042 stem=DROSOPHILA_SERRATA line_no=430265
+Dserrata_M00000000187 -          p450                 PF00067.28   4.1e-91  306.4   0.2   5.1e-91  306.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000136 stem=DROSOPHILA_SERRATA line_no=2932
+Dserrata_M00000017819 -          p450                 PF00067.28   5.7e-90  302.6   0.0   8.6e-90  302.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012309 stem=DROSOPHILA_SERRATA line_no=344672
+Dserrata_M00000017818 -          p450                 PF00067.28   6.2e-90  302.5   0.0   8.3e-90  302.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012308 stem=DROSOPHILA_SERRATA line_no=344652
+Dserrata_M00000007058 -          p450                 PF00067.28   1.3e-89  301.4   0.0   1.5e-89  301.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004832 stem=DROSOPHILA_SERRATA line_no=135888
+Dserrata_M00000010298 -          p450                 PF00067.28   8.2e-89  298.8   0.0   1.1e-88  298.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007133 stem=DROSOPHILA_SERRATA line_no=195210
+Dserrata_M00000008038 -          p450                 PF00067.28   8.4e-89  298.7   0.0   1.1e-88  298.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005549 stem=DROSOPHILA_SERRATA line_no=153104
+Dserrata_M00000004278 -          p450                 PF00067.28   1.5e-88  297.9   0.4   1.8e-88  297.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002986 stem=DROSOPHILA_SERRATA line_no=77925
+Dserrata_M00000012583 -          p450                 PF00067.28   3.1e-86  290.3   0.0   4.1e-86  289.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008725 stem=DROSOPHILA_SERRATA line_no=241632
+Dserrata_M00000008771 -          p450                 PF00067.28   7.4e-86  289.0   0.0   8.8e-86  288.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006059 stem=DROSOPHILA_SERRATA line_no=166020
+Dserrata_M00000004277 -          p450                 PF00067.28   1.2e-85  288.3   1.9   1.4e-85  288.1   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002985 stem=DROSOPHILA_SERRATA line_no=77898
+Dserrata_M00000000188 -          p450                 PF00067.28   1.4e-85  288.1   0.0   1.9e-85  287.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000137 stem=DROSOPHILA_SERRATA line_no=2944
+Dserrata_M00000021667 -          p450                 PF00067.28   4.7e-85  286.4   0.0   6.2e-85  286.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014879 stem=DROSOPHILA_SERRATA line_no=425643
+Dserrata_M00000006320 -          p450                 PF00067.28   1.1e-84  285.2   0.9   1.3e-84  284.9   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000004336 stem=DROSOPHILA_SERRATA line_no=121417
+Dserrata_M00000023627 -          p450                 PF00067.28   1.7e-84  284.6   4.2     2e-84  284.3   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016247 stem=DROSOPHILA_SERRATA line_no=465881
+Dserrata_M00000012358 -          p450                 PF00067.28     2e-84  284.3   0.0   2.5e-84  284.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008579 stem=DROSOPHILA_SERRATA line_no=237508
+Dserrata_M00000008566 -          p450                 PF00067.28   1.7e-83  281.3   0.3   2.1e-83  280.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005912 stem=DROSOPHILA_SERRATA line_no=162299
+Dserrata_M00000019857 -          p450                 PF00067.28   2.7e-82  277.3   6.0   3.3e-82  277.0   6.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013610 stem=DROSOPHILA_SERRATA line_no=389491
+Dserrata_M00000020408 -          p450                 PF00067.28   1.1e-81  275.2   0.1   1.3e-81  275.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014015 stem=DROSOPHILA_SERRATA line_no=399682
+Dserrata_M00000020410 -          p450                 PF00067.28   1.6e-81  274.7   0.0   1.9e-81  274.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014016 stem=DROSOPHILA_SERRATA line_no=399722
+Dserrata_M00000005465 -          p450                 PF00067.28   1.9e-81  274.5   0.1   2.3e-81  274.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003796 stem=DROSOPHILA_SERRATA line_no=102338
+Dserrata_M00000020409 -          p450                 PF00067.28   1.9e-80  271.2   0.0   2.4e-80  270.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014015 stem=DROSOPHILA_SERRATA line_no=399701
+Dserrata_M00000005530 -          p450                 PF00067.28   4.4e-80  270.0   0.2   5.4e-80  269.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003836 stem=DROSOPHILA_SERRATA line_no=103528
+Dserrata_M00000019858 -          p450                 PF00067.28   1.3e-79  268.5   4.2   1.6e-79  268.2   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013611 stem=DROSOPHILA_SERRATA line_no=389507
+Dserrata_M00000006651 -          p450                 PF00067.28     5e-79  266.5   0.1   6.3e-79  266.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004560 stem=DROSOPHILA_SERRATA line_no=127958
+Dserrata_M00000017109 -          p450                 PF00067.28   5.6e-79  266.3   0.0   3.1e-57  194.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011831 stem=DROSOPHILA_SERRATA line_no=331424
+Dserrata_M00000018649 -          p450                 PF00067.28   1.7e-78  264.7   0.0   1.9e-78  264.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012860 stem=DROSOPHILA_SERRATA line_no=360231
+Dserrata_M00000019859 -          p450                 PF00067.28   2.6e-78  264.2   2.6   3.2e-78  263.9   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013612 stem=DROSOPHILA_SERRATA line_no=389524
+Dserrata_M00000012052 -          p450                 PF00067.28   4.8e-78  263.3   1.1   6.4e-78  262.9   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008353 stem=DROSOPHILA_SERRATA line_no=231606
+Dserrata_M00000012858 -          p450                 PF00067.28   1.8e-77  261.4   0.0   2.3e-77  261.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008924 stem=DROSOPHILA_SERRATA line_no=247012
+Dserrata_M00000004971 -          p450                 PF00067.28   1.9e-77  261.3   1.7   2.3e-77  261.0   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003449 stem=DROSOPHILA_SERRATA line_no=92009
+Dserrata_M00000018148 -          p450                 PF00067.28   3.4e-77  260.4   0.0   4.1e-77  260.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012515 stem=DROSOPHILA_SERRATA line_no=351817
+Dserrata_M00000020362 -          p450                 PF00067.28   7.7e-77  259.3   0.1   8.9e-77  259.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013979 stem=DROSOPHILA_SERRATA line_no=398900
+Dserrata_M00000004276 -          p450                 PF00067.28   1.3e-76  258.6   1.3   1.6e-76  258.3   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002984 stem=DROSOPHILA_SERRATA line_no=77869
+Dserrata_M00000022420 -          p450                 PF00067.28   2.2e-76  257.8   0.1   2.8e-76  257.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015395 stem=DROSOPHILA_SERRATA line_no=442370
+Dserrata_M00000012050 -          p450                 PF00067.28   2.6e-76  257.5   0.5   3.2e-76  257.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008351 stem=DROSOPHILA_SERRATA line_no=231561
+Dserrata_M00000005837 -          p450                 PF00067.28   4.2e-76  256.9   0.1     5e-76  256.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004037 stem=DROSOPHILA_SERRATA line_no=110295
+Dserrata_M00000012632 -          p450                 PF00067.28   8.7e-76  255.8   0.0   1.1e-75  255.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008759 stem=DROSOPHILA_SERRATA line_no=242524
+Dserrata_M00000005836 -          p450                 PF00067.28   2.6e-75  254.3   0.1   3.1e-75  254.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004036 stem=DROSOPHILA_SERRATA line_no=110273
+Dserrata_M00000001344 -          p450                 PF00067.28     1e-74  252.3   0.0   1.2e-74  252.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000933 stem=DROSOPHILA_SERRATA line_no=22904
+Dserrata_M00000012051 -          p450                 PF00067.28     1e-74  252.3   0.5   1.3e-74  251.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008352 stem=DROSOPHILA_SERRATA line_no=231584
+Dserrata_M00000012633 -          p450                 PF00067.28     1e-74  252.3   0.5   1.4e-74  251.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000008760 stem=DROSOPHILA_SERRATA line_no=242541
+Dserrata_M00000017612 -          p450                 PF00067.28   2.9e-74  250.8   0.0   3.8e-74  250.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012174 stem=DROSOPHILA_SERRATA line_no=340219
+Dserrata_M00000004972 -          p450                 PF00067.28   4.2e-74  250.3   0.8   5.2e-74  250.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003450 stem=DROSOPHILA_SERRATA line_no=92025
+Dserrata_M00000018873 -          p450                 PF00067.28   1.3e-73  248.7   0.0   1.6e-73  248.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013021 stem=DROSOPHILA_SERRATA line_no=363976
+Dserrata_M00000019607 -          p450                 PF00067.28   1.5e-73  248.5   0.0   1.8e-73  248.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013474 stem=DROSOPHILA_SERRATA line_no=381833
+Dserrata_M00000019608 -          p450                 PF00067.28   1.7e-73  248.3   0.0   2.1e-73  247.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013474 stem=DROSOPHILA_SERRATA line_no=381876
+Dserrata_M00000021096 -          p450                 PF00067.28     3e-73  247.5   0.1   3.9e-73  247.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014485 stem=DROSOPHILA_SERRATA line_no=413373
+Dserrata_M00000021097 -          p450                 PF00067.28     3e-73  247.5   0.1   3.9e-73  247.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014485 stem=DROSOPHILA_SERRATA line_no=413389
+Dserrata_M00000021098 -          p450                 PF00067.28     3e-73  247.5   0.1   3.9e-73  247.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014485 stem=DROSOPHILA_SERRATA line_no=413405
+Dserrata_M00000021099 -          p450                 PF00067.28     3e-73  247.5   0.1   3.9e-73  247.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014485 stem=DROSOPHILA_SERRATA line_no=413418
+Dserrata_M00000021694 -          p450                 PF00067.28   3.2e-70  237.5   0.0   3.7e-70  237.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014893 stem=DROSOPHILA_SERRATA line_no=426295
+Dserrata_M00000019294 -          p450                 PF00067.28   9.7e-70  235.9   0.0   1.2e-69  235.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013276 stem=DROSOPHILA_SERRATA line_no=374687
+Dserrata_M00000019902 -          p450                 PF00067.28   8.3e-69  232.8   0.0     1e-68  232.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013650 stem=DROSOPHILA_SERRATA line_no=390212
+Dserrata_M00000004140 -          p450                 PF00067.28   4.1e-68  230.5   0.1   5.3e-68  230.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002907 stem=DROSOPHILA_SERRATA line_no=73838
+Dserrata_M00000008263 -          p450                 PF00067.28     7e-67  226.5   0.0   8.4e-67  226.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005677 stem=DROSOPHILA_SERRATA line_no=157842
+Dserrata_M00000015245 -          p450                 PF00067.28   4.1e-65  220.6   0.0   5.2e-65  220.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010539 stem=DROSOPHILA_SERRATA line_no=295833
+Dserrata_M00000007059 -          p450                 PF00067.28   1.5e-64  218.8   0.2   1.9e-64  218.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004833 stem=DROSOPHILA_SERRATA line_no=135905
+Dserrata_M00000010946 -          p450                 PF00067.28   4.2e-64  217.3   0.0   7.6e-64  216.5   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000007557 stem=DROSOPHILA_SERRATA line_no=209861
+Dserrata_M00000015246 -          p450                 PF00067.28   8.3e-63  213.0   0.0   1.1e-62  212.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010540 stem=DROSOPHILA_SERRATA line_no=295856
+Dserrata_M00000017106 -          p450                 PF00067.28   1.1e-62  212.6   0.0   3.6e-62  210.9   0.0   1.6   1   1   0   1   1   1   1 gene=gene-G00000011828 stem=DROSOPHILA_SERRATA line_no=331379
+Dserrata_M00000002071 -          p450                 PF00067.28   7.1e-61  206.7   0.0   9.4e-61  206.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001455 stem=DROSOPHILA_SERRATA line_no=34403
+Dserrata_M00000006173 -          p450                 PF00067.28   1.3e-60  205.8   0.0   1.6e-60  205.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004234 stem=DROSOPHILA_SERRATA line_no=118157
+Dserrata_M00000010945 -          p450                 PF00067.28   3.4e-53  181.4   0.0   6.3e-53  180.4   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000007557 stem=DROSOPHILA_SERRATA line_no=209839
+Dserrata_M00000013036 -          p450                 PF00067.28   3.5e-53  181.3   0.0   4.1e-53  181.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009037 stem=DROSOPHILA_SERRATA line_no=251011
+Dserrata_M00000011878 -          p450                 PF00067.28   1.8e-49  169.0   1.3   2.9e-49  168.4   1.3   1.3   1   1   0   1   1   1   1 gene=gene-G00000008232 stem=DROSOPHILA_SERRATA line_no=227792
+Dserrata_M00000002072 -          p450                 PF00067.28   1.8e-25   89.9   0.0   2.3e-25   89.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001455 stem=DROSOPHILA_SERRATA line_no=34428
+Dserrata_M00000002073 -          p450                 PF00067.28   1.3e-19   70.6   0.0   1.6e-19   70.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001455 stem=DROSOPHILA_SERRATA line_no=34447
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_SERRATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SERRATA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SERRATA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_SERRATA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:47 2026
+# [ok]

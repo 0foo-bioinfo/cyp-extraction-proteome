@@ -1,0 +1,115 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dnrmedialis_M00000011022 -          p450                 PF00067.28  6.6e-220  730.8   4.5  1.5e-112  376.8   0.4   2.0   1   1   1   2   2   2   2 gene=gene-G00000007898 stem=DROSOPHILA_NR_MEDIALIS line_no=212438
+Dnrmedialis_M00000013723 -          p450                 PF00067.28  1.6e-181  604.2   1.1   3.1e-90  303.3   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000009814 stem=DROSOPHILA_NR_MEDIALIS line_no=268066
+Dnrmedialis_M00000006435 -          p450                 PF00067.28  2.6e-114  382.6   0.6    3e-114  382.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004578 stem=DROSOPHILA_NR_MEDIALIS line_no=125809
+Dnrmedialis_M00000011021 -          p450                 PF00067.28  3.2e-113  379.1   0.6  4.2e-113  378.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007897 stem=DROSOPHILA_NR_MEDIALIS line_no=212427
+Dnrmedialis_M00000011025 -          p450                 PF00067.28    8e-113  377.8   0.5  1.1e-112  377.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007901 stem=DROSOPHILA_NR_MEDIALIS line_no=212465
+Dnrmedialis_M00000011024 -          p450                 PF00067.28  4.1e-112  375.4   0.3  5.7e-112  374.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007900 stem=DROSOPHILA_NR_MEDIALIS line_no=212458
+Dnrmedialis_M00000011897 -          p450                 PF00067.28  9.8e-112  374.2   0.2  1.2e-111  373.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008529 stem=DROSOPHILA_NR_MEDIALIS line_no=229809
+Dnrmedialis_M00000006434 -          p450                 PF00067.28  1.6e-111  373.5   0.1  1.8e-111  373.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004578 stem=DROSOPHILA_NR_MEDIALIS line_no=125796
+Dnrmedialis_M00000003847 -          p450                 PF00067.28  4.6e-110  368.7   0.1  5.7e-110  368.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002707 stem=DROSOPHILA_NR_MEDIALIS line_no=75203
+Dnrmedialis_M00000015552 -          p450                 PF00067.28  1.2e-108  364.0   0.0  1.3e-108  363.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011129 stem=DROSOPHILA_NR_MEDIALIS line_no=305017
+Dnrmedialis_M00000011962 -          p450                 PF00067.28  1.8e-105  353.5   0.6  2.2e-105  353.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008585 stem=DROSOPHILA_NR_MEDIALIS line_no=230813
+Dnrmedialis_M00000011956 -          p450                 PF00067.28  4.1e-105  352.3   0.1  6.1e-105  351.8   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000008579 stem=DROSOPHILA_NR_MEDIALIS line_no=230760
+Dnrmedialis_M00000011958 -          p450                 PF00067.28  5.7e-104  348.6   0.1  7.1e-104  348.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008581 stem=DROSOPHILA_NR_MEDIALIS line_no=230778
+Dnrmedialis_M00000006470 -          p450                 PF00067.28  7.1e-104  348.3   0.3  8.8e-104  348.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004607 stem=DROSOPHILA_NR_MEDIALIS line_no=126325
+Dnrmedialis_M00000011960 -          p450                 PF00067.28  8.2e-103  344.8   0.0  9.3e-103  344.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008583 stem=DROSOPHILA_NR_MEDIALIS line_no=230799
+Dnrmedialis_M00000011957 -          p450                 PF00067.28    1e-102  344.4   0.0  1.2e-102  344.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008580 stem=DROSOPHILA_NR_MEDIALIS line_no=230769
+Dnrmedialis_M00000012064 -          p450                 PF00067.28  4.6e-102  342.3   0.1    6e-102  341.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008661 stem=DROSOPHILA_NR_MEDIALIS line_no=232476
+Dnrmedialis_M00000012065 -          p450                 PF00067.28  5.6e-102  342.0   0.1  7.4e-102  341.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008661 stem=DROSOPHILA_NR_MEDIALIS line_no=232484
+Dnrmedialis_M00000008115 -          p450                 PF00067.28   1.7e-98  330.6   2.7     2e-98  330.3   2.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000005793 stem=DROSOPHILA_NR_MEDIALIS line_no=155846
+Dnrmedialis_M00000019293 -          p450                 PF00067.28   9.8e-98  328.0   1.0   1.2e-97  327.7   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013866 stem=DROSOPHILA_NR_MEDIALIS line_no=376530
+Dnrmedialis_M00000018588 -          p450                 PF00067.28   1.5e-97  327.4   0.0   1.8e-97  327.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013320 stem=DROSOPHILA_NR_MEDIALIS line_no=363686
+Dnrmedialis_M00000008116 -          p450                 PF00067.28   2.3e-97  326.8   1.6     3e-97  326.4   1.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000005793 stem=DROSOPHILA_NR_MEDIALIS line_no=155865
+Dnrmedialis_M00000016052 -          p450                 PF00067.28     4e-96  322.7   0.4   1.7e-64  218.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011524 stem=DROSOPHILA_NR_MEDIALIS line_no=313222
+Dnrmedialis_M00000008940 -          p450                 PF00067.28   5.9e-94  315.6   0.1   6.7e-94  315.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006405 stem=DROSOPHILA_NR_MEDIALIS line_no=172070
+Dnrmedialis_M00000008941 -          p450                 PF00067.28   5.9e-94  315.6   0.1   6.7e-94  315.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006405 stem=DROSOPHILA_NR_MEDIALIS line_no=172083
+Dnrmedialis_M00000011943 -          p450                 PF00067.28   1.3e-92  311.1   0.1   1.6e-92  310.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008566 stem=DROSOPHILA_NR_MEDIALIS line_no=230537
+Dnrmedialis_M00000013725 -          p450                 PF00067.28   1.4e-92  311.0   0.2   1.9e-92  310.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009816 stem=DROSOPHILA_NR_MEDIALIS line_no=268088
+Dnrmedialis_M00000011955 -          p450                 PF00067.28     2e-92  310.5   0.1   2.3e-92  310.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008578 stem=DROSOPHILA_NR_MEDIALIS line_no=230749
+Dnrmedialis_M00000011486 -          p450                 PF00067.28     1e-91  308.1   0.0   1.3e-91  307.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008226 stem=DROSOPHILA_NR_MEDIALIS line_no=222340
+Dnrmedialis_M00000006550 -          p450                 PF00067.28   1.5e-91  307.6   0.0     3e-91  306.6   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000004666 stem=DROSOPHILA_NR_MEDIALIS line_no=127805
+Dnrmedialis_M00000004652 -          p450                 PF00067.28   3.6e-91  306.4   0.1   4.6e-91  306.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003300 stem=DROSOPHILA_NR_MEDIALIS line_no=89784
+Dnrmedialis_M00000013722 -          p450                 PF00067.28   6.8e-91  305.5   0.2   8.5e-91  305.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009813 stem=DROSOPHILA_NR_MEDIALIS line_no=268049
+Dnrmedialis_M00000007026 -          p450                 PF00067.28   3.1e-90  303.3   0.0   4.1e-90  302.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005016 stem=DROSOPHILA_NR_MEDIALIS line_no=136665
+Dnrmedialis_M00000001853 -          p450                 PF00067.28   1.4e-89  301.1   0.0   2.1e-89  300.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001300 stem=DROSOPHILA_NR_MEDIALIS line_no=36910
+Dnrmedialis_M00000011852 -          p450                 PF00067.28     5e-89  299.3   6.0   5.7e-89  299.1   6.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008494 stem=DROSOPHILA_NR_MEDIALIS line_no=229020
+Dnrmedialis_M00000011853 -          p450                 PF00067.28   5.7e-89  299.1   6.0   6.6e-89  298.9   6.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008494 stem=DROSOPHILA_NR_MEDIALIS line_no=229049
+Dnrmedialis_M00000013727 -          p450                 PF00067.28   7.4e-89  298.7   0.4   9.2e-89  298.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009818 stem=DROSOPHILA_NR_MEDIALIS line_no=268105
+Dnrmedialis_M00000009899 -          p450                 PF00067.28   7.8e-89  298.7   0.4   8.8e-89  298.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007128 stem=DROSOPHILA_NR_MEDIALIS line_no=188278
+Dnrmedialis_M00000001849 -          p450                 PF00067.28   7.5e-88  295.4   0.2   1.6e-86  291.1   0.2   2.0   1   1   0   1   1   1   1 gene=gene-G00000001297 stem=DROSOPHILA_NR_MEDIALIS line_no=36873
+Dnrmedialis_M00000001848 -          p450                 PF00067.28   1.2e-87  294.7   0.0   1.9e-87  294.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001296 stem=DROSOPHILA_NR_MEDIALIS line_no=36860
+Dnrmedialis_M00000011005 -          p450                 PF00067.28   4.2e-87  293.0   5.6     5e-87  292.7   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007884 stem=DROSOPHILA_NR_MEDIALIS line_no=212067
+Dnrmedialis_M00000003848 -          p450                 PF00067.28   6.1e-87  292.4   0.0   7.6e-87  292.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002708 stem=DROSOPHILA_NR_MEDIALIS line_no=75223
+Dnrmedialis_M00000011087 -          p450                 PF00067.28   3.7e-86  289.8   0.2   4.7e-86  289.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007936 stem=DROSOPHILA_NR_MEDIALIS line_no=214341
+Dnrmedialis_M00000011942 -          p450                 PF00067.28   1.3e-85  288.0   0.1   1.6e-85  287.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008565 stem=DROSOPHILA_NR_MEDIALIS line_no=230505
+Dnrmedialis_M00000013586 -          p450                 PF00067.28   2.3e-85  287.2   0.0   2.9e-85  286.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009720 stem=DROSOPHILA_NR_MEDIALIS line_no=265426
+Dnrmedialis_M00000019116 -          p450                 PF00067.28   3.8e-85  286.5   0.0   4.6e-85  286.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013728 stem=DROSOPHILA_NR_MEDIALIS line_no=373479
+Dnrmedialis_M00000013587 -          p450                 PF00067.28   4.5e-84  283.0   0.0   5.9e-84  282.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009721 stem=DROSOPHILA_NR_MEDIALIS line_no=265436
+Dnrmedialis_M00000013585 -          p450                 PF00067.28   1.3e-83  281.4   0.0   1.7e-83  281.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009719 stem=DROSOPHILA_NR_MEDIALIS line_no=265414
+Dnrmedialis_M00000007073 -          p450                 PF00067.28     3e-83  280.2   0.1   3.6e-83  280.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005049 stem=DROSOPHILA_NR_MEDIALIS line_no=137260
+Dnrmedialis_M00000001441 -          p450                 PF00067.28   5.1e-83  279.5   4.7   6.1e-83  279.2   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001017 stem=DROSOPHILA_NR_MEDIALIS line_no=26666
+Dnrmedialis_M00000002165 -          p450                 PF00067.28   1.6e-82  277.8   0.0   1.9e-82  277.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001513 stem=DROSOPHILA_NR_MEDIALIS line_no=43514
+Dnrmedialis_M00000002164 -          p450                 PF00067.28   3.9e-82  276.6   0.0   4.4e-82  276.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001512 stem=DROSOPHILA_NR_MEDIALIS line_no=43499
+Dnrmedialis_M00000012529 -          p450                 PF00067.28   2.1e-81  274.1   0.1   2.7e-81  273.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008976 stem=DROSOPHILA_NR_MEDIALIS line_no=244125
+Dnrmedialis_M00000013590 -          p450                 PF00067.28   4.7e-81  273.0   0.0   5.8e-81  272.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009723 stem=DROSOPHILA_NR_MEDIALIS line_no=265477
+Dnrmedialis_M00000010393 -          p450                 PF00067.28   1.2e-80  271.6   1.2   1.6e-80  271.3   1.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000007465 stem=DROSOPHILA_NR_MEDIALIS line_no=198488
+Dnrmedialis_M00000011959 -          p450                 PF00067.28   2.9e-80  270.4   0.2   2.1e-53  181.9   0.0   2.3   3   0   0   3   3   2   2 gene=gene-G00000008582 stem=DROSOPHILA_NR_MEDIALIS line_no=230789
+Dnrmedialis_M00000014983 -          p450                 PF00067.28     7e-79  265.9   0.1     8e-79  265.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010722 stem=DROSOPHILA_NR_MEDIALIS line_no=293462
+Dnrmedialis_M00000010395 -          p450                 PF00067.28   1.1e-78  265.3   1.8   1.4e-78  264.9   1.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000007467 stem=DROSOPHILA_NR_MEDIALIS line_no=198541
+Dnrmedialis_M00000014985 -          p450                 PF00067.28   3.6e-78  263.5   0.0   4.2e-78  263.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010724 stem=DROSOPHILA_NR_MEDIALIS line_no=293504
+Dnrmedialis_M00000014993 -          p450                 PF00067.28   1.8e-77  261.2   0.0   2.2e-77  260.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010731 stem=DROSOPHILA_NR_MEDIALIS line_no=293604
+Dnrmedialis_M00000012937 -          p450                 PF00067.28   3.6e-76  256.9   0.4   4.5e-76  256.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009299 stem=DROSOPHILA_NR_MEDIALIS line_no=251197
+Dnrmedialis_M00000011004 -          p450                 PF00067.28   3.7e-76  256.9   3.5   4.7e-76  256.5   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007883 stem=DROSOPHILA_NR_MEDIALIS line_no=212054
+Dnrmedialis_M00000005249 -          p450                 PF00067.28   4.2e-76  256.7   0.0     5e-76  256.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003690 stem=DROSOPHILA_NR_MEDIALIS line_no=104947
+Dnrmedialis_M00000003228 -          p450                 PF00067.28   8.6e-76  255.7   0.0   1.1e-66  225.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002295 stem=DROSOPHILA_NR_MEDIALIS line_no=62536
+Dnrmedialis_M00000014984 -          p450                 PF00067.28   1.8e-75  254.6   0.0   2.1e-75  254.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010723 stem=DROSOPHILA_NR_MEDIALIS line_no=293483
+Dnrmedialis_M00000014333 -          p450                 PF00067.28   2.7e-75  254.1   6.4   3.1e-75  253.9   6.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010255 stem=DROSOPHILA_NR_MEDIALIS line_no=280378
+Dnrmedialis_M00000010544 -          p450                 PF00067.28   4.5e-75  253.3   0.0   5.8e-75  252.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007563 stem=DROSOPHILA_NR_MEDIALIS line_no=201523
+Dnrmedialis_M00000017502 -          p450                 PF00067.28   6.9e-75  252.7   0.0   7.9e-75  252.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012577 stem=DROSOPHILA_NR_MEDIALIS line_no=342005
+Dnrmedialis_M00000019289 -          p450                 PF00067.28   1.4e-74  251.6   0.1   1.8e-74  251.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013862 stem=DROSOPHILA_NR_MEDIALIS line_no=376446
+Dnrmedialis_M00000001852 -          p450                 PF00067.28     2e-74  251.2   0.1   8.9e-73  245.7   0.1   2.1   1   1   1   2   2   1   1 gene=gene-G00000001299 stem=DROSOPHILA_NR_MEDIALIS line_no=36895
+Dnrmedialis_M00000009197 -          p450                 PF00067.28   2.1e-74  251.1   0.0   2.7e-74  250.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006594 stem=DROSOPHILA_NR_MEDIALIS line_no=176854
+Dnrmedialis_M00000015657 -          p450                 PF00067.28   2.2e-74  251.0   0.4   3.2e-74  250.5   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011216 stem=DROSOPHILA_NR_MEDIALIS line_no=306763
+Dnrmedialis_M00000015276 -          p450                 PF00067.28     3e-74  250.6   0.1   3.8e-74  250.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010933 stem=DROSOPHILA_NR_MEDIALIS line_no=298969
+Dnrmedialis_M00000011963 -          p450                 PF00067.28   3.8e-74  250.2   0.5     5e-74  249.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008586 stem=DROSOPHILA_NR_MEDIALIS line_no=230824
+Dnrmedialis_M00000010392 -          p450                 PF00067.28   4.7e-74  249.9   3.2   1.5e-73  248.3   2.3   1.8   1   1   1   2   2   1   1 gene=gene-G00000007464 stem=DROSOPHILA_NR_MEDIALIS line_no=198458
+Dnrmedialis_M00000014895 -          p450                 PF00067.28   9.2e-74  249.0   0.0   1.3e-73  248.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010656 stem=DROSOPHILA_NR_MEDIALIS line_no=291635
+Dnrmedialis_M00000015235 -          p450                 PF00067.28   1.3e-72  245.2   0.0   1.5e-63  215.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010907 stem=DROSOPHILA_NR_MEDIALIS line_no=298061
+Dnrmedialis_M00000005702 -          p450                 PF00067.28     1e-71  242.2   0.0   1.5e-71  241.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004020 stem=DROSOPHILA_NR_MEDIALIS line_no=113015
+Dnrmedialis_M00000015043 -          p450                 PF00067.28   2.1e-71  241.2   3.4   3.1e-45  154.9   1.4   2.0   1   1   1   2   2   2   2 gene=gene-G00000010766 stem=DROSOPHILA_NR_MEDIALIS line_no=294408
+Dnrmedialis_M00000003183 -          p450                 PF00067.28   9.4e-71  239.1   0.3   1.1e-70  238.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002262 stem=DROSOPHILA_NR_MEDIALIS line_no=61708
+Dnrmedialis_M00000013588 -          p450                 PF00067.28   5.2e-70  236.6   0.0   6.7e-70  236.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009722 stem=DROSOPHILA_NR_MEDIALIS line_no=265450
+Dnrmedialis_M00000013589 -          p450                 PF00067.28   5.2e-70  236.6   0.0   6.7e-70  236.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009722 stem=DROSOPHILA_NR_MEDIALIS line_no=265463
+Dnrmedialis_M00000001765 -          p450                 PF00067.28   4.5e-69  233.5   0.0   5.1e-69  233.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001237 stem=DROSOPHILA_NR_MEDIALIS line_no=35147
+Dnrmedialis_M00000011578 -          p450                 PF00067.28     2e-68  231.4   0.0   2.3e-68  231.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008294 stem=DROSOPHILA_NR_MEDIALIS line_no=224485
+Dnrmedialis_M00000001851 -          p450                 PF00067.28   1.2e-66  225.5   0.0   1.5e-66  225.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001299 stem=DROSOPHILA_NR_MEDIALIS line_no=36884
+Dnrmedialis_M00000001299 -          p450                 PF00067.28   3.2e-66  224.1   0.0   4.4e-66  223.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000933 stem=DROSOPHILA_NR_MEDIALIS line_no=23974
+Dnrmedialis_M00000008430 -          p450                 PF00067.28   4.4e-66  223.6   0.0   5.7e-66  223.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006013 stem=DROSOPHILA_NR_MEDIALIS line_no=162473
+Dnrmedialis_M00000001855 -          p450                 PF00067.28   5.9e-66  223.2   0.0   6.8e-66  223.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001302 stem=DROSOPHILA_NR_MEDIALIS line_no=36926
+Dnrmedialis_M00000011407 -          p450                 PF00067.28   1.8e-65  221.7   0.0   2.1e-65  221.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008172 stem=DROSOPHILA_NR_MEDIALIS line_no=220688
+Dnrmedialis_M00000008431 -          p450                 PF00067.28   3.4e-63  214.1   0.0   4.2e-63  213.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006014 stem=DROSOPHILA_NR_MEDIALIS line_no=162499
+Dnrmedialis_M00000011451 -          p450                 PF00067.28   1.7e-61  208.5   0.0   2.2e-61  208.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008204 stem=DROSOPHILA_NR_MEDIALIS line_no=221587
+Dnrmedialis_M00000009621 -          p450                 PF00067.28   1.4e-60  205.6   0.0   1.7e-60  205.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006910 stem=DROSOPHILA_NR_MEDIALIS line_no=183484
+Dnrmedialis_M00000006730 -          p450                 PF00067.28   6.6e-57  193.4   3.8   9.6e-57  192.9   3.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000004807 stem=DROSOPHILA_NR_MEDIALIS line_no=131134
+Dnrmedialis_M00000003184 -          p450                 PF00067.28   4.2e-49  167.7   0.4   5.1e-49  167.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002262 stem=DROSOPHILA_NR_MEDIALIS line_no=61733
+Dnrmedialis_M00000008778 -          p450                 PF00067.28   1.5e-46  159.3   0.8   7.8e-46  156.9   0.8   2.1   1   1   0   1   1   1   1 gene=gene-G00000006281 stem=DROSOPHILA_NR_MEDIALIS line_no=169178
+Dnrmedialis_M00000010394 -          p450                 PF00067.28   5.3e-42  144.3   2.0   2.1e-25   89.5   0.1   2.2   2   0   0   2   2   2   2 gene=gene-G00000007466 stem=DROSOPHILA_NR_MEDIALIS line_no=198510
+Dnrmedialis_M00000011961 -          p450                 PF00067.28   4.1e-40  138.0   0.7   1.6e-32  113.0   0.3   2.0   1   1   1   2   2   2   2 gene=gene-G00000008584 stem=DROSOPHILA_NR_MEDIALIS line_no=230806
+Dnrmedialis_M00000009898 -          p450                 PF00067.28   3.4e-29  102.1   1.2   2.7e-21   76.0   0.1   2.1   1   1   1   2   2   2   2 gene=gene-G00000007127 stem=DROSOPHILA_NR_MEDIALIS line_no=188263
+Dnrmedialis_M00000005703 -          p450                 PF00067.28   3.3e-23   82.3   0.0   4.9e-23   81.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004020 stem=DROSOPHILA_NR_MEDIALIS line_no=113040
+Dnrmedialis_M00000011941 -          p450                 PF00067.28   1.9e-20   73.2   0.2   2.3e-14   53.1   0.1   2.1   1   1   1   2   2   1   1 gene=gene-G00000008564 stem=DROSOPHILA_NR_MEDIALIS line_no=230490
+Dnrmedialis_M00000001856 -          p450                 PF00067.28   2.6e-12   46.4   0.0   3.3e-12   46.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001303 stem=DROSOPHILA_NR_MEDIALIS line_no=36938
+Dnrmedialis_M00000011954 -          p450                 PF00067.28   1.9e-09   36.9   0.0   2.6e-09   36.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008577 stem=DROSOPHILA_NR_MEDIALIS line_no=230744
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_NR_MEDIALIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_NR_MEDIALIS.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_NR_MEDIALIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_NR_MEDIALIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:47 2026
+# [ok]

@@ -1,0 +1,125 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Ccostata_M00000012089 -          p450                 PF00067.28    5e-113  378.4   0.6  5.6e-113  378.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010125 stem=CHYMOMYZA_COSTATA line_no=158509
+Ccostata_M00000010193 -          p450                 PF00067.28  6.4e-112  374.7   0.2  7.8e-112  374.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008457 stem=CHYMOMYZA_COSTATA line_no=138723
+Ccostata_M00000023204 -          p450                 PF00067.28  1.4e-111  373.5   1.5  1.8e-111  373.2   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000019404 stem=CHYMOMYZA_COSTATA line_no=302800
+Ccostata_M00000008904 -          p450                 PF00067.28  1.4e-110  370.3   0.3  2.4e-110  369.5   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000007379 stem=CHYMOMYZA_COSTATA line_no=121466
+Ccostata_M00000012300 -          p450                 PF00067.28  3.2e-110  369.1   0.2    4e-110  368.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010304 stem=CHYMOMYZA_COSTATA line_no=161047
+Ccostata_M00000008554 -          p450                 PF00067.28  2.8e-109  366.0   0.5  3.4e-109  365.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007085 stem=CHYMOMYZA_COSTATA line_no=116671
+Ccostata_M00000012088 -          p450                 PF00067.28  5.8e-109  364.9   0.0  7.7e-109  364.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010125 stem=CHYMOMYZA_COSTATA line_no=158480
+Ccostata_M00000008553 -          p450                 PF00067.28  1.9e-108  363.3   0.9  2.3e-108  363.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007084 stem=CHYMOMYZA_COSTATA line_no=116662
+Ccostata_M00000023768 -          p450                 PF00067.28  8.2e-107  357.9   0.0  9.3e-107  357.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019876 stem=CHYMOMYZA_COSTATA line_no=309234
+Ccostata_M00000016790 -          p450                 PF00067.28  9.6e-107  357.6   0.5  1.2e-106  357.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014113 stem=CHYMOMYZA_COSTATA line_no=213208
+Ccostata_M00000000542 -          p450                 PF00067.28    1e-105  354.3   0.0  1.2e-105  354.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000433 stem=CHYMOMYZA_COSTATA line_no=8354
+Ccostata_M00000016963 -          p450                 PF00067.28  2.3e-105  353.1   0.2  2.5e-105  352.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014255 stem=CHYMOMYZA_COSTATA line_no=215407
+Ccostata_M00000010194 -          p450                 PF00067.28  1.6e-104  350.3   0.2    2e-104  350.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008458 stem=CHYMOMYZA_COSTATA line_no=138739
+Ccostata_M00000008556 -          p450                 PF00067.28  1.4e-103  347.2   0.0  1.7e-103  346.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007087 stem=CHYMOMYZA_COSTATA line_no=116689
+Ccostata_M00000008558 -          p450                 PF00067.28  1.4e-103  347.2   0.0  1.7e-103  346.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007089 stem=CHYMOMYZA_COSTATA line_no=116707
+Ccostata_M00000017351 -          p450                 PF00067.28  8.3e-103  344.7   1.8  9.2e-103  344.5   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014591 stem=CHYMOMYZA_COSTATA line_no=219451
+Ccostata_M00000018500 -          p450                 PF00067.28  1.3e-102  344.0   0.1  1.5e-102  343.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015573 stem=CHYMOMYZA_COSTATA line_no=233754
+Ccostata_M00000001849 -          p450                 PF00067.28  2.2e-102  343.2   1.7     2e-82  277.4   0.5   2.0   1   1   1   2   2   2   2 gene=gene-G00000001485 stem=CHYMOMYZA_COSTATA line_no=29356
+Ccostata_M00000008559 -          p450                 PF00067.28  6.3e-102  341.8   1.0  7.2e-102  341.6   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007090 stem=CHYMOMYZA_COSTATA line_no=116716
+Ccostata_M00000016198 -          p450                 PF00067.28  3.2e-101  339.4   1.3  3.5e-101  339.3   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013596 stem=CHYMOMYZA_COSTATA line_no=206679
+Ccostata_M00000008555 -          p450                 PF00067.28  3.3e-101  339.4   0.0  4.2e-101  339.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007086 stem=CHYMOMYZA_COSTATA line_no=116680
+Ccostata_M00000008557 -          p450                 PF00067.28  3.3e-101  339.4   0.0  4.2e-101  339.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007088 stem=CHYMOMYZA_COSTATA line_no=116698
+Ccostata_M00000017349 -          p450                 PF00067.28  6.1e-101  338.5   1.4  6.8e-101  338.4   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014589 stem=CHYMOMYZA_COSTATA line_no=219430
+Ccostata_M00000018501 -          p450                 PF00067.28    2e-100  336.8   0.1  2.2e-100  336.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015574 stem=CHYMOMYZA_COSTATA line_no=233763
+Ccostata_M00000008560 -          p450                 PF00067.28  2.6e-100  336.4   0.6    3e-100  336.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007091 stem=CHYMOMYZA_COSTATA line_no=116725
+Ccostata_M00000008564 -          p450                 PF00067.28  3.8e-100  335.9   0.3  4.7e-100  335.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007095 stem=CHYMOMYZA_COSTATA line_no=116758
+Ccostata_M00000001851 -          p450                 PF00067.28  7.5e-100  334.9   0.3  9.1e-100  334.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001487 stem=CHYMOMYZA_COSTATA line_no=29389
+Ccostata_M00000001852 -          p450                 PF00067.28   6.9e-99  331.7   0.2   8.3e-99  331.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001488 stem=CHYMOMYZA_COSTATA line_no=29404
+Ccostata_M00000008561 -          p450                 PF00067.28   1.7e-98  330.4   0.9   1.9e-98  330.3   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007092 stem=CHYMOMYZA_COSTATA line_no=116734
+Ccostata_M00000006105 -          p450                 PF00067.28   1.9e-98  330.3   7.3   5.1e-79  266.2   1.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000005020 stem=CHYMOMYZA_COSTATA line_no=87314
+Ccostata_M00000017348 -          p450                 PF00067.28   2.4e-98  330.0   1.8   2.9e-98  329.7   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014588 stem=CHYMOMYZA_COSTATA line_no=219421
+Ccostata_M00000008562 -          p450                 PF00067.28   2.6e-98  329.8   0.3   3.1e-98  329.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007093 stem=CHYMOMYZA_COSTATA line_no=116743
+Ccostata_M00000000402 -          p450                 PF00067.28     1e-97  327.9   0.2   1.3e-97  327.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000316 stem=CHYMOMYZA_COSTATA line_no=6519
+Ccostata_M00000015936 -          p450                 PF00067.28   1.9e-97  327.0   0.1   2.4e-65  221.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013363 stem=CHYMOMYZA_COSTATA line_no=204006
+Ccostata_M00000000357 -          p450                 PF00067.28   3.2e-95  319.6   0.1   3.6e-95  319.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000276 stem=CHYMOMYZA_COSTATA line_no=6012
+Ccostata_M00000001850 -          p450                 PF00067.28   3.8e-95  319.4   0.6   4.8e-95  319.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001486 stem=CHYMOMYZA_COSTATA line_no=29374
+Ccostata_M00000010178 -          p450                 PF00067.28   3.5e-94  316.2   0.1   4.9e-94  315.7   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000008445 stem=CHYMOMYZA_COSTATA line_no=138463
+Ccostata_M00000010192 -          p450                 PF00067.28   1.2e-93  314.5   0.0   1.4e-93  314.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008456 stem=CHYMOMYZA_COSTATA line_no=138708
+Ccostata_M00000008563 -          p450                 PF00067.28   6.5e-93  312.0   0.5   7.7e-93  311.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007094 stem=CHYMOMYZA_COSTATA line_no=116752
+Ccostata_M00000008586 -          p450                 PF00067.28   1.8e-92  310.6   0.1   2.3e-92  310.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007116 stem=CHYMOMYZA_COSTATA line_no=116973
+Ccostata_M00000024924 -          p450                 PF00067.28   4.4e-92  309.3   3.6   5.4e-92  309.0   3.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000020869 stem=CHYMOMYZA_COSTATA line_no=324661
+Ccostata_M00000009936 -          p450                 PF00067.28   4.7e-91  305.9   0.0   5.6e-91  305.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008230 stem=CHYMOMYZA_COSTATA line_no=136024
+Ccostata_M00000018601 -          p450                 PF00067.28   1.6e-89  300.8   0.2     2e-89  300.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015653 stem=CHYMOMYZA_COSTATA line_no=235342
+Ccostata_M00000013938 -          p450                 PF00067.28   2.7e-89  300.1   0.2   3.3e-89  299.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011659 stem=CHYMOMYZA_COSTATA line_no=180143
+Ccostata_M00000000404 -          p450                 PF00067.28   4.2e-89  299.5   0.2     5e-89  299.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000318 stem=CHYMOMYZA_COSTATA line_no=6558
+Ccostata_M00000012301 -          p450                 PF00067.28   4.3e-89  299.4   0.0   4.9e-89  299.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010305 stem=CHYMOMYZA_COSTATA line_no=161067
+Ccostata_M00000009988 -          p450                 PF00067.28   1.3e-88  297.9   0.1   1.5e-88  297.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008276 stem=CHYMOMYZA_COSTATA line_no=136483
+Ccostata_M00000020292 -          p450                 PF00067.28     4e-88  296.3   6.0   4.7e-88  296.0   6.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017016 stem=CHYMOMYZA_COSTATA line_no=263131
+Ccostata_M00000013937 -          p450                 PF00067.28   4.4e-88  296.1   0.1   5.5e-88  295.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011658 stem=CHYMOMYZA_COSTATA line_no=180131
+Ccostata_M00000020561 -          p450                 PF00067.28   6.9e-88  295.5   0.0   8.5e-88  295.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017227 stem=CHYMOMYZA_COSTATA line_no=267837
+Ccostata_M00000020290 -          p450                 PF00067.28   1.4e-87  294.4   5.8   1.7e-87  294.2   5.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000017014 stem=CHYMOMYZA_COSTATA line_no=263107
+Ccostata_M00000020291 -          p450                 PF00067.28   1.6e-87  294.3   6.9   1.9e-87  294.0   6.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000017015 stem=CHYMOMYZA_COSTATA line_no=263119
+Ccostata_M00000013950 -          p450                 PF00067.28   7.3e-86  288.8   1.0   8.9e-86  288.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011670 stem=CHYMOMYZA_COSTATA line_no=180270
+Ccostata_M00000013939 -          p450                 PF00067.28   1.2e-85  288.0   0.1   1.7e-85  287.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011660 stem=CHYMOMYZA_COSTATA line_no=180155
+Ccostata_M00000000405 -          p450                 PF00067.28   3.3e-85  286.6   0.1   3.9e-85  286.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000318 stem=CHYMOMYZA_COSTATA line_no=6569
+Ccostata_M00000003162 -          p450                 PF00067.28   3.8e-85  286.4   3.7   4.7e-85  286.1   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002567 stem=CHYMOMYZA_COSTATA line_no=48379
+Ccostata_M00000018944 -          p450                 PF00067.28   8.5e-85  285.3   0.0     1e-84  285.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015950 stem=CHYMOMYZA_COSTATA line_no=239812
+Ccostata_M00000006046 -          p450                 PF00067.28   1.3e-84  284.6   0.0   1.8e-84  284.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004972 stem=CHYMOMYZA_COSTATA line_no=86262
+Ccostata_M00000008587 -          p450                 PF00067.28   5.6e-84  282.6   0.0   6.8e-84  282.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007117 stem=CHYMOMYZA_COSTATA line_no=116996
+Ccostata_M00000014967 -          p450                 PF00067.28   6.2e-84  282.4   0.2   7.5e-84  282.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012528 stem=CHYMOMYZA_COSTATA line_no=190996
+Ccostata_M00000018945 -          p450                 PF00067.28     9e-84  281.9   0.2     1e-83  281.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015951 stem=CHYMOMYZA_COSTATA line_no=239825
+Ccostata_M00000014968 -          p450                 PF00067.28   3.3e-83  280.1   0.0   4.5e-83  279.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012529 stem=CHYMOMYZA_COSTATA line_no=191011
+Ccostata_M00000023891 -          p450                 PF00067.28   5.1e-83  279.4   0.0   5.7e-83  279.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019988 stem=CHYMOMYZA_COSTATA line_no=310535
+Ccostata_M00000014964 -          p450                 PF00067.28   5.6e-83  279.3   0.0   7.1e-83  278.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012525 stem=CHYMOMYZA_COSTATA line_no=190951
+Ccostata_M00000014965 -          p450                 PF00067.28     1e-81  275.1   0.5   1.3e-81  274.7   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000012526 stem=CHYMOMYZA_COSTATA line_no=190966
+Ccostata_M00000003161 -          p450                 PF00067.28   1.3e-81  274.7   3.1   1.7e-81  274.4   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002566 stem=CHYMOMYZA_COSTATA line_no=48364
+Ccostata_M00000017347 -          p450                 PF00067.28   2.1e-80  270.8   2.5   2.2e-76  257.6   1.3   3.0   1   1   1   2   2   1   1 gene=gene-G00000014587 stem=CHYMOMYZA_COSTATA line_no=219409
+Ccostata_M00000005294 -          p450                 PF00067.28   2.4e-80  270.6   4.3   2.8e-80  270.4   4.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004360 stem=CHYMOMYZA_COSTATA line_no=74793
+Ccostata_M00000006033 -          p450                 PF00067.28   3.9e-80  269.9   0.0     5e-80  269.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004963 stem=CHYMOMYZA_COSTATA line_no=86032
+Ccostata_M00000014963 -          p450                 PF00067.28   1.2e-78  265.0   0.0   1.5e-78  264.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012524 stem=CHYMOMYZA_COSTATA line_no=190936
+Ccostata_M00000020369 -          p450                 PF00067.28     2e-78  264.3   0.0   2.3e-78  264.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000017083 stem=CHYMOMYZA_COSTATA line_no=264452
+Ccostata_M00000006770 -          p450                 PF00067.28   5.1e-78  262.9   2.7     7e-78  262.5   2.7   1.2   1   0   0   1   1   1   1 gene=gene-G00000005616 stem=CHYMOMYZA_COSTATA line_no=94111
+Ccostata_M00000022109 -          p450                 PF00067.28   5.7e-78  262.8   0.1   6.9e-78  262.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018543 stem=CHYMOMYZA_COSTATA line_no=284979
+Ccostata_M00000006111 -          p450                 PF00067.28   2.7e-77  260.5   0.4   3.7e-77  260.1   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000005026 stem=CHYMOMYZA_COSTATA line_no=87392
+Ccostata_M00000001469 -          p450                 PF00067.28   3.5e-77  260.2   1.3   4.4e-77  259.9   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001191 stem=CHYMOMYZA_COSTATA line_no=23217
+Ccostata_M00000006107 -          p450                 PF00067.28     8e-77  259.0   1.1   1.1e-76  258.5   1.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000005022 stem=CHYMOMYZA_COSTATA line_no=87345
+Ccostata_M00000020729 -          p450                 PF00067.28   1.4e-76  258.2   0.1   1.7e-76  257.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017368 stem=CHYMOMYZA_COSTATA line_no=270524
+Ccostata_M00000001470 -          p450                 PF00067.28   2.3e-76  257.4   0.9   2.8e-76  257.2   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001192 stem=CHYMOMYZA_COSTATA line_no=23232
+Ccostata_M00000024509 -          p450                 PF00067.28   2.8e-76  257.2   0.1   1.3e-65  222.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000020505 stem=CHYMOMYZA_COSTATA line_no=319332
+Ccostata_M00000010049 -          p450                 PF00067.28   4.3e-76  256.6   0.0   5.1e-76  256.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008327 stem=CHYMOMYZA_COSTATA line_no=137072
+Ccostata_M00000016627 -          p450                 PF00067.28     5e-76  256.4   0.2   5.9e-76  256.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013969 stem=CHYMOMYZA_COSTATA line_no=211141
+Ccostata_M00000000116 -          p450                 PF00067.28   1.4e-75  254.9   0.2   1.8e-75  254.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000092 stem=CHYMOMYZA_COSTATA line_no=1958
+Ccostata_M00000000115 -          p450                 PF00067.28   1.7e-75  254.6   0.2   2.1e-75  254.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000092 stem=CHYMOMYZA_COSTATA line_no=1950
+Ccostata_M00000001367 -          p450                 PF00067.28     2e-75  254.4   0.0   2.4e-75  254.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001108 stem=CHYMOMYZA_COSTATA line_no=21169
+Ccostata_M00000006106 -          p450                 PF00067.28   2.3e-75  254.2   1.5     3e-75  253.8   1.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000005021 stem=CHYMOMYZA_COSTATA line_no=87330
+Ccostata_M00000020368 -          p450                 PF00067.28     3e-75  253.8   0.0   3.4e-75  253.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017083 stem=CHYMOMYZA_COSTATA line_no=264420
+Ccostata_M00000000090 -          p450                 PF00067.28   7.2e-75  252.5   0.1   8.5e-75  252.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000075 stem=CHYMOMYZA_COSTATA line_no=1363
+Ccostata_M00000001471 -          p450                 PF00067.28   6.1e-74  249.5   2.0   7.3e-74  249.2   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001193 stem=CHYMOMYZA_COSTATA line_no=23247
+Ccostata_M00000001472 -          p450                 PF00067.28   1.5e-73  248.2   2.4   1.8e-73  247.9   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001194 stem=CHYMOMYZA_COSTATA line_no=23262
+Ccostata_M00000001473 -          p450                 PF00067.28   2.2e-73  247.7   2.0   2.6e-73  247.4   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001195 stem=CHYMOMYZA_COSTATA line_no=23277
+Ccostata_M00000006110 -          p450                 PF00067.28   3.8e-73  246.9   0.4   4.6e-73  246.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005025 stem=CHYMOMYZA_COSTATA line_no=87380
+Ccostata_M00000020134 -          p450                 PF00067.28   4.6e-73  246.6   0.0   5.5e-73  246.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016882 stem=CHYMOMYZA_COSTATA line_no=260314
+Ccostata_M00000000403 -          p450                 PF00067.28   3.8e-70  237.0   3.3   5.4e-70  236.5   3.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000000317 stem=CHYMOMYZA_COSTATA line_no=6531
+Ccostata_M00000003561 -          p450                 PF00067.28   1.7e-69  234.9   0.2   2.3e-69  234.4   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000002900 stem=CHYMOMYZA_COSTATA line_no=54026
+Ccostata_M00000017614 -          p450                 PF00067.28   1.1e-67  228.8   0.0   1.5e-67  228.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014824 stem=CHYMOMYZA_COSTATA line_no=220810
+Ccostata_M00000008551 -          p450                 PF00067.28   1.3e-66  225.3   0.3   1.6e-66  225.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007082 stem=CHYMOMYZA_COSTATA line_no=116656
+Ccostata_M00000018946 -          p450                 PF00067.28   6.7e-66  223.0   0.0   8.7e-66  222.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015952 stem=CHYMOMYZA_COSTATA line_no=239831
+Ccostata_M00000006135 -          p450                 PF00067.28   9.5e-65  219.2   0.0   1.1e-64  219.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005047 stem=CHYMOMYZA_COSTATA line_no=87641
+Ccostata_M00000017615 -          p450                 PF00067.28   2.2e-64  218.0   0.0   2.8e-64  217.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014825 stem=CHYMOMYZA_COSTATA line_no=220831
+Ccostata_M00000002788 -          p450                 PF00067.28   1.2e-63  215.6   0.0   1.4e-63  215.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002258 stem=CHYMOMYZA_COSTATA line_no=42556
+Ccostata_M00000006108 -          p450                 PF00067.28   9.2e-63  212.6   0.4   1.5e-62  211.9   0.3   1.3   1   1   0   1   1   1   1 gene=gene-G00000005023 stem=CHYMOMYZA_COSTATA line_no=87360
+Ccostata_M00000019813 -          p450                 PF00067.28   8.3e-62  209.5   0.0     1e-61  209.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016655 stem=CHYMOMYZA_COSTATA line_no=253647
+Ccostata_M00000010945 -          p450                 PF00067.28   8.2e-60  202.9   2.8   1.1e-59  202.5   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000009116 stem=CHYMOMYZA_COSTATA line_no=146566
+Ccostata_M00000022651 -          p450                 PF00067.28   4.1e-57  194.0   0.0   9.8e-41  140.0   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000018956 stem=CHYMOMYZA_COSTATA line_no=294211
+Ccostata_M00000014966 -          p450                 PF00067.28   5.9e-56  190.2   0.3   6.1e-29  101.1   0.0   2.1   1   1   1   2   2   2   2 gene=gene-G00000012527 stem=CHYMOMYZA_COSTATA line_no=190981
+Ccostata_M00000001848 -          p450                 PF00067.28     4e-51  174.3   0.1   4.9e-51  174.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001484 stem=CHYMOMYZA_COSTATA line_no=29341
+Ccostata_M00000024511 -          p450                 PF00067.28     1e-47  163.0   0.0   1.5e-47  162.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000020507 stem=CHYMOMYZA_COSTATA line_no=319380
+Ccostata_M00000014962 -          p450                 PF00067.28   3.2e-43  148.2   0.7   7.1e-43  147.1   0.7   1.5   1   1   0   1   1   1   1 gene=gene-G00000012523 stem=CHYMOMYZA_COSTATA line_no=190915
+Ccostata_M00000006048 -          p450                 PF00067.28   3.6e-34  118.4   0.1     4e-34  118.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004973 stem=CHYMOMYZA_COSTATA line_no=86291
+Ccostata_M00000003294 -          p450                 PF00067.28   1.6e-20   73.4   0.0   1.9e-20   73.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002676 stem=CHYMOMYZA_COSTATA line_no=50402
+Ccostata_M00000006047 -          p450                 PF00067.28   3.8e-16   58.9   0.0   4.4e-16   58.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004973 stem=CHYMOMYZA_COSTATA line_no=86280
+Ccostata_M00000008588 -          p450                 PF00067.28   1.5e-07   30.6   0.0   1.6e-07   30.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007118 stem=CHYMOMYZA_COSTATA line_no=117026
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/CHYMOMYZA_COSTATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_COSTATA.tbl --domtblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_COSTATA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/CHYMOMYZA_COSTATA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:19 2026
+# [ok]

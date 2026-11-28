@@ -1,0 +1,115 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dcognata_M00000016465 -          p450                 PF00067.28  5.1e-219  727.9   5.6  4.1e-111  372.1   0.3   2.0   1   1   1   2   2   2   2 gene=gene-G00000011769 stem=DROSOPHILA_COGNATA line_no=320083
+Dcognata_M00000005466 -          p450                 PF00067.28  1.5e-182  607.6   1.5   1.3e-90  304.5   0.2   2.1   2   0   0   2   2   2   2 gene=gene-G00000003879 stem=DROSOPHILA_COGNATA line_no=106105
+Dcognata_M00000015987 -          p450                 PF00067.28  9.9e-166  552.2   0.0   1.6e-82  277.8   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000011433 stem=DROSOPHILA_COGNATA line_no=310821
+Dcognata_M00000017419 -          p450                 PF00067.28  8.8e-152  506.2  20.6   1.8e-82  277.7   6.2   3.1   3   0   0   3   3   2   2 gene=gene-G00000012352 stem=DROSOPHILA_COGNATA line_no=345487
+Dcognata_M00000017437 -          p450                 PF00067.28  4.1e-115  385.3   0.3  5.5e-115  384.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012367 stem=DROSOPHILA_COGNATA line_no=345875
+Dcognata_M00000014738 -          p450                 PF00067.28  4.1e-114  382.0   0.5  4.7e-114  381.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010541 stem=DROSOPHILA_COGNATA line_no=284152
+Dcognata_M00000016463 -          p450                 PF00067.28  1.2e-113  380.5   1.4  1.6e-113  380.1   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011767 stem=DROSOPHILA_COGNATA line_no=320065
+Dcognata_M00000017444 -          p450                 PF00067.28  1.3e-113  380.4   0.8  1.7e-113  379.9   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012374 stem=DROSOPHILA_COGNATA line_no=345928
+Dcognata_M00000017442 -          p450                 PF00067.28  5.1e-113  378.4   0.6  7.2e-113  377.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012372 stem=DROSOPHILA_COGNATA line_no=345914
+Dcognata_M00000016462 -          p450                 PF00067.28  7.6e-113  377.8   0.4    1e-112  377.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011766 stem=DROSOPHILA_COGNATA line_no=320056
+Dcognata_M00000017436 -          p450                 PF00067.28  9.7e-113  377.5   0.4  1.4e-112  377.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012366 stem=DROSOPHILA_COGNATA line_no=345866
+Dcognata_M00000017445 -          p450                 PF00067.28  1.7e-112  376.7   0.4  2.2e-112  376.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012375 stem=DROSOPHILA_COGNATA line_no=345935
+Dcognata_M00000017441 -          p450                 PF00067.28  4.3e-112  375.3   0.7  5.9e-112  374.9   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012371 stem=DROSOPHILA_COGNATA line_no=345907
+Dcognata_M00000017438 -          p450                 PF00067.28  4.5e-112  375.3   0.7    6e-112  374.9   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012368 stem=DROSOPHILA_COGNATA line_no=345886
+Dcognata_M00000017439 -          p450                 PF00067.28  9.1e-112  374.3   0.2  1.2e-111  373.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012369 stem=DROSOPHILA_COGNATA line_no=345893
+Dcognata_M00000016464 -          p450                 PF00067.28  2.5e-111  372.8   0.7  3.6e-111  372.3   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000011768 stem=DROSOPHILA_COGNATA line_no=320074
+Dcognata_M00000017443 -          p450                 PF00067.28  2.5e-111  372.8   0.7  3.6e-111  372.3   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000012373 stem=DROSOPHILA_COGNATA line_no=345921
+Dcognata_M00000016461 -          p450                 PF00067.28  4.9e-111  371.9   0.4  6.9e-111  371.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011765 stem=DROSOPHILA_COGNATA line_no=320047
+Dcognata_M00000014737 -          p450                 PF00067.28  5.6e-111  371.7   0.0  6.4e-111  371.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010541 stem=DROSOPHILA_COGNATA line_no=284139
+Dcognata_M00000017440 -          p450                 PF00067.28  8.5e-111  371.1   0.2  1.1e-110  370.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012370 stem=DROSOPHILA_COGNATA line_no=345900
+Dcognata_M00000016460 -          p450                 PF00067.28  8.7e-111  371.0   0.4  1.2e-110  370.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011764 stem=DROSOPHILA_COGNATA line_no=320038
+Dcognata_M00000019139 -          p450                 PF00067.28  4.4e-110  368.7   0.2  5.4e-110  368.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013633 stem=DROSOPHILA_COGNATA line_no=378384
+Dcognata_M00000006101 -          p450                 PF00067.28  1.2e-109  367.3   0.1  1.5e-109  367.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004315 stem=DROSOPHILA_COGNATA line_no=119107
+Dcognata_M00000002096 -          p450                 PF00067.28  1.3e-107  360.6   0.0  1.5e-107  360.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001490 stem=DROSOPHILA_COGNATA line_no=40735
+Dcognata_M00000019072 -          p450                 PF00067.28  1.9e-105  353.4   0.5  2.2e-105  353.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013576 stem=DROSOPHILA_COGNATA line_no=377351
+Dcognata_M00000019075 -          p450                 PF00067.28  5.9e-105  351.8   0.2    8e-105  351.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013579 stem=DROSOPHILA_COGNATA line_no=377374
+Dcognata_M00000019077 -          p450                 PF00067.28  7.9e-105  351.4   0.5  1.1e-104  350.9   0.1   1.4   2   0   0   2   2   1   1 gene=gene-G00000013581 stem=DROSOPHILA_COGNATA line_no=377388
+Dcognata_M00000019076 -          p450                 PF00067.28  1.1e-104  350.9   0.1  1.2e-104  350.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013580 stem=DROSOPHILA_COGNATA line_no=377381
+Dcognata_M00000019071 -          p450                 PF00067.28  2.9e-104  349.5   1.1  3.3e-104  349.3   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013575 stem=DROSOPHILA_COGNATA line_no=377342
+Dcognata_M00000019074 -          p450                 PF00067.28  1.4e-103  347.3   1.1  1.4e-103  347.3   0.2   1.4   2   0   0   2   2   1   1 gene=gene-G00000013578 stem=DROSOPHILA_COGNATA line_no=377367
+Dcognata_M00000019073 -          p450                 PF00067.28  1.9e-103  346.9   0.7  2.3e-103  346.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000013577 stem=DROSOPHILA_COGNATA line_no=377360
+Dcognata_M00000014771 -          p450                 PF00067.28  2.1e-102  343.4   0.3  2.5e-102  343.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010568 stem=DROSOPHILA_COGNATA line_no=284682
+Dcognata_M00000018971 -          p450                 PF00067.28    5e-102  342.2   0.1  6.5e-102  341.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013501 stem=DROSOPHILA_COGNATA line_no=375699
+Dcognata_M00000006650 -          p450                 PF00067.28   2.8e-99  333.1   0.0   3.4e-99  332.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004682 stem=DROSOPHILA_COGNATA line_no=130203
+Dcognata_M00000009237 -          p450                 PF00067.28   4.5e-97  325.8   0.2   5.4e-97  325.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006582 stem=DROSOPHILA_COGNATA line_no=178517
+Dcognata_M00000013680 -          p450                 PF00067.28     9e-96  321.5   0.9   1.1e-95  321.3   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009778 stem=DROSOPHILA_COGNATA line_no=264060
+Dcognata_M00000020651 -          p450                 PF00067.28   1.8e-95  320.5   0.3     4e-64  217.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014722 stem=DROSOPHILA_COGNATA line_no=406619
+Dcognata_M00000001160 -          p450                 PF00067.28     3e-95  319.8   0.2   3.5e-95  319.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000808 stem=DROSOPHILA_COGNATA line_no=22807
+Dcognata_M00000019096 -          p450                 PF00067.28   3.7e-95  319.5   0.1     5e-95  319.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013600 stem=DROSOPHILA_COGNATA line_no=377709
+Dcognata_M00000019091 -          p450                 PF00067.28     7e-95  318.6   0.1   8.6e-95  318.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013595 stem=DROSOPHILA_COGNATA line_no=377606
+Dcognata_M00000019094 -          p450                 PF00067.28   1.2e-94  317.9   0.0   1.4e-94  317.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013598 stem=DROSOPHILA_COGNATA line_no=377656
+Dcognata_M00000013681 -          p450                 PF00067.28   1.5e-94  317.5   0.6   1.8e-94  317.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009778 stem=DROSOPHILA_COGNATA line_no=264079
+Dcognata_M00000019895 -          p450                 PF00067.28   1.9e-94  317.2   0.1   2.4e-94  316.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014179 stem=DROSOPHILA_COGNATA line_no=392521
+Dcognata_M00000019078 -          p450                 PF00067.28   3.6e-94  316.3   0.0   4.1e-94  316.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013582 stem=DROSOPHILA_COGNATA line_no=377397
+Dcognata_M00000019093 -          p450                 PF00067.28   1.4e-93  314.3   0.0   1.7e-93  314.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013597 stem=DROSOPHILA_COGNATA line_no=377635
+Dcognata_M00000019893 -          p450                 PF00067.28   8.8e-93  311.7   0.9   1.1e-92  311.4   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000014177 stem=DROSOPHILA_COGNATA line_no=392501
+Dcognata_M00000019894 -          p450                 PF00067.28   1.5e-92  311.0   0.3   1.8e-92  310.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014178 stem=DROSOPHILA_COGNATA line_no=392511
+Dcognata_M00000019541 -          p450                 PF00067.28   1.6e-92  310.8   0.0   1.9e-92  310.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013928 stem=DROSOPHILA_COGNATA line_no=385733
+Dcognata_M00000008653 -          p450                 PF00067.28   5.6e-92  309.0   0.0   1.1e-91  308.1   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000006144 stem=DROSOPHILA_COGNATA line_no=168348
+Dcognata_M00000015497 -          p450                 PF00067.28   7.1e-92  308.7   0.0   9.4e-92  308.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011069 stem=DROSOPHILA_COGNATA line_no=301313
+Dcognata_M00000000813 -          p450                 PF00067.28   1.6e-91  307.5   0.1     2e-91  307.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000563 stem=DROSOPHILA_COGNATA line_no=15951
+Dcognata_M00000005468 -          p450                 PF00067.28   7.5e-90  302.0   0.1   1.1e-89  301.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000003881 stem=DROSOPHILA_COGNATA line_no=106146
+Dcognata_M00000017507 -          p450                 PF00067.28   7.8e-88  295.4   1.0     1e-87  295.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012407 stem=DROSOPHILA_COGNATA line_no=347902
+Dcognata_M00000006100 -          p450                 PF00067.28   4.5e-87  292.9   0.0   5.6e-87  292.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004314 stem=DROSOPHILA_COGNATA line_no=119093
+Dcognata_M00000007116 -          p450                 PF00067.28   1.2e-86  291.5   0.4   1.3e-86  291.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005042 stem=DROSOPHILA_COGNATA line_no=138198
+Dcognata_M00000019095 -          p450                 PF00067.28   1.6e-86  291.1   0.0   1.9e-86  290.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013599 stem=DROSOPHILA_COGNATA line_no=377677
+Dcognata_M00000006056 -          p450                 PF00067.28   2.7e-86  290.3   0.0   3.4e-86  290.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004285 stem=DROSOPHILA_COGNATA line_no=118396
+Dcognata_M00000019180 -          p450                 PF00067.28     1e-85  288.4   4.8   1.1e-85  288.2   4.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013668 stem=DROSOPHILA_COGNATA line_no=378999
+Dcognata_M00000019181 -          p450                 PF00067.28   1.1e-85  288.2   4.8   1.3e-85  288.0   4.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013668 stem=DROSOPHILA_COGNATA line_no=379028
+Dcognata_M00000009410 -          p450                 PF00067.28   1.3e-85  288.0   0.0   1.6e-85  287.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006719 stem=DROSOPHILA_COGNATA line_no=181535
+Dcognata_M00000006057 -          p450                 PF00067.28   1.5e-85  287.8   0.0   1.8e-85  287.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004286 stem=DROSOPHILA_COGNATA line_no=118408
+Dcognata_M00000003538 -          p450                 PF00067.28   6.4e-85  285.8   2.5   7.6e-85  285.5   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002491 stem=DROSOPHILA_COGNATA line_no=69083
+Dcognata_M00000017421 -          p450                 PF00067.28   1.5e-84  284.6   6.5   1.9e-84  284.2   6.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000012354 stem=DROSOPHILA_COGNATA line_no=345512
+Dcognata_M00000003537 -          p450                 PF00067.28   8.4e-84  282.1   3.1     1e-83  281.8   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002490 stem=DROSOPHILA_COGNATA line_no=69066
+Dcognata_M00000003571 -          p450                 PF00067.28   6.7e-83  279.1   0.0   9.2e-83  278.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002514 stem=DROSOPHILA_COGNATA line_no=70031
+Dcognata_M00000015542 -          p450                 PF00067.28   2.6e-82  277.1   0.0     3e-82  276.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011105 stem=DROSOPHILA_COGNATA line_no=301848
+Dcognata_M00000011420 -          p450                 PF00067.28   2.5e-81  273.9   0.1   2.9e-81  273.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008096 stem=DROSOPHILA_COGNATA line_no=221916
+Dcognata_M00000018536 -          p450                 PF00067.28   7.2e-81  272.4   0.0   8.5e-81  272.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013167 stem=DROSOPHILA_COGNATA line_no=367318
+Dcognata_M00000016970 -          p450                 PF00067.28   2.3e-80  270.7   2.4   2.8e-80  270.4   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012069 stem=DROSOPHILA_COGNATA line_no=334959
+Dcognata_M00000016969 -          p450                 PF00067.28   6.9e-78  262.6   2.4   8.5e-78  262.3   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012068 stem=DROSOPHILA_COGNATA line_no=334935
+Dcognata_M00000003116 -          p450                 PF00067.28   1.9e-76  257.8   0.0     2e-67  228.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002210 stem=DROSOPHILA_COGNATA line_no=60628
+Dcognata_M00000009612 -          p450                 PF00067.28   2.3e-76  257.6   0.0   2.7e-76  257.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006857 stem=DROSOPHILA_COGNATA line_no=186193
+Dcognata_M00000018124 -          p450                 PF00067.28   3.2e-76  257.1   0.3   3.7e-76  256.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012848 stem=DROSOPHILA_COGNATA line_no=360073
+Dcognata_M00000017987 -          p450                 PF00067.28   6.8e-76  256.0   7.3   7.8e-76  255.8   7.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012753 stem=DROSOPHILA_COGNATA line_no=357732
+Dcognata_M00000016968 -          p450                 PF00067.28   8.7e-76  255.6   0.6   1.1e-75  255.3   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000012067 stem=DROSOPHILA_COGNATA line_no=334911
+Dcognata_M00000017418 -          p450                 PF00067.28   1.4e-75  255.0   4.4   1.8e-75  254.6   4.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012351 stem=DROSOPHILA_COGNATA line_no=345474
+Dcognata_M00000010323 -          p450                 PF00067.28   9.2e-75  252.3   0.1     1e-74  252.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007328 stem=DROSOPHILA_COGNATA line_no=200518
+Dcognata_M00000017215 -          p450                 PF00067.28   1.3e-74  251.8   0.0   1.6e-74  251.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012231 stem=DROSOPHILA_COGNATA line_no=339983
+Dcognata_M00000009241 -          p450                 PF00067.28     2e-74  251.2   0.4   2.4e-74  250.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006586 stem=DROSOPHILA_COGNATA line_no=178589
+Dcognata_M00000001408 -          p450                 PF00067.28   7.7e-74  249.2   0.0   9.8e-74  248.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000992 stem=DROSOPHILA_COGNATA line_no=27458
+Dcognata_M00000008919 -          p450                 PF00067.28     9e-74  249.0   0.2   1.3e-73  248.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000006350 stem=DROSOPHILA_COGNATA line_no=172575
+Dcognata_M00000019070 -          p450                 PF00067.28   1.6e-73  248.1   0.5   2.1e-73  247.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013574 stem=DROSOPHILA_COGNATA line_no=377334
+Dcognata_M00000008920 -          p450                 PF00067.28   1.7e-73  248.1   0.2   2.4e-73  247.6   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000006350 stem=DROSOPHILA_COGNATA line_no=172586
+Dcognata_M00000006246 -          p450                 PF00067.28   9.8e-72  242.3   0.1   1.4e-71  241.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004431 stem=DROSOPHILA_COGNATA line_no=121568
+Dcognata_M00000012287 -          p450                 PF00067.28   2.1e-71  241.2   0.0     3e-62  211.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008761 stem=DROSOPHILA_COGNATA line_no=237717
+Dcognata_M00000003070 -          p450                 PF00067.28   4.8e-71  240.0   0.2   5.9e-71  239.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002176 stem=DROSOPHILA_COGNATA line_no=59790
+Dcognata_M00000005557 -          p450                 PF00067.28   3.9e-70  237.0   0.0   4.4e-70  236.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003945 stem=DROSOPHILA_COGNATA line_no=107916
+Dcognata_M00000011358 -          p450                 PF00067.28   4.4e-70  236.9   4.1     6e-44  150.7   1.6   2.0   1   1   1   2   2   2   2 gene=gene-G00000008052 stem=DROSOPHILA_COGNATA line_no=220925
+Dcognata_M00000019460 -          p450                 PF00067.28   9.6e-70  235.7   0.0   1.1e-69  235.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013871 stem=DROSOPHILA_COGNATA line_no=383805
+Dcognata_M00000014200 -          p450                 PF00067.28   4.3e-69  233.6   0.0   6.7e-69  232.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010147 stem=DROSOPHILA_COGNATA line_no=274760
+Dcognata_M00000012849 -          p450                 PF00067.28   1.8e-66  224.9   0.0   2.3e-66  224.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009172 stem=DROSOPHILA_COGNATA line_no=247687
+Dcognata_M00000016411 -          p450                 PF00067.28   5.4e-66  223.4   0.0   7.3e-66  222.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011733 stem=DROSOPHILA_COGNATA line_no=319025
+Dcognata_M00000019622 -          p450                 PF00067.28   7.6e-66  222.9   0.0   9.1e-66  222.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013982 stem=DROSOPHILA_COGNATA line_no=387447
+Dcognata_M00000012850 -          p450                 PF00067.28   2.5e-64  217.9   0.0   3.2e-64  217.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009173 stem=DROSOPHILA_COGNATA line_no=247713
+Dcognata_M00000006831 -          p450                 PF00067.28     3e-61  207.7   0.0   3.9e-61  207.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004818 stem=DROSOPHILA_COGNATA line_no=133386
+Dcognata_M00000019580 -          p450                 PF00067.28   8.8e-61  206.2   0.0   1.1e-60  205.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013951 stem=DROSOPHILA_COGNATA line_no=386558
+Dcognata_M00000008486 -          p450                 PF00067.28   2.7e-58  198.0   3.7     4e-58  197.4   3.7   1.2   1   0   0   1   1   1   1 gene=gene-G00000006013 stem=DROSOPHILA_COGNATA line_no=165345
+Dcognata_M00000003071 -          p450                 PF00067.28   4.4e-49  167.6   0.3   5.4e-49  167.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002176 stem=DROSOPHILA_COGNATA line_no=59815
+Dcognata_M00000013223 -          p450                 PF00067.28   1.8e-48  165.6   1.6   9.3e-48  163.2   1.6   2.1   1   1   0   1   1   1   1 gene=gene-G00000009433 stem=DROSOPHILA_COGNATA line_no=256080
+Dcognata_M00000007115 -          p450                 PF00067.28   1.9e-48  165.5   0.4   2.3e-48  165.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005041 stem=DROSOPHILA_COGNATA line_no=138182
+Dcognata_M00000014201 -          p450                 PF00067.28     7e-23   81.2   0.0   1.1e-22   80.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010147 stem=DROSOPHILA_COGNATA line_no=274779
+Dcognata_M00000006376 -          p450                 PF00067.28   6.8e-12   45.0   0.1   7.5e-12   44.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004503 stem=DROSOPHILA_COGNATA line_no=124516
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_COGNATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_COGNATA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_COGNATA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_COGNATA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:46 2026
+# [ok]

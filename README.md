@@ -127,4 +127,5 @@ To use the `/fly-data` copy, set `DMEL_GFF=/fly-data/DROSOPHILA_MELANOGASTER/gen
 |---|---|
 | `proteome-build/` | steps 1 to 4 |
 | `/fly-data/` | all the data: genome, proteome, cypome per species, and `shared/` |
+| `cypome/<STEM>/` | a committed copy of each species' `/fly-data/<STEM>/cypome/` (the 2026-11-15 run) |
 | `docs/proteome-cypome.md` | the record of the 2026-11-15 run |

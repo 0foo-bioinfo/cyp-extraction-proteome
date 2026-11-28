@@ -1,0 +1,134 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dformosana_M00000022435 -          p450                 PF00067.28  8.4e-187  621.8   4.4   1.3e-98  331.0   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000015204 stem=DROSOPHILA_FORMOSANA line_no=443843
+Dformosana_M00000021485 -          p450                 PF00067.28  2.3e-163  544.5   8.6   1.5e-82  278.1   1.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000014552 stem=DROSOPHILA_FORMOSANA line_no=424145
+Dformosana_M00000021484 -          p450                 PF00067.28  2.4e-163  544.4   8.6   1.5e-82  278.1   1.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000014552 stem=DROSOPHILA_FORMOSANA line_no=424101
+Dformosana_M00000019702 -          p450                 PF00067.28  3.1e-155  517.7  14.4   8.3e-78  262.4   5.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000013368 stem=DROSOPHILA_FORMOSANA line_no=387785
+Dformosana_M00000022030 -          p450                 PF00067.28  3.8e-137  458.0  10.8  6.4e-108  361.7   2.8   3.1   2   1   1   3   3   3   3 gene=gene-G00000014908 stem=DROSOPHILA_FORMOSANA line_no=435578
+Dformosana_M00000022466 -          p450                 PF00067.28  2.2e-120  402.8   2.6   5.4e-65  220.2   0.6   3.0   2   1   1   3   3   2   2 gene=gene-G00000015232 stem=DROSOPHILA_FORMOSANA line_no=444417
+Dformosana_M00000022027 -          p450                 PF00067.28    1e-115  387.4   1.9  1.5e-115  386.9   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000014905 stem=DROSOPHILA_FORMOSANA line_no=435557
+Dformosana_M00000022031 -          p450                 PF00067.28  4.9e-115  385.2   0.6  6.2e-115  384.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014909 stem=DROSOPHILA_FORMOSANA line_no=435593
+Dformosana_M00000022028 -          p450                 PF00067.28  8.5e-115  384.4   0.4  1.1e-114  384.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014906 stem=DROSOPHILA_FORMOSANA line_no=435566
+Dformosana_M00000001735 -          p450                 PF00067.28  6.1e-112  375.0   0.1  6.8e-112  374.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001204 stem=DROSOPHILA_FORMOSANA line_no=31837
+Dformosana_M00000022389 -          p450                 PF00067.28  3.4e-110  369.2   0.6  4.1e-110  368.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000015162 stem=DROSOPHILA_FORMOSANA line_no=443195
+Dformosana_M00000001352 -          p450                 PF00067.28  4.1e-109  365.6   0.1    5e-109  365.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000000935 stem=DROSOPHILA_FORMOSANA line_no=24957
+Dformosana_M00000014668 -          p450                 PF00067.28  1.1e-107  360.9   0.0  1.3e-107  360.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009995 stem=DROSOPHILA_FORMOSANA line_no=291235
+Dformosana_M00000010300 -          p450                 PF00067.28  5.5e-106  355.3   0.0  6.3e-106  355.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006963 stem=DROSOPHILA_FORMOSANA line_no=206059
+Dformosana_M00000022463 -          p450                 PF00067.28  7.9e-106  354.8   0.1    1e-105  354.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015229 stem=DROSOPHILA_FORMOSANA line_no=444390
+Dformosana_M00000022469 -          p450                 PF00067.28  1.1e-104  351.0   0.2  1.3e-104  350.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015235 stem=DROSOPHILA_FORMOSANA line_no=444455
+Dformosana_M00000022464 -          p450                 PF00067.28  2.9e-104  349.7   0.2  3.5e-104  349.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015230 stem=DROSOPHILA_FORMOSANA line_no=444400
+Dformosana_M00000022468 -          p450                 PF00067.28  7.7e-104  348.3   0.8    9e-104  348.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015234 stem=DROSOPHILA_FORMOSANA line_no=444444
+Dformosana_M00000012131 -          p450                 PF00067.28  9.4e-104  348.0   0.3  1.1e-103  347.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008192 stem=DROSOPHILA_FORMOSANA line_no=245360
+Dformosana_M00000022467 -          p450                 PF00067.28  2.5e-103  346.6   0.2  2.8e-103  346.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015233 stem=DROSOPHILA_FORMOSANA line_no=444433
+Dformosana_M00000012130 -          p450                 PF00067.28  4.8e-103  345.6   0.6  5.5e-103  345.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008191 stem=DROSOPHILA_FORMOSANA line_no=245351
+Dformosana_M00000019335 -          p450                 PF00067.28  6.8e-103  345.1   0.0  8.7e-103  344.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013133 stem=DROSOPHILA_FORMOSANA line_no=379958
+Dformosana_M00000010586 -          p450                 PF00067.28  6.9e-103  345.1   0.3   2.2e-73  247.9   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000007143 stem=DROSOPHILA_FORMOSANA line_no=212161
+Dformosana_M00000014479 -          p450                 PF00067.28  2.4e-102  343.3   0.0    3e-102  343.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009855 stem=DROSOPHILA_FORMOSANA line_no=287715
+Dformosana_M00000004968 -          p450                 PF00067.28  2.5e-100  336.7   0.0  3.2e-100  336.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003390 stem=DROSOPHILA_FORMOSANA line_no=97457
+Dformosana_M00000012129 -          p450                 PF00067.28   2.1e-99  333.6   0.1   2.6e-99  333.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008190 stem=DROSOPHILA_FORMOSANA line_no=245342
+Dformosana_M00000020734 -          p450                 PF00067.28   2.3e-97  326.9   0.3   2.6e-97  326.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014047 stem=DROSOPHILA_FORMOSANA line_no=408661
+Dformosana_M00000020735 -          p450                 PF00067.28   2.3e-97  326.9   0.3   2.6e-97  326.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014047 stem=DROSOPHILA_FORMOSANA line_no=408671
+Dformosana_M00000014478 -          p450                 PF00067.28     1e-96  324.8   0.0   1.4e-96  324.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009854 stem=DROSOPHILA_FORMOSANA line_no=287700
+Dformosana_M00000022465 -          p450                 PF00067.28   1.3e-96  324.4   0.6   1.5e-96  324.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000015231 stem=DROSOPHILA_FORMOSANA line_no=444410
+Dformosana_M00000002677 -          p450                 PF00067.28   2.3e-95  320.3   0.4   1.7e-63  215.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001793 stem=DROSOPHILA_FORMOSANA line_no=53339
+Dformosana_M00000014707 -          p450                 PF00067.28   3.9e-94  316.3   0.1   4.6e-94  316.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010023 stem=DROSOPHILA_FORMOSANA line_no=291924
+Dformosana_M00000013109 -          p450                 PF00067.28   4.1e-93  312.9   5.1   4.9e-93  312.6   5.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008889 stem=DROSOPHILA_FORMOSANA line_no=262972
+Dformosana_M00000011284 -          p450                 PF00067.28   7.4e-92  308.7   0.1     1e-91  308.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007654 stem=DROSOPHILA_FORMOSANA line_no=225817
+Dformosana_M00000018284 -          p450                 PF00067.28   2.2e-91  307.2   0.3   2.8e-91  306.8   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000012487 stem=DROSOPHILA_FORMOSANA line_no=356253
+Dformosana_M00000007053 -          p450                 PF00067.28     7e-91  305.5   0.0   8.6e-91  305.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004767 stem=DROSOPHILA_FORMOSANA line_no=141704
+Dformosana_M00000011283 -          p450                 PF00067.28   7.6e-91  305.4   0.1   1.1e-90  305.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007653 stem=DROSOPHILA_FORMOSANA line_no=225803
+Dformosana_M00000015352 -          p450                 PF00067.28     9e-90  301.9   1.1   1.2e-89  301.5   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010505 stem=DROSOPHILA_FORMOSANA line_no=298982
+Dformosana_M00000021592 -          p450                 PF00067.28   4.8e-89  299.5   0.1     6e-89  299.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014636 stem=DROSOPHILA_FORMOSANA line_no=426094
+Dformosana_M00000003616 -          p450                 PF00067.28   5.7e-89  299.2   0.7   6.3e-89  299.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002447 stem=DROSOPHILA_FORMOSANA line_no=71331
+Dformosana_M00000001353 -          p450                 PF00067.28   1.1e-88  298.2   0.0   1.3e-88  298.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000936 stem=DROSOPHILA_FORMOSANA line_no=24980
+Dformosana_M00000014526 -          p450                 PF00067.28   2.6e-88  297.1   0.0   3.4e-88  296.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000009888 stem=DROSOPHILA_FORMOSANA line_no=288891
+Dformosana_M00000021486 -          p450                 PF00067.28   2.9e-88  296.9   1.0   3.9e-88  296.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014553 stem=DROSOPHILA_FORMOSANA line_no=424190
+Dformosana_M00000018692 -          p450                 PF00067.28   4.5e-88  296.3   1.2   5.6e-88  296.0   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012766 stem=DROSOPHILA_FORMOSANA line_no=363570
+Dformosana_M00000019367 -          p450                 PF00067.28   9.2e-88  295.3   1.7   1.2e-87  294.8   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000013154 stem=DROSOPHILA_FORMOSANA line_no=380837
+Dformosana_M00000015351 -          p450                 PF00067.28   2.6e-87  293.8   0.1   3.3e-87  293.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010504 stem=DROSOPHILA_FORMOSANA line_no=298968
+Dformosana_M00000022854 -          p450                 PF00067.28     9e-87  292.0   0.0   1.1e-86  291.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015480 stem=DROSOPHILA_FORMOSANA line_no=454289
+Dformosana_M00000008567 -          p450                 PF00067.28   1.2e-86  291.6   0.0   1.6e-86  291.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005791 stem=DROSOPHILA_FORMOSANA line_no=171879
+Dformosana_M00000022006 -          p450                 PF00067.28   5.1e-86  289.5   1.8   6.7e-86  289.1   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014891 stem=DROSOPHILA_FORMOSANA line_no=434999
+Dformosana_M00000022447 -          p450                 PF00067.28   1.3e-85  288.1   0.0   1.6e-85  287.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015216 stem=DROSOPHILA_FORMOSANA line_no=443985
+Dformosana_M00000016240 -          p450                 PF00067.28   3.4e-85  286.8   0.0     4e-85  286.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011071 stem=DROSOPHILA_FORMOSANA line_no=319582
+Dformosana_M00000021488 -          p450                 PF00067.28   3.9e-84  283.3   3.8   4.9e-84  283.0   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014555 stem=DROSOPHILA_FORMOSANA line_no=424236
+Dformosana_M00000021487 -          p450                 PF00067.28   1.3e-83  281.5   0.7   1.6e-83  281.3   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000014554 stem=DROSOPHILA_FORMOSANA line_no=424214
+Dformosana_M00000016239 -          p450                 PF00067.28   1.7e-83  281.2   0.2   2.1e-83  280.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011070 stem=DROSOPHILA_FORMOSANA line_no=319573
+Dformosana_M00000008077 -          p450                 PF00067.28   1.8e-83  281.1   0.1   2.1e-83  280.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005455 stem=DROSOPHILA_FORMOSANA line_no=162545
+Dformosana_M00000006690 -          p450                 PF00067.28   7.7e-83  279.0   0.0   9.9e-83  278.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004534 stem=DROSOPHILA_FORMOSANA line_no=131807
+Dformosana_M00000006691 -          p450                 PF00067.28   7.7e-83  279.0   0.0   9.9e-83  278.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004535 stem=DROSOPHILA_FORMOSANA line_no=131824
+Dformosana_M00000008593 -          p450                 PF00067.28   1.7e-81  274.6   1.3   2.3e-81  274.2   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005813 stem=DROSOPHILA_FORMOSANA line_no=172341
+Dformosana_M00000021483 -          p450                 PF00067.28   1.7e-80  271.3   1.3   2.2e-80  271.0   1.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000014551 stem=DROSOPHILA_FORMOSANA line_no=424077
+Dformosana_M00000008907 -          p450                 PF00067.28   5.3e-80  269.7   0.0   6.1e-80  269.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006042 stem=DROSOPHILA_FORMOSANA line_no=177811
+Dformosana_M00000010943 -          p450                 PF00067.28   7.6e-80  269.1   1.3   9.9e-80  268.8   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007402 stem=DROSOPHILA_FORMOSANA line_no=218974
+Dformosana_M00000010945 -          p450                 PF00067.28   1.2e-79  268.5   0.5   1.5e-79  268.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007404 stem=DROSOPHILA_FORMOSANA line_no=219011
+Dformosana_M00000022005 -          p450                 PF00067.28   1.6e-79  268.1   3.7   2.2e-79  267.7   3.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000014890 stem=DROSOPHILA_FORMOSANA line_no=434985
+Dformosana_M00000019058 -          p450                 PF00067.28   2.7e-78  264.0   1.1   3.3e-78  263.8   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012978 stem=DROSOPHILA_FORMOSANA line_no=371830
+Dformosana_M00000009760 -          p450                 PF00067.28   3.7e-78  263.6   0.0   4.3e-78  263.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006625 stem=DROSOPHILA_FORMOSANA line_no=194380
+Dformosana_M00000017922 -          p450                 PF00067.28   4.1e-78  263.4   1.0   6.3e-78  262.8   0.4   1.5   2   0   0   2   2   1   1 gene=gene-G00000012231 stem=DROSOPHILA_FORMOSANA line_no=350700
+Dformosana_M00000018781 -          p450                 PF00067.28   3.5e-77  260.4   0.0   4.6e-77  260.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012833 stem=DROSOPHILA_FORMOSANA line_no=364942
+Dformosana_M00000018782 -          p450                 PF00067.28   3.5e-77  260.4   0.0   4.6e-77  260.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012833 stem=DROSOPHILA_FORMOSANA line_no=364958
+Dformosana_M00000006145 -          p450                 PF00067.28   9.2e-77  259.0   0.1   1.1e-76  258.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004162 stem=DROSOPHILA_FORMOSANA line_no=121420
+Dformosana_M00000010589 -          p450                 PF00067.28   1.5e-76  258.3   2.2   1.8e-76  258.0   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007146 stem=DROSOPHILA_FORMOSANA line_no=212259
+Dformosana_M00000015350 -          p450                 PF00067.28   2.5e-76  257.5   0.1   5.3e-63  213.6   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000010503 stem=DROSOPHILA_FORMOSANA line_no=298953
+Dformosana_M00000021858 -          p450                 PF00067.28   6.6e-76  256.2   1.3   7.8e-76  255.9   0.0   1.6   2   0   0   2   2   1   1 gene=gene-G00000014832 stem=DROSOPHILA_FORMOSANA line_no=429575
+Dformosana_M00000021859 -          p450                 PF00067.28   6.6e-76  256.2   1.3   7.8e-76  255.9   0.0   1.6   2   0   0   2   2   1   1 gene=gene-G00000014832 stem=DROSOPHILA_FORMOSANA line_no=429621
+Dformosana_M00000010585 -          p450                 PF00067.28   7.6e-76  256.0   0.0   9.3e-76  255.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007142 stem=DROSOPHILA_FORMOSANA line_no=212137
+Dformosana_M00000011372 -          p450                 PF00067.28   1.2e-75  255.3   0.4   1.5e-75  255.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007699 stem=DROSOPHILA_FORMOSANA line_no=228465
+Dformosana_M00000019701 -          p450                 PF00067.28   1.9e-75  254.6   4.5   2.2e-75  254.4   4.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013367 stem=DROSOPHILA_FORMOSANA line_no=387770
+Dformosana_M00000012137 -          p450                 PF00067.28   2.1e-75  254.5   0.3   2.6e-75  254.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008197 stem=DROSOPHILA_FORMOSANA line_no=245475
+Dformosana_M00000001246 -          p450                 PF00067.28   3.8e-75  253.7   0.2   5.1e-75  253.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000855 stem=DROSOPHILA_FORMOSANA line_no=23879
+Dformosana_M00000001247 -          p450                 PF00067.28   3.8e-75  253.7   0.2   5.1e-75  253.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000855 stem=DROSOPHILA_FORMOSANA line_no=23892
+Dformosana_M00000001248 -          p450                 PF00067.28   3.8e-75  253.7   0.2   5.1e-75  253.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000855 stem=DROSOPHILA_FORMOSANA line_no=23908
+Dformosana_M00000015706 -          p450                 PF00067.28   4.4e-75  253.5   0.0   5.2e-75  253.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010744 stem=DROSOPHILA_FORMOSANA line_no=308221
+Dformosana_M00000017186 -          p450                 PF00067.28   8.7e-74  249.2   0.0   1.2e-73  248.7   0.0   1.2   1   1   0   1   1   1   1 gene=gene-G00000011703 stem=DROSOPHILA_FORMOSANA line_no=338191
+Dformosana_M00000004136 -          p450                 PF00067.28   2.9e-73  247.4   0.0   3.7e-73  247.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002782 stem=DROSOPHILA_FORMOSANA line_no=82332
+Dformosana_M00000012138 -          p450                 PF00067.28     7e-73  246.2   0.1   8.7e-73  245.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008198 stem=DROSOPHILA_FORMOSANA line_no=245496
+Dformosana_M00000013114 -          p450                 PF00067.28   7.6e-73  246.1   0.1     1e-72  245.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008894 stem=DROSOPHILA_FORMOSANA line_no=263061
+Dformosana_M00000017187 -          p450                 PF00067.28     3e-72  244.1   0.1     6e-72  243.1   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000011703 stem=DROSOPHILA_FORMOSANA line_no=338216
+Dformosana_M00000010588 -          p450                 PF00067.28   3.7e-72  243.8   1.0   4.4e-72  243.6   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007145 stem=DROSOPHILA_FORMOSANA line_no=212235
+Dformosana_M00000003006 -          p450                 PF00067.28   7.3e-72  242.8   0.0   1.1e-62  212.5   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000002011 stem=DROSOPHILA_FORMOSANA line_no=59432
+Dformosana_M00000020868 -          p450                 PF00067.28   7.6e-72  242.8   0.3   8.8e-72  242.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014146 stem=DROSOPHILA_FORMOSANA line_no=410820
+Dformosana_M00000015348 -          p450                 PF00067.28   1.8e-71  241.6   0.1   2.8e-67  227.7   0.1   2.0   1   1   0   1   1   1   1 gene=gene-G00000010502 stem=DROSOPHILA_FORMOSANA line_no=298927
+Dformosana_M00000010587 -          p450                 PF00067.28     2e-71  241.4   0.4   2.4e-71  241.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007144 stem=DROSOPHILA_FORMOSANA line_no=212211
+Dformosana_M00000022470 -          p450                 PF00067.28     3e-71  240.8   0.3   3.8e-71  240.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015236 stem=DROSOPHILA_FORMOSANA line_no=444464
+Dformosana_M00000010944 -          p450                 PF00067.28   6.5e-71  239.7   0.1   7.9e-71  239.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007403 stem=DROSOPHILA_FORMOSANA line_no=218993
+Dformosana_M00000011369 -          p450                 PF00067.28   6.9e-71  239.6   1.4   1.4e-70  238.6   1.4   1.4   1   0   0   1   1   1   1 gene=gene-G00000007698 stem=DROSOPHILA_FORMOSANA line_no=228385
+Dformosana_M00000005684 -          p450                 PF00067.28   3.2e-70  237.4   2.1   3.7e-70  237.2   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003837 stem=DROSOPHILA_FORMOSANA line_no=112917
+Dformosana_M00000018171 -          p450                 PF00067.28   3.6e-70  237.3   0.0   4.3e-70  237.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012399 stem=DROSOPHILA_FORMOSANA line_no=354627
+Dformosana_M00000008908 -          p450                 PF00067.28   1.2e-69  235.5   0.0   1.5e-69  235.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006042 stem=DROSOPHILA_FORMOSANA line_no=177827
+Dformosana_M00000016236 -          p450                 PF00067.28   2.6e-69  234.4   0.0   3.5e-69  234.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011069 stem=DROSOPHILA_FORMOSANA line_no=319533
+Dformosana_M00000016237 -          p450                 PF00067.28   2.6e-69  234.4   0.0   3.5e-69  234.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011069 stem=DROSOPHILA_FORMOSANA line_no=319546
+Dformosana_M00000016238 -          p450                 PF00067.28   2.6e-69  234.4   0.0   3.5e-69  234.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011069 stem=DROSOPHILA_FORMOSANA line_no=319559
+Dformosana_M00000005685 -          p450                 PF00067.28   1.1e-68  232.3   0.7   1.3e-68  232.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003838 stem=DROSOPHILA_FORMOSANA line_no=112934
+Dformosana_M00000000804 -          p450                 PF00067.28   5.4e-67  226.8   0.1   6.8e-67  226.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000561 stem=DROSOPHILA_FORMOSANA line_no=16315
+Dformosana_M00000000803 -          p450                 PF00067.28   7.2e-67  226.4   0.0   9.4e-67  226.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000560 stem=DROSOPHILA_FORMOSANA line_no=16292
+Dformosana_M00000017901 -          p450                 PF00067.28   1.4e-66  225.4   0.0   1.6e-66  225.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012214 stem=DROSOPHILA_FORMOSANA line_no=350279
+Dformosana_M00000007651 -          p450                 PF00067.28   3.9e-64  217.4   0.0   5.9e-64  216.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005186 stem=DROSOPHILA_FORMOSANA line_no=152244
+Dformosana_M00000015349 -          p450                 PF00067.28   2.1e-63  214.9   0.0   2.7e-63  214.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010503 stem=DROSOPHILA_FORMOSANA line_no=298945
+Dformosana_M00000006548 -          p450                 PF00067.28   8.6e-63  212.9   0.0   1.1e-62  212.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004435 stem=DROSOPHILA_FORMOSANA line_no=129246
+Dformosana_M00000006152 -          p450                 PF00067.28   7.9e-62  209.8   0.0     1e-61  209.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004167 stem=DROSOPHILA_FORMOSANA line_no=121555
+Dformosana_M00000006153 -          p450                 PF00067.28   7.9e-62  209.8   0.0     1e-61  209.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004167 stem=DROSOPHILA_FORMOSANA line_no=121580
+Dformosana_M00000012132 -          p450                 PF00067.28   1.7e-61  208.7   1.2   3.6e-34  118.6   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000008193 stem=DROSOPHILA_FORMOSANA line_no=245367
+Dformosana_M00000018220 -          p450                 PF00067.28     3e-61  207.9   4.3     4e-61  207.4   4.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012432 stem=DROSOPHILA_FORMOSANA line_no=355493
+Dformosana_M00000019059 -          p450                 PF00067.28   2.7e-59  201.4   0.7     3e-59  201.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012978 stem=DROSOPHILA_FORMOSANA line_no=371839
+Dformosana_M00000006151 -          p450                 PF00067.28   2.2e-56  191.8   0.0   2.6e-56  191.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004167 stem=DROSOPHILA_FORMOSANA line_no=121536
+Dformosana_M00000001351 -          p450                 PF00067.28   6.7e-56  190.2   0.0   3.5e-54  184.5   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000000934 stem=DROSOPHILA_FORMOSANA line_no=24942
+Dformosana_M00000008677 -          p450                 PF00067.28   7.7e-55  186.7   0.1     3e-37  128.7   0.0   3.2   2   1   1   3   3   2   2 gene=gene-G00000005875 stem=DROSOPHILA_FORMOSANA line_no=173811
+Dformosana_M00000013546 -          p450                 PF00067.28   3.2e-51  174.8   0.6   1.2e-50  172.9   0.6   1.9   1   1   0   1   1   1   1 gene=gene-G00000009208 stem=DROSOPHILA_FORMOSANA line_no=269709
+Dformosana_M00000003617 -          p450                 PF00067.28   4.8e-38  131.3   0.9   3.4e-24   85.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002448 stem=DROSOPHILA_FORMOSANA line_no=71346
+Dformosana_M00000001736 -          p450                 PF00067.28   2.1e-20   73.2   0.0   2.5e-20   72.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001205 stem=DROSOPHILA_FORMOSANA line_no=31851
+Dformosana_M00000001738 -          p450                 PF00067.28   2.1e-20   73.2   0.0   2.5e-20   72.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001207 stem=DROSOPHILA_FORMOSANA line_no=31861
+Dformosana_M00000001740 -          p450                 PF00067.28   2.1e-20   73.2   0.0   2.5e-20   72.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001209 stem=DROSOPHILA_FORMOSANA line_no=31874
+Dformosana_M00000006154 -          p450                 PF00067.28   9.2e-20   71.1   0.0   1.1e-19   70.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004167 stem=DROSOPHILA_FORMOSANA line_no=121605
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_FORMOSANA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_FORMOSANA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_FORMOSANA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_FORMOSANA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:51 2026
+# [ok]

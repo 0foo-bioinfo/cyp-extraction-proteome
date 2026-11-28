@@ -1,0 +1,140 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dtani_M00000011668   -          p450                 PF00067.28  1.6e-220  733.2   0.0  6.7e-117  391.6   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000009498 stem=DROSOPHILA_TANI line_no=172246
+Dtani_M00000005153   -          p450                 PF00067.28  8.6e-147  490.2  15.4   2.9e-77  260.9   4.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000004166 stem=DROSOPHILA_TANI line_no=77669
+Dtani_M00000024566   -          p450                 PF00067.28  1.6e-133  446.4   4.6   9.5e-87  292.2   2.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000019892 stem=DROSOPHILA_TANI line_no=363326
+Dtani_M00000001644   -          p450                 PF00067.28    2e-128  429.6   0.1   5.2e-68  230.5   0.1   2.2   2   0   0   2   2   2   2 gene=gene-G00000001298 stem=DROSOPHILA_TANI line_no=25849
+Dtani_M00000022588   -          p450                 PF00067.28  1.4e-118  397.1   0.0  1.6e-118  396.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018195 stem=DROSOPHILA_TANI line_no=337401
+Dtani_M00000022589   -          p450                 PF00067.28  9.9e-118  394.4   0.0  1.1e-117  394.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018195 stem=DROSOPHILA_TANI line_no=337414
+Dtani_M00000007999   -          p450                 PF00067.28    9e-113  378.0   1.4    1e-112  377.8   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006443 stem=DROSOPHILA_TANI line_no=121736
+Dtani_M00000008003   -          p450                 PF00067.28  1.4e-109  367.5   0.0  1.9e-109  367.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006447 stem=DROSOPHILA_TANI line_no=121774
+Dtani_M00000001259   -          p450                 PF00067.28  1.7e-109  367.2   0.2  2.1e-109  366.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000974 stem=DROSOPHILA_TANI line_no=20276
+Dtani_M00000025754   -          p450                 PF00067.28  1.2e-108  364.5   0.2  1.4e-108  364.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000020765 stem=DROSOPHILA_TANI line_no=385687
+Dtani_M00000023506   -          p450                 PF00067.28  7.7e-107  358.4   0.0  9.6e-107  358.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018995 stem=DROSOPHILA_TANI line_no=348453
+Dtani_M00000008000   -          p450                 PF00067.28  1.6e-106  357.4   0.2  1.8e-106  357.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006444 stem=DROSOPHILA_TANI line_no=121745
+Dtani_M00000028417   -          p450                 PF00067.28  2.6e-106  356.7   0.0    3e-106  356.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000022888 stem=DROSOPHILA_TANI line_no=426897
+Dtani_M00000023504   -          p450                 PF00067.28  8.9e-106  355.0   0.1  1.2e-105  354.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018994 stem=DROSOPHILA_TANI line_no=348431
+Dtani_M00000008002   -          p450                 PF00067.28  1.5e-105  354.2   0.0  2.1e-105  353.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006446 stem=DROSOPHILA_TANI line_no=121763
+Dtani_M00000001258   -          p450                 PF00067.28  2.1e-105  353.7   0.2  2.5e-105  353.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000973 stem=DROSOPHILA_TANI line_no=20267
+Dtani_M00000008005   -          p450                 PF00067.28  1.7e-102  344.1   0.1  1.9e-102  344.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006448 stem=DROSOPHILA_TANI line_no=121791
+Dtani_M00000008004   -          p450                 PF00067.28  2.1e-102  343.8   0.1  2.3e-102  343.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006448 stem=DROSOPHILA_TANI line_no=121783
+Dtani_M00000011667   -          p450                 PF00067.28  1.2e-101  341.3   0.2  1.5e-101  341.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009497 stem=DROSOPHILA_TANI line_no=172227
+Dtani_M00000008007   -          p450                 PF00067.28  5.1e-101  339.2   0.3    6e-101  339.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006450 stem=DROSOPHILA_TANI line_no=121812
+Dtani_M00000005511   -          p450                 PF00067.28  1.2e-100  338.0   0.1  1.3e-100  337.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004464 stem=DROSOPHILA_TANI line_no=83055
+Dtani_M00000023819   -          p450                 PF00067.28  1.2e-100  338.0   0.1  1.4e-100  337.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000019247 stem=DROSOPHILA_TANI line_no=353223
+Dtani_M00000026320   -          p450                 PF00067.28  5.4e-100  335.9   0.1  6.4e-100  335.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000021193 stem=DROSOPHILA_TANI line_no=395831
+Dtani_M00000023820   -          p450                 PF00067.28  9.3e-100  335.1   0.1   1.3e-99  334.7   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000019248 stem=DROSOPHILA_TANI line_no=353234
+Dtani_M00000023505   -          p450                 PF00067.28   3.7e-99  333.1   0.1   4.4e-99  332.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018994 stem=DROSOPHILA_TANI line_no=348441
+Dtani_M00000009983   -          p450                 PF00067.28   2.3e-98  330.5   4.1   2.7e-98  330.3   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008099 stem=DROSOPHILA_TANI line_no=147981
+Dtani_M00000026881   -          p450                 PF00067.28   6.5e-98  329.0   0.1   6.7e-66  223.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000021658 stem=DROSOPHILA_TANI line_no=403760
+Dtani_M00000009795   -          p450                 PF00067.28   1.6e-97  327.8   0.0   1.9e-97  327.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007965 stem=DROSOPHILA_TANI line_no=144875
+Dtani_M00000001272   -          p450                 PF00067.28   2.3e-97  327.2   0.0   2.7e-97  327.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000987 stem=DROSOPHILA_TANI line_no=20513
+Dtani_M00000001275   -          p450                 PF00067.28   3.7e-97  326.5   0.1   4.4e-97  326.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000990 stem=DROSOPHILA_TANI line_no=20567
+Dtani_M00000020431   -          p450                 PF00067.28   2.8e-96  323.6   0.0   3.3e-96  323.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016516 stem=DROSOPHILA_TANI line_no=303400
+Dtani_M00000001256   -          p450                 PF00067.28   2.8e-96  323.6   0.0   3.4e-96  323.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000971 stem=DROSOPHILA_TANI line_no=20244
+Dtani_M00000001271   -          p450                 PF00067.28   6.1e-96  322.5   0.2   7.3e-96  322.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000986 stem=DROSOPHILA_TANI line_no=20492
+Dtani_M00000001274   -          p450                 PF00067.28   1.7e-95  321.0   0.0   2.1e-95  320.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000989 stem=DROSOPHILA_TANI line_no=20548
+Dtani_M00000001273   -          p450                 PF00067.28   1.5e-94  317.9   0.0   1.9e-94  317.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000988 stem=DROSOPHILA_TANI line_no=20529
+Dtani_M00000013495   -          p450                 PF00067.28   1.8e-94  317.6   0.0   2.1e-94  317.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010919 stem=DROSOPHILA_TANI line_no=201430
+Dtani_M00000028139   -          p450                 PF00067.28     1e-93  315.2   0.0   1.2e-93  315.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000022668 stem=DROSOPHILA_TANI line_no=422258
+Dtani_M00000006120   -          p450                 PF00067.28     2e-93  314.3   0.1   2.4e-93  314.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004946 stem=DROSOPHILA_TANI line_no=92433
+Dtani_M00000009982   -          p450                 PF00067.28   6.7e-93  312.5   3.0     8e-93  312.2   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008098 stem=DROSOPHILA_TANI line_no=147961
+Dtani_M00000013356   -          p450                 PF00067.28     9e-93  312.1   0.0   1.1e-92  311.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010825 stem=DROSOPHILA_TANI line_no=199080
+Dtani_M00000002945   -          p450                 PF00067.28     9e-92  308.8   0.0   1.1e-91  308.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002362 stem=DROSOPHILA_TANI line_no=44783
+Dtani_M00000027748   -          p450                 PF00067.28   1.9e-91  307.7   0.1   2.5e-91  307.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000022366 stem=DROSOPHILA_TANI line_no=416867
+Dtani_M00000002993   -          p450                 PF00067.28   1.8e-90  304.5   0.0   2.1e-90  304.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002404 stem=DROSOPHILA_TANI line_no=45370
+Dtani_M00000011215   -          p450                 PF00067.28   1.9e-90  304.4   0.0   2.3e-90  304.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009112 stem=DROSOPHILA_TANI line_no=165421
+Dtani_M00000018356   -          p450                 PF00067.28     2e-89  301.0   0.0   2.9e-89  300.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014850 stem=DROSOPHILA_TANI line_no=272021
+Dtani_M00000008006   -          p450                 PF00067.28   3.8e-88  296.8   0.6   9.6e-71  239.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000006449 stem=DROSOPHILA_TANI line_no=121800
+Dtani_M00000018885   -          p450                 PF00067.28   1.5e-87  294.9   0.1   1.9e-87  294.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015273 stem=DROSOPHILA_TANI line_no=280882
+Dtani_M00000026005   -          p450                 PF00067.28   1.8e-87  294.6   0.0   2.4e-87  294.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020957 stem=DROSOPHILA_TANI line_no=389783
+Dtani_M00000010276   -          p450                 PF00067.28   1.4e-86  291.6   0.0     2e-86  291.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008340 stem=DROSOPHILA_TANI line_no=152508
+Dtani_M00000024041   -          p450                 PF00067.28     7e-86  289.3   0.0   9.3e-86  289.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019432 stem=DROSOPHILA_TANI line_no=356291
+Dtani_M00000015116   -          p450                 PF00067.28   1.1e-85  288.7   3.6   1.4e-85  288.4   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012214 stem=DROSOPHILA_TANI line_no=225755
+Dtani_M00000007616   -          p450                 PF00067.28   1.1e-85  288.7   0.1   1.6e-85  288.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006149 stem=DROSOPHILA_TANI line_no=114839
+Dtani_M00000025531   -          p450                 PF00067.28   1.6e-85  288.2   0.0   2.1e-85  287.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020599 stem=DROSOPHILA_TANI line_no=381729
+Dtani_M00000018357   -          p450                 PF00067.28   1.9e-85  287.9   0.0   2.6e-85  287.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014851 stem=DROSOPHILA_TANI line_no=272035
+Dtani_M00000001913   -          p450                 PF00067.28   1.5e-83  281.7   0.0   1.7e-83  281.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001541 stem=DROSOPHILA_TANI line_no=29170
+Dtani_M00000005512   -          p450                 PF00067.28   1.5e-83  281.7   0.0   1.7e-83  281.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004464 stem=DROSOPHILA_TANI line_no=83062
+Dtani_M00000026318   -          p450                 PF00067.28   4.4e-83  280.1   0.1   5.3e-83  279.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000021191 stem=DROSOPHILA_TANI line_no=395806
+Dtani_M00000013462   -          p450                 PF00067.28   4.6e-83  280.1   0.2   6.3e-83  279.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010891 stem=DROSOPHILA_TANI line_no=201058
+Dtani_M00000006328   -          p450                 PF00067.28   5.7e-83  279.8   0.0   6.9e-83  279.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005124 stem=DROSOPHILA_TANI line_no=95187
+Dtani_M00000004847   -          p450                 PF00067.28   1.1e-79  269.0   0.0   1.4e-79  268.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003914 stem=DROSOPHILA_TANI line_no=73637
+Dtani_M00000002568   -          p450                 PF00067.28   1.9e-79  268.2   0.0   2.3e-79  267.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002072 stem=DROSOPHILA_TANI line_no=38429
+Dtani_M00000000851   -          p450                 PF00067.28   2.8e-79  267.6   0.2   3.5e-79  267.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000665 stem=DROSOPHILA_TANI line_no=13496
+Dtani_M00000002134   -          p450                 PF00067.28   5.2e-79  266.7   0.0   6.1e-79  266.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001701 stem=DROSOPHILA_TANI line_no=32701
+Dtani_M00000002697   -          p450                 PF00067.28     1e-77  262.5   0.0   1.4e-77  262.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002178 stem=DROSOPHILA_TANI line_no=40492
+Dtani_M00000024565   -          p450                 PF00067.28   1.3e-77  262.1   1.2   1.5e-77  261.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000019891 stem=DROSOPHILA_TANI line_no=363297
+Dtani_M00000016649   -          p450                 PF00067.28   1.3e-77  262.1   0.0   1.7e-77  261.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013438 stem=DROSOPHILA_TANI line_no=248130
+Dtani_M00000007384   -          p450                 PF00067.28     2e-77  261.5   0.1   2.5e-77  261.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005949 stem=DROSOPHILA_TANI line_no=112217
+Dtani_M00000007385   -          p450                 PF00067.28     2e-77  261.5   0.1   2.5e-77  261.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005949 stem=DROSOPHILA_TANI line_no=112232
+Dtani_M00000018884   -          p450                 PF00067.28   2.2e-77  261.3   0.0   2.9e-77  261.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015272 stem=DROSOPHILA_TANI line_no=280871
+Dtani_M00000001673   -          p450                 PF00067.28   2.2e-77  261.3   0.0   2.9e-77  260.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001324 stem=DROSOPHILA_TANI line_no=26212
+Dtani_M00000025755   -          p450                 PF00067.28   2.4e-77  261.2   0.0   3.7e-74  250.7   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000020766 stem=DROSOPHILA_TANI line_no=385710
+Dtani_M00000009536   -          p450                 PF00067.28   3.9e-77  260.5   0.0   4.4e-77  260.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007751 stem=DROSOPHILA_TANI line_no=141344
+Dtani_M00000022624   -          p450                 PF00067.28     1e-76  259.1   1.0   1.3e-76  258.8   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018230 stem=DROSOPHILA_TANI line_no=337704
+Dtani_M00000002696   -          p450                 PF00067.28   1.1e-76  259.1   1.3   1.3e-76  258.8   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002177 stem=DROSOPHILA_TANI line_no=40471
+Dtani_M00000001643   -          p450                 PF00067.28   2.7e-76  257.8   0.0   3.2e-76  257.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001297 stem=DROSOPHILA_TANI line_no=25825
+Dtani_M00000006621   -          p450                 PF00067.28   4.7e-76  257.0   0.2   5.9e-76  256.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005367 stem=DROSOPHILA_TANI line_no=99554
+Dtani_M00000016959   -          p450                 PF00067.28   2.4e-75  254.6   0.0     3e-75  254.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013675 stem=DROSOPHILA_TANI line_no=252764
+Dtani_M00000007564   -          p450                 PF00067.28   4.8e-74  250.3   0.0   6.1e-74  250.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006109 stem=DROSOPHILA_TANI line_no=114052
+Dtani_M00000003543   -          p450                 PF00067.28     6e-74  250.0   0.1   7.9e-74  249.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002829 stem=DROSOPHILA_TANI line_no=54834
+Dtani_M00000003544   -          p450                 PF00067.28     6e-74  250.0   0.1   7.9e-74  249.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002829 stem=DROSOPHILA_TANI line_no=54850
+Dtani_M00000003545   -          p450                 PF00067.28     6e-74  250.0   0.1   7.9e-74  249.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002829 stem=DROSOPHILA_TANI line_no=54866
+Dtani_M00000003546   -          p450                 PF00067.28     6e-74  250.0   0.1   7.9e-74  249.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002829 stem=DROSOPHILA_TANI line_no=54882
+Dtani_M00000001674   -          p450                 PF00067.28   6.4e-74  249.9   0.0   9.4e-74  249.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001324 stem=DROSOPHILA_TANI line_no=26258
+Dtani_M00000001675   -          p450                 PF00067.28   6.4e-74  249.9   0.0   9.4e-74  249.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001324 stem=DROSOPHILA_TANI line_no=26304
+Dtani_M00000011519   -          p450                 PF00067.28   2.2e-73  248.2   0.0   2.8e-73  247.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009367 stem=DROSOPHILA_TANI line_no=170172
+Dtani_M00000001257   -          p450                 PF00067.28   2.6e-73  247.9   0.0   3.3e-73  247.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000972 stem=DROSOPHILA_TANI line_no=20250
+Dtani_M00000010399   -          p450                 PF00067.28   6.9e-73  246.5   0.0   8.4e-73  246.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008458 stem=DROSOPHILA_TANI line_no=153568
+Dtani_M00000011893   -          p450                 PF00067.28   1.2e-72  245.7   0.0   1.6e-72  245.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009687 stem=DROSOPHILA_TANI line_no=175116
+Dtani_M00000014344   -          p450                 PF00067.28     2e-72  245.0   0.4   2.8e-72  244.5   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011586 stem=DROSOPHILA_TANI line_no=214293
+Dtani_M00000014345   -          p450                 PF00067.28     2e-72  245.0   0.4   2.8e-72  244.5   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011586 stem=DROSOPHILA_TANI line_no=214307
+Dtani_M00000001642   -          p450                 PF00067.28   2.5e-72  244.7   0.0     3e-72  244.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001296 stem=DROSOPHILA_TANI line_no=25801
+Dtani_M00000004846   -          p450                 PF00067.28     3e-72  244.4   0.2   3.9e-72  244.0   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000003913 stem=DROSOPHILA_TANI line_no=73620
+Dtani_M00000027119   -          p450                 PF00067.28   5.3e-72  243.6   0.0   5.9e-72  243.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000021857 stem=DROSOPHILA_TANI line_no=407345
+Dtani_M00000018555   -          p450                 PF00067.28   6.9e-72  243.2   0.3   8.5e-72  242.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014988 stem=DROSOPHILA_TANI line_no=276285
+Dtani_M00000003487   -          p450                 PF00067.28   4.2e-71  240.6   0.1   4.7e-71  240.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002780 stem=DROSOPHILA_TANI line_no=54079
+Dtani_M00000000301   -          p450                 PF00067.28   6.2e-71  240.1   0.0   7.7e-71  239.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000253 stem=DROSOPHILA_TANI line_no=4120
+Dtani_M00000014343   -          p450                 PF00067.28     1e-69  236.1   0.0   1.2e-69  235.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011585 stem=DROSOPHILA_TANI line_no=214276
+Dtani_M00000014342   -          p450                 PF00067.28     1e-69  236.1   0.0   1.2e-69  235.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011585 stem=DROSOPHILA_TANI line_no=214260
+Dtani_M00000018883   -          p450                 PF00067.28   2.4e-69  234.8   0.0     3e-69  234.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015271 stem=DROSOPHILA_TANI line_no=280862
+Dtani_M00000011482   -          p450                 PF00067.28   2.6e-66  224.9   0.0   4.8e-66  223.9   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000009339 stem=DROSOPHILA_TANI line_no=169646
+Dtani_M00000007998   -          p450                 PF00067.28     4e-66  224.2   0.1   5.1e-66  223.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006442 stem=DROSOPHILA_TANI line_no=121728
+Dtani_M00000008075   -          p450                 PF00067.28   1.2e-65  222.7   0.0   1.5e-65  222.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006506 stem=DROSOPHILA_TANI line_no=122479
+Dtani_M00000002994   -          p450                 PF00067.28   1.4e-64  219.2   0.1   1.8e-64  218.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002405 stem=DROSOPHILA_TANI line_no=45386
+Dtani_M00000008074   -          p450                 PF00067.28   9.8e-62  209.8   0.0   1.2e-61  209.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006505 stem=DROSOPHILA_TANI line_no=122456
+Dtani_M00000023018   -          p450                 PF00067.28   1.4e-61  209.3   0.1   1.6e-61  209.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018571 stem=DROSOPHILA_TANI line_no=342590
+Dtani_M00000023996   -          p450                 PF00067.28   1.5e-60  205.8   0.0   1.9e-60  205.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019392 stem=DROSOPHILA_TANI line_no=355748
+Dtani_M00000013105   -          p450                 PF00067.28   2.2e-60  205.3   0.0   2.9e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010638 stem=DROSOPHILA_TANI line_no=194053
+Dtani_M00000024147   -          p450                 PF00067.28   2.3e-58  198.7   0.0   7.7e-58  196.9   0.0   1.7   1   1   0   1   1   1   1 gene=gene-G00000019517 stem=DROSOPHILA_TANI line_no=358018
+Dtani_M00000005789   -          p450                 PF00067.28   1.4e-57  196.1   0.1   1.8e-57  195.7   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004684 stem=DROSOPHILA_TANI line_no=87080
+Dtani_M00000016960   -          p450                 PF00067.28   1.1e-55  189.8   0.2   1.3e-55  189.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000013676 stem=DROSOPHILA_TANI line_no=252774
+Dtani_M00000008001   -          p450                 PF00067.28   1.1e-55  189.7   0.4   5.8e-38  131.4   0.0   2.1   1   1   1   2   2   2   2 gene=gene-G00000006445 stem=DROSOPHILA_TANI line_no=121754
+Dtani_M00000011481   -          p450                 PF00067.28   1.2e-55  189.7   0.0   2.3e-55  188.7   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000009339 stem=DROSOPHILA_TANI line_no=169624
+Dtani_M00000005453   -          p450                 PF00067.28   2.1e-54  185.6   0.1   2.5e-54  185.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004413 stem=DROSOPHILA_TANI line_no=82306
+Dtani_M00000020432   -          p450                 PF00067.28     1e-51  176.7   0.0   1.2e-51  176.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016517 stem=DROSOPHILA_TANI line_no=303416
+Dtani_M00000011048   -          p450                 PF00067.28   2.8e-48  165.4   0.7     4e-48  164.9   0.7   1.3   1   1   0   1   1   1   1 gene=gene-G00000008980 stem=DROSOPHILA_TANI line_no=163131
+Dtani_M00000011214   -          p450                 PF00067.28   7.7e-47  160.6   0.1   9.3e-47  160.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009111 stem=DROSOPHILA_TANI line_no=165410
+Dtani_M00000008038   -          p450                 PF00067.28   1.8e-45  156.2   0.1   2.6e-22   79.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000006472 stem=DROSOPHILA_TANI line_no=122138
+Dtani_M00000018738   -          p450                 PF00067.28   1.6e-37  129.9   0.3   1.7e-37  129.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015143 stem=DROSOPHILA_TANI line_no=279256
+Dtani_M00000000045   -          p450                 PF00067.28   3.2e-37  128.9   1.2   1.8e-35  123.1   0.2   2.0   1   1   1   2   2   1   1 gene=gene-G00000000040 stem=DROSOPHILA_TANI line_no=576
+Dtani_M00000004509   -          p450                 PF00067.28     2e-35  123.0   0.1   2.2e-35  122.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003642 stem=DROSOPHILA_TANI line_no=68546
+Dtani_M00000016881   -          p450                 PF00067.28   1.9e-31  109.9   0.0   2.2e-31  109.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013615 stem=DROSOPHILA_TANI line_no=251642
+Dtani_M00000026321   -          p450                 PF00067.28   2.7e-28   99.5   0.1   2.9e-28   99.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000021194 stem=DROSOPHILA_TANI line_no=395840
+Dtani_M00000005154   -          p450                 PF00067.28   2.6e-26   93.0   4.4     3e-26   92.8   4.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004167 stem=DROSOPHILA_TANI line_no=77700
+Dtani_M00000011699   -          p450                 PF00067.28   8.2e-22   78.1   0.2     1e-21   77.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009523 stem=DROSOPHILA_TANI line_no=172790
+Dtani_M00000015509   -          p450                 PF00067.28   6.7e-20   71.8   0.0   8.2e-20   71.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012527 stem=DROSOPHILA_TANI line_no=231908
+Dtani_M00000008380   -          p450                 PF00067.28   6.8e-17   61.9   0.0   7.6e-17   61.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006759 stem=DROSOPHILA_TANI line_no=126470
+Dtani_M00000022947   -          p450                 PF00067.28   1.5e-07   31.1   0.0     0.013   14.8   0.0   2.1   2   0   0   2   2   0   0 gene=gene-G00000018516 stem=DROSOPHILA_TANI line_no=341531
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_TANI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_TANI.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_TANI.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_TANI.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:02 2026
+# [ok]

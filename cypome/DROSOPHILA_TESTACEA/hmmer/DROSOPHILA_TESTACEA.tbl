@@ -1,0 +1,124 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dtestacea_M00000018047 -          p450                 PF00067.28  1.3e-191  637.5   6.2   2.1e-96  323.6   0.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000014064 stem=DROSOPHILA_TESTACEA line_no=309354
+Dtestacea_M00000018063 -          p450                 PF00067.28  8.2e-172  572.2   7.2   9.8e-91  304.9   0.4   3.0   2   1   1   3   3   3   3 gene=gene-G00000014078 stem=DROSOPHILA_TESTACEA line_no=309620
+Dtestacea_M00000017838 -          p450                 PF00067.28  1.6e-114  383.4   1.3  2.2e-114  382.9   1.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000013887 stem=DROSOPHILA_TESTACEA line_no=305795
+Dtestacea_M00000017839 -          p450                 PF00067.28  4.4e-114  381.9   1.2  5.8e-114  381.5   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013888 stem=DROSOPHILA_TESTACEA line_no=305808
+Dtestacea_M00000006688 -          p450                 PF00067.28  8.8e-114  380.9   0.1    1e-113  380.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005167 stem=DROSOPHILA_TESTACEA line_no=112767
+Dtestacea_M00000017836 -          p450                 PF00067.28  4.5e-111  372.0   0.5  6.6e-111  371.4   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000013885 stem=DROSOPHILA_TESTACEA line_no=305774
+Dtestacea_M00000004933 -          p450                 PF00067.28  9.6e-111  370.9   0.2  1.2e-110  370.6   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000003847 stem=DROSOPHILA_TESTACEA line_no=81369
+Dtestacea_M00000017837 -          p450                 PF00067.28  9.9e-110  367.5   1.9  1.2e-109  367.3   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000013886 stem=DROSOPHILA_TESTACEA line_no=305784
+Dtestacea_M00000014089 -          p450                 PF00067.28    7e-109  364.7   0.1  8.2e-109  364.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010966 stem=DROSOPHILA_TESTACEA line_no=243097
+Dtestacea_M00000014090 -          p450                 PF00067.28    7e-109  364.7   0.1  8.2e-109  364.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010966 stem=DROSOPHILA_TESTACEA line_no=243116
+Dtestacea_M00000000321 -          p450                 PF00067.28  5.3e-108  361.8   0.1  6.2e-108  361.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000243 stem=DROSOPHILA_TESTACEA line_no=4967
+Dtestacea_M00000018041 -          p450                 PF00067.28  3.5e-107  359.1   1.3  4.2e-107  358.9   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014060 stem=DROSOPHILA_TESTACEA line_no=309288
+Dtestacea_M00000021627 -          p450                 PF00067.28  1.7e-106  356.9   0.0    2e-106  356.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016845 stem=DROSOPHILA_TESTACEA line_no=370584
+Dtestacea_M00000018113 -          p450                 PF00067.28  1.7e-105  353.5   0.6  2.1e-105  353.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014123 stem=DROSOPHILA_TESTACEA line_no=310375
+Dtestacea_M00000003905 -          p450                 PF00067.28  3.9e-105  352.4   0.0  4.4e-105  352.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003094 stem=DROSOPHILA_TESTACEA line_no=63023
+Dtestacea_M00000017955 -          p450                 PF00067.28    3e-104  349.5   0.1  3.6e-104  349.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013988 stem=DROSOPHILA_TESTACEA line_no=307894
+Dtestacea_M00000018042 -          p450                 PF00067.28  1.6e-103  347.1   0.1  1.8e-103  346.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014061 stem=DROSOPHILA_TESTACEA line_no=309301
+Dtestacea_M00000018043 -          p450                 PF00067.28  2.3e-103  346.5   0.0  2.8e-103  346.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014062 stem=DROSOPHILA_TESTACEA line_no=309312
+Dtestacea_M00000018044 -          p450                 PF00067.28  2.7e-103  346.3   0.0  3.2e-103  346.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014062 stem=DROSOPHILA_TESTACEA line_no=309320
+Dtestacea_M00000018045 -          p450                 PF00067.28  3.2e-103  346.1   0.0  3.8e-103  345.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014062 stem=DROSOPHILA_TESTACEA line_no=309328
+Dtestacea_M00000018049 -          p450                 PF00067.28  3.4e-102  342.7   0.3  4.2e-102  342.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014066 stem=DROSOPHILA_TESTACEA line_no=309387
+Dtestacea_M00000018048 -          p450                 PF00067.28  7.3e-101  338.3   0.6  8.7e-101  338.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014065 stem=DROSOPHILA_TESTACEA line_no=309370
+Dtestacea_M00000018046 -          p450                 PF00067.28  5.3e-100  335.5   1.4  6.5e-100  335.2   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014063 stem=DROSOPHILA_TESTACEA line_no=309340
+Dtestacea_M00000014091 -          p450                 PF00067.28   3.7e-97  326.1   0.0     5e-97  325.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010967 stem=DROSOPHILA_TESTACEA line_no=243139
+Dtestacea_M00000007867 -          p450                 PF00067.28   1.2e-96  324.4   0.5   1.3e-96  324.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006068 stem=DROSOPHILA_TESTACEA line_no=134010
+Dtestacea_M00000007696 -          p450                 PF00067.28   2.4e-95  320.1   0.2   4.1e-64  217.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005932 stem=DROSOPHILA_TESTACEA line_no=131084
+Dtestacea_M00000011331 -          p450                 PF00067.28   3.7e-94  316.2   1.5   4.6e-94  315.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008782 stem=DROSOPHILA_TESTACEA line_no=195040
+Dtestacea_M00000000727 -          p450                 PF00067.28   8.7e-93  311.7   0.0   1.2e-92  311.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000569 stem=DROSOPHILA_TESTACEA line_no=10866
+Dtestacea_M00000020771 -          p450                 PF00067.28   1.1e-92  311.3   0.0   1.7e-92  310.7   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000016188 stem=DROSOPHILA_TESTACEA line_no=355489
+Dtestacea_M00000004934 -          p450                 PF00067.28   1.3e-92  311.2   0.0   1.6e-92  310.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003848 stem=DROSOPHILA_TESTACEA line_no=81388
+Dtestacea_M00000011330 -          p450                 PF00067.28   3.3e-92  309.7   3.6   4.2e-92  309.4   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008781 stem=DROSOPHILA_TESTACEA line_no=195024
+Dtestacea_M00000018062 -          p450                 PF00067.28   4.3e-92  309.4   0.3   5.3e-92  309.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014078 stem=DROSOPHILA_TESTACEA line_no=309602
+Dtestacea_M00000000135 -          p450                 PF00067.28   3.6e-91  306.4   0.3   4.5e-91  306.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000107 stem=DROSOPHILA_TESTACEA line_no=1877
+Dtestacea_M00000014092 -          p450                 PF00067.28   1.1e-90  304.7   0.0   1.4e-90  304.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010967 stem=DROSOPHILA_TESTACEA line_no=243155
+Dtestacea_M00000010124 -          p450                 PF00067.28   1.3e-90  304.6   0.0   1.5e-90  304.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007808 stem=DROSOPHILA_TESTACEA line_no=174646
+Dtestacea_M00000017852 -          p450                 PF00067.28   2.4e-90  303.7   1.8   2.9e-90  303.3   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013899 stem=DROSOPHILA_TESTACEA line_no=306013
+Dtestacea_M00000018065 -          p450                 PF00067.28   2.6e-90  303.5   3.5     3e-90  303.3   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014080 stem=DROSOPHILA_TESTACEA line_no=309692
+Dtestacea_M00000007120 -          p450                 PF00067.28   5.7e-90  302.4   0.6   6.9e-90  302.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005502 stem=DROSOPHILA_TESTACEA line_no=120527
+Dtestacea_M00000011329 -          p450                 PF00067.28   2.3e-89  300.4   4.0     1e-68  232.3   0.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000008780 stem=DROSOPHILA_TESTACEA line_no=195003
+Dtestacea_M00000001264 -          p450                 PF00067.28   5.1e-89  299.3   0.1     7e-89  298.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000000979 stem=DROSOPHILA_TESTACEA line_no=20914
+Dtestacea_M00000010456 -          p450                 PF00067.28   6.2e-89  299.0   0.4   7.1e-89  298.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008060 stem=DROSOPHILA_TESTACEA line_no=181403
+Dtestacea_M00000007308 -          p450                 PF00067.28   1.1e-88  298.2   0.0   1.3e-88  297.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005649 stem=DROSOPHILA_TESTACEA line_no=123667
+Dtestacea_M00000001826 -          p450                 PF00067.28   2.9e-88  296.8   0.1     4e-88  296.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000001417 stem=DROSOPHILA_TESTACEA line_no=31865
+Dtestacea_M00000020074 -          p450                 PF00067.28   3.4e-88  296.6   0.0   4.1e-88  296.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015662 stem=DROSOPHILA_TESTACEA line_no=343138
+Dtestacea_M00000020121 -          p450                 PF00067.28   5.8e-87  292.5   0.2     7e-87  292.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015698 stem=DROSOPHILA_TESTACEA line_no=343988
+Dtestacea_M00000018064 -          p450                 PF00067.28     1e-86  291.6   0.0   1.3e-86  291.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014079 stem=DROSOPHILA_TESTACEA line_no=309660
+Dtestacea_M00000020073 -          p450                 PF00067.28   2.7e-86  290.3   0.0   3.3e-86  290.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015661 stem=DROSOPHILA_TESTACEA line_no=343126
+Dtestacea_M00000020075 -          p450                 PF00067.28   4.8e-86  289.5   0.0     6e-86  289.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015663 stem=DROSOPHILA_TESTACEA line_no=343150
+Dtestacea_M00000010502 -          p450                 PF00067.28   1.2e-85  288.2   0.0   1.4e-85  287.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008098 stem=DROSOPHILA_TESTACEA line_no=182116
+Dtestacea_M00000001221 -          p450                 PF00067.28   1.2e-85  288.1   3.0   1.6e-85  287.8   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000951 stem=DROSOPHILA_TESTACEA line_no=19403
+Dtestacea_M00000001223 -          p450                 PF00067.28   3.3e-85  286.7   5.3   4.2e-85  286.4   5.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000953 stem=DROSOPHILA_TESTACEA line_no=19424
+Dtestacea_M00000015425 -          p450                 PF00067.28   1.3e-84  284.7   0.1   1.8e-84  284.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012065 stem=DROSOPHILA_TESTACEA line_no=264114
+Dtestacea_M00000007488 -          p450                 PF00067.28   4.2e-83  279.8   0.0   4.7e-83  279.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005776 stem=DROSOPHILA_TESTACEA line_no=127556
+Dtestacea_M00000018607 -          p450                 PF00067.28   2.3e-82  277.3   0.0   2.6e-82  277.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014501 stem=DROSOPHILA_TESTACEA line_no=319014
+Dtestacea_M00000001224 -          p450                 PF00067.28   2.3e-82  277.3   4.8     3e-82  277.0   4.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000000954 stem=DROSOPHILA_TESTACEA line_no=19439
+Dtestacea_M00000000728 -          p450                 PF00067.28   9.2e-82  275.3   0.0     4e-80  269.9   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000000570 stem=DROSOPHILA_TESTACEA line_no=10873
+Dtestacea_M00000018216 -          p450                 PF00067.28   2.2e-81  274.1   3.3   2.5e-81  273.9   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014192 stem=DROSOPHILA_TESTACEA line_no=312529
+Dtestacea_M00000010501 -          p450                 PF00067.28   2.3e-81  274.0   0.0   3.1e-81  273.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008097 stem=DROSOPHILA_TESTACEA line_no=182104
+Dtestacea_M00000018218 -          p450                 PF00067.28   2.8e-81  273.7   1.6   3.2e-81  273.6   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014194 stem=DROSOPHILA_TESTACEA line_no=312580
+Dtestacea_M00000018217 -          p450                 PF00067.28   8.4e-81  272.2   3.2     1e-80  271.9   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014193 stem=DROSOPHILA_TESTACEA line_no=312553
+Dtestacea_M00000003105 -          p450                 PF00067.28   2.6e-80  270.6   0.8   3.3e-80  270.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000002468 stem=DROSOPHILA_TESTACEA line_no=50801
+Dtestacea_M00000003108 -          p450                 PF00067.28   4.9e-80  269.6   0.2   6.7e-80  269.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000002471 stem=DROSOPHILA_TESTACEA line_no=50855
+Dtestacea_M00000020076 -          p450                 PF00067.28   8.5e-80  268.9   0.1     1e-79  268.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015664 stem=DROSOPHILA_TESTACEA line_no=343162
+Dtestacea_M00000010572 -          p450                 PF00067.28   8.9e-80  268.8   0.2   1.1e-79  268.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008155 stem=DROSOPHILA_TESTACEA line_no=183316
+Dtestacea_M00000010573 -          p450                 PF00067.28   8.9e-80  268.8   0.2   1.1e-79  268.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008155 stem=DROSOPHILA_TESTACEA line_no=183332
+Dtestacea_M00000005898 -          p450                 PF00067.28   3.4e-79  266.9   0.5   4.3e-79  266.5   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000004539 stem=DROSOPHILA_TESTACEA line_no=100351
+Dtestacea_M00000004255 -          p450                 PF00067.28   1.1e-78  265.2   0.0   2.9e-78  263.8   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000003346 stem=DROSOPHILA_TESTACEA line_no=69296
+Dtestacea_M00000017853 -          p450                 PF00067.28   2.5e-78  264.0   4.2   3.3e-78  263.6   4.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000013900 stem=DROSOPHILA_TESTACEA line_no=306025
+Dtestacea_M00000003106 -          p450                 PF00067.28   8.4e-78  262.3   1.0     1e-77  262.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002469 stem=DROSOPHILA_TESTACEA line_no=50823
+Dtestacea_M00000005540 -          p450                 PF00067.28   4.8e-77  259.8   0.0   4.8e-77  259.8   0.0   1.7   2   0   0   2   2   1   1 gene=gene-G00000004275 stem=DROSOPHILA_TESTACEA line_no=94322
+Dtestacea_M00000000232 -          p450                 PF00067.28   5.7e-77  259.5   1.9   7.2e-77  259.2   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000179 stem=DROSOPHILA_TESTACEA line_no=3470
+Dtestacea_M00000015594 -          p450                 PF00067.28   8.2e-77  259.0   0.0   1.1e-76  258.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012199 stem=DROSOPHILA_TESTACEA line_no=266921
+Dtestacea_M00000007578 -          p450                 PF00067.28   2.2e-76  257.6   0.7   2.9e-76  257.2   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000005848 stem=DROSOPHILA_TESTACEA line_no=129068
+Dtestacea_M00000012160 -          p450                 PF00067.28     3e-76  257.2   3.0   3.5e-76  256.9   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009406 stem=DROSOPHILA_TESTACEA line_no=210937
+Dtestacea_M00000018219 -          p450                 PF00067.28   6.7e-76  256.0   2.3   1.1e-75  255.2   2.3   1.3   1   1   0   1   1   1   1 gene=gene-G00000014195 stem=DROSOPHILA_TESTACEA line_no=312605
+Dtestacea_M00000003107 -          p450                 PF00067.28   8.6e-76  255.6   0.2   1.1e-75  255.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002470 stem=DROSOPHILA_TESTACEA line_no=50839
+Dtestacea_M00000017642 -          p450                 PF00067.28   1.4e-75  254.9   2.8   1.6e-75  254.8   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013759 stem=DROSOPHILA_TESTACEA line_no=301843
+Dtestacea_M00000004213 -          p450                 PF00067.28     6e-75  252.9   0.0   7.3e-75  252.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003312 stem=DROSOPHILA_TESTACEA line_no=68534
+Dtestacea_M00000009099 -          p450                 PF00067.28   6.4e-75  252.8   0.1   7.8e-75  252.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007044 stem=DROSOPHILA_TESTACEA line_no=156018
+Dtestacea_M00000018427 -          p450                 PF00067.28   1.7e-74  251.4   0.0   2.1e-74  251.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014370 stem=DROSOPHILA_TESTACEA line_no=315652
+Dtestacea_M00000014594 -          p450                 PF00067.28   1.7e-74  251.4   0.0   2.1e-74  251.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011368 stem=DROSOPHILA_TESTACEA line_no=251773
+Dtestacea_M00000018276 -          p450                 PF00067.28   1.8e-74  251.3   0.0   2.1e-74  251.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014239 stem=DROSOPHILA_TESTACEA line_no=313604
+Dtestacea_M00000000732 -          p450                 PF00067.28   6.5e-74  249.5   1.3     8e-74  249.2   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000574 stem=DROSOPHILA_TESTACEA line_no=10946
+Dtestacea_M00000019628 -          p450                 PF00067.28   1.3e-73  248.5   1.0   1.5e-73  248.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015314 stem=DROSOPHILA_TESTACEA line_no=334741
+Dtestacea_M00000014955 -          p450                 PF00067.28   7.1e-73  246.0   0.6   6.2e-72  242.9   0.6   1.9   1   1   0   1   1   1   1 gene=gene-G00000011675 stem=DROSOPHILA_TESTACEA line_no=257333
+Dtestacea_M00000021239 -          p450                 PF00067.28   1.8e-72  244.7   0.0   2.2e-72  244.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016526 stem=DROSOPHILA_TESTACEA line_no=364336
+Dtestacea_M00000011338 -          p450                 PF00067.28   2.6e-72  244.2   0.6   3.5e-72  243.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008788 stem=DROSOPHILA_TESTACEA line_no=195155
+Dtestacea_M00000001614 -          p450                 PF00067.28   2.9e-72  244.0   0.0   3.7e-72  243.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001250 stem=DROSOPHILA_TESTACEA line_no=27929
+Dtestacea_M00000004212 -          p450                 PF00067.28   1.9e-71  241.3   0.0   1.8e-49  168.9   0.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000003311 stem=DROSOPHILA_TESTACEA line_no=68507
+Dtestacea_M00000020346 -          p450                 PF00067.28   1.9e-70  238.0   0.0   2.5e-70  237.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015884 stem=DROSOPHILA_TESTACEA line_no=347509
+Dtestacea_M00000018040 -          p450                 PF00067.28   7.3e-70  236.1   0.6   9.2e-70  235.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014059 stem=DROSOPHILA_TESTACEA line_no=309280
+Dtestacea_M00000005882 -          p450                 PF00067.28   1.7e-68  231.6   0.0   1.9e-68  231.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004526 stem=DROSOPHILA_TESTACEA line_no=100000
+Dtestacea_M00000005881 -          p450                 PF00067.28   1.8e-68  231.5   0.0     2e-68  231.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004526 stem=DROSOPHILA_TESTACEA line_no=99977
+Dtestacea_M00000005884 -          p450                 PF00067.28   2.7e-68  230.9   0.0   3.1e-68  230.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004528 stem=DROSOPHILA_TESTACEA line_no=100037
+Dtestacea_M00000016668 -          p450                 PF00067.28   3.4e-68  230.6   0.0   4.2e-68  230.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013037 stem=DROSOPHILA_TESTACEA line_no=283498
+Dtestacea_M00000004466 -          p450                 PF00067.28   3.3e-66  224.0   0.0   5.6e-66  223.3   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000003487 stem=DROSOPHILA_TESTACEA line_no=73344
+Dtestacea_M00000016669 -          p450                 PF00067.28     2e-63  214.9   0.0   2.4e-63  214.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013038 stem=DROSOPHILA_TESTACEA line_no=283519
+Dtestacea_M00000005883 -          p450                 PF00067.28   2.8e-63  214.4   0.0   2.3e-62  211.4   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000004527 stem=DROSOPHILA_TESTACEA line_no=100018
+Dtestacea_M00000018428 -          p450                 PF00067.28   9.5e-63  212.7   0.0   4.1e-46  157.8   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000014371 stem=DROSOPHILA_TESTACEA line_no=315674
+Dtestacea_M00000020302 -          p450                 PF00067.28     2e-61  208.3   3.2   2.6e-61  207.9   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015849 stem=DROSOPHILA_TESTACEA line_no=346766
+Dtestacea_M00000010156 -          p450                 PF00067.28   5.9e-61  206.7   0.0   7.8e-61  206.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007831 stem=DROSOPHILA_TESTACEA line_no=175342
+Dtestacea_M00000013141 -          p450                 PF00067.28   1.2e-60  205.8   0.0   1.5e-60  205.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010195 stem=DROSOPHILA_TESTACEA line_no=227096
+Dtestacea_M00000013143 -          p450                 PF00067.28   1.2e-60  205.8   0.0   1.5e-60  205.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010195 stem=DROSOPHILA_TESTACEA line_no=227158
+Dtestacea_M00000004931 -          p450                 PF00067.28   1.2e-60  205.7   0.0   2.6e-60  204.6   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000003845 stem=DROSOPHILA_TESTACEA line_no=81345
+Dtestacea_M00000013142 -          p450                 PF00067.28   2.9e-60  204.5   0.0   3.9e-60  204.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010195 stem=DROSOPHILA_TESTACEA line_no=227121
+Dtestacea_M00000003445 -          p450                 PF00067.28   1.8e-57  195.2   0.0   2.3e-57  194.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002723 stem=DROSOPHILA_TESTACEA line_no=56538
+Dtestacea_M00000000991 -          p450                 PF00067.28   2.1e-52  178.6   1.4   6.5e-52  176.9   1.4   1.7   1   1   0   1   1   1   1 gene=gene-G00000000773 stem=DROSOPHILA_TESTACEA line_no=15596
+Dtestacea_M00000020077 -          p450                 PF00067.28   9.7e-52  176.4   0.0   2.7e-51  174.9   0.0   1.6   1   1   1   2   2   1   1 gene=gene-G00000015665 stem=DROSOPHILA_TESTACEA line_no=343173
+Dtestacea_M00000007121 -          p450                 PF00067.28   2.7e-51  174.9   1.1   3.4e-51  174.6   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005503 stem=DROSOPHILA_TESTACEA line_no=120543
+Dtestacea_M00000017643 -          p450                 PF00067.28   3.3e-51  174.6   3.8     1e-43  149.9   3.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000013760 stem=DROSOPHILA_TESTACEA line_no=301856
+Dtestacea_M00000002132 -          p450                 PF00067.28   1.4e-21   76.9   0.0   1.8e-21   76.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001682 stem=DROSOPHILA_TESTACEA line_no=36184
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_TESTACEA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_TESTACEA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_TESTACEA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_TESTACEA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:12 2026
+# [ok]

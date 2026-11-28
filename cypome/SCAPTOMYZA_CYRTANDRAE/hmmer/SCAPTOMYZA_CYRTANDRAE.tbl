@@ -1,0 +1,96 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Scyrtandrae_M00000001602 -          p450                 PF00067.28  3.6e-115  385.4   0.1  4.1e-115  385.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001211 stem=SCAPTOMYZA_CYRTANDRAE line_no=26082
+Scyrtandrae_M00000001601 -          p450                 PF00067.28  7.3e-114  381.1   0.0  8.4e-114  380.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001211 stem=SCAPTOMYZA_CYRTANDRAE line_no=26070
+Scyrtandrae_M00000001814 -          p450                 PF00067.28  6.1e-110  368.2   0.1  7.5e-110  367.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000001358 stem=SCAPTOMYZA_CYRTANDRAE line_no=29854
+Scyrtandrae_M00000016634 -          p450                 PF00067.28  5.8e-109  365.0   0.9  7.7e-109  364.6   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000011934 stem=SCAPTOMYZA_CYRTANDRAE line_no=321843
+Scyrtandrae_M00000014907 -          p450                 PF00067.28    5e-107  358.6   0.8  6.1e-107  358.3   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010721 stem=SCAPTOMYZA_CYRTANDRAE line_no=284836
+Scyrtandrae_M00000012314 -          p450                 PF00067.28  5.8e-107  358.4   0.0  6.6e-107  358.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008958 stem=SCAPTOMYZA_CYRTANDRAE line_no=229854
+Scyrtandrae_M00000014843 -          p450                 PF00067.28    6e-107  358.3   0.7  7.3e-107  358.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010666 stem=SCAPTOMYZA_CYRTANDRAE line_no=283848
+Scyrtandrae_M00000001566 -          p450                 PF00067.28  4.6e-106  355.4   0.3  5.4e-106  355.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001182 stem=SCAPTOMYZA_CYRTANDRAE line_no=25501
+Scyrtandrae_M00000014915 -          p450                 PF00067.28  9.1e-104  347.8   0.6    1e-103  347.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010729 stem=SCAPTOMYZA_CYRTANDRAE line_no=284905
+Scyrtandrae_M00000014914 -          p450                 PF00067.28  1.8e-103  346.9   0.5    2e-103  346.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010728 stem=SCAPTOMYZA_CYRTANDRAE line_no=284894
+Scyrtandrae_M00000003368 -          p450                 PF00067.28  5.3e-103  345.3   0.0  6.2e-103  345.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002487 stem=SCAPTOMYZA_CYRTANDRAE line_no=59615
+Scyrtandrae_M00000003369 -          p450                 PF00067.28    4e-101  339.1   0.0  4.6e-101  338.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002487 stem=SCAPTOMYZA_CYRTANDRAE line_no=59632
+Scyrtandrae_M00000016391 -          p450                 PF00067.28  8.5e-101  338.1   0.1  1.1e-100  337.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011778 stem=SCAPTOMYZA_CYRTANDRAE line_no=316042
+Scyrtandrae_M00000014913 -          p450                 PF00067.28  9.3e-101  337.9   0.0  1.1e-100  337.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010727 stem=SCAPTOMYZA_CYRTANDRAE line_no=284885
+Scyrtandrae_M00000017042 -          p450                 PF00067.28  1.7e-100  337.0   2.7  2.3e-100  336.6   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012209 stem=SCAPTOMYZA_CYRTANDRAE line_no=331024
+Scyrtandrae_M00000017043 -          p450                 PF00067.28  1.7e-100  337.0   2.7  2.3e-100  336.6   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012209 stem=SCAPTOMYZA_CYRTANDRAE line_no=331043
+Scyrtandrae_M00000014912 -          p450                 PF00067.28   2.1e-99  333.5   0.2   2.5e-99  333.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010726 stem=SCAPTOMYZA_CYRTANDRAE line_no=284876
+Scyrtandrae_M00000014909 -          p450                 PF00067.28     6e-98  328.7   0.1     7e-98  328.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010723 stem=SCAPTOMYZA_CYRTANDRAE line_no=284853
+Scyrtandrae_M00000014908 -          p450                 PF00067.28   6.6e-98  328.5   3.5   7.4e-98  328.4   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010722 stem=SCAPTOMYZA_CYRTANDRAE line_no=284845
+Scyrtandrae_M00000014910 -          p450                 PF00067.28   5.2e-97  325.6   0.3   7.4e-97  325.1   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000010724 stem=SCAPTOMYZA_CYRTANDRAE line_no=284863
+Scyrtandrae_M00000008197 -          p450                 PF00067.28     9e-97  324.8   0.0   1.2e-96  324.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006028 stem=SCAPTOMYZA_CYRTANDRAE line_no=149423
+Scyrtandrae_M00000018998 -          p450                 PF00067.28   1.3e-96  324.3   0.3   1.8e-96  323.8   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000013643 stem=SCAPTOMYZA_CYRTANDRAE line_no=368763
+Scyrtandrae_M00000005679 -          p450                 PF00067.28   1.7e-96  323.9   0.0   1.9e-96  323.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004116 stem=SCAPTOMYZA_CYRTANDRAE line_no=105945
+Scyrtandrae_M00000007360 -          p450                 PF00067.28   4.3e-96  322.6   0.2   2.2e-64  218.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005407 stem=SCAPTOMYZA_CYRTANDRAE line_no=133618
+Scyrtandrae_M00000000584 -          p450                 PF00067.28     2e-94  317.1   0.2   2.4e-94  316.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000451 stem=SCAPTOMYZA_CYRTANDRAE line_no=8506
+Scyrtandrae_M00000007988 -          p450                 PF00067.28   4.5e-94  315.9   0.1   1.1e-93  314.6   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000005872 stem=SCAPTOMYZA_CYRTANDRAE line_no=145461
+Scyrtandrae_M00000014896 -          p450                 PF00067.28   6.1e-94  315.5   0.7   7.4e-94  315.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010710 stem=SCAPTOMYZA_CYRTANDRAE line_no=284631
+Scyrtandrae_M00000014894 -          p450                 PF00067.28   2.5e-92  310.1   0.4   3.3e-92  309.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010708 stem=SCAPTOMYZA_CYRTANDRAE line_no=284574
+Scyrtandrae_M00000003205 -          p450                 PF00067.28   4.2e-92  309.4   0.1   5.3e-92  309.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002367 stem=SCAPTOMYZA_CYRTANDRAE line_no=57462
+Scyrtandrae_M00000015752 -          p450                 PF00067.28   4.4e-92  309.3   0.0   5.4e-92  309.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011338 stem=SCAPTOMYZA_CYRTANDRAE line_no=300797
+Scyrtandrae_M00000009007 -          p450                 PF00067.28   7.4e-91  305.3   2.7   8.7e-91  305.1   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006603 stem=SCAPTOMYZA_CYRTANDRAE line_no=164928
+Scyrtandrae_M00000008176 -          p450                 PF00067.28   5.1e-90  302.5   0.6   5.7e-90  302.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006013 stem=SCAPTOMYZA_CYRTANDRAE line_no=149003
+Scyrtandrae_M00000016114 -          p450                 PF00067.28   5.7e-90  302.4   1.1   7.3e-90  302.0   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011597 stem=SCAPTOMYZA_CYRTANDRAE line_no=308617
+Scyrtandrae_M00000016650 -          p450                 PF00067.28   4.2e-89  299.5   2.9   4.8e-89  299.3   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000011948 stem=SCAPTOMYZA_CYRTANDRAE line_no=322046
+Scyrtandrae_M00000010889 -          p450                 PF00067.28   5.8e-89  299.0   0.0   7.7e-89  298.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007904 stem=SCAPTOMYZA_CYRTANDRAE line_no=202309
+Scyrtandrae_M00000014361 -          p450                 PF00067.28   1.1e-88  298.2   2.4   1.3e-88  297.8   2.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010308 stem=SCAPTOMYZA_CYRTANDRAE line_no=274856
+Scyrtandrae_M00000014360 -          p450                 PF00067.28   1.3e-88  297.9   2.4   1.7e-88  297.5   2.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010307 stem=SCAPTOMYZA_CYRTANDRAE line_no=274829
+Scyrtandrae_M00000014355 -          p450                 PF00067.28   2.9e-88  296.7   1.9   3.5e-88  296.5   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000010303 stem=SCAPTOMYZA_CYRTANDRAE line_no=274724
+Scyrtandrae_M00000012981 -          p450                 PF00067.28   6.2e-87  292.3   0.0   7.3e-87  292.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009396 stem=SCAPTOMYZA_CYRTANDRAE line_no=245189
+Scyrtandrae_M00000012980 -          p450                 PF00067.28   6.4e-87  292.3   0.0   7.3e-87  292.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009395 stem=SCAPTOMYZA_CYRTANDRAE line_no=245179
+Scyrtandrae_M00000014069 -          p450                 PF00067.28     1e-85  288.3   0.2   1.3e-85  288.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010115 stem=SCAPTOMYZA_CYRTANDRAE line_no=269208
+Scyrtandrae_M00000019620 -          p450                 PF00067.28   1.2e-85  288.1   0.0   1.4e-85  287.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014080 stem=SCAPTOMYZA_CYRTANDRAE line_no=381113
+Scyrtandrae_M00000001813 -          p450                 PF00067.28   3.7e-85  286.5   0.0   4.6e-85  286.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001357 stem=SCAPTOMYZA_CYRTANDRAE line_no=29842
+Scyrtandrae_M00000012982 -          p450                 PF00067.28   3.8e-85  286.5   0.1   4.9e-85  286.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009397 stem=SCAPTOMYZA_CYRTANDRAE line_no=245204
+Scyrtandrae_M00000009355 -          p450                 PF00067.28   3.5e-84  283.3   0.0     4e-84  283.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006847 stem=SCAPTOMYZA_CYRTANDRAE line_no=171607
+Scyrtandrae_M00000009710 -          p450                 PF00067.28   3.7e-84  283.2   0.1   4.5e-84  282.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007099 stem=SCAPTOMYZA_CYRTANDRAE line_no=178276
+Scyrtandrae_M00000014799 -          p450                 PF00067.28   1.5e-83  281.2   2.1   1.8e-83  281.0   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010630 stem=SCAPTOMYZA_CYRTANDRAE line_no=283163
+Scyrtandrae_M00000009006 -          p450                 PF00067.28   2.2e-83  280.6   0.0   2.9e-83  280.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006602 stem=SCAPTOMYZA_CYRTANDRAE line_no=164909
+Scyrtandrae_M00000009039 -          p450                 PF00067.28   1.5e-80  271.4   3.0   1.8e-80  271.0   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006625 stem=SCAPTOMYZA_CYRTANDRAE line_no=165808
+Scyrtandrae_M00000015589 -          p450                 PF00067.28   2.5e-80  270.6   0.0   3.1e-80  270.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011230 stem=SCAPTOMYZA_CYRTANDRAE line_no=296988
+Scyrtandrae_M00000012979 -          p450                 PF00067.28   2.9e-79  267.1   0.0   3.6e-79  266.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009394 stem=SCAPTOMYZA_CYRTANDRAE line_no=245168
+Scyrtandrae_M00000018994 -          p450                 PF00067.28     4e-78  263.3   0.1   4.8e-78  263.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013639 stem=SCAPTOMYZA_CYRTANDRAE line_no=368677
+Scyrtandrae_M00000011982 -          p450                 PF00067.28   2.3e-77  260.8   0.3   2.8e-77  260.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008716 stem=SCAPTOMYZA_CYRTANDRAE line_no=223332
+Scyrtandrae_M00000006077 -          p450                 PF00067.28   2.3e-76  257.5   0.0   2.8e-76  257.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004444 stem=SCAPTOMYZA_CYRTANDRAE line_no=110772
+Scyrtandrae_M00000009967 -          p450                 PF00067.28   2.5e-76  257.4   0.0   3.6e-67  227.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007281 stem=SCAPTOMYZA_CYRTANDRAE line_no=183002
+Scyrtandrae_M00000011684 -          p450                 PF00067.28   8.9e-76  255.6   2.1   2.8e-48  164.9   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000008480 stem=SCAPTOMYZA_CYRTANDRAE line_no=218335
+Scyrtandrae_M00000016734 -          p450                 PF00067.28     2e-75  254.4   0.0     3e-75  253.8   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000011998 stem=SCAPTOMYZA_CYRTANDRAE line_no=324525
+Scyrtandrae_M00000011974 -          p450                 PF00067.28     2e-75  254.4   0.1   2.5e-75  254.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008709 stem=SCAPTOMYZA_CYRTANDRAE line_no=223219
+Scyrtandrae_M00000002652 -          p450                 PF00067.28   7.3e-75  252.6   0.2   9.5e-75  252.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000001937 stem=SCAPTOMYZA_CYRTANDRAE line_no=48568
+Scyrtandrae_M00000009154 -          p450                 PF00067.28   1.6e-74  251.4   0.1     2e-74  251.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006704 stem=SCAPTOMYZA_CYRTANDRAE line_no=167845
+Scyrtandrae_M00000008342 -          p450                 PF00067.28   6.4e-74  249.5   0.0   7.8e-74  249.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006138 stem=SCAPTOMYZA_CYRTANDRAE line_no=151744
+Scyrtandrae_M00000015509 -          p450                 PF00067.28     9e-74  249.0   5.2     1e-73  248.7   5.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011156 stem=SCAPTOMYZA_CYRTANDRAE line_no=295746
+Scyrtandrae_M00000000404 -          p450                 PF00067.28   1.6e-73  248.2   0.0   2.1e-73  247.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000339 stem=SCAPTOMYZA_CYRTANDRAE line_no=4612
+Scyrtandrae_M00000005649 -          p450                 PF00067.28   2.5e-73  247.5   0.3   2.9e-73  247.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004093 stem=SCAPTOMYZA_CYRTANDRAE line_no=105454
+Scyrtandrae_M00000015372 -          p450                 PF00067.28   1.1e-72  245.4   0.4   1.4e-72  245.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011056 stem=SCAPTOMYZA_CYRTANDRAE line_no=293512
+Scyrtandrae_M00000006950 -          p450                 PF00067.28     3e-72  243.9   0.0   3.9e-72  243.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005096 stem=SCAPTOMYZA_CYRTANDRAE line_no=126236
+Scyrtandrae_M00000014916 -          p450                 PF00067.28   8.2e-72  242.5   2.4     1e-71  242.2   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010730 stem=SCAPTOMYZA_CYRTANDRAE line_no=284916
+Scyrtandrae_M00000015666 -          p450                 PF00067.28   9.7e-72  242.3   0.0   1.1e-71  242.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011281 stem=SCAPTOMYZA_CYRTANDRAE line_no=298625
+Scyrtandrae_M00000012615 -          p450                 PF00067.28   1.9e-71  241.3   0.1   2.3e-71  241.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000009147 stem=SCAPTOMYZA_CYRTANDRAE line_no=236082
+Scyrtandrae_M00000012640 -          p450                 PF00067.28   2.6e-70  237.6   0.0   2.9e-70  237.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009164 stem=SCAPTOMYZA_CYRTANDRAE line_no=236663
+Scyrtandrae_M00000015834 -          p450                 PF00067.28   2.8e-69  234.2   0.0   3.3e-69  233.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011393 stem=SCAPTOMYZA_CYRTANDRAE line_no=302564
+Scyrtandrae_M00000012978 -          p450                 PF00067.28   1.4e-67  228.5   0.0   1.7e-67  228.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009393 stem=SCAPTOMYZA_CYRTANDRAE line_no=245159
+Scyrtandrae_M00000018382 -          p450                 PF00067.28   2.7e-67  227.6   0.0   3.4e-67  227.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013169 stem=SCAPTOMYZA_CYRTANDRAE line_no=357320
+Scyrtandrae_M00000010266 -          p450                 PF00067.28   3.3e-65  220.7   0.0   4.7e-65  220.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007487 stem=SCAPTOMYZA_CYRTANDRAE line_no=188856
+Scyrtandrae_M00000005197 -          p450                 PF00067.28   9.6e-63  212.6   0.0   1.2e-62  212.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003779 stem=SCAPTOMYZA_CYRTANDRAE line_no=96059
+Scyrtandrae_M00000018383 -          p450                 PF00067.28   1.3e-61  208.8   0.0   1.8e-61  208.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013170 stem=SCAPTOMYZA_CYRTANDRAE line_no=357345
+Scyrtandrae_M00000015789 -          p450                 PF00067.28   9.3e-61  206.1   0.0   1.2e-60  205.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011361 stem=SCAPTOMYZA_CYRTANDRAE line_no=301589
+Scyrtandrae_M00000002446 -          p450                 PF00067.28   1.6e-57  195.4   2.7   2.1e-57  195.0   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001772 stem=SCAPTOMYZA_CYRTANDRAE line_no=44998
+Scyrtandrae_M00000000583 -          p450                 PF00067.28   4.5e-51  174.1   0.1   5.4e-51  173.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000450 stem=SCAPTOMYZA_CYRTANDRAE line_no=8489
+Scyrtandrae_M00000008341 -          p450                 PF00067.28     2e-50  172.0   0.0   2.5e-50  171.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006138 stem=SCAPTOMYZA_CYRTANDRAE line_no=151731
+Scyrtandrae_M00000018601 -          p450                 PF00067.28   1.2e-49  169.4   0.7   2.1e-48  165.4   0.7   2.3   1   1   0   1   1   1   1 gene=gene-G00000013336 stem=SCAPTOMYZA_CYRTANDRAE line_no=361443
+Scyrtandrae_M00000008296 -          p450                 PF00067.28   5.6e-16   58.4   0.1   7.7e-16   58.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000006106 stem=SCAPTOMYZA_CYRTANDRAE line_no=150941
+Scyrtandrae_M00000014911 -          p450                 PF00067.28   4.4e-12   45.6   0.7   5.2e-12   45.3   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010725 stem=SCAPTOMYZA_CYRTANDRAE line_no=284870
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/SCAPTOMYZA_CYRTANDRAE.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/SCAPTOMYZA_CYRTANDRAE.tbl --domtblout /data/cypome/via-proteome/hmmer/SCAPTOMYZA_CYRTANDRAE.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/SCAPTOMYZA_CYRTANDRAE.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:51 2026
+# [ok]
