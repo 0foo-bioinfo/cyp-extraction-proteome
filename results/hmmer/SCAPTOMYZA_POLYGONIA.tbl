@@ -1,0 +1,91 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Spolygonia_M00000006567 -          p450                 PF00067.28    3e-113  379.1   0.2  4.3e-113  378.6   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000005107 stem=SCAPTOMYZA_POLYGONIA line_no=94830
+Spolygonia_M00000017826 -          p450                 PF00067.28  1.9e-110  369.9   0.1  2.3e-110  369.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014063 stem=SCAPTOMYZA_POLYGONIA line_no=239503
+Spolygonia_M00000018780 -          p450                 PF00067.28  1.3e-108  363.8   1.5  1.6e-108  363.5   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014796 stem=SCAPTOMYZA_POLYGONIA line_no=254239
+Spolygonia_M00000012635 -          p450                 PF00067.28  4.4e-107  358.8   0.0  5.1e-107  358.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010076 stem=SCAPTOMYZA_POLYGONIA line_no=155339
+Spolygonia_M00000018852 -          p450                 PF00067.28  3.1e-106  356.0   0.5  3.5e-106  355.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014855 stem=SCAPTOMYZA_POLYGONIA line_no=255333
+Spolygonia_M00000021976 -          p450                 PF00067.28  1.1e-102  344.3   0.0  1.3e-102  344.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017267 stem=SCAPTOMYZA_POLYGONIA line_no=309736
+Spolygonia_M00000014659 -          p450                 PF00067.28  1.2e-102  344.1   0.0  1.5e-102  343.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011618 stem=SCAPTOMYZA_POLYGONIA line_no=191225
+Spolygonia_M00000012359 -          p450                 PF00067.28  3.6e-102  342.6   0.1  4.8e-102  342.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009864 stem=SCAPTOMYZA_POLYGONIA line_no=150126
+Spolygonia_M00000018851 -          p450                 PF00067.28  2.5e-100  336.5   0.1  2.9e-100  336.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014854 stem=SCAPTOMYZA_POLYGONIA line_no=255324
+Spolygonia_M00000024841 -          p450                 PF00067.28   1.2e-97  327.7   0.1   1.4e-97  327.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000019438 stem=SCAPTOMYZA_POLYGONIA line_no=359441
+Spolygonia_M00000019928 -          p450                 PF00067.28     6e-97  325.4   0.4   8.1e-97  324.9   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000015703 stem=SCAPTOMYZA_POLYGONIA line_no=271883
+Spolygonia_M00000023178 -          p450                 PF00067.28     2e-96  323.7   0.4   2.2e-96  323.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000018199 stem=SCAPTOMYZA_POLYGONIA line_no=328575
+Spolygonia_M00000018849 -          p450                 PF00067.28   5.8e-96  322.1   0.6   6.5e-96  322.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014852 stem=SCAPTOMYZA_POLYGONIA line_no=255307
+Spolygonia_M00000017437 -          p450                 PF00067.28   8.7e-96  321.6   0.2   2.7e-64  217.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013752 stem=SCAPTOMYZA_POLYGONIA line_no=234851
+Spolygonia_M00000020510 -          p450                 PF00067.28   1.1e-94  318.0   4.0   1.3e-94  317.7   4.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016133 stem=SCAPTOMYZA_POLYGONIA line_no=283869
+Spolygonia_M00000020511 -          p450                 PF00067.28   1.1e-94  318.0   4.0   1.3e-94  317.7   4.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016133 stem=SCAPTOMYZA_POLYGONIA line_no=283888
+Spolygonia_M00000019412 -          p450                 PF00067.28   2.5e-94  316.8   0.0   3.3e-94  316.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015288 stem=SCAPTOMYZA_POLYGONIA line_no=263936
+Spolygonia_M00000018850 -          p450                 PF00067.28   5.7e-94  315.6   0.1     7e-94  315.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014853 stem=SCAPTOMYZA_POLYGONIA line_no=255315
+Spolygonia_M00000019733 -          p450                 PF00067.28   1.2e-93  314.5   0.1   3.7e-93  312.9   0.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000015535 stem=SCAPTOMYZA_POLYGONIA line_no=269527
+Spolygonia_M00000013715 -          p450                 PF00067.28     1e-92  311.4   0.1   1.2e-92  311.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010903 stem=SCAPTOMYZA_POLYGONIA line_no=172641
+Spolygonia_M00000025430 -          p450                 PF00067.28   1.7e-92  310.7   0.4   2.2e-92  310.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000019872 stem=SCAPTOMYZA_POLYGONIA line_no=370208
+Spolygonia_M00000003903 -          p450                 PF00067.28   8.4e-90  301.8   0.9   1.1e-89  301.5   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002985 stem=SCAPTOMYZA_POLYGONIA line_no=64892
+Spolygonia_M00000018834 -          p450                 PF00067.28   6.9e-89  298.8   0.3   8.4e-89  298.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014839 stem=SCAPTOMYZA_POLYGONIA line_no=255039
+Spolygonia_M00000021079 -          p450                 PF00067.28   9.9e-89  298.3   0.0   1.3e-88  297.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016590 stem=SCAPTOMYZA_POLYGONIA line_no=294065
+Spolygonia_M00000006581 -          p450                 PF00067.28   3.5e-88  296.5   2.3   4.2e-88  296.2   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005120 stem=SCAPTOMYZA_POLYGONIA line_no=95026
+Spolygonia_M00000012173 -          p450                 PF00067.28     3e-87  293.4   0.1     4e-87  293.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009736 stem=SCAPTOMYZA_POLYGONIA line_no=145814
+Spolygonia_M00000001881 -          p450                 PF00067.28   4.2e-87  292.9   0.0   4.9e-87  292.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001403 stem=SCAPTOMYZA_POLYGONIA line_no=30166
+Spolygonia_M00000012175 -          p450                 PF00067.28   8.2e-87  292.0   0.0     1e-86  291.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009738 stem=SCAPTOMYZA_POLYGONIA line_no=145838
+Spolygonia_M00000001348 -          p450                 PF00067.28   1.3e-86  291.3   0.8   1.5e-86  291.1   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001008 stem=SCAPTOMYZA_POLYGONIA line_no=20507
+Spolygonia_M00000012174 -          p450                 PF00067.28   9.2e-86  288.5   0.0   1.2e-85  288.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009737 stem=SCAPTOMYZA_POLYGONIA line_no=145826
+Spolygonia_M00000017827 -          p450                 PF00067.28   2.7e-85  286.9   0.0   3.2e-85  286.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014064 stem=SCAPTOMYZA_POLYGONIA line_no=239523
+Spolygonia_M00000008964 -          p450                 PF00067.28   8.3e-85  285.4   0.0     1e-84  285.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007072 stem=SCAPTOMYZA_POLYGONIA line_no=119589
+Spolygonia_M00000019390 -          p450                 PF00067.28   1.2e-84  284.8   0.3   1.4e-84  284.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015271 stem=SCAPTOMYZA_POLYGONIA line_no=263555
+Spolygonia_M00000008781 -          p450                 PF00067.28   2.1e-83  280.7   0.0   2.9e-83  280.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006935 stem=SCAPTOMYZA_POLYGONIA line_no=116156
+Spolygonia_M00000018848 -          p450                 PF00067.28   6.1e-83  279.2   1.5   8.5e-71  239.2   0.6   2.0   1   1   1   2   2   2   2 gene=gene-G00000014851 stem=SCAPTOMYZA_POLYGONIA line_no=255295
+Spolygonia_M00000013860 -          p450                 PF00067.28   6.7e-83  279.1   0.0   8.3e-83  278.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011003 stem=SCAPTOMYZA_POLYGONIA line_no=176094
+Spolygonia_M00000012176 -          p450                 PF00067.28   4.4e-82  276.4   0.0   5.5e-82  276.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009739 stem=SCAPTOMYZA_POLYGONIA line_no=145850
+Spolygonia_M00000008812 -          p450                 PF00067.28   1.1e-81  275.1   3.0   1.4e-81  274.8   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006957 stem=SCAPTOMYZA_POLYGONIA line_no=117111
+Spolygonia_M00000008320 -          p450                 PF00067.28   4.1e-77  260.0   0.1     5e-77  259.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006615 stem=SCAPTOMYZA_POLYGONIA line_no=106428
+Spolygonia_M00000009317 -          p450                 PF00067.28   1.6e-76  258.0   0.0   1.5e-67  228.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007324 stem=SCAPTOMYZA_POLYGONIA line_no=126177
+Spolygonia_M00000021861 -          p450                 PF00067.28   1.7e-76  257.9   1.6   2.2e-76  257.6   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000017180 stem=SCAPTOMYZA_POLYGONIA line_no=307731
+Spolygonia_M00000019932 -          p450                 PF00067.28   4.3e-76  256.6   0.3     5e-76  256.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015707 stem=SCAPTOMYZA_POLYGONIA line_no=271952
+Spolygonia_M00000007059 -          p450                 PF00067.28   6.5e-75  252.7   0.1   8.3e-75  252.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005490 stem=SCAPTOMYZA_POLYGONIA line_no=102456
+Spolygonia_M00000022084 -          p450                 PF00067.28   7.1e-75  252.6   0.0   8.6e-75  252.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017358 stem=SCAPTOMYZA_POLYGONIA line_no=311402
+Spolygonia_M00000018854 -          p450                 PF00067.28   1.4e-74  251.7   2.8   1.8e-74  251.3   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014857 stem=SCAPTOMYZA_POLYGONIA line_no=255357
+Spolygonia_M00000005322 -          p450                 PF00067.28   1.8e-74  251.3   0.0   2.1e-74  251.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004152 stem=SCAPTOMYZA_POLYGONIA line_no=77744
+Spolygonia_M00000011268 -          p450                 PF00067.28   2.6e-74  250.8   0.0   3.6e-74  250.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008959 stem=SCAPTOMYZA_POLYGONIA line_no=141350
+Spolygonia_M00000022876 -          p450                 PF00067.28   6.3e-73  246.2   0.0   7.7e-73  245.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017979 stem=SCAPTOMYZA_POLYGONIA line_no=323064
+Spolygonia_M00000024812 -          p450                 PF00067.28   6.6e-73  246.1   1.0   7.7e-73  245.9   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019415 stem=SCAPTOMYZA_POLYGONIA line_no=358959
+Spolygonia_M00000016804 -          p450                 PF00067.28   7.1e-73  246.0   0.1   9.3e-73  245.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013302 stem=SCAPTOMYZA_POLYGONIA line_no=222059
+Spolygonia_M00000006785 -          p450                 PF00067.28   1.1e-72  245.3   0.7   1.4e-72  245.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000005291 stem=SCAPTOMYZA_POLYGONIA line_no=97101
+Spolygonia_M00000018832 -          p450                 PF00067.28     3e-72  244.0   0.9   8.8e-72  242.4   0.8   1.6   1   1   0   1   1   1   1 gene=gene-G00000014837 stem=SCAPTOMYZA_POLYGONIA line_no=254998
+Spolygonia_M00000009360 -          p450                 PF00067.28   4.3e-72  243.4   0.0   5.3e-72  243.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007355 stem=SCAPTOMYZA_POLYGONIA line_no=126949
+Spolygonia_M00000021729 -          p450                 PF00067.28   5.1e-72  243.2   6.8   5.9e-72  243.0   6.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000017087 stem=SCAPTOMYZA_POLYGONIA line_no=305449
+Spolygonia_M00000012917 -          p450                 PF00067.28   7.3e-72  242.7   0.0   9.4e-72  242.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010289 stem=SCAPTOMYZA_POLYGONIA line_no=160534
+Spolygonia_M00000006786 -          p450                 PF00067.28   7.9e-72  242.6   0.8   9.6e-72  242.3   0.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000005292 stem=SCAPTOMYZA_POLYGONIA line_no=97118
+Spolygonia_M00000012177 -          p450                 PF00067.28   1.4e-71  241.8   0.0   1.7e-71  241.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009740 stem=SCAPTOMYZA_POLYGONIA line_no=145861
+Spolygonia_M00000012182 -          p450                 PF00067.28   1.1e-70  238.8   0.7   1.3e-70  238.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000009745 stem=SCAPTOMYZA_POLYGONIA line_no=145944
+Spolygonia_M00000013795 -          p450                 PF00067.28   8.9e-70  235.8   0.0     1e-69  235.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010958 stem=SCAPTOMYZA_POLYGONIA line_no=174724
+Spolygonia_M00000013641 -          p450                 PF00067.28   5.6e-69  233.2   0.0   6.9e-69  232.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010851 stem=SCAPTOMYZA_POLYGONIA line_no=171127
+Spolygonia_M00000006355 -          p450                 PF00067.28   4.5e-68  230.2   0.0     5e-68  230.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004951 stem=SCAPTOMYZA_POLYGONIA line_no=92046
+Spolygonia_M00000002533 -          p450                 PF00067.28   2.9e-65  220.9   0.0   3.6e-65  220.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001899 stem=SCAPTOMYZA_POLYGONIA line_no=42826
+Spolygonia_M00000024459 -          p450                 PF00067.28   1.8e-63  215.0   0.0   2.3e-63  214.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019137 stem=SCAPTOMYZA_POLYGONIA line_no=352822
+Spolygonia_M00000021498 -          p450                 PF00067.28   2.8e-63  214.4   0.3   3.3e-63  214.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016902 stem=SCAPTOMYZA_POLYGONIA line_no=302123
+Spolygonia_M00000013269 -          p450                 PF00067.28   1.3e-62  212.2   0.0   1.8e-62  211.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010543 stem=SCAPTOMYZA_POLYGONIA line_no=166939
+Spolygonia_M00000002534 -          p450                 PF00067.28   1.4e-60  205.5   0.0   1.9e-60  205.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001900 stem=SCAPTOMYZA_POLYGONIA line_no=42847
+Spolygonia_M00000013680 -          p450                 PF00067.28   5.6e-60  203.5   0.0   7.4e-60  203.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010881 stem=SCAPTOMYZA_POLYGONIA line_no=171901
+Spolygonia_M00000019539 -          p450                 PF00067.28   2.9e-58  197.8   2.1   4.1e-58  197.4   2.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000015380 stem=SCAPTOMYZA_POLYGONIA line_no=266341
+Spolygonia_M00000023179 -          p450                 PF00067.28   2.5e-52  178.3   0.1   3.1e-52  178.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018200 stem=SCAPTOMYZA_POLYGONIA line_no=328591
+Spolygonia_M00000009359 -          p450                 PF00067.28   1.4e-50  172.6   0.1   1.7e-50  172.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007355 stem=SCAPTOMYZA_POLYGONIA line_no=126936
+Spolygonia_M00000001963 -          p450                 PF00067.28   2.1e-41  142.2   0.0   3.6e-40  138.2   0.0   2.4   2   1   0   2   2   1   1 gene=gene-G00000001477 stem=SCAPTOMYZA_POLYGONIA line_no=31328
+Spolygonia_M00000021525 -          p450                 PF00067.28   6.7e-25   87.8   0.0   8.9e-25   87.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016929 stem=SCAPTOMYZA_POLYGONIA line_no=302171
+Spolygonia_M00000021519 -          p450                 PF00067.28   3.6e-24   85.4   0.0   4.9e-24   85.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016923 stem=SCAPTOMYZA_POLYGONIA line_no=302147
+Spolygonia_M00000018853 -          p450                 PF00067.28   6.7e-16   58.2   0.0   9.1e-16   57.8   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014856 stem=SCAPTOMYZA_POLYGONIA line_no=255344
+Spolygonia_M00000021504 -          p450                 PF00067.28   4.2e-14   52.3   0.0   1.6e-10   40.5   0.1   2.1   1   1   1   2   2   1   1 gene=gene-G00000016908 stem=SCAPTOMYZA_POLYGONIA line_no=302135
+Spolygonia_M00000021521 -          p450                 PF00067.28   1.2e-13   50.8   0.1   3.3e-13   49.3   0.0   1.7   1   1   1   2   2   1   1 gene=gene-G00000016925 stem=SCAPTOMYZA_POLYGONIA line_no=302159
+Spolygonia_M00000021497 -          p450                 PF00067.28   1.7e-10   40.4   0.0   1.9e-10   40.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016901 stem=SCAPTOMYZA_POLYGONIA line_no=302117
+Spolygonia_M00000018966 -          p450                 PF00067.28   6.1e-08   31.9   0.0   7.9e-08   31.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014939 stem=SCAPTOMYZA_POLYGONIA line_no=257219
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/SCAPTOMYZA_POLYGONIA/proteome/SCAPTOMYZA_POLYGONIA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/SCAPTOMYZA_POLYGONIA/cypome/hmmer/SCAPTOMYZA_POLYGONIA.tbl --domtblout /fly-data/SCAPTOMYZA_POLYGONIA/cypome/hmmer/SCAPTOMYZA_POLYGONIA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/SCAPTOMYZA_POLYGONIA/proteome/SCAPTOMYZA_POLYGONIA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:26 2026
+# [ok]

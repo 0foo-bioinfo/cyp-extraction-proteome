@@ -1,0 +1,101 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dplanitibia_M00000017378 -          p450                 PF00067.28  1.9e-115  386.4   0.2  2.1e-115  386.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012061 stem=DROSOPHILA_PLANITIBIA line_no=358551
+Dplanitibia_M00000017376 -          p450                 PF00067.28  8.5e-115  384.2   0.1  9.5e-115  384.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012060 stem=DROSOPHILA_PLANITIBIA line_no=358528
+Dplanitibia_M00000014184 -          p450                 PF00067.28  1.8e-114  383.1   2.2  2.5e-114  382.7   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009865 stem=DROSOPHILA_PLANITIBIA line_no=289805
+Dplanitibia_M00000014183 -          p450                 PF00067.28  4.7e-114  381.8   0.6  6.9e-114  381.2   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000009864 stem=DROSOPHILA_PLANITIBIA line_no=289796
+Dplanitibia_M00000014185 -          p450                 PF00067.28  3.8e-113  378.8   1.8  5.4e-113  378.3   1.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000009866 stem=DROSOPHILA_PLANITIBIA line_no=289812
+Dplanitibia_M00000017377 -          p450                 PF00067.28  2.6e-112  376.0   0.1    3e-112  375.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012061 stem=DROSOPHILA_PLANITIBIA line_no=358538
+Dplanitibia_M00000011400 -          p450                 PF00067.28  2.4e-110  369.5   0.2    3e-110  369.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007881 stem=DROSOPHILA_PLANITIBIA line_no=234621
+Dplanitibia_M00000006431 -          p450                 PF00067.28  2.3e-109  366.3   0.0  2.8e-109  366.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004428 stem=DROSOPHILA_PLANITIBIA line_no=130244
+Dplanitibia_M00000011339 -          p450                 PF00067.28  1.6e-108  363.5   0.5  2.2e-108  363.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007832 stem=DROSOPHILA_PLANITIBIA line_no=233572
+Dplanitibia_M00000017062 -          p450                 PF00067.28  3.6e-106  355.8   0.0  4.1e-106  355.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011825 stem=DROSOPHILA_PLANITIBIA line_no=352523
+Dplanitibia_M00000011344 -          p450                 PF00067.28    2e-104  350.0   0.7  2.3e-104  349.8   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000007837 stem=DROSOPHILA_PLANITIBIA line_no=233620
+Dplanitibia_M00000011250 -          p450                 PF00067.28  6.8e-103  345.0   0.1  8.9e-103  344.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007766 stem=DROSOPHILA_PLANITIBIA line_no=232017
+Dplanitibia_M00000017412 -          p450                 PF00067.28  7.2e-103  344.9   0.0  8.8e-103  344.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012088 stem=DROSOPHILA_PLANITIBIA line_no=359100
+Dplanitibia_M00000011341 -          p450                 PF00067.28  1.4e-102  344.0   0.1  1.8e-102  343.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007834 stem=DROSOPHILA_PLANITIBIA line_no=233592
+Dplanitibia_M00000011340 -          p450                 PF00067.28  2.1e-101  340.1   0.3  2.6e-101  339.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007833 stem=DROSOPHILA_PLANITIBIA line_no=233583
+Dplanitibia_M00000019189 -          p450                 PF00067.28  3.6e-100  336.0   0.0  4.3e-100  335.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013347 stem=DROSOPHILA_PLANITIBIA line_no=393053
+Dplanitibia_M00000011343 -          p450                 PF00067.28   2.9e-99  333.0   0.6   3.4e-99  332.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007836 stem=DROSOPHILA_PLANITIBIA line_no=233612
+Dplanitibia_M00000003410 -          p450                 PF00067.28   4.9e-98  328.9   0.0   6.1e-98  328.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002415 stem=DROSOPHILA_PLANITIBIA line_no=68145
+Dplanitibia_M00000014671 -          p450                 PF00067.28   8.7e-97  324.8   2.2   1.1e-96  324.6   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010202 stem=DROSOPHILA_PLANITIBIA line_no=300382
+Dplanitibia_M00000015737 -          p450                 PF00067.28   3.3e-96  322.9   0.6   3.7e-96  322.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010911 stem=DROSOPHILA_PLANITIBIA line_no=323904
+Dplanitibia_M00000001028 -          p450                 PF00067.28   1.4e-95  320.8   0.1   1.7e-95  320.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000781 stem=DROSOPHILA_PLANITIBIA line_no=19815
+Dplanitibia_M00000001029 -          p450                 PF00067.28   1.4e-95  320.8   0.1   1.7e-95  320.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000781 stem=DROSOPHILA_PLANITIBIA line_no=19825
+Dplanitibia_M00000007522 -          p450                 PF00067.28   1.5e-95  320.8   0.1   3.1e-64  217.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005230 stem=DROSOPHILA_PLANITIBIA line_no=151182
+Dplanitibia_M00000011727 -          p450                 PF00067.28   2.9e-95  319.8   0.1   3.5e-95  319.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008117 stem=DROSOPHILA_PLANITIBIA line_no=240056
+Dplanitibia_M00000011342 -          p450                 PF00067.28     2e-94  317.1   0.3   2.4e-94  316.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007835 stem=DROSOPHILA_PLANITIBIA line_no=233601
+Dplanitibia_M00000011728 -          p450                 PF00067.28   6.2e-93  312.1   0.1   7.2e-93  311.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008118 stem=DROSOPHILA_PLANITIBIA line_no=240068
+Dplanitibia_M00000000926 -          p450                 PF00067.28   2.1e-92  310.4   0.0   2.6e-92  310.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000712 stem=DROSOPHILA_PLANITIBIA line_no=17672
+Dplanitibia_M00000009354 -          p450                 PF00067.28   2.2e-91  307.0   0.0   2.9e-91  306.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006527 stem=DROSOPHILA_PLANITIBIA line_no=188557
+Dplanitibia_M00000009285 -          p450                 PF00067.28   4.4e-91  306.0   0.0   8.7e-91  305.1   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000006473 stem=DROSOPHILA_PLANITIBIA line_no=187461
+Dplanitibia_M00000011354 -          p450                 PF00067.28   1.6e-90  304.2   1.0     2e-90  303.9   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007847 stem=DROSOPHILA_PLANITIBIA line_no=233807
+Dplanitibia_M00000016335 -          p450                 PF00067.28   2.5e-90  303.5   0.1   3.3e-90  303.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011322 stem=DROSOPHILA_PLANITIBIA line_no=336931
+Dplanitibia_M00000006552 -          p450                 PF00067.28   3.5e-90  303.1   0.1   4.3e-90  302.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004527 stem=DROSOPHILA_PLANITIBIA line_no=132293
+Dplanitibia_M00000014248 -          p450                 PF00067.28   1.3e-89  301.2   0.2   1.7e-89  300.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009898 stem=DROSOPHILA_PLANITIBIA line_no=291803
+Dplanitibia_M00000006430 -          p450                 PF00067.28   1.4e-87  294.5   0.0   1.7e-87  294.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004427 stem=DROSOPHILA_PLANITIBIA line_no=130230
+Dplanitibia_M00000011443 -          p450                 PF00067.28   2.3e-87  293.8   4.2   2.7e-87  293.6   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007915 stem=DROSOPHILA_PLANITIBIA line_no=235311
+Dplanitibia_M00000011442 -          p450                 PF00067.28   7.8e-87  292.0   4.1   9.1e-87  291.8   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007915 stem=DROSOPHILA_PLANITIBIA line_no=235283
+Dplanitibia_M00000005455 -          p450                 PF00067.28   1.6e-85  287.7   0.2   2.1e-85  287.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003782 stem=DROSOPHILA_PLANITIBIA line_no=111015
+Dplanitibia_M00000008330 -          p450                 PF00067.28   9.3e-85  285.2   0.0   1.1e-84  284.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005816 stem=DROSOPHILA_PLANITIBIA line_no=166249
+Dplanitibia_M00000012014 -          p450                 PF00067.28   2.8e-84  283.6   0.0   3.6e-84  283.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008323 stem=DROSOPHILA_PLANITIBIA line_no=246202
+Dplanitibia_M00000012015 -          p450                 PF00067.28   1.1e-83  281.7   0.0   1.4e-83  281.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008324 stem=DROSOPHILA_PLANITIBIA line_no=246216
+Dplanitibia_M00000009184 -          p450                 PF00067.28     2e-83  280.8   0.0   2.4e-83  280.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006392 stem=DROSOPHILA_PLANITIBIA line_no=185497
+Dplanitibia_M00000011355 -          p450                 PF00067.28   3.8e-83  279.9   0.0   4.5e-83  279.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007848 stem=DROSOPHILA_PLANITIBIA line_no=233829
+Dplanitibia_M00000013970 -          p450                 PF00067.28   7.8e-83  278.8   0.0   9.7e-83  278.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009705 stem=DROSOPHILA_PLANITIBIA line_no=285838
+Dplanitibia_M00000010863 -          p450                 PF00067.28   1.1e-82  278.4   0.4   1.3e-82  278.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007503 stem=DROSOPHILA_PLANITIBIA line_no=224005
+Dplanitibia_M00000013288 -          p450                 PF00067.28   1.1e-82  278.3   0.0   1.3e-82  278.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009203 stem=DROSOPHILA_PLANITIBIA line_no=273229
+Dplanitibia_M00000005949 -          p450                 PF00067.28   4.5e-82  276.3   0.2   5.4e-82  276.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004095 stem=DROSOPHILA_PLANITIBIA line_no=121435
+Dplanitibia_M00000004780 -          p450                 PF00067.28   5.5e-82  276.0   0.0   7.4e-82  275.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003319 stem=DROSOPHILA_PLANITIBIA line_no=96593
+Dplanitibia_M00000013969 -          p450                 PF00067.28   5.8e-82  276.0   0.0   6.6e-82  275.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009704 stem=DROSOPHILA_PLANITIBIA line_no=285823
+Dplanitibia_M00000010557 -          p450                 PF00067.28   5.8e-82  275.9   2.7   7.3e-82  275.6   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000007315 stem=DROSOPHILA_PLANITIBIA line_no=216380
+Dplanitibia_M00000010862 -          p450                 PF00067.28   1.2e-81  275.0   0.7   1.4e-81  274.7   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000007502 stem=DROSOPHILA_PLANITIBIA line_no=223978
+Dplanitibia_M00000010860 -          p450                 PF00067.28   1.4e-81  274.7   1.8   1.7e-81  274.4   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007500 stem=DROSOPHILA_PLANITIBIA line_no=223949
+Dplanitibia_M00000012013 -          p450                 PF00067.28   3.3e-81  273.5   0.0   4.2e-81  273.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008322 stem=DROSOPHILA_PLANITIBIA line_no=246191
+Dplanitibia_M00000004748 -          p450                 PF00067.28     5e-81  272.9   3.0   6.3e-81  272.6   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003296 stem=DROSOPHILA_PLANITIBIA line_no=95635
+Dplanitibia_M00000005940 -          p450                 PF00067.28   3.4e-79  266.8   0.0   4.1e-79  266.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004088 stem=DROSOPHILA_PLANITIBIA line_no=121319
+Dplanitibia_M00000004000 -          p450                 PF00067.28     7e-78  262.5   0.1   6.1e-69  233.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002793 stem=DROSOPHILA_PLANITIBIA line_no=80451
+Dplanitibia_M00000014182 -          p450                 PF00067.28   8.5e-78  262.2   0.1   1.5e-77  261.4   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000009863 stem=DROSOPHILA_PLANITIBIA line_no=289786
+Dplanitibia_M00000015259 -          p450                 PF00067.28   5.3e-77  259.6   0.0   6.3e-77  259.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010612 stem=DROSOPHILA_PLANITIBIA line_no=311684
+Dplanitibia_M00000010558 -          p450                 PF00067.28   7.9e-77  259.0   3.9   9.8e-77  258.7   3.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007316 stem=DROSOPHILA_PLANITIBIA line_no=216395
+Dplanitibia_M00000005107 -          p450                 PF00067.28   2.6e-76  257.3   5.8   2.9e-76  257.1   5.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003543 stem=DROSOPHILA_PLANITIBIA line_no=103588
+Dplanitibia_M00000010268 -          p450                 PF00067.28     1e-75  255.4   0.0   1.3e-75  255.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007102 stem=DROSOPHILA_PLANITIBIA line_no=210175
+Dplanitibia_M00000009024 -          p450                 PF00067.28   1.6e-75  254.7   0.2   2.5e-75  254.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000006285 stem=DROSOPHILA_PLANITIBIA line_no=182270
+Dplanitibia_M00000005249 -          p450                 PF00067.28     8e-75  252.4   0.1   9.9e-75  252.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003643 stem=DROSOPHILA_PLANITIBIA line_no=106062
+Dplanitibia_M00000019194 -          p450                 PF00067.28   8.6e-75  252.3   0.1     1e-74  252.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013352 stem=DROSOPHILA_PLANITIBIA line_no=393150
+Dplanitibia_M00000019193 -          p450                 PF00067.28   2.4e-74  250.8   0.2     3e-74  250.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013351 stem=DROSOPHILA_PLANITIBIA line_no=393127
+Dplanitibia_M00000017968 -          p450                 PF00067.28   2.5e-73  247.5   0.0   3.3e-73  247.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012464 stem=DROSOPHILA_PLANITIBIA line_no=370841
+Dplanitibia_M00000005577 -          p450                 PF00067.28   3.7e-73  246.9   0.2   4.4e-73  246.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003872 stem=DROSOPHILA_PLANITIBIA line_no=113448
+Dplanitibia_M00000019611 -          p450                 PF00067.28   2.2e-72  244.4   2.4     5e-45  154.2   1.3   2.0   1   1   0   2   2   2   2 gene=gene-G00000013662 stem=DROSOPHILA_PLANITIBIA line_no=400733
+Dplanitibia_M00000012011 -          p450                 PF00067.28   3.9e-72  243.6   0.0   5.1e-72  243.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008321 stem=DROSOPHILA_PLANITIBIA line_no=246158
+Dplanitibia_M00000012012 -          p450                 PF00067.28   3.9e-72  243.6   0.0   5.1e-72  243.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008321 stem=DROSOPHILA_PLANITIBIA line_no=246174
+Dplanitibia_M00000011338 -          p450                 PF00067.28   4.5e-71  240.1   0.6   5.8e-71  239.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007831 stem=DROSOPHILA_PLANITIBIA line_no=233564
+Dplanitibia_M00000016252 -          p450                 PF00067.28   4.9e-71  239.9   0.0   5.6e-71  239.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011267 stem=DROSOPHILA_PLANITIBIA line_no=335178
+Dplanitibia_M00000002520 -          p450                 PF00067.28   7.2e-71  239.4   0.4     9e-71  239.1   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000001824 stem=DROSOPHILA_PLANITIBIA line_no=50212
+Dplanitibia_M00000003958 -          p450                 PF00067.28   1.1e-70  238.7   0.1   1.4e-70  238.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002761 stem=DROSOPHILA_PLANITIBIA line_no=79726
+Dplanitibia_M00000007364 -          p450                 PF00067.28   1.6e-69  234.9   0.0   2.2e-69  234.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005120 stem=DROSOPHILA_PLANITIBIA line_no=147966
+Dplanitibia_M00000008192 -          p450                 PF00067.28   3.1e-68  230.7   0.1   3.9e-68  230.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005711 stem=DROSOPHILA_PLANITIBIA line_no=163844
+Dplanitibia_M00000018370 -          p450                 PF00067.28   5.6e-68  229.8   0.0   6.9e-68  229.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012772 stem=DROSOPHILA_PLANITIBIA line_no=376972
+Dplanitibia_M00000018469 -          p450                 PF00067.28     1e-66  225.7   0.0   1.4e-66  225.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012849 stem=DROSOPHILA_PLANITIBIA line_no=378708
+Dplanitibia_M00000016426 -          p450                 PF00067.28   5.4e-66  223.3   0.1   6.5e-66  223.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011377 stem=DROSOPHILA_PLANITIBIA line_no=339397
+Dplanitibia_M00000012924 -          p450                 PF00067.28   5.9e-65  219.9   0.3   3.4e-57  194.3   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000008946 stem=DROSOPHILA_PLANITIBIA line_no=265690
+Dplanitibia_M00000008191 -          p450                 PF00067.28   4.8e-64  216.9   0.0   6.3e-64  216.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005710 stem=DROSOPHILA_PLANITIBIA line_no=163821
+Dplanitibia_M00000007882 -          p450                 PF00067.28   3.4e-62  210.8   0.0   4.3e-62  210.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005485 stem=DROSOPHILA_PLANITIBIA line_no=157448
+Dplanitibia_M00000000959 -          p450                 PF00067.28   1.7e-60  205.2   0.0   2.1e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000735 stem=DROSOPHILA_PLANITIBIA line_no=18335
+Dplanitibia_M00000009442 -          p450                 PF00067.28   1.3e-56  192.4   3.2   2.2e-56  191.6   3.2   1.3   1   1   0   1   1   1   1 gene=gene-G00000006589 stem=DROSOPHILA_PLANITIBIA line_no=190125
+Dplanitibia_M00000015736 -          p450                 PF00067.28   1.6e-53  182.2   0.2     2e-53  181.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010910 stem=DROSOPHILA_PLANITIBIA line_no=323888
+Dplanitibia_M00000003959 -          p450                 PF00067.28   6.8e-49  166.9   0.3     8e-49  166.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002761 stem=DROSOPHILA_PLANITIBIA line_no=79751
+Dplanitibia_M00000000514 -          p450                 PF00067.28     8e-49  166.7   0.6   1.6e-48  165.7   0.6   1.6   1   1   0   1   1   1   1 gene=gene-G00000000405 stem=DROSOPHILA_PLANITIBIA line_no=9381
+Dplanitibia_M00000019600 -          p450                 PF00067.28   3.1e-23   82.3   0.0   3.7e-23   82.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013652 stem=DROSOPHILA_PLANITIBIA line_no=400514
+Dplanitibia_M00000007365 -          p450                 PF00067.28   5.1e-23   81.6   0.0   7.8e-23   81.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005120 stem=DROSOPHILA_PLANITIBIA line_no=147985
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_PLANITIBIA/proteome/DROSOPHILA_PLANITIBIA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_PLANITIBIA/cypome/hmmer/DROSOPHILA_PLANITIBIA.tbl --domtblout /fly-data/DROSOPHILA_PLANITIBIA/cypome/hmmer/DROSOPHILA_PLANITIBIA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_PLANITIBIA/proteome/DROSOPHILA_PLANITIBIA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:04 2026
+# [ok]

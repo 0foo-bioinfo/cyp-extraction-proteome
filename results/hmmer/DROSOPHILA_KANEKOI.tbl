@@ -1,0 +1,106 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dkanekoi_M00000003679 -          p450                 PF00067.28  3.1e-199  662.8   1.8  4.7e-104  349.0   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000002502 stem=DROSOPHILA_KANEKOI line_no=66216
+Dkanekoi_M00000012770 -          p450                 PF00067.28  3.4e-136  455.0   0.0  5.6e-115  385.0   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000008472 stem=DROSOPHILA_KANEKOI line_no=252360
+Dkanekoi_M00000012768 -          p450                 PF00067.28  1.7e-115  386.7   0.2  1.9e-115  386.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008472 stem=DROSOPHILA_KANEKOI line_no=252338
+Dkanekoi_M00000016980 -          p450                 PF00067.28  4.5e-114  382.0   0.5  5.2e-114  381.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011203 stem=DROSOPHILA_KANEKOI line_no=337768
+Dkanekoi_M00000012769 -          p450                 PF00067.28  1.1e-112  377.5   0.0  1.2e-112  377.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008472 stem=DROSOPHILA_KANEKOI line_no=252349
+Dkanekoi_M00000016978 -          p450                 PF00067.28  5.1e-110  368.7   0.2  5.9e-110  368.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011202 stem=DROSOPHILA_KANEKOI line_no=337748
+Dkanekoi_M00000016979 -          p450                 PF00067.28  6.7e-110  368.3   0.2  7.9e-110  368.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011202 stem=DROSOPHILA_KANEKOI line_no=337756
+Dkanekoi_M00000010500 -          p450                 PF00067.28  9.3e-110  367.8   0.1  1.2e-109  367.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000006980 stem=DROSOPHILA_KANEKOI line_no=205127
+Dkanekoi_M00000003770 -          p450                 PF00067.28  4.6e-109  365.5   0.3  5.2e-109  365.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002579 stem=DROSOPHILA_KANEKOI line_no=67522
+Dkanekoi_M00000023412 -          p450                 PF00067.28  6.9e-108  361.6   0.0  7.9e-108  361.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015558 stem=DROSOPHILA_KANEKOI line_no=463911
+Dkanekoi_M00000003681 -          p450                 PF00067.28  1.7e-106  357.1   0.3    2e-106  356.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002504 stem=DROSOPHILA_KANEKOI line_no=66238
+Dkanekoi_M00000015967 -          p450                 PF00067.28  1.1e-104  351.0   0.1  1.4e-104  350.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010537 stem=DROSOPHILA_KANEKOI line_no=317904
+Dkanekoi_M00000014943 -          p450                 PF00067.28  2.1e-104  350.1   0.0  2.6e-104  349.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009909 stem=DROSOPHILA_KANEKOI line_no=294832
+Dkanekoi_M00000014944 -          p450                 PF00067.28  9.2e-104  348.0   0.0  1.1e-103  347.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009909 stem=DROSOPHILA_KANEKOI line_no=294851
+Dkanekoi_M00000003555 -          p450                 PF00067.28  1.5e-102  344.0   0.1  1.9e-102  343.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002414 stem=DROSOPHILA_KANEKOI line_no=64329
+Dkanekoi_M00000003677 -          p450                 PF00067.28  1.6e-102  343.9   0.3  1.9e-102  343.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002500 stem=DROSOPHILA_KANEKOI line_no=66195
+Dkanekoi_M00000003678 -          p450                 PF00067.28  3.2e-102  343.0   0.1  3.8e-102  342.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002501 stem=DROSOPHILA_KANEKOI line_no=66206
+Dkanekoi_M00000003676 -          p450                 PF00067.28    6e-102  342.1   0.3  7.5e-102  341.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002499 stem=DROSOPHILA_KANEKOI line_no=66184
+Dkanekoi_M00000020365 -          p450                 PF00067.28  1.3e-101  340.9   0.1  1.6e-101  340.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013466 stem=DROSOPHILA_KANEKOI line_no=403851
+Dkanekoi_M00000003713 -          p450                 PF00067.28     5e-97  325.8   0.1   6.3e-97  325.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002533 stem=DROSOPHILA_KANEKOI line_no=66685
+Dkanekoi_M00000003680 -          p450                 PF00067.28   6.9e-97  325.4   0.5   8.5e-97  325.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002503 stem=DROSOPHILA_KANEKOI line_no=66232
+Dkanekoi_M00000001868 -          p450                 PF00067.28     6e-96  322.3   0.1   6.8e-96  322.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001296 stem=DROSOPHILA_KANEKOI line_no=32781
+Dkanekoi_M00000013445 -          p450                 PF00067.28   6.3e-96  322.2   0.0     2e-64  218.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008919 stem=DROSOPHILA_KANEKOI line_no=265130
+Dkanekoi_M00000008432 -          p450                 PF00067.28   3.2e-94  316.6   0.0   5.3e-94  315.9   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000005656 stem=DROSOPHILA_KANEKOI line_no=163334
+Dkanekoi_M00000002164 -          p450                 PF00067.28   4.3e-94  316.1   0.2   5.4e-94  315.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001496 stem=DROSOPHILA_KANEKOI line_no=37587
+Dkanekoi_M00000003710 -          p450                 PF00067.28   9.1e-94  315.1   0.6   1.1e-93  314.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002530 stem=DROSOPHILA_KANEKOI line_no=66611
+Dkanekoi_M00000003709 -          p450                 PF00067.28     2e-93  314.0   0.6   2.4e-93  313.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002530 stem=DROSOPHILA_KANEKOI line_no=66591
+Dkanekoi_M00000014225 -          p450                 PF00067.28   1.3e-92  311.3   0.0   1.8e-92  310.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009451 stem=DROSOPHILA_KANEKOI line_no=279655
+Dkanekoi_M00000007738 -          p450                 PF00067.28   1.6e-91  307.7   0.1   1.7e-91  307.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005151 stem=DROSOPHILA_KANEKOI line_no=151550
+Dkanekoi_M00000003711 -          p450                 PF00067.28   8.2e-91  305.4   0.1     1e-90  305.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002531 stem=DROSOPHILA_KANEKOI line_no=66632
+Dkanekoi_M00000012107 -          p450                 PF00067.28   1.5e-89  301.2   0.0   1.8e-89  300.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008043 stem=DROSOPHILA_KANEKOI line_no=239511
+Dkanekoi_M00000003837 -          p450                 PF00067.28   1.8e-89  300.9   0.2   2.1e-89  300.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002627 stem=DROSOPHILA_KANEKOI line_no=68697
+Dkanekoi_M00000003835 -          p450                 PF00067.28   6.5e-89  299.1   0.6   7.8e-89  298.8   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000002626 stem=DROSOPHILA_KANEKOI line_no=68649
+Dkanekoi_M00000004459 -          p450                 PF00067.28     8e-89  298.8   0.0   9.8e-89  298.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003065 stem=DROSOPHILA_KANEKOI line_no=79393
+Dkanekoi_M00000017000 -          p450                 PF00067.28   1.7e-88  297.7   2.3   2.2e-88  297.3   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011217 stem=DROSOPHILA_KANEKOI line_no=338083
+Dkanekoi_M00000010499 -          p450                 PF00067.28   3.9e-88  296.5   0.0   4.5e-88  296.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006979 stem=DROSOPHILA_KANEKOI line_no=205113
+Dkanekoi_M00000011543 -          p450                 PF00067.28   8.2e-88  295.5   0.0   9.5e-88  295.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007663 stem=DROSOPHILA_KANEKOI line_no=228357
+Dkanekoi_M00000001144 -          p450                 PF00067.28   1.9e-87  294.2   0.0   2.2e-87  294.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000788 stem=DROSOPHILA_KANEKOI line_no=20035
+Dkanekoi_M00000016651 -          p450                 PF00067.28     2e-87  294.2   1.6   2.3e-87  294.0   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011030 stem=DROSOPHILA_KANEKOI line_no=329536
+Dkanekoi_M00000004137 -          p450                 PF00067.28     3e-87  293.6   0.0   3.5e-87  293.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002844 stem=DROSOPHILA_KANEKOI line_no=73544
+Dkanekoi_M00000014206 -          p450                 PF00067.28   1.1e-86  291.8   0.0   1.2e-86  291.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009440 stem=DROSOPHILA_KANEKOI line_no=279196
+Dkanekoi_M00000023080 -          p450                 PF00067.28   1.5e-86  291.3   0.0   2.2e-86  290.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015341 stem=DROSOPHILA_KANEKOI line_no=456520
+Dkanekoi_M00000023079 -          p450                 PF00067.28   2.9e-86  290.4   0.0     4e-86  289.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015340 stem=DROSOPHILA_KANEKOI line_no=456503
+Dkanekoi_M00000004136 -          p450                 PF00067.28     4e-86  289.9   0.0   4.9e-86  289.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002843 stem=DROSOPHILA_KANEKOI line_no=73530
+Dkanekoi_M00000016650 -          p450                 PF00067.28   4.2e-86  289.8   1.7   4.7e-86  289.7   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011029 stem=DROSOPHILA_KANEKOI line_no=329507
+Dkanekoi_M00000003712 -          p450                 PF00067.28     1e-85  288.5   0.0   1.3e-85  288.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002532 stem=DROSOPHILA_KANEKOI line_no=66653
+Dkanekoi_M00000016503 -          p450                 PF00067.28   1.1e-84  285.1   0.0   1.4e-84  284.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010931 stem=DROSOPHILA_KANEKOI line_no=326261
+Dkanekoi_M00000021876 -          p450                 PF00067.28   3.9e-84  283.3   0.0   5.2e-84  282.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014544 stem=DROSOPHILA_KANEKOI line_no=431050
+Dkanekoi_M00000008624 -          p450                 PF00067.28   1.9e-83  281.0   0.2   2.3e-83  280.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005799 stem=DROSOPHILA_KANEKOI line_no=166255
+Dkanekoi_M00000021962 -          p450                 PF00067.28   1.3e-82  278.3   0.0   1.6e-82  278.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014607 stem=DROSOPHILA_KANEKOI line_no=433055
+Dkanekoi_M00000004138 -          p450                 PF00067.28   1.3e-81  275.0   0.0   1.6e-81  274.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002845 stem=DROSOPHILA_KANEKOI line_no=73556
+Dkanekoi_M00000021836 -          p450                 PF00067.28   8.7e-81  272.3   1.6   1.1e-80  271.9   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014521 stem=DROSOPHILA_KANEKOI line_no=429342
+Dkanekoi_M00000017940 -          p450                 PF00067.28   3.9e-79  266.9   0.7   4.9e-79  266.5   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011813 stem=DROSOPHILA_KANEKOI line_no=359851
+Dkanekoi_M00000017001 -          p450                 PF00067.28   9.4e-79  265.6   2.4   1.2e-78  265.3   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011218 stem=DROSOPHILA_KANEKOI line_no=338095
+Dkanekoi_M00000019725 -          p450                 PF00067.28     4e-78  263.5   0.0   4.8e-78  263.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013034 stem=DROSOPHILA_KANEKOI line_no=391461
+Dkanekoi_M00000009100 -          p450                 PF00067.28   2.7e-76  257.5   0.1   2.8e-73  247.5   0.1   2.0   1   1   0   1   1   1   1 gene=gene-G00000006110 stem=DROSOPHILA_KANEKOI line_no=176347
+Dkanekoi_M00000011934 -          p450                 PF00067.28   3.3e-76  257.2   0.0   4.3e-76  256.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007944 stem=DROSOPHILA_KANEKOI line_no=235937
+Dkanekoi_M00000014727 -          p450                 PF00067.28   3.7e-76  257.1   0.2   4.2e-76  256.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009765 stem=DROSOPHILA_KANEKOI line_no=290564
+Dkanekoi_M00000020379 -          p450                 PF00067.28   3.9e-76  256.9   0.8   4.6e-76  256.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013472 stem=DROSOPHILA_KANEKOI line_no=404099
+Dkanekoi_M00000022197 -          p450                 PF00067.28   3.2e-75  254.0   0.2   3.8e-75  253.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014775 stem=DROSOPHILA_KANEKOI line_no=437655
+Dkanekoi_M00000006011 -          p450                 PF00067.28   3.2e-75  253.9   0.0     4e-75  253.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004002 stem=DROSOPHILA_KANEKOI line_no=116081
+Dkanekoi_M00000013163 -          p450                 PF00067.28   6.6e-75  252.9   0.2   8.6e-75  252.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000008734 stem=DROSOPHILA_KANEKOI line_no=259610
+Dkanekoi_M00000016579 -          p450                 PF00067.28   2.3e-74  251.1   0.0   2.6e-74  250.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010986 stem=DROSOPHILA_KANEKOI line_no=327988
+Dkanekoi_M00000016580 -          p450                 PF00067.28   2.3e-74  251.1   0.0   2.6e-74  250.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010986 stem=DROSOPHILA_KANEKOI line_no=328013
+Dkanekoi_M00000016581 -          p450                 PF00067.28   2.3e-74  251.1   0.0   2.6e-74  250.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010986 stem=DROSOPHILA_KANEKOI line_no=328038
+Dkanekoi_M00000000190 -          p450                 PF00067.28   3.2e-74  250.7   0.2   1.3e-73  248.7   0.2   1.7   1   1   0   1   1   1   1 gene=gene-G00000000124 stem=DROSOPHILA_KANEKOI line_no=3793
+Dkanekoi_M00000017793 -          p450                 PF00067.28   2.4e-73  247.8   4.9   2.7e-73  247.6   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000011696 stem=DROSOPHILA_KANEKOI line_no=357503
+Dkanekoi_M00000017594 -          p450                 PF00067.28   2.8e-73  247.5   0.0   3.4e-73  247.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011572 stem=DROSOPHILA_KANEKOI line_no=353041
+Dkanekoi_M00000011933 -          p450                 PF00067.28     5e-73  246.7   0.0   6.3e-73  246.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007944 stem=DROSOPHILA_KANEKOI line_no=235900
+Dkanekoi_M00000000925 -          p450                 PF00067.28   3.3e-72  244.0   0.0   8.3e-64  216.3   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000000648 stem=DROSOPHILA_KANEKOI line_no=16107
+Dkanekoi_M00000005673 -          p450                 PF00067.28   5.8e-72  243.2   0.1   7.2e-72  242.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003809 stem=DROSOPHILA_KANEKOI line_no=106856
+Dkanekoi_M00000003675 -          p450                 PF00067.28   6.8e-72  243.0   1.8   8.9e-72  242.6   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000002498 stem=DROSOPHILA_KANEKOI line_no=66176
+Dkanekoi_M00000000974 -          p450                 PF00067.28   1.7e-70  238.3   0.0   2.2e-70  238.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000682 stem=DROSOPHILA_KANEKOI line_no=17074
+Dkanekoi_M00000007355 -          p450                 PF00067.28   1.9e-70  238.2   0.2   2.1e-70  238.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004907 stem=DROSOPHILA_KANEKOI line_no=143767
+Dkanekoi_M00000004133 -          p450                 PF00067.28     3e-70  237.5   0.0   3.5e-70  237.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002841 stem=DROSOPHILA_KANEKOI line_no=73495
+Dkanekoi_M00000004134 -          p450                 PF00067.28     3e-70  237.5   0.0   3.5e-70  237.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002841 stem=DROSOPHILA_KANEKOI line_no=73508
+Dkanekoi_M00000009851 -          p450                 PF00067.28   4.4e-68  230.4   0.0   7.5e-68  229.6   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000006589 stem=DROSOPHILA_KANEKOI line_no=191752
+Dkanekoi_M00000005694 -          p450                 PF00067.28     7e-68  229.7   0.0     8e-68  229.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003824 stem=DROSOPHILA_KANEKOI line_no=107286
+Dkanekoi_M00000004363 -          p450                 PF00067.28   1.1e-67  229.0   0.0   1.9e-61  208.6   0.0   2.1   1   1   1   2   2   1   1 gene=gene-G00000002994 stem=DROSOPHILA_KANEKOI line_no=77816
+Dkanekoi_M00000014460 -          p450                 PF00067.28   1.1e-67  229.0   0.0   1.5e-67  228.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009608 stem=DROSOPHILA_KANEKOI line_no=284225
+Dkanekoi_M00000015828 -          p450                 PF00067.28   3.3e-66  224.2   0.1   4.4e-66  223.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010448 stem=DROSOPHILA_KANEKOI line_no=314073
+Dkanekoi_M00000015829 -          p450                 PF00067.28   3.2e-64  217.7   0.0     4e-64  217.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010449 stem=DROSOPHILA_KANEKOI line_no=314096
+Dkanekoi_M00000012063 -          p450                 PF00067.28   6.3e-61  206.8   0.0     8e-61  206.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008019 stem=DROSOPHILA_KANEKOI line_no=238509
+Dkanekoi_M00000002943 -          p450                 PF00067.28     3e-60  204.6   0.0   3.6e-60  204.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001989 stem=DROSOPHILA_KANEKOI line_no=53496
+Dkanekoi_M00000002944 -          p450                 PF00067.28     3e-60  204.6   0.0   3.6e-60  204.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001989 stem=DROSOPHILA_KANEKOI line_no=53518
+Dkanekoi_M00000014000 -          p450                 PF00067.28   2.6e-59  201.5   3.2   3.5e-59  201.1   3.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000009313 stem=DROSOPHILA_KANEKOI line_no=274952
+Dkanekoi_M00000023886 -          p450                 PF00067.28   1.3e-50  172.8   1.2   3.5e-50  171.4   1.2   1.7   1   1   0   1   1   1   1 gene=gene-G00000015871 stem=DROSOPHILA_KANEKOI line_no=473927
+Dkanekoi_M00000000973 -          p450                 PF00067.28     6e-50  170.6   0.0     7e-50  170.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000682 stem=DROSOPHILA_KANEKOI line_no=17055
+Dkanekoi_M00000007739 -          p450                 PF00067.28   1.3e-48  166.3   0.0   1.6e-48  166.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005152 stem=DROSOPHILA_KANEKOI line_no=151567
+Dkanekoi_M00000003838 -          p450                 PF00067.28   6.9e-26   91.3   0.0   8.2e-26   91.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002627 stem=DROSOPHILA_KANEKOI line_no=68722
+Dkanekoi_M00000003836 -          p450                 PF00067.28   2.6e-23   82.8   0.0   3.2e-23   82.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002626 stem=DROSOPHILA_KANEKOI line_no=68674
+Dkanekoi_M00000002945 -          p450                 PF00067.28   5.1e-19   68.7   0.0   5.7e-19   68.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001989 stem=DROSOPHILA_KANEKOI line_no=53543
+Dkanekoi_M00000014226 -          p450                 PF00067.28   1.2e-05   24.6   0.4   0.00019   20.6   0.1   2.3   1   1   2   3   3   0   0 gene=gene-G00000009452 stem=DROSOPHILA_KANEKOI line_no=279670
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_KANEKOI/proteome/DROSOPHILA_KANEKOI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_KANEKOI/cypome/hmmer/DROSOPHILA_KANEKOI.tbl --domtblout /fly-data/DROSOPHILA_KANEKOI/cypome/hmmer/DROSOPHILA_KANEKOI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_KANEKOI/proteome/DROSOPHILA_KANEKOI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:26:55 2026
+# [ok]

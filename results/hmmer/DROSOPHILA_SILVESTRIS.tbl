@@ -1,0 +1,101 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dsilvestris_M00000003504 -          p450                 PF00067.28  3.3e-226  751.5  10.1  5.9e-114  381.5   1.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000002513 stem=DROSOPHILA_SILVESTRIS line_no=69623
+Dsilvestris_M00000015083 -          p450                 PF00067.28  5.8e-170  566.1   0.0   5.4e-84  282.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010513 stem=DROSOPHILA_SILVESTRIS line_no=305846
+Dsilvestris_M00000001328 -          p450                 PF00067.28  9.9e-116  387.3   0.2  1.1e-115  387.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000942 stem=DROSOPHILA_SILVESTRIS line_no=27289
+Dsilvestris_M00000001329 -          p450                 PF00067.28  5.6e-115  384.8   0.1  6.3e-115  384.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000943 stem=DROSOPHILA_SILVESTRIS line_no=27303
+Dsilvestris_M00000003505 -          p450                 PF00067.28  1.1e-114  383.8   0.9  1.6e-114  383.4   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002514 stem=DROSOPHILA_SILVESTRIS line_no=69640
+Dsilvestris_M00000001327 -          p450                 PF00067.28  1.6e-112  376.7   0.1  1.8e-112  376.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000942 stem=DROSOPHILA_SILVESTRIS line_no=27276
+Dsilvestris_M00000018918 -          p450                 PF00067.28  1.6e-110  370.1   0.4  1.9e-110  369.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000013155 stem=DROSOPHILA_SILVESTRIS line_no=384511
+Dsilvestris_M00000019845 -          p450                 PF00067.28  2.4e-109  366.3   0.0  2.9e-109  366.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013856 stem=DROSOPHILA_SILVESTRIS line_no=401889
+Dsilvestris_M00000018982 -          p450                 PF00067.28  3.7e-108  362.3   0.5    5e-108  361.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000013205 stem=DROSOPHILA_SILVESTRIS line_no=385650
+Dsilvestris_M00000012236 -          p450                 PF00067.28  6.7e-107  358.2   0.0  7.7e-107  358.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008618 stem=DROSOPHILA_SILVESTRIS line_no=243880
+Dsilvestris_M00000018977 -          p450                 PF00067.28  1.9e-103  346.8   1.1  2.2e-103  346.6   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013200 stem=DROSOPHILA_SILVESTRIS line_no=385604
+Dsilvestris_M00000018980 -          p450                 PF00067.28  2.6e-102  343.1   0.1  3.2e-102  342.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013203 stem=DROSOPHILA_SILVESTRIS line_no=385632
+Dsilvestris_M00000019071 -          p450                 PF00067.28    1e-101  341.1   0.1  1.3e-101  340.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013272 stem=DROSOPHILA_SILVESTRIS line_no=387199
+Dsilvestris_M00000018981 -          p450                 PF00067.28  1.6e-100  337.2   0.2  1.9e-100  336.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013204 stem=DROSOPHILA_SILVESTRIS line_no=385641
+Dsilvestris_M00000019603 -          p450                 PF00067.28   2.1e-99  333.5   0.0   2.5e-99  333.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013679 stem=DROSOPHILA_SILVESTRIS line_no=397289
+Dsilvestris_M00000018978 -          p450                 PF00067.28   2.9e-98  329.7   0.4   3.4e-98  329.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000013201 stem=DROSOPHILA_SILVESTRIS line_no=385613
+Dsilvestris_M00000006898 -          p450                 PF00067.28   5.4e-98  328.8   0.0   6.7e-98  328.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004825 stem=DROSOPHILA_SILVESTRIS line_no=142065
+Dsilvestris_M00000001295 -          p450                 PF00067.28   2.2e-97  326.8   0.1   2.7e-97  326.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000917 stem=DROSOPHILA_SILVESTRIS line_no=26739
+Dsilvestris_M00000010430 -          p450                 PF00067.28   1.4e-96  324.2   1.9   1.7e-96  323.9   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000007365 stem=DROSOPHILA_SILVESTRIS line_no=208669
+Dsilvestris_M00000007646 -          p450                 PF00067.28   1.4e-96  324.1   0.3   1.6e-96  324.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005378 stem=DROSOPHILA_SILVESTRIS line_no=155357
+Dsilvestris_M00000007647 -          p450                 PF00067.28   1.4e-96  324.1   0.3   1.6e-96  324.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005378 stem=DROSOPHILA_SILVESTRIS line_no=155367
+Dsilvestris_M00000008319 -          p450                 PF00067.28     2e-96  323.7   0.6   2.2e-96  323.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005875 stem=DROSOPHILA_SILVESTRIS line_no=166752
+Dsilvestris_M00000018597 -          p450                 PF00067.28   2.4e-96  323.4   0.1   2.9e-96  323.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012920 stem=DROSOPHILA_SILVESTRIS line_no=379262
+Dsilvestris_M00000001740 -          p450                 PF00067.28   1.5e-95  320.8   0.1   3.1e-64  217.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001236 stem=DROSOPHILA_SILVESTRIS line_no=34816
+Dsilvestris_M00000018979 -          p450                 PF00067.28   2.2e-93  313.6   0.2   2.7e-93  313.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013202 stem=DROSOPHILA_SILVESTRIS line_no=385621
+Dsilvestris_M00000018596 -          p450                 PF00067.28   6.5e-92  308.8   0.0   8.5e-92  308.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012919 stem=DROSOPHILA_SILVESTRIS line_no=379252
+Dsilvestris_M00000004183 -          p450                 PF00067.28     9e-92  308.3   0.0   1.2e-91  307.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002952 stem=DROSOPHILA_SILVESTRIS line_no=84622
+Dsilvestris_M00000000922 -          p450                 PF00067.28     9e-92  308.3   0.0   1.1e-91  308.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000671 stem=DROSOPHILA_SILVESTRIS line_no=18707
+Dsilvestris_M00000018961 -          p450                 PF00067.28   2.3e-91  307.0   1.2   2.8e-91  306.7   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013188 stem=DROSOPHILA_SILVESTRIS line_no=385265
+Dsilvestris_M00000004254 -          p450                 PF00067.28   6.1e-91  305.6   0.0   1.2e-90  304.6   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000003007 stem=DROSOPHILA_SILVESTRIS line_no=85769
+Dsilvestris_M00000014700 -          p450                 PF00067.28   2.2e-90  303.7   0.2   3.1e-90  303.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010266 stem=DROSOPHILA_SILVESTRIS line_no=295848
+Dsilvestris_M00000007091 -          p450                 PF00067.28   3.6e-90  303.1   0.1   4.4e-90  302.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004966 stem=DROSOPHILA_SILVESTRIS line_no=145646
+Dsilvestris_M00000003439 -          p450                 PF00067.28   1.4e-89  301.1   0.3   1.8e-89  300.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002480 stem=DROSOPHILA_SILVESTRIS line_no=67446
+Dsilvestris_M00000019846 -          p450                 PF00067.28   1.9e-88  297.4   0.0   2.4e-88  297.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013857 stem=DROSOPHILA_SILVESTRIS line_no=401909
+Dsilvestris_M00000003518 -          p450                 PF00067.28   1.3e-86  291.3   3.2   1.7e-86  290.9   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002526 stem=DROSOPHILA_SILVESTRIS line_no=69829
+Dsilvestris_M00000018875 -          p450                 PF00067.28   7.9e-86  288.7   4.2   9.2e-86  288.5   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013121 stem=DROSOPHILA_SILVESTRIS line_no=383804
+Dsilvestris_M00000013803 -          p450                 PF00067.28   1.1e-85  288.3   0.2   1.5e-85  287.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009670 stem=DROSOPHILA_SILVESTRIS line_no=276207
+Dsilvestris_M00000018876 -          p450                 PF00067.28   2.7e-85  287.0   4.1   3.1e-85  286.8   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013121 stem=DROSOPHILA_SILVESTRIS line_no=383832
+Dsilvestris_M00000009273 -          p450                 PF00067.28     5e-85  286.1   0.0   5.9e-85  285.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006533 stem=DROSOPHILA_SILVESTRIS line_no=186352
+Dsilvestris_M00000018960 -          p450                 PF00067.28   2.5e-84  283.8   0.0     3e-84  283.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013187 stem=DROSOPHILA_SILVESTRIS line_no=385233
+Dsilvestris_M00000018302 -          p450                 PF00067.28   8.7e-84  282.0   0.0   1.2e-83  281.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012714 stem=DROSOPHILA_SILVESTRIS line_no=373011
+Dsilvestris_M00000018301 -          p450                 PF00067.28   2.3e-83  280.6   0.0   2.9e-83  280.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012713 stem=DROSOPHILA_SILVESTRIS line_no=372994
+Dsilvestris_M00000001942 -          p450                 PF00067.28   5.5e-83  279.3   0.1   6.5e-83  279.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001383 stem=DROSOPHILA_SILVESTRIS line_no=38032
+Dsilvestris_M00000000768 -          p450                 PF00067.28   7.9e-83  278.8   0.0   9.5e-83  278.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000564 stem=DROSOPHILA_SILVESTRIS line_no=15126
+Dsilvestris_M00000003822 -          p450                 PF00067.28     4e-82  276.5   0.5   4.9e-82  276.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002718 stem=DROSOPHILA_SILVESTRIS line_no=77255
+Dsilvestris_M00000014090 -          p450                 PF00067.28   5.5e-82  276.1   2.4   6.9e-82  275.7   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009856 stem=DROSOPHILA_SILVESTRIS line_no=282389
+Dsilvestris_M00000013181 -          p450                 PF00067.28   5.8e-82  276.0   0.2   6.9e-82  275.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009266 stem=DROSOPHILA_SILVESTRIS line_no=262791
+Dsilvestris_M00000014121 -          p450                 PF00067.28     1e-81  275.2   0.0   1.4e-81  274.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009878 stem=DROSOPHILA_SILVESTRIS line_no=283291
+Dsilvestris_M00000003821 -          p450                 PF00067.28   3.3e-81  273.5   0.7   4.1e-81  273.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002717 stem=DROSOPHILA_SILVESTRIS line_no=77228
+Dsilvestris_M00000018305 -          p450                 PF00067.28   7.5e-81  272.3   0.0   8.7e-81  272.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012716 stem=DROSOPHILA_SILVESTRIS line_no=373058
+Dsilvestris_M00000013174 -          p450                 PF00067.28   6.5e-79  265.9   0.0   7.8e-79  265.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009260 stem=DROSOPHILA_SILVESTRIS line_no=262689
+Dsilvestris_M00000012434 -          p450                 PF00067.28   4.4e-78  263.2   0.1   3.8e-69  233.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008755 stem=DROSOPHILA_SILVESTRIS line_no=247717
+Dsilvestris_M00000003519 -          p450                 PF00067.28   1.7e-76  258.0   3.9   2.1e-76  257.7   3.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002527 stem=DROSOPHILA_SILVESTRIS line_no=69843
+Dsilvestris_M00000017602 -          p450                 PF00067.28   9.8e-76  255.4   0.0   1.2e-75  255.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012251 stem=DROSOPHILA_SILVESTRIS line_no=357407
+Dsilvestris_M00000011193 -          p450                 PF00067.28   2.3e-75  254.2   0.0   2.7e-75  254.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007898 stem=DROSOPHILA_SILVESTRIS line_no=223208
+Dsilvestris_M00000002103 -          p450                 PF00067.28   6.2e-75  252.8   0.2   9.1e-75  252.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000001491 stem=DROSOPHILA_SILVESTRIS line_no=41290
+Dsilvestris_M00000019599 -          p450                 PF00067.28   2.2e-74  251.0   0.2   2.6e-74  250.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013675 stem=DROSOPHILA_SILVESTRIS line_no=397217
+Dsilvestris_M00000016742 -          p450                 PF00067.28   2.5e-74  250.8   0.1   3.2e-74  250.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011695 stem=DROSOPHILA_SILVESTRIS line_no=337559
+Dsilvestris_M00000015887 -          p450                 PF00067.28     4e-74  250.1   0.0   4.6e-65  220.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011101 stem=DROSOPHILA_SILVESTRIS line_no=321035
+Dsilvestris_M00000007396 -          p450                 PF00067.28   2.5e-73  247.5   0.0   3.4e-73  247.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005193 stem=DROSOPHILA_SILVESTRIS line_no=150675
+Dsilvestris_M00000013352 -          p450                 PF00067.28   2.6e-73  247.4   0.3   3.1e-73  247.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009372 stem=DROSOPHILA_SILVESTRIS line_no=266531
+Dsilvestris_M00000016885 -          p450                 PF00067.28   1.1e-72  245.4   5.9   1.3e-72  245.2   5.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000011798 stem=DROSOPHILA_SILVESTRIS line_no=340006
+Dsilvestris_M00000013634 -          p450                 PF00067.28   1.4e-72  245.0   2.0   2.6e-45  155.2   1.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000009541 stem=DROSOPHILA_SILVESTRIS line_no=273048
+Dsilvestris_M00000012390 -          p450                 PF00067.28   1.4e-71  241.8   0.1   1.7e-71  241.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008724 stem=DROSOPHILA_SILVESTRIS line_no=246893
+Dsilvestris_M00000018303 -          p450                 PF00067.28   1.4e-71  241.7   0.0   1.9e-71  241.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012715 stem=DROSOPHILA_SILVESTRIS line_no=373025
+Dsilvestris_M00000018304 -          p450                 PF00067.28   1.4e-71  241.7   0.0   1.9e-71  241.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012715 stem=DROSOPHILA_SILVESTRIS line_no=373041
+Dsilvestris_M00000014785 -          p450                 PF00067.28     5e-71  239.9   0.0   5.7e-71  239.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010322 stem=DROSOPHILA_SILVESTRIS line_no=297654
+Dsilvestris_M00000018983 -          p450                 PF00067.28   5.2e-71  239.9   0.6   6.6e-71  239.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013206 stem=DROSOPHILA_SILVESTRIS line_no=385661
+Dsilvestris_M00000006050 -          p450                 PF00067.28   1.9e-70  238.0   0.3   2.3e-70  237.7   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000004233 stem=DROSOPHILA_SILVESTRIS line_no=125200
+Dsilvestris_M00000016259 -          p450                 PF00067.28     5e-70  236.6   0.0   6.8e-70  236.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011364 stem=DROSOPHILA_SILVESTRIS line_no=327473
+Dsilvestris_M00000000844 -          p450                 PF00067.28     2e-69  234.6   0.0   2.5e-69  234.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000618 stem=DROSOPHILA_SILVESTRIS line_no=16672
+Dsilvestris_M00000009417 -          p450                 PF00067.28   2.3e-68  231.1   0.1     3e-68  230.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006643 stem=DROSOPHILA_SILVESTRIS line_no=188696
+Dsilvestris_M00000013953 -          p450                 PF00067.28   1.9e-67  228.1   0.0   2.6e-67  227.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009775 stem=DROSOPHILA_SILVESTRIS line_no=279689
+Dsilvestris_M00000001004 -          p450                 PF00067.28   9.6e-67  225.8   0.0   1.1e-66  225.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000725 stem=DROSOPHILA_SILVESTRIS line_no=20442
+Dsilvestris_M00000009418 -          p450                 PF00067.28   6.3e-63  213.2   0.0   8.1e-63  212.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006644 stem=DROSOPHILA_SILVESTRIS line_no=188719
+Dsilvestris_M00000007891 -          p450                 PF00067.28   9.3e-62  209.4   0.0   1.2e-61  209.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005562 stem=DROSOPHILA_SILVESTRIS line_no=159921
+Dsilvestris_M00000000961 -          p450                 PF00067.28   1.7e-60  205.2   0.0   2.2e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000694 stem=DROSOPHILA_SILVESTRIS line_no=19525
+Dsilvestris_M00000015853 -          p450                 PF00067.28   9.9e-58  196.1   0.2   8.4e-43  146.9   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000011082 stem=DROSOPHILA_SILVESTRIS line_no=320166
+Dsilvestris_M00000004078 -          p450                 PF00067.28   1.5e-56  192.2   3.4   2.5e-56  191.4   3.4   1.3   1   1   0   1   1   1   1 gene=gene-G00000002882 stem=DROSOPHILA_SILVESTRIS line_no=82800
+Dsilvestris_M00000008318 -          p450                 PF00067.28   1.9e-54  185.3   0.3   2.4e-54  185.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005874 stem=DROSOPHILA_SILVESTRIS line_no=166736
+Dsilvestris_M00000012391 -          p450                 PF00067.28   1.2e-49  169.5   0.2   1.4e-49  169.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008724 stem=DROSOPHILA_SILVESTRIS line_no=246918
+Dsilvestris_M00000002732 -          p450                 PF00067.28   9.5e-49  166.5   0.7   2.2e-48  165.3   0.6   1.6   1   1   0   1   1   1   1 gene=gene-G00000001938 stem=DROSOPHILA_SILVESTRIS line_no=53278
+Dsilvestris_M00000003506 -          p450                 PF00067.28   1.4e-45  156.0   0.0   1.9e-45  155.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002515 stem=DROSOPHILA_SILVESTRIS line_no=69647
+Dsilvestris_M00000003820 -          p450                 PF00067.28   7.7e-34  117.3   0.1   7.9e-34  117.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002716 stem=DROSOPHILA_SILVESTRIS line_no=77219
+Dsilvestris_M00000003819 -          p450                 PF00067.28   5.8e-33  114.4   0.3   7.2e-33  114.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002715 stem=DROSOPHILA_SILVESTRIS line_no=77195
+Dsilvestris_M00000016260 -          p450                 PF00067.28   1.8e-22   79.9   0.0   2.6e-22   79.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000011364 stem=DROSOPHILA_SILVESTRIS line_no=327492
+Dsilvestris_M00000004085 -          p450                 PF00067.28   1.1e-10   41.0   1.9   2.7e-10   39.7   1.9   1.6   1   1   0   1   1   1   1 gene=gene-G00000002888 stem=DROSOPHILA_SILVESTRIS line_no=82890
+Dsilvestris_M00000004086 -          p450                 PF00067.28   2.9e-10   39.6   0.1   3.2e-10   39.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002888 stem=DROSOPHILA_SILVESTRIS line_no=82898
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_SILVESTRIS/proteome/DROSOPHILA_SILVESTRIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_SILVESTRIS/cypome/hmmer/DROSOPHILA_SILVESTRIS.tbl --domtblout /fly-data/DROSOPHILA_SILVESTRIS/cypome/hmmer/DROSOPHILA_SILVESTRIS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_SILVESTRIS/proteome/DROSOPHILA_SILVESTRIS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:06 2026
+# [ok]

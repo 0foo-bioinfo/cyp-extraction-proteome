@@ -1,0 +1,113 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Ccaudatula_M00000019703 -          p450                 PF00067.28  4.2e-118  395.1   6.4   1.2e-52  179.2   0.0   3.0   1   1   2   3   3   3   3 gene=gene-G00000015965 stem=CHYMOMYZA_CAUDATULA line_no=314617
+Ccaudatula_M00000018747 -          p450                 PF00067.28  2.8e-117  392.4   0.1  3.3e-117  392.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015186 stem=CHYMOMYZA_CAUDATULA line_no=298198
+Ccaudatula_M00000004862 -          p450                 PF00067.28    1e-113  380.6   0.1  1.4e-113  380.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000003973 stem=CHYMOMYZA_CAUDATULA line_no=72147
+Ccaudatula_M00000001404 -          p450                 PF00067.28  5.5e-112  374.9   0.7  5.5e-112  374.9   0.7   1.5   2   0   0   2   2   1   1 gene=gene-G00000001113 stem=CHYMOMYZA_CAUDATULA line_no=22431
+Ccaudatula_M00000018746 -          p450                 PF00067.28  6.2e-111  371.4   0.2  7.7e-111  371.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015185 stem=CHYMOMYZA_CAUDATULA line_no=298182
+Ccaudatula_M00000020497 -          p450                 PF00067.28  6.8e-111  371.3   0.1  8.2e-111  371.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000016635 stem=CHYMOMYZA_CAUDATULA line_no=329323
+Ccaudatula_M00000007092 -          p450                 PF00067.28  9.2e-108  361.0   1.4  1.1e-107  360.7   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005723 stem=CHYMOMYZA_CAUDATULA line_no=108939
+Ccaudatula_M00000008691 -          p450                 PF00067.28  1.8e-107  360.0   0.1  2.2e-107  359.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007005 stem=CHYMOMYZA_CAUDATULA line_no=131582
+Ccaudatula_M00000016509 -          p450                 PF00067.28  2.1e-107  359.8   0.0  2.4e-107  359.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013418 stem=CHYMOMYZA_CAUDATULA line_no=258055
+Ccaudatula_M00000007091 -          p450                 PF00067.28    4e-107  358.9   1.4  4.9e-107  358.6   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005722 stem=CHYMOMYZA_CAUDATULA line_no=108930
+Ccaudatula_M00000004580 -          p450                 PF00067.28  1.2e-104  350.7   0.1  1.7e-104  350.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003750 stem=CHYMOMYZA_CAUDATULA line_no=67913
+Ccaudatula_M00000000826 -          p450                 PF00067.28  5.3e-104  348.6   0.0  6.4e-104  348.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000667 stem=CHYMOMYZA_CAUDATULA line_no=12112
+Ccaudatula_M00000007089 -          p450                 PF00067.28  1.3e-102  344.0   0.1  1.5e-102  343.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005720 stem=CHYMOMYZA_CAUDATULA line_no=108912
+Ccaudatula_M00000017963 -          p450                 PF00067.28  1.4e-102  343.9   0.1  1.7e-102  343.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014593 stem=CHYMOMYZA_CAUDATULA line_no=282198
+Ccaudatula_M00000007083 -          p450                 PF00067.28  2.7e-102  343.0   0.2  3.1e-102  342.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005714 stem=CHYMOMYZA_CAUDATULA line_no=108869
+Ccaudatula_M00000007090 -          p450                 PF00067.28  2.1e-101  340.0   0.0  2.6e-101  339.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005721 stem=CHYMOMYZA_CAUDATULA line_no=108921
+Ccaudatula_M00000007088 -          p450                 PF00067.28  3.4e-101  339.3   0.4  3.8e-101  339.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005719 stem=CHYMOMYZA_CAUDATULA line_no=108902
+Ccaudatula_M00000007081 -          p450                 PF00067.28  4.8e-101  338.8   0.4  5.5e-101  338.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005712 stem=CHYMOMYZA_CAUDATULA line_no=108845
+Ccaudatula_M00000000335 -          p450                 PF00067.28  8.9e-100  334.6   0.3   1.1e-99  334.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000268 stem=CHYMOMYZA_CAUDATULA line_no=5266
+Ccaudatula_M00000015447 -          p450                 PF00067.28   1.9e-99  333.6   1.9   2.1e-99  333.5   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000012542 stem=CHYMOMYZA_CAUDATULA line_no=241008
+Ccaudatula_M00000001609 -          p450                 PF00067.28   2.2e-98  330.1   0.4   2.8e-98  329.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001291 stem=CHYMOMYZA_CAUDATULA line_no=25663
+Ccaudatula_M00000015451 -          p450                 PF00067.28   6.3e-98  328.5   0.8   7.2e-98  328.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012546 stem=CHYMOMYZA_CAUDATULA line_no=241069
+Ccaudatula_M00000020673 -          p450                 PF00067.28   1.3e-97  327.5   0.0   1.8e-65  221.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016780 stem=CHYMOMYZA_CAUDATULA line_no=332381
+Ccaudatula_M00000012602 -          p450                 PF00067.28   5.7e-97  325.4   0.1     7e-97  325.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010166 stem=CHYMOMYZA_CAUDATULA line_no=198696
+Ccaudatula_M00000001610 -          p450                 PF00067.28   5.7e-97  325.4   0.3   7.5e-97  325.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001292 stem=CHYMOMYZA_CAUDATULA line_no=25690
+Ccaudatula_M00000007087 -          p450                 PF00067.28   6.9e-97  325.1   0.2   8.5e-97  324.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005718 stem=CHYMOMYZA_CAUDATULA line_no=108893
+Ccaudatula_M00000001613 -          p450                 PF00067.28   6.4e-95  318.6   0.2     8e-95  318.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001294 stem=CHYMOMYZA_CAUDATULA line_no=25771
+Ccaudatula_M00000007086 -          p450                 PF00067.28   6.5e-94  315.3   1.3     8e-94  315.0   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005717 stem=CHYMOMYZA_CAUDATULA line_no=108887
+Ccaudatula_M00000000392 -          p450                 PF00067.28   1.9e-93  313.8   0.0   2.1e-93  313.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000315 stem=CHYMOMYZA_CAUDATULA line_no=5950
+Ccaudatula_M00000021212 -          p450                 PF00067.28   2.5e-93  313.4   0.1   3.5e-93  312.9   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000017259 stem=CHYMOMYZA_CAUDATULA line_no=339408
+Ccaudatula_M00000003736 -          p450                 PF00067.28   7.5e-93  311.8   0.0   9.1e-93  311.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003067 stem=CHYMOMYZA_CAUDATULA line_no=56343
+Ccaudatula_M00000019816 -          p450                 PF00067.28   4.9e-92  309.1   5.3   6.6e-92  308.7   5.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000016059 stem=CHYMOMYZA_CAUDATULA line_no=317063
+Ccaudatula_M00000000333 -          p450                 PF00067.28   7.9e-92  308.5   0.1   9.4e-92  308.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000266 stem=CHYMOMYZA_CAUDATULA line_no=5227
+Ccaudatula_M00000001611 -          p450                 PF00067.28   7.9e-92  308.4   0.2     1e-91  308.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001292 stem=CHYMOMYZA_CAUDATULA line_no=25716
+Ccaudatula_M00000018067 -          p450                 PF00067.28   1.3e-91  307.7   0.1   1.7e-91  307.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014676 stem=CHYMOMYZA_CAUDATULA line_no=283646
+Ccaudatula_M00000009716 -          p450                 PF00067.28   2.2e-91  307.0   3.5   2.9e-91  306.6   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007828 stem=CHYMOMYZA_CAUDATULA line_no=148317
+Ccaudatula_M00000018748 -          p450                 PF00067.28   5.1e-91  305.8   0.0   6.3e-91  305.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015187 stem=CHYMOMYZA_CAUDATULA line_no=298217
+Ccaudatula_M00000020498 -          p450                 PF00067.28     7e-91  305.3   0.0   8.2e-91  305.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016636 stem=CHYMOMYZA_CAUDATULA line_no=329343
+Ccaudatula_M00000017930 -          p450                 PF00067.28   1.6e-90  304.1   0.6     2e-90  303.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014562 stem=CHYMOMYZA_CAUDATULA line_no=281880
+Ccaudatula_M00000009714 -          p450                 PF00067.28   1.8e-90  304.0   3.5     3e-90  303.3   3.5   1.2   1   0   0   1   1   1   1 gene=gene-G00000007826 stem=CHYMOMYZA_CAUDATULA line_no=148253
+Ccaudatula_M00000020011 -          p450                 PF00067.28   5.1e-90  302.5   0.0   5.9e-90  302.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016230 stem=CHYMOMYZA_CAUDATULA line_no=320044
+Ccaudatula_M00000015074 -          p450                 PF00067.28     9e-90  301.7   0.0     1e-89  301.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012221 stem=CHYMOMYZA_CAUDATULA line_no=235706
+Ccaudatula_M00000001612 -          p450                 PF00067.28   7.5e-86  288.7   0.1   9.3e-86  288.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001293 stem=CHYMOMYZA_CAUDATULA line_no=25740
+Ccaudatula_M00000010646 -          p450                 PF00067.28   1.4e-85  287.9   0.1   1.7e-85  287.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008588 stem=CHYMOMYZA_CAUDATULA line_no=164707
+Ccaudatula_M00000009258 -          p450                 PF00067.28   2.5e-85  287.0   0.1     3e-85  286.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007457 stem=CHYMOMYZA_CAUDATULA line_no=140859
+Ccaudatula_M00000009259 -          p450                 PF00067.28   1.5e-84  284.4   0.2   1.8e-84  284.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007458 stem=CHYMOMYZA_CAUDATULA line_no=140872
+Ccaudatula_M00000001547 -          p450                 PF00067.28   2.2e-84  283.9   3.3   2.9e-84  283.5   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001239 stem=CHYMOMYZA_CAUDATULA line_no=24677
+Ccaudatula_M00000016324 -          p450                 PF00067.28   2.7e-84  283.6   3.9   3.4e-84  283.3   3.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000013265 stem=CHYMOMYZA_CAUDATULA line_no=255318
+Ccaudatula_M00000012494 -          p450                 PF00067.28   4.2e-83  279.7   0.1   5.4e-83  279.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010081 stem=CHYMOMYZA_CAUDATULA line_no=196627
+Ccaudatula_M00000017050 -          p450                 PF00067.28   7.3e-82  275.6   0.0   8.2e-82  275.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013867 stem=CHYMOMYZA_CAUDATULA line_no=266609
+Ccaudatula_M00000016635 -          p450                 PF00067.28   3.4e-81  273.4   0.0   4.7e-81  272.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013522 stem=CHYMOMYZA_CAUDATULA line_no=259794
+Ccaudatula_M00000016634 -          p450                 PF00067.28   6.4e-81  272.5   0.0   8.6e-81  272.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013521 stem=CHYMOMYZA_CAUDATULA line_no=259775
+Ccaudatula_M00000005783 -          p450                 PF00067.28   1.7e-80  271.1   0.0   4.1e-70  236.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004715 stem=CHYMOMYZA_CAUDATULA line_no=86440
+Ccaudatula_M00000019702 -          p450                 PF00067.28   5.1e-80  269.5   0.0   6.5e-80  269.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015964 stem=CHYMOMYZA_CAUDATULA line_no=314602
+Ccaudatula_M00000016694 -          p450                 PF00067.28   8.5e-80  268.8   3.0   1.1e-79  268.4   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013572 stem=CHYMOMYZA_CAUDATULA line_no=260850
+Ccaudatula_M00000012110 -          p450                 PF00067.28   9.6e-80  268.6   0.0   1.2e-79  268.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009775 stem=CHYMOMYZA_CAUDATULA line_no=190035
+Ccaudatula_M00000014806 -          p450                 PF00067.28   9.9e-79  265.3   2.9   1.3e-78  264.8   2.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000011992 stem=CHYMOMYZA_CAUDATULA line_no=231827
+Ccaudatula_M00000009717 -          p450                 PF00067.28   3.5e-78  263.5   5.4   4.2e-78  263.2   5.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007829 stem=CHYMOMYZA_CAUDATULA line_no=148329
+Ccaudatula_M00000009718 -          p450                 PF00067.28   5.3e-78  262.9   5.5   6.2e-78  262.6   5.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007829 stem=CHYMOMYZA_CAUDATULA line_no=148340
+Ccaudatula_M00000009554 -          p450                 PF00067.28   5.3e-78  262.9   0.0   6.1e-78  262.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007710 stem=CHYMOMYZA_CAUDATULA line_no=145083
+Ccaudatula_M00000016697 -          p450                 PF00067.28   1.5e-77  261.4   0.4   1.9e-77  261.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000013575 stem=CHYMOMYZA_CAUDATULA line_no=260885
+Ccaudatula_M00000012568 -          p450                 PF00067.28   1.5e-77  261.3   0.0   1.7e-77  261.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010137 stem=CHYMOMYZA_CAUDATULA line_no=197985
+Ccaudatula_M00000015009 -          p450                 PF00067.28   1.4e-76  258.2   0.0   1.6e-76  258.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012166 stem=CHYMOMYZA_CAUDATULA line_no=234901
+Ccaudatula_M00000018385 -          p450                 PF00067.28   2.7e-76  257.2   0.1   3.3e-76  257.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014918 stem=CHYMOMYZA_CAUDATULA line_no=290552
+Ccaudatula_M00000019297 -          p450                 PF00067.28   5.8e-76  256.1   0.0     7e-76  255.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015637 stem=CHYMOMYZA_CAUDATULA line_no=307217
+Ccaudatula_M00000016696 -          p450                 PF00067.28   6.7e-76  255.9   0.9   8.3e-76  255.6   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000013574 stem=CHYMOMYZA_CAUDATULA line_no=260870
+Ccaudatula_M00000012544 -          p450                 PF00067.28   1.2e-75  255.1   0.0   1.5e-75  254.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010123 stem=CHYMOMYZA_CAUDATULA line_no=197386
+Ccaudatula_M00000016698 -          p450                 PF00067.28   1.8e-75  254.5   0.4   2.2e-75  254.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000013576 stem=CHYMOMYZA_CAUDATULA line_no=260900
+Ccaudatula_M00000012322 -          p450                 PF00067.28   1.4e-74  251.6   0.2   1.5e-74  251.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009951 stem=CHYMOMYZA_CAUDATULA line_no=193705
+Ccaudatula_M00000016690 -          p450                 PF00067.28   1.9e-74  251.1   0.1   2.4e-74  250.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013568 stem=CHYMOMYZA_CAUDATULA line_no=260790
+Ccaudatula_M00000000622 -          p450                 PF00067.28   3.2e-74  250.4   1.9   3.9e-74  250.1   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000490 stem=CHYMOMYZA_CAUDATULA line_no=9740
+Ccaudatula_M00000006329 -          p450                 PF00067.28   1.2e-73  248.4   0.2   1.5e-73  248.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005162 stem=CHYMOMYZA_CAUDATULA line_no=94400
+Ccaudatula_M00000000624 -          p450                 PF00067.28   2.5e-73  247.5   3.6     3e-73  247.2   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000491 stem=CHYMOMYZA_CAUDATULA line_no=9766
+Ccaudatula_M00000018832 -          p450                 PF00067.28   1.8e-71  241.3   1.2   2.7e-71  240.8   1.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000015264 stem=CHYMOMYZA_CAUDATULA line_no=299241
+Ccaudatula_M00000016691 -          p450                 PF00067.28   2.1e-70  237.8   0.0   2.6e-70  237.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013569 stem=CHYMOMYZA_CAUDATULA line_no=260808
+Ccaudatula_M00000016716 -          p450                 PF00067.28   1.4e-69  235.1   0.0   1.5e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013593 stem=CHYMOMYZA_CAUDATULA line_no=261140
+Ccaudatula_M00000015817 -          p450                 PF00067.28   4.6e-69  233.4   0.1   1.3e-68  232.0   0.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000012852 stem=CHYMOMYZA_CAUDATULA line_no=246508
+Ccaudatula_M00000006852 -          p450                 PF00067.28   2.1e-68  231.2   0.0   2.7e-68  230.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005545 stem=CHYMOMYZA_CAUDATULA line_no=103836
+Ccaudatula_M00000016325 -          p450                 PF00067.28   3.5e-68  230.5   4.3   4.8e-68  230.0   4.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000013266 stem=CHYMOMYZA_CAUDATULA line_no=255335
+Ccaudatula_M00000011360 -          p450                 PF00067.28   3.7e-68  230.4   0.0   4.7e-68  230.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009165 stem=CHYMOMYZA_CAUDATULA line_no=176851
+Ccaudatula_M00000007093 -          p450                 PF00067.28   7.9e-68  229.3   0.3     1e-67  229.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005724 stem=CHYMOMYZA_CAUDATULA line_no=108948
+Ccaudatula_M00000009260 -          p450                 PF00067.28   5.2e-67  226.6   0.0   6.7e-67  226.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007459 stem=CHYMOMYZA_CAUDATULA line_no=140878
+Ccaudatula_M00000000621 -          p450                 PF00067.28   3.4e-66  223.9   1.4   1.8e-44  152.3   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000000489 stem=CHYMOMYZA_CAUDATULA line_no=9722
+Ccaudatula_M00000000623 -          p450                 PF00067.28   6.4e-66  223.0   1.8   7.2e-66  222.9   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000000491 stem=CHYMOMYZA_CAUDATULA line_no=9755
+Ccaudatula_M00000011358 -          p450                 PF00067.28   3.2e-65  220.7   0.0     4e-65  220.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009164 stem=CHYMOMYZA_CAUDATULA line_no=176804
+Ccaudatula_M00000011359 -          p450                 PF00067.28   7.1e-65  219.6   0.0   9.4e-65  219.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009164 stem=CHYMOMYZA_CAUDATULA line_no=176824
+Ccaudatula_M00000005785 -          p450                 PF00067.28   2.2e-64  218.0   0.0   3.1e-64  217.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004717 stem=CHYMOMYZA_CAUDATULA line_no=86488
+Ccaudatula_M00000000334 -          p450                 PF00067.28   8.2e-64  216.1   0.8   1.3e-63  215.4   0.8   1.2   1   0   0   1   1   1   1 gene=gene-G00000000267 stem=CHYMOMYZA_CAUDATULA line_no=5239
+Ccaudatula_M00000014280 -          p450                 PF00067.28     1e-62  212.5   0.0   1.2e-62  212.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011538 stem=CHYMOMYZA_CAUDATULA line_no=224270
+Ccaudatula_M00000012149 -          p450                 PF00067.28   2.1e-61  208.2   1.4   2.6e-61  207.8   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009806 stem=CHYMOMYZA_CAUDATULA line_no=190716
+Ccaudatula_M00000016693 -          p450                 PF00067.28   9.8e-61  205.9   0.1   1.1e-60  205.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013571 stem=CHYMOMYZA_CAUDATULA line_no=260841
+Ccaudatula_M00000017446 -          p450                 PF00067.28   3.3e-60  204.2   0.0   4.2e-60  203.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014184 stem=CHYMOMYZA_CAUDATULA line_no=272901
+Ccaudatula_M00000018831 -          p450                 PF00067.28   3.3e-60  204.2   0.5   5.4e-60  203.5   0.5   1.2   1   0   0   1   1   1   1 gene=gene-G00000015263 stem=CHYMOMYZA_CAUDATULA line_no=299220
+Ccaudatula_M00000007084 -          p450                 PF00067.28   6.4e-48  163.7   0.0   7.9e-48  163.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005715 stem=CHYMOMYZA_CAUDATULA line_no=108878
+Ccaudatula_M00000015450 -          p450                 PF00067.28   2.9e-47  161.5   1.4   4.1e-47  161.0   1.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000012545 stem=CHYMOMYZA_CAUDATULA line_no=241053
+Ccaudatula_M00000012603 -          p450                 PF00067.28   8.4e-46  156.7   0.0     1e-45  156.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010167 stem=CHYMOMYZA_CAUDATULA line_no=198711
+Ccaudatula_M00000019701 -          p450                 PF00067.28   9.8e-45  153.2   0.6   1.8e-44  152.3   0.6   1.5   1   1   0   1   1   1   1 gene=gene-G00000015963 stem=CHYMOMYZA_CAUDATULA line_no=314581
+Ccaudatula_M00000004863 -          p450                 PF00067.28   5.9e-20   71.5   0.0   7.1e-20   71.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003974 stem=CHYMOMYZA_CAUDATULA line_no=72180
+Ccaudatula_M00000016692 -          p450                 PF00067.28   8.8e-11   41.2   0.0   1.1e-10   41.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013570 stem=CHYMOMYZA_CAUDATULA line_no=260826
+Ccaudatula_M00000003910 -          p450                 PF00067.28   8.9e-11   41.2   0.1     1e-10   41.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003206 stem=CHYMOMYZA_CAUDATULA line_no=59551
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/CHYMOMYZA_CAUDATULA/proteome/CHYMOMYZA_CAUDATULA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/CHYMOMYZA_CAUDATULA/cypome/hmmer/CHYMOMYZA_CAUDATULA.tbl --domtblout /fly-data/CHYMOMYZA_CAUDATULA/cypome/hmmer/CHYMOMYZA_CAUDATULA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/CHYMOMYZA_CAUDATULA/proteome/CHYMOMYZA_CAUDATULA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:39 2026
+# [ok]

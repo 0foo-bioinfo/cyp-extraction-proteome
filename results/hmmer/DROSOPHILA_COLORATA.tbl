@@ -1,0 +1,105 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dcolorata_M00000000311 -          p450                 PF00067.28  3.4e-155  517.5   0.3  1.5e-103  347.2   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000000203 stem=DROSOPHILA_COLORATA line_no=9486
+Dcolorata_M00000014462 -          p450                 PF00067.28  1.3e-113  380.4   0.1  1.4e-113  380.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010388 stem=DROSOPHILA_COLORATA line_no=275549
+Dcolorata_M00000004137 -          p450                 PF00067.28  3.7e-113  378.9   0.9  4.6e-113  378.6   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000003009 stem=DROSOPHILA_COLORATA line_no=80386
+Dcolorata_M00000000584 -          p450                 PF00067.28  2.1e-112  376.4   0.6  2.4e-112  376.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000364 stem=DROSOPHILA_COLORATA line_no=15924
+Dcolorata_M00000004139 -          p450                 PF00067.28  1.1e-110  370.7   0.4  1.4e-110  370.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003010 stem=DROSOPHILA_COLORATA line_no=80403
+Dcolorata_M00000004138 -          p450                 PF00067.28  1.3e-110  370.5   0.4  1.6e-110  370.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003010 stem=DROSOPHILA_COLORATA line_no=80395
+Dcolorata_M00000004140 -          p450                 PF00067.28  2.7e-110  369.5   0.4  3.3e-110  369.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003011 stem=DROSOPHILA_COLORATA line_no=80412
+Dcolorata_M00000014143 -          p450                 PF00067.28  1.8e-109  366.7   0.1  2.2e-109  366.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010149 stem=DROSOPHILA_COLORATA line_no=270328
+Dcolorata_M00000004141 -          p450                 PF00067.28  4.7e-109  365.3   0.1    6e-109  365.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003012 stem=DROSOPHILA_COLORATA line_no=80421
+Dcolorata_M00000018922 -          p450                 PF00067.28  5.8e-108  361.8   0.0  6.6e-108  361.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013591 stem=DROSOPHILA_COLORATA line_no=356105
+Dcolorata_M00000000309 -          p450                 PF00067.28  1.4e-107  360.5   1.1  1.7e-107  360.3   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000201 stem=DROSOPHILA_COLORATA line_no=9473
+Dcolorata_M00000000312 -          p450                 PF00067.28  1.6e-105  353.7   0.2  1.8e-105  353.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000204 stem=DROSOPHILA_COLORATA line_no=9498
+Dcolorata_M00000000314 -          p450                 PF00067.28  3.4e-105  352.6   0.5  3.8e-105  352.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000206 stem=DROSOPHILA_COLORATA line_no=9518
+Dcolorata_M00000012746 -          p450                 PF00067.28  4.2e-105  352.3   0.1  4.9e-105  352.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009167 stem=DROSOPHILA_COLORATA line_no=244155
+Dcolorata_M00000000313 -          p450                 PF00067.28  8.3e-104  348.1   0.3    1e-103  347.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000205 stem=DROSOPHILA_COLORATA line_no=9508
+Dcolorata_M00000012094 -          p450                 PF00067.28  2.2e-103  346.7   0.0  2.6e-103  346.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008709 stem=DROSOPHILA_COLORATA line_no=229698
+Dcolorata_M00000011611 -          p450                 PF00067.28  8.7e-103  344.7   0.1  1.1e-102  344.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008357 stem=DROSOPHILA_COLORATA line_no=221424
+Dcolorata_M00000015024 -          p450                 PF00067.28  3.1e-100  336.3   0.0  3.8e-100  336.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010766 stem=DROSOPHILA_COLORATA line_no=287338
+Dcolorata_M00000000286 -          p450                 PF00067.28   5.8e-98  328.8   0.0   7.3e-98  328.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000181 stem=DROSOPHILA_COLORATA line_no=9044
+Dcolorata_M00000002107 -          p450                 PF00067.28   8.6e-98  328.2   0.0   1.1e-97  327.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001603 stem=DROSOPHILA_COLORATA line_no=37418
+Dcolorata_M00000013397 -          p450                 PF00067.28     4e-96  322.7   0.3   1.7e-64  218.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000009621 stem=DROSOPHILA_COLORATA line_no=256239
+Dcolorata_M00000006822 -          p450                 PF00067.28   4.3e-94  316.0   0.0   4.9e-94  315.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004995 stem=DROSOPHILA_COLORATA line_no=126215
+Dcolorata_M00000000292 -          p450                 PF00067.28   6.3e-94  315.5   0.6   7.7e-94  315.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000187 stem=DROSOPHILA_COLORATA line_no=9142
+Dcolorata_M00000012790 -          p450                 PF00067.28   2.8e-93  313.4   0.0   4.3e-93  312.7   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000009200 stem=DROSOPHILA_COLORATA line_no=244944
+Dcolorata_M00000012095 -          p450                 PF00067.28   7.3e-93  312.0   0.0   9.6e-93  311.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008710 stem=DROSOPHILA_COLORATA line_no=229714
+Dcolorata_M00000006270 -          p450                 PF00067.28   2.1e-92  310.4   0.0   2.7e-92  310.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004548 stem=DROSOPHILA_COLORATA line_no=118193
+Dcolorata_M00000000310 -          p450                 PF00067.28   9.5e-92  308.3   0.5   1.2e-91  308.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000202 stem=DROSOPHILA_COLORATA line_no=9482
+Dcolorata_M00000008422 -          p450                 PF00067.28   7.1e-89  298.8   0.0   8.7e-89  298.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006110 stem=DROSOPHILA_COLORATA line_no=157271
+Dcolorata_M00000000939 -          p450                 PF00067.28     1e-88  298.3   0.0   1.3e-88  298.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000644 stem=DROSOPHILA_COLORATA line_no=21730
+Dcolorata_M00000016021 -          p450                 PF00067.28   1.1e-88  298.2   0.7   1.3e-88  298.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011488 stem=DROSOPHILA_COLORATA line_no=306489
+Dcolorata_M00000004117 -          p450                 PF00067.28   1.7e-88  297.6   2.8     2e-88  297.3   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000002994 stem=DROSOPHILA_COLORATA line_no=79948
+Dcolorata_M00000005787 -          p450                 PF00067.28   4.6e-88  296.2   0.1   5.8e-88  295.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004194 stem=DROSOPHILA_COLORATA line_no=109075
+Dcolorata_M00000014144 -          p450                 PF00067.28   8.8e-88  295.2   0.0     1e-87  295.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010150 stem=DROSOPHILA_COLORATA line_no=270351
+Dcolorata_M00000010086 -          p450                 PF00067.28   1.3e-87  294.7   0.0   1.5e-87  294.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007259 stem=DROSOPHILA_COLORATA line_no=191942
+Dcolorata_M00000006503 -          p450                 PF00067.28   2.8e-87  293.6   0.0   3.4e-87  293.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004738 stem=DROSOPHILA_COLORATA line_no=121083
+Dcolorata_M00000000639 -          p450                 PF00067.28   4.4e-86  289.6   1.7     5e-86  289.5   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000409 stem=DROSOPHILA_COLORATA line_no=16838
+Dcolorata_M00000003753 -          p450                 PF00067.28   6.2e-86  289.1   1.3   7.6e-86  288.8   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002782 stem=DROSOPHILA_COLORATA line_no=69906
+Dcolorata_M00000005489 -          p450                 PF00067.28   5.9e-85  285.9   0.0   7.7e-85  285.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004008 stem=DROSOPHILA_COLORATA line_no=101297
+Dcolorata_M00000019898 -          p450                 PF00067.28     3e-84  283.6   0.0   3.5e-84  283.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014304 stem=DROSOPHILA_COLORATA line_no=375309
+Dcolorata_M00000003626 -          p450                 PF00067.28   3.3e-84  283.5   0.0   4.1e-84  283.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002686 stem=DROSOPHILA_COLORATA line_no=67379
+Dcolorata_M00000012109 -          p450                 PF00067.28   4.5e-83  279.7   0.0     5e-83  279.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008720 stem=DROSOPHILA_COLORATA line_no=230031
+Dcolorata_M00000006502 -          p450                 PF00067.28   9.6e-82  275.3   0.0   1.1e-81  275.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004737 stem=DROSOPHILA_COLORATA line_no=121072
+Dcolorata_M00000005132 -          p450                 PF00067.28   5.1e-81  272.9   0.0   6.4e-81  272.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003756 stem=DROSOPHILA_COLORATA line_no=94869
+Dcolorata_M00000019899 -          p450                 PF00067.28     7e-81  272.5   0.0   7.8e-81  272.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014305 stem=DROSOPHILA_COLORATA line_no=375325
+Dcolorata_M00000004116 -          p450                 PF00067.28   7.9e-80  269.0   6.1     1e-79  268.7   6.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002993 stem=DROSOPHILA_COLORATA line_no=79936
+Dcolorata_M00000006504 -          p450                 PF00067.28   3.2e-78  263.7   2.7   3.5e-53  181.2   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000004739 stem=DROSOPHILA_COLORATA line_no=121095
+Dcolorata_M00000000291 -          p450                 PF00067.28   3.3e-78  263.7   0.0   4.8e-78  263.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000186 stem=DROSOPHILA_COLORATA line_no=9110
+Dcolorata_M00000000640 -          p450                 PF00067.28   5.5e-77  259.6   0.7   6.6e-77  259.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000409 stem=DROSOPHILA_COLORATA line_no=16865
+Dcolorata_M00000021467 -          p450                 PF00067.28   8.8e-77  259.0   0.2   1.2e-76  258.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000015480 stem=DROSOPHILA_COLORATA line_no=401469
+Dcolorata_M00000002118 -          p450                 PF00067.28   2.2e-76  257.7   0.6   2.6e-76  257.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001609 stem=DROSOPHILA_COLORATA line_no=37570
+Dcolorata_M00000002563 -          p450                 PF00067.28   2.9e-76  257.3   0.7   3.5e-76  257.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001938 stem=DROSOPHILA_COLORATA line_no=44608
+Dcolorata_M00000002120 -          p450                 PF00067.28   3.9e-76  256.8   0.4   4.5e-76  256.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001611 stem=DROSOPHILA_COLORATA line_no=37608
+Dcolorata_M00000008255 -          p450                 PF00067.28   4.4e-76  256.7   0.0   5.5e-76  256.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006009 stem=DROSOPHILA_COLORATA line_no=153815
+Dcolorata_M00000004260 -          p450                 PF00067.28   4.7e-76  256.6   0.0   4.6e-67  226.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003111 stem=DROSOPHILA_COLORATA line_no=81409
+Dcolorata_M00000021468 -          p450                 PF00067.28   8.3e-76  255.7   0.2     1e-75  255.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000015481 stem=DROSOPHILA_COLORATA line_no=401487
+Dcolorata_M00000003693 -          p450                 PF00067.28     2e-75  254.5   0.0   2.2e-75  254.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002740 stem=DROSOPHILA_COLORATA line_no=68692
+Dcolorata_M00000022062 -          p450                 PF00067.28   2.6e-75  254.1   0.7   3.2e-75  253.8   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015872 stem=DROSOPHILA_COLORATA line_no=414933
+Dcolorata_M00000004563 -          p450                 PF00067.28   6.5e-75  252.8   0.4     8e-75  252.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003334 stem=DROSOPHILA_COLORATA line_no=86337
+Dcolorata_M00000006811 -          p450                 PF00067.28   9.7e-75  252.2   0.0   1.2e-74  251.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004984 stem=DROSOPHILA_COLORATA line_no=126056
+Dcolorata_M00000009697 -          p450                 PF00067.28   1.3e-74  251.8   0.0   1.5e-74  251.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006975 stem=DROSOPHILA_COLORATA line_no=184628
+Dcolorata_M00000002759 -          p450                 PF00067.28   1.8e-74  251.3   5.3   2.1e-74  251.1   5.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002061 stem=DROSOPHILA_COLORATA line_no=49851
+Dcolorata_M00000006092 -          p450                 PF00067.28   2.8e-74  250.7   0.0   3.5e-74  250.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004415 stem=DROSOPHILA_COLORATA line_no=114849
+Dcolorata_M00000004551 -          p450                 PF00067.28     3e-74  250.6   0.0   3.7e-74  250.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003325 stem=DROSOPHILA_COLORATA line_no=86176
+Dcolorata_M00000004409 -          p450                 PF00067.28   4.8e-73  246.6   0.1   7.7e-73  246.0   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000003219 stem=DROSOPHILA_COLORATA line_no=83797
+Dcolorata_M00000008254 -          p450                 PF00067.28   6.7e-73  246.2   0.0   8.4e-73  245.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006009 stem=DROSOPHILA_COLORATA line_no=153778
+Dcolorata_M00000013974 -          p450                 PF00067.28   1.2e-72  245.3   0.0   1.7e-72  244.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010023 stem=DROSOPHILA_COLORATA line_no=267239
+Dcolorata_M00000000315 -          p450                 PF00067.28   2.8e-72  244.1   1.7   3.6e-72  243.7   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000207 stem=DROSOPHILA_COLORATA line_no=9528
+Dcolorata_M00000022041 -          p450                 PF00067.28   6.3e-72  243.0   0.0   7.8e-72  242.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015857 stem=DROSOPHILA_COLORATA line_no=414494
+Dcolorata_M00000016771 -          p450                 PF00067.28   7.3e-72  242.7   0.4   8.9e-72  242.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012003 stem=DROSOPHILA_COLORATA line_no=321798
+Dcolorata_M00000003201 -          p450                 PF00067.28   1.1e-71  242.1   0.0   1.4e-71  241.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002374 stem=DROSOPHILA_COLORATA line_no=59208
+Dcolorata_M00000018332 -          p450                 PF00067.28   5.1e-71  240.0   0.0   6.1e-71  239.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013174 stem=DROSOPHILA_COLORATA line_no=343915
+Dcolorata_M00000001021 -          p450                 PF00067.28   2.4e-70  237.8   0.0   8.1e-68  229.4   0.0   2.1   1   1   0   1   1   1   1 gene=gene-G00000000710 stem=DROSOPHILA_COLORATA line_no=23114
+Dcolorata_M00000002119 -          p450                 PF00067.28   4.2e-70  236.9   2.1   1.4e-69  235.2   2.1   1.7   1   1   0   1   1   1   1 gene=gene-G00000001610 stem=DROSOPHILA_COLORATA line_no=37589
+Dcolorata_M00000005529 -          p450                 PF00067.28   2.6e-68  231.1   1.8     3e-68  230.8   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004031 stem=DROSOPHILA_COLORATA line_no=103138
+Dcolorata_M00000009884 -          p450                 PF00067.28   5.6e-67  226.6   0.0   6.9e-67  226.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007121 stem=DROSOPHILA_COLORATA line_no=187622
+Dcolorata_M00000006500 -          p450                 PF00067.28   2.4e-66  224.5   0.0   2.8e-66  224.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004736 stem=DROSOPHILA_COLORATA line_no=121045
+Dcolorata_M00000006501 -          p450                 PF00067.28   2.4e-66  224.5   0.0   2.8e-66  224.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004736 stem=DROSOPHILA_COLORATA line_no=121058
+Dcolorata_M00000022430 -          p450                 PF00067.28   2.6e-66  224.4   0.0   5.3e-66  223.4   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000016131 stem=DROSOPHILA_COLORATA line_no=422203
+Dcolorata_M00000009885 -          p450                 PF00067.28   1.4e-64  218.7   0.0   1.7e-64  218.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007122 stem=DROSOPHILA_COLORATA line_no=187644
+Dcolorata_M00000008377 -          p450                 PF00067.28   1.1e-61  209.1   0.0   1.4e-61  208.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006085 stem=DROSOPHILA_COLORATA line_no=156226
+Dcolorata_M00000007413 -          p450                 PF00067.28   1.5e-59  202.2   0.0   1.9e-59  201.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005420 stem=DROSOPHILA_COLORATA line_no=137758
+Dcolorata_M00000007414 -          p450                 PF00067.28   1.5e-59  202.2   0.0   1.9e-59  201.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005420 stem=DROSOPHILA_COLORATA line_no=137786
+Dcolorata_M00000009390 -          p450                 PF00067.28   5.9e-57  193.6   2.9   9.7e-57  192.9   2.9   1.2   1   0   0   1   1   1   1 gene=gene-G00000006763 stem=DROSOPHILA_COLORATA line_no=179036
+Dcolorata_M00000013864 -          p450                 PF00067.28   6.3e-54  183.6   0.0   6.7e-54  183.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009947 stem=DROSOPHILA_COLORATA line_no=265063
+Dcolorata_M00000016020 -          p450                 PF00067.28   1.1e-52  179.5   0.0   1.4e-52  179.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011487 stem=DROSOPHILA_COLORATA line_no=306473
+Dcolorata_M00000018331 -          p450                 PF00067.28   2.9e-49  168.3   0.1   3.5e-49  168.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013174 stem=DROSOPHILA_COLORATA line_no=343896
+Dcolorata_M00000020640 -          p450                 PF00067.28   8.1e-47  160.2   0.0   1.1e-46  159.7   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000014836 stem=DROSOPHILA_COLORATA line_no=387588
+Dcolorata_M00000000641 -          p450                 PF00067.28     3e-24   85.8   0.1   3.7e-24   85.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000409 stem=DROSOPHILA_COLORATA line_no=16892
+Dcolorata_M00000007412 -          p450                 PF00067.28     2e-19   69.9   0.0   2.4e-19   69.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005420 stem=DROSOPHILA_COLORATA line_no=137745
+Dcolorata_M00000014461 -          p450                 PF00067.28   4.7e-18   65.3   0.0   5.8e-18   65.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010387 stem=DROSOPHILA_COLORATA line_no=275543
+Dcolorata_M00000021325 -          p450                 PF00067.28   1.4e-07   30.8   0.1   1.5e-07   30.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015372 stem=DROSOPHILA_COLORATA line_no=398741
+Dcolorata_M00000013865 -          p450                 PF00067.28   3.8e-07   29.4   0.0   4.2e-07   29.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009948 stem=DROSOPHILA_COLORATA line_no=265078
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_COLORATA/proteome/DROSOPHILA_COLORATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_COLORATA/cypome/hmmer/DROSOPHILA_COLORATA.tbl --domtblout /fly-data/DROSOPHILA_COLORATA/cypome/hmmer/DROSOPHILA_COLORATA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_COLORATA/proteome/DROSOPHILA_COLORATA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:28 2026
+# [ok]

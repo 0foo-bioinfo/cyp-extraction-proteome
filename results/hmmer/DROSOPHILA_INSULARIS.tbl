@@ -1,0 +1,106 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dinsularis_M00000014820 -          p450                 PF00067.28  1.5e-237  789.0   0.1   2.2e-85  287.3   0.0   3.1   2   1   1   3   3   3   3 gene=gene-G00000011793 stem=DROSOPHILA_INSULARIS line_no=179433
+Dinsularis_M00000015899 -          p450                 PF00067.28  6.4e-220  730.9   7.6  5.6e-110  368.4   0.8   2.1   2   0   0   2   2   2   2 gene=gene-G00000012574 stem=DROSOPHILA_INSULARIS line_no=200673
+Dinsularis_M00000015638 -          p450                 PF00067.28  3.5e-203  675.7   0.3  4.8e-101  338.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012402 stem=DROSOPHILA_INSULARIS line_no=194984
+Dinsularis_M00000015901 -          p450                 PF00067.28  2.2e-202  673.0   5.0  1.1e-100  337.8   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000012576 stem=DROSOPHILA_INSULARIS line_no=200701
+Dinsularis_M00000015920 -          p450                 PF00067.28  6.2e-195  648.5   5.6   7.7e-99  331.7   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000012593 stem=DROSOPHILA_INSULARIS line_no=201037
+Dinsularis_M00000016931 -          p450                 PF00067.28    3e-167  557.2  10.8   6.2e-86  289.1   0.8   2.0   2   0   0   2   2   2   2 gene=gene-G00000013334 stem=DROSOPHILA_INSULARIS line_no=221725
+Dinsularis_M00000019839 -          p450                 PF00067.28  3.3e-154  514.2   2.0   3.1e-77  260.4   0.2   2.0   1   1   0   2   2   2   2 gene=gene-G00000015542 stem=DROSOPHILA_INSULARIS line_no=264091
+Dinsularis_M00000026611 -          p450                 PF00067.28  1.4e-120  403.4   0.3  1.5e-120  403.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000020503 stem=DROSOPHILA_INSULARIS line_no=389402
+Dinsularis_M00000026612 -          p450                 PF00067.28    8e-115  384.4   0.0  9.1e-115  384.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020503 stem=DROSOPHILA_INSULARIS line_no=389413
+Dinsularis_M00000022993 -          p450                 PF00067.28  1.7e-112  376.7   0.8  2.1e-112  376.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000017848 stem=DROSOPHILA_INSULARIS line_no=324127
+Dinsularis_M00000022992 -          p450                 PF00067.28  8.3e-112  374.4   0.6    1e-111  374.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000017847 stem=DROSOPHILA_INSULARIS line_no=324116
+Dinsularis_M00000026261 -          p450                 PF00067.28  3.1e-110  369.3   0.4  4.5e-110  368.7   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000020270 stem=DROSOPHILA_INSULARIS line_no=382284
+Dinsularis_M00000026865 -          p450                 PF00067.28  6.1e-110  368.3   0.5  7.2e-110  368.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000020668 stem=DROSOPHILA_INSULARIS line_no=394604
+Dinsularis_M00000015900 -          p450                 PF00067.28  4.1e-109  365.5   1.0    5e-109  365.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012575 stem=DROSOPHILA_INSULARIS line_no=200690
+Dinsularis_M00000020708 -          p450                 PF00067.28  2.7e-108  362.8   0.0  3.1e-108  362.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016186 stem=DROSOPHILA_INSULARIS line_no=281179
+Dinsularis_M00000003437 -          p450                 PF00067.28  3.4e-108  362.5   0.1  4.1e-108  362.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002778 stem=DROSOPHILA_INSULARIS line_no=37930
+Dinsularis_M00000003438 -          p450                 PF00067.28  6.1e-107  358.4   0.0  8.1e-107  358.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002779 stem=DROSOPHILA_INSULARIS line_no=37948
+Dinsularis_M00000015903 -          p450                 PF00067.28  5.2e-103  345.4   0.1  5.9e-103  345.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012578 stem=DROSOPHILA_INSULARIS line_no=200727
+Dinsularis_M00000015902 -          p450                 PF00067.28  3.9e-102  342.5   0.2    5e-102  342.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012577 stem=DROSOPHILA_INSULARIS line_no=200717
+Dinsularis_M00000004377 -          p450                 PF00067.28    4e-102  342.5   0.0  4.8e-102  342.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003520 stem=DROSOPHILA_INSULARIS line_no=49654
+Dinsularis_M00000015639 -          p450                 PF00067.28  6.9e-102  341.7   0.1  9.2e-102  341.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012403 stem=DROSOPHILA_INSULARIS line_no=195001
+Dinsularis_M00000015906 -          p450                 PF00067.28  7.1e-102  341.7   0.1  8.1e-102  341.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012581 stem=DROSOPHILA_INSULARIS line_no=200756
+Dinsularis_M00000015637 -          p450                 PF00067.28  8.8e-101  338.1   0.7  1.2e-100  337.7   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000012401 stem=DROSOPHILA_INSULARIS line_no=194973
+Dinsularis_M00000015633 -          p450                 PF00067.28    2e-100  336.9   0.4  2.5e-100  336.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012397 stem=DROSOPHILA_INSULARIS line_no=194927
+Dinsularis_M00000024978 -          p450                 PF00067.28   1.5e-96  324.1   0.1   2.2e-64  218.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000019332 stem=DROSOPHILA_INSULARIS line_no=358095
+Dinsularis_M00000019399 -          p450                 PF00067.28   2.2e-96  323.6   3.6   2.6e-96  323.4   3.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000015221 stem=DROSOPHILA_INSULARIS line_no=255161
+Dinsularis_M00000003436 -          p450                 PF00067.28   2.5e-96  323.4   0.0   3.1e-96  323.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002777 stem=DROSOPHILA_INSULARIS line_no=37910
+Dinsularis_M00000019398 -          p450                 PF00067.28   2.6e-96  323.4   3.9   3.1e-96  323.1   3.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000015221 stem=DROSOPHILA_INSULARIS line_no=255147
+Dinsularis_M00000015904 -          p450                 PF00067.28   2.1e-95  320.3   0.1   2.6e-95  320.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012579 stem=DROSOPHILA_INSULARIS line_no=200736
+Dinsularis_M00000019639 -          p450                 PF00067.28   5.7e-95  318.9   0.1   7.8e-95  318.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000015397 stem=DROSOPHILA_INSULARIS line_no=260394
+Dinsularis_M00000023101 -          p450                 PF00067.28   1.5e-94  317.6   0.0   1.8e-94  317.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017925 stem=DROSOPHILA_INSULARIS line_no=326531
+Dinsularis_M00000001922 -          p450                 PF00067.28   8.4e-94  315.1   0.1   9.4e-94  314.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001579 stem=DROSOPHILA_INSULARIS line_no=17341
+Dinsularis_M00000002439 -          p450                 PF00067.28   1.5e-93  314.3   0.0   1.7e-93  314.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001969 stem=DROSOPHILA_INSULARIS line_no=27758
+Dinsularis_M00000025548 -          p450                 PF00067.28   2.1e-93  313.8   0.0   3.2e-93  313.2   0.0   1.3   1   1   0   1   1   1   1 gene=gene-G00000019735 stem=DROSOPHILA_INSULARIS line_no=368849
+Dinsularis_M00000004808 -          p450                 PF00067.28   2.2e-93  313.7   0.0   2.9e-93  313.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003830 stem=DROSOPHILA_INSULARIS line_no=57386
+Dinsularis_M00000015919 -          p450                 PF00067.28   2.9e-93  313.3   0.2   3.5e-93  313.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012592 stem=DROSOPHILA_INSULARIS line_no=201017
+Dinsularis_M00000015905 -          p450                 PF00067.28   9.7e-90  301.7   0.2   1.3e-89  301.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012580 stem=DROSOPHILA_INSULARIS line_no=200747
+Dinsularis_M00000011866 -          p450                 PF00067.28   1.1e-89  301.5   1.7   1.4e-89  301.2   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000009427 stem=DROSOPHILA_INSULARIS line_no=140255
+Dinsularis_M00000016371 -          p450                 PF00067.28   1.3e-89  301.3   0.1   1.7e-89  300.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012943 stem=DROSOPHILA_INSULARIS line_no=209523
+Dinsularis_M00000026662 -          p450                 PF00067.28   1.7e-89  300.9   0.0   1.9e-89  300.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020539 stem=DROSOPHILA_INSULARIS line_no=390348
+Dinsularis_M00000020736 -          p450                 PF00067.28   2.4e-87  293.8   0.1   3.2e-87  293.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016209 stem=DROSOPHILA_INSULARIS line_no=281585
+Dinsularis_M00000026260 -          p450                 PF00067.28     8e-87  292.1   0.0   9.2e-87  291.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020269 stem=DROSOPHILA_INSULARIS line_no=382270
+Dinsularis_M00000014821 -          p450                 PF00067.28   2.8e-86  290.3   0.1   3.7e-86  289.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011794 stem=DROSOPHILA_INSULARIS line_no=179467
+Dinsularis_M00000016067 -          p450                 PF00067.28   5.9e-85  285.9   0.0   7.1e-85  285.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012708 stem=DROSOPHILA_INSULARIS line_no=203990
+Dinsularis_M00000020066 -          p450                 PF00067.28   6.1e-85  285.9   0.0   6.9e-85  285.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015713 stem=DROSOPHILA_INSULARIS line_no=268474
+Dinsularis_M00000015921 -          p450                 PF00067.28   1.2e-84  284.9   0.0   1.4e-84  284.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012594 stem=DROSOPHILA_INSULARIS line_no=201078
+Dinsularis_M00000019680 -          p450                 PF00067.28   7.8e-84  282.2   1.9   9.1e-84  282.0   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000015420 stem=DROSOPHILA_INSULARIS line_no=261298
+Dinsularis_M00000023063 -          p450                 PF00067.28   2.4e-83  280.6   0.4   2.7e-83  280.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000017894 stem=DROSOPHILA_INSULARIS line_no=325865
+Dinsularis_M00000023765 -          p450                 PF00067.28   3.4e-83  280.1   0.0     4e-83  279.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018401 stem=DROSOPHILA_INSULARIS line_no=338472
+Dinsularis_M00000008195 -          p450                 PF00067.28   6.7e-83  279.1   0.0     9e-83  278.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006478 stem=DROSOPHILA_INSULARIS line_no=99366
+Dinsularis_M00000019838 -          p450                 PF00067.28   2.5e-82  277.3   0.0     3e-82  277.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015541 stem=DROSOPHILA_INSULARIS line_no=264067
+Dinsularis_M00000022167 -          p450                 PF00067.28   3.1e-82  277.0   1.7   3.6e-82  276.7   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000017224 stem=DROSOPHILA_INSULARIS line_no=310933
+Dinsularis_M00000023061 -          p450                 PF00067.28   1.5e-81  274.7   0.0   1.9e-81  274.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017892 stem=DROSOPHILA_INSULARIS line_no=325846
+Dinsularis_M00000022972 -          p450                 PF00067.28     3e-80  270.4   0.9   3.5e-80  270.2   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000017832 stem=DROSOPHILA_INSULARIS line_no=323689
+Dinsularis_M00000019841 -          p450                 PF00067.28   4.5e-80  269.8   3.4   5.5e-80  269.5   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015543 stem=DROSOPHILA_INSULARIS line_no=264144
+Dinsularis_M00000001680 -          p450                 PF00067.28   1.2e-79  268.4   0.0   1.5e-79  268.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001403 stem=DROSOPHILA_INSULARIS line_no=13082
+Dinsularis_M00000006407 -          p450                 PF00067.28   1.4e-79  268.2   0.9   1.6e-79  268.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000005149 stem=DROSOPHILA_INSULARIS line_no=71419
+Dinsularis_M00000024114 -          p450                 PF00067.28   1.4e-79  268.1   0.0   1.7e-79  267.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018673 stem=DROSOPHILA_INSULARIS line_no=343858
+Dinsularis_M00000016132 -          p450                 PF00067.28   4.6e-79  266.5   2.2   5.5e-79  266.2   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012762 stem=DROSOPHILA_INSULARIS line_no=205158
+Dinsularis_M00000024878 -          p450                 PF00067.28   3.8e-78  263.4   0.3   4.5e-78  263.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000019252 stem=DROSOPHILA_INSULARIS line_no=356180
+Dinsularis_M00000008194 -          p450                 PF00067.28   4.2e-78  263.3   0.0   5.5e-78  262.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006477 stem=DROSOPHILA_INSULARIS line_no=99349
+Dinsularis_M00000013623 -          p450                 PF00067.28   6.5e-77  259.4   0.6   8.6e-77  259.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010791 stem=DROSOPHILA_INSULARIS line_no=168953
+Dinsularis_M00000013603 -          p450                 PF00067.28   8.4e-77  259.0   0.1   9.7e-77  258.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010775 stem=DROSOPHILA_INSULARIS line_no=168653
+Dinsularis_M00000016821 -          p450                 PF00067.28   2.2e-76  257.7   0.0     3e-76  257.2   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000013260 stem=DROSOPHILA_INSULARIS line_no=219372
+Dinsularis_M00000021912 -          p450                 PF00067.28   5.9e-76  256.2   0.5   7.5e-76  255.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000017059 stem=DROSOPHILA_INSULARIS line_no=305028
+Dinsularis_M00000021913 -          p450                 PF00067.28   5.9e-76  256.2   0.5   7.5e-76  255.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000017060 stem=DROSOPHILA_INSULARIS line_no=305048
+Dinsularis_M00000015841 -          p450                 PF00067.28   7.1e-76  256.0   2.3   8.6e-76  255.7   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012533 stem=DROSOPHILA_INSULARIS line_no=199683
+Dinsularis_M00000024762 -          p450                 PF00067.28   9.2e-75  252.3   0.8   1.1e-74  252.0   0.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000019162 stem=DROSOPHILA_INSULARIS line_no=354169
+Dinsularis_M00000015407 -          p450                 PF00067.28   1.7e-74  251.5   1.6     2e-74  251.2   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012221 stem=DROSOPHILA_INSULARIS line_no=191503
+Dinsularis_M00000021693 -          p450                 PF00067.28   2.5e-74  250.8   0.0     2e-65  221.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016904 stem=DROSOPHILA_INSULARIS line_no=300180
+Dinsularis_M00000015798 -          p450                 PF00067.28     7e-73  246.1   0.1   8.2e-73  245.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012495 stem=DROSOPHILA_INSULARIS line_no=199003
+Dinsularis_M00000008942 -          p450                 PF00067.28     1e-72  245.5   0.2   1.4e-72  245.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000007044 stem=DROSOPHILA_INSULARIS line_no=111433
+Dinsularis_M00000008052 -          p450                 PF00067.28   1.4e-72  245.1   0.2   1.8e-72  244.7   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000006379 stem=DROSOPHILA_INSULARIS line_no=96304
+Dinsularis_M00000000272 -          p450                 PF00067.28   4.6e-72  243.4   0.0   5.5e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000226 stem=DROSOPHILA_INSULARIS line_no=3297
+Dinsularis_M00000020454 -          p450                 PF00067.28   1.8e-71  241.4   0.2   2.1e-71  241.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015989 stem=DROSOPHILA_INSULARIS line_no=276695
+Dinsularis_M00000007627 -          p450                 PF00067.28   2.7e-71  240.9   0.0   3.3e-71  240.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006066 stem=DROSOPHILA_INSULARIS line_no=88374
+Dinsularis_M00000023064 -          p450                 PF00067.28   1.2e-69  235.5   0.0   1.6e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017895 stem=DROSOPHILA_INSULARIS line_no=325875
+Dinsularis_M00000009981 -          p450                 PF00067.28   2.2e-69  234.5   0.0   2.8e-69  234.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007829 stem=DROSOPHILA_INSULARIS line_no=126595
+Dinsularis_M00000019864 -          p450                 PF00067.28   9.8e-69  232.4   0.0   1.1e-68  232.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015563 stem=DROSOPHILA_INSULARIS line_no=264551
+Dinsularis_M00000015898 -          p450                 PF00067.28   2.8e-68  230.9   0.8   3.6e-68  230.6   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012573 stem=DROSOPHILA_INSULARIS line_no=200665
+Dinsularis_M00000015291 -          p450                 PF00067.28   8.4e-67  226.1   0.0     1e-66  225.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012135 stem=DROSOPHILA_INSULARIS line_no=188934
+Dinsularis_M00000021747 -          p450                 PF00067.28   1.5e-66  225.2   0.0   2.5e-66  224.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000016944 stem=DROSOPHILA_INSULARIS line_no=301162
+Dinsularis_M00000009208 -          p450                 PF00067.28   6.9e-66  223.0   0.0   8.8e-66  222.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007245 stem=DROSOPHILA_INSULARIS line_no=116524
+Dinsularis_M00000003711 -          p450                 PF00067.28   6.7e-64  216.5   0.0   8.3e-64  216.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003007 stem=DROSOPHILA_INSULARIS line_no=40861
+Dinsularis_M00000009207 -          p450                 PF00067.28   1.7e-62  211.9   0.0   2.2e-62  211.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007244 stem=DROSOPHILA_INSULARIS line_no=116501
+Dinsularis_M00000022864 -          p450                 PF00067.28   6.6e-61  206.6   0.0   8.4e-61  206.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017732 stem=DROSOPHILA_INSULARIS line_no=322113
+Dinsularis_M00000024438 -          p450                 PF00067.28   1.3e-59  202.3   2.5     2e-59  201.8   2.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000018936 stem=DROSOPHILA_INSULARIS line_no=348456
+Dinsularis_M00000007628 -          p450                 PF00067.28     3e-50  171.5   0.1   3.8e-50  171.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006066 stem=DROSOPHILA_INSULARIS line_no=88399
+Dinsularis_M00000001921 -          p450                 PF00067.28   3.9e-46  157.9   1.2   4.6e-46  157.7   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001578 stem=DROSOPHILA_INSULARIS line_no=17326
+Dinsularis_M00000009078 -          p450                 PF00067.28   4.6e-46  157.7   0.7   8.3e-46  156.8   0.7   1.5   1   1   0   1   1   1   1 gene=gene-G00000007142 stem=DROSOPHILA_INSULARIS line_no=113936
+Dinsularis_M00000021746 -          p450                 PF00067.28   1.4e-26   93.4   0.0   1.8e-26   93.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016944 stem=DROSOPHILA_INSULARIS line_no=301143
+Dinsularis_M00000019840 -          p450                 PF00067.28   1.8e-19   70.0   0.0   2.1e-19   69.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015542 stem=DROSOPHILA_INSULARIS line_no=264132
+Dinsularis_M00000023062 -          p450                 PF00067.28   4.5e-16   58.8   0.0   5.3e-16   58.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017893 stem=DROSOPHILA_INSULARIS line_no=325858
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_INSULARIS/proteome/DROSOPHILA_INSULARIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_INSULARIS/cypome/hmmer/DROSOPHILA_INSULARIS.tbl --domtblout /fly-data/DROSOPHILA_INSULARIS/cypome/hmmer/DROSOPHILA_INSULARIS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_INSULARIS/proteome/DROSOPHILA_INSULARIS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:08 2026
+# [ok]

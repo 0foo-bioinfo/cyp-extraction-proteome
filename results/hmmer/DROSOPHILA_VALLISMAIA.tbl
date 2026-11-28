@@ -1,0 +1,111 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dvallismaia_M00000012670 -          p450                 PF00067.28  1.4e-281  934.1   2.0   2.5e-95  320.1   0.0   3.0   3   0   0   3   3   3   3 gene=gene-G00000009446 stem=DROSOPHILA_VALLISMAIA line_no=224130
+Dvallismaia_M00000013309 -          p450                 PF00067.28  5.1e-215  714.7   3.6  9.6e-109  364.3   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000009904 stem=DROSOPHILA_VALLISMAIA line_no=237999
+Dvallismaia_M00000013072 -          p450                 PF00067.28  1.7e-149  498.6   4.9   5.6e-75  253.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000009740 stem=DROSOPHILA_VALLISMAIA line_no=232620
+Dvallismaia_M00000015823 -          p450                 PF00067.28  3.6e-145  484.4   0.7   4.8e-72  243.3   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000011822 stem=DROSOPHILA_VALLISMAIA line_no=283380
+Dvallismaia_M00000013308 -          p450                 PF00067.28  6.8e-140  467.0   7.7   1.3e-60  205.6   0.5   3.6   3   1   0   3   3   3   3 gene=gene-G00000009903 stem=DROSOPHILA_VALLISMAIA line_no=237984
+Dvallismaia_M00000002485 -          p450                 PF00067.28  1.6e-120  403.1   0.0  1.8e-120  402.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001903 stem=DROSOPHILA_VALLISMAIA line_no=41137
+Dvallismaia_M00000002486 -          p450                 PF00067.28  2.1e-119  399.5   0.0  2.4e-119  399.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001903 stem=DROSOPHILA_VALLISMAIA line_no=41150
+Dvallismaia_M00000003078 -          p450                 PF00067.28  4.9e-115  385.0   0.1  5.8e-115  384.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002295 stem=DROSOPHILA_VALLISMAIA line_no=55568
+Dvallismaia_M00000010260 -          p450                 PF00067.28  1.1e-113  380.5   0.3  1.4e-113  380.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007799 stem=DROSOPHILA_VALLISMAIA line_no=171164
+Dvallismaia_M00000000833 -          p450                 PF00067.28  4.8e-108  362.0   0.2  5.6e-108  361.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000577 stem=DROSOPHILA_VALLISMAIA line_no=16840
+Dvallismaia_M00000002525 -          p450                 PF00067.28  1.7e-107  360.2   0.2    2e-107  359.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001933 stem=DROSOPHILA_VALLISMAIA line_no=41821
+Dvallismaia_M00000003079 -          p450                 PF00067.28  2.6e-107  359.6   0.3  3.5e-107  359.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002296 stem=DROSOPHILA_VALLISMAIA line_no=55587
+Dvallismaia_M00000012690 -          p450                 PF00067.28  3.5e-107  359.1   0.2    4e-107  358.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009464 stem=DROSOPHILA_VALLISMAIA line_no=224613
+Dvallismaia_M00000003077 -          p450                 PF00067.28  1.5e-106  357.1   0.0  1.8e-106  356.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002294 stem=DROSOPHILA_VALLISMAIA line_no=55551
+Dvallismaia_M00000015313 -          p450                 PF00067.28  1.7e-106  356.9   0.0  1.9e-106  356.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011444 stem=DROSOPHILA_VALLISMAIA line_no=273671
+Dvallismaia_M00000013311 -          p450                 PF00067.28  1.4e-105  353.9   0.0  1.6e-105  353.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009906 stem=DROSOPHILA_VALLISMAIA line_no=238025
+Dvallismaia_M00000015314 -          p450                 PF00067.28  9.7e-104  347.8   0.0  1.2e-103  347.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011444 stem=DROSOPHILA_VALLISMAIA line_no=273699
+Dvallismaia_M00000013310 -          p450                 PF00067.28  9.4e-103  344.5   1.9  1.3e-102  344.1   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000009905 stem=DROSOPHILA_VALLISMAIA line_no=238015
+Dvallismaia_M00000013312 -          p450                 PF00067.28    2e-102  343.5   0.7    2e-102  343.5   0.7   1.3   2   0   0   2   2   1   1 gene=gene-G00000009907 stem=DROSOPHILA_VALLISMAIA line_no=238036
+Dvallismaia_M00000005813 -          p450                 PF00067.28  5.1e-101  338.8   0.0  5.8e-101  338.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004425 stem=DROSOPHILA_VALLISMAIA line_no=96769
+Dvallismaia_M00000000942 -          p450                 PF00067.28   2.1e-99  333.5   0.0   1.1e-66  225.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000662 stem=DROSOPHILA_VALLISMAIA line_no=18467
+Dvallismaia_M00000000943 -          p450                 PF00067.28   2.1e-99  333.5   0.0   1.1e-66  225.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000662 stem=DROSOPHILA_VALLISMAIA line_no=18492
+Dvallismaia_M00000013313 -          p450                 PF00067.28   6.8e-99  331.8   0.0   8.2e-99  331.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009908 stem=DROSOPHILA_VALLISMAIA line_no=238047
+Dvallismaia_M00000021269 -          p450                 PF00067.28   1.1e-98  331.2   2.8   1.3e-98  330.9   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015950 stem=DROSOPHILA_VALLISMAIA line_no=386271
+Dvallismaia_M00000012693 -          p450                 PF00067.28   2.8e-98  329.8   0.8   3.3e-98  329.6   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000009467 stem=DROSOPHILA_VALLISMAIA line_no=224637
+Dvallismaia_M00000006959 -          p450                 PF00067.28   2.4e-97  326.7   0.2   3.5e-97  326.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000005297 stem=DROSOPHILA_VALLISMAIA line_no=118249
+Dvallismaia_M00000013314 -          p450                 PF00067.28   8.6e-97  324.9   0.0     1e-96  324.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009909 stem=DROSOPHILA_VALLISMAIA line_no=238057
+Dvallismaia_M00000020367 -          p450                 PF00067.28   5.7e-96  322.2   0.0     7e-96  321.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015211 stem=DROSOPHILA_VALLISMAIA line_no=371323
+Dvallismaia_M00000007485 -          p450                 PF00067.28   7.8e-96  321.7   0.0   8.8e-96  321.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005701 stem=DROSOPHILA_VALLISMAIA line_no=126920
+Dvallismaia_M00000012692 -          p450                 PF00067.28   4.7e-95  319.2   0.1   5.3e-95  319.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009466 stem=DROSOPHILA_VALLISMAIA line_no=224631
+Dvallismaia_M00000012676 -          p450                 PF00067.28   1.1e-94  318.0   0.0   1.3e-94  317.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009452 stem=DROSOPHILA_VALLISMAIA line_no=224273
+Dvallismaia_M00000004228 -          p450                 PF00067.28   1.9e-94  317.2   0.0   2.1e-94  317.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003128 stem=DROSOPHILA_VALLISMAIA line_no=80513
+Dvallismaia_M00000003387 -          p450                 PF00067.28   2.2e-93  313.7   0.0   2.7e-93  313.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002542 stem=DROSOPHILA_VALLISMAIA line_no=60657
+Dvallismaia_M00000014105 -          p450                 PF00067.28   7.4e-93  311.9   0.0     9e-93  311.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010514 stem=DROSOPHILA_VALLISMAIA line_no=252913
+Dvallismaia_M00000013073 -          p450                 PF00067.28   1.2e-91  307.9   0.5   1.4e-91  307.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009741 stem=DROSOPHILA_VALLISMAIA line_no=232671
+Dvallismaia_M00000007433 -          p450                 PF00067.28   4.6e-91  306.0   0.1   5.6e-91  305.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005661 stem=DROSOPHILA_VALLISMAIA line_no=125926
+Dvallismaia_M00000011392 -          p450                 PF00067.28   8.5e-90  301.8   0.0   1.1e-89  301.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008556 stem=DROSOPHILA_VALLISMAIA line_no=195815
+Dvallismaia_M00000010195 -          p450                 PF00067.28   1.2e-89  301.3   0.3   1.7e-89  300.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007762 stem=DROSOPHILA_VALLISMAIA line_no=169248
+Dvallismaia_M00000013074 -          p450                 PF00067.28   4.6e-88  296.1   1.1   5.5e-88  295.9   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009742 stem=DROSOPHILA_VALLISMAIA line_no=232698
+Dvallismaia_M00000017393 -          p450                 PF00067.28   1.6e-87  294.3   0.1   2.2e-87  293.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012947 stem=DROSOPHILA_VALLISMAIA line_no=316989
+Dvallismaia_M00000018730 -          p450                 PF00067.28     3e-86  290.1   0.0   3.6e-86  289.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013940 stem=DROSOPHILA_VALLISMAIA line_no=340226
+Dvallismaia_M00000017392 -          p450                 PF00067.28   3.9e-86  289.8   0.3   5.1e-86  289.4   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000012946 stem=DROSOPHILA_VALLISMAIA line_no=316975
+Dvallismaia_M00000016282 -          p450                 PF00067.28     2e-83  280.8   0.0   2.2e-83  280.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012151 stem=DROSOPHILA_VALLISMAIA line_no=295524
+Dvallismaia_M00000020120 -          p450                 PF00067.28   3.2e-83  280.2   0.0   3.8e-83  279.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015017 stem=DROSOPHILA_VALLISMAIA line_no=366957
+Dvallismaia_M00000001668 -          p450                 PF00067.28   4.1e-83  279.8   4.4   4.9e-83  279.5   4.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001216 stem=DROSOPHILA_VALLISMAIA line_no=31563
+Dvallismaia_M00000012675 -          p450                 PF00067.28   1.3e-82  278.1   0.0   1.6e-82  277.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009451 stem=DROSOPHILA_VALLISMAIA line_no=224242
+Dvallismaia_M00000000834 -          p450                 PF00067.28   7.4e-82  275.7   0.0   1.4e-57  195.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000578 stem=DROSOPHILA_VALLISMAIA line_no=16863
+Dvallismaia_M00000012489 -          p450                 PF00067.28   2.7e-81  273.8   0.4   3.7e-81  273.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009313 stem=DROSOPHILA_VALLISMAIA line_no=220276
+Dvallismaia_M00000006822 -          p450                 PF00067.28   4.5e-81  273.1   0.0   6.3e-81  272.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005203 stem=DROSOPHILA_VALLISMAIA line_no=115094
+Dvallismaia_M00000011860 -          p450                 PF00067.28   3.4e-80  270.2   1.2   4.1e-80  269.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008886 stem=DROSOPHILA_VALLISMAIA line_no=205433
+Dvallismaia_M00000011393 -          p450                 PF00067.28   1.9e-79  267.7   0.6   2.2e-79  267.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008557 stem=DROSOPHILA_VALLISMAIA line_no=195829
+Dvallismaia_M00000021263 -          p450                 PF00067.28   3.5e-79  266.8   0.1   4.1e-79  266.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015945 stem=DROSOPHILA_VALLISMAIA line_no=386162
+Dvallismaia_M00000015821 -          p450                 PF00067.28   9.7e-78  262.1   0.0   1.2e-77  261.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011821 stem=DROSOPHILA_VALLISMAIA line_no=283348
+Dvallismaia_M00000010936 -          p450                 PF00067.28   3.5e-77  260.2   3.1   4.5e-77  259.9   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008238 stem=DROSOPHILA_VALLISMAIA line_no=186231
+Dvallismaia_M00000021262 -          p450                 PF00067.28   7.1e-77  259.2   0.2   8.6e-77  259.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015944 stem=DROSOPHILA_VALLISMAIA line_no=386139
+Dvallismaia_M00000010357 -          p450                 PF00067.28   3.1e-76  257.1   0.6   3.7e-76  256.9   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000007860 stem=DROSOPHILA_VALLISMAIA line_no=172987
+Dvallismaia_M00000012859 -          p450                 PF00067.28   3.5e-76  257.0   0.6   4.6e-76  256.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009598 stem=DROSOPHILA_VALLISMAIA line_no=228013
+Dvallismaia_M00000013071 -          p450                 PF00067.28   4.2e-76  256.7   0.9   4.8e-76  256.5   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009739 stem=DROSOPHILA_VALLISMAIA line_no=232593
+Dvallismaia_M00000019084 -          p450                 PF00067.28   1.1e-75  255.3   0.0   1.3e-75  255.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014227 stem=DROSOPHILA_VALLISMAIA line_no=346808
+Dvallismaia_M00000004643 -          p450                 PF00067.28   1.3e-75  255.1   0.0   1.6e-75  254.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003471 stem=DROSOPHILA_VALLISMAIA line_no=85854
+Dvallismaia_M00000010937 -          p450                 PF00067.28     3e-75  253.9   2.2   3.8e-75  253.5   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008239 stem=DROSOPHILA_VALLISMAIA line_no=186248
+Dvallismaia_M00000016823 -          p450                 PF00067.28   1.2e-73  248.6   0.2   1.6e-73  248.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000012526 stem=DROSOPHILA_VALLISMAIA line_no=305957
+Dvallismaia_M00000014884 -          p450                 PF00067.28   1.2e-73  248.5   0.1   1.4e-73  248.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011126 stem=DROSOPHILA_VALLISMAIA line_no=265528
+Dvallismaia_M00000004298 -          p450                 PF00067.28   2.2e-73  247.7   0.0   2.9e-73  247.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003179 stem=DROSOPHILA_VALLISMAIA line_no=81674
+Dvallismaia_M00000008252 -          p450                 PF00067.28   2.3e-73  247.7   0.0   2.9e-73  247.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006292 stem=DROSOPHILA_VALLISMAIA line_no=140833
+Dvallismaia_M00000005395 -          p450                 PF00067.28     3e-73  247.3   0.0     4e-73  246.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004065 stem=DROSOPHILA_VALLISMAIA line_no=93469
+Dvallismaia_M00000001310 -          p450                 PF00067.28   3.1e-73  247.2   0.0   4.5e-73  246.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000941 stem=DROSOPHILA_VALLISMAIA line_no=25087
+Dvallismaia_M00000010370 -          p450                 PF00067.28   7.5e-72  242.7   0.0     9e-72  242.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007872 stem=DROSOPHILA_VALLISMAIA line_no=173255
+Dvallismaia_M00000015818 -          p450                 PF00067.28   1.4e-71  241.7   0.0   1.7e-71  241.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011819 stem=DROSOPHILA_VALLISMAIA line_no=283283
+Dvallismaia_M00000014571 -          p450                 PF00067.28   1.3e-70  238.6   0.0   1.8e-70  238.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010882 stem=DROSOPHILA_VALLISMAIA line_no=258833
+Dvallismaia_M00000016821 -          p450                 PF00067.28   1.3e-70  238.6   0.0   1.8e-70  238.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012525 stem=DROSOPHILA_VALLISMAIA line_no=305931
+Dvallismaia_M00000018371 -          p450                 PF00067.28   4.8e-70  236.7   0.0   6.3e-70  236.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013694 stem=DROSOPHILA_VALLISMAIA line_no=332783
+Dvallismaia_M00000010551 -          p450                 PF00067.28   1.4e-69  235.2   0.0   1.8e-69  234.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007989 stem=DROSOPHILA_VALLISMAIA line_no=177621
+Dvallismaia_M00000004644 -          p450                 PF00067.28   6.8e-69  232.9   0.0   8.6e-69  232.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003472 stem=DROSOPHILA_VALLISMAIA line_no=85880
+Dvallismaia_M00000013307 -          p450                 PF00067.28   2.5e-68  231.0   0.1   3.1e-68  230.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009902 stem=DROSOPHILA_VALLISMAIA line_no=237976
+Dvallismaia_M00000015819 -          p450                 PF00067.28   2.8e-68  230.9   0.0   3.1e-68  230.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011820 stem=DROSOPHILA_VALLISMAIA line_no=283307
+Dvallismaia_M00000011394 -          p450                 PF00067.28   3.7e-68  230.5   0.0   4.8e-68  230.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008558 stem=DROSOPHILA_VALLISMAIA line_no=195838
+Dvallismaia_M00000016822 -          p450                 PF00067.28   5.1e-68  230.0   0.1     6e-68  229.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012525 stem=DROSOPHILA_VALLISMAIA line_no=305945
+Dvallismaia_M00000015808 -          p450                 PF00067.28   5.4e-65  220.1   0.0   6.5e-65  219.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011810 stem=DROSOPHILA_VALLISMAIA line_no=283176
+Dvallismaia_M00000015578 -          p450                 PF00067.28   6.7e-63  213.2   0.1     3e-62  211.0   0.1   1.8   1   1   0   1   1   1   1 gene=gene-G00000011630 stem=DROSOPHILA_VALLISMAIA line_no=278784
+Dvallismaia_M00000004229 -          p450                 PF00067.28   1.2e-61  209.1   0.0   1.5e-61  208.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003129 stem=DROSOPHILA_VALLISMAIA line_no=80528
+Dvallismaia_M00000007781 -          p450                 PF00067.28   4.6e-61  207.1   0.0   6.2e-61  206.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005913 stem=DROSOPHILA_VALLISMAIA line_no=132947
+Dvallismaia_M00000018374 -          p450                 PF00067.28   9.5e-60  202.8   0.0   1.2e-59  202.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013696 stem=DROSOPHILA_VALLISMAIA line_no=332846
+Dvallismaia_M00000018375 -          p450                 PF00067.28   9.5e-60  202.8   0.0   1.2e-59  202.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013697 stem=DROSOPHILA_VALLISMAIA line_no=332869
+Dvallismaia_M00000013003 -          p450                 PF00067.28     2e-59  201.7   0.0   2.5e-59  201.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009701 stem=DROSOPHILA_VALLISMAIA line_no=231120
+Dvallismaia_M00000018373 -          p450                 PF00067.28   1.1e-56  192.6   0.0   1.6e-56  192.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013696 stem=DROSOPHILA_VALLISMAIA line_no=332821
+Dvallismaia_M00000018372 -          p450                 PF00067.28   1.5e-56  192.2   0.0   1.9e-56  191.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013695 stem=DROSOPHILA_VALLISMAIA line_no=332805
+Dvallismaia_M00000009540 -          p450                 PF00067.28     2e-55  188.5   3.9   4.6e-46  157.6   0.8   2.0   2   0   0   2   2   2   2 gene=gene-G00000007211 stem=DROSOPHILA_VALLISMAIA line_no=164740
+Dvallismaia_M00000015822 -          p450                 PF00067.28   4.7e-53  180.7   0.0   5.4e-53  180.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011821 stem=DROSOPHILA_VALLISMAIA line_no=283371
+Dvallismaia_M00000001132 -          p450                 PF00067.28   1.2e-52  179.4   0.0     1e-51  176.3   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000000815 stem=DROSOPHILA_VALLISMAIA line_no=21362
+Dvallismaia_M00000010196 -          p450                 PF00067.28   8.7e-51  173.2   0.1     1e-50  173.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007763 stem=DROSOPHILA_VALLISMAIA line_no=169259
+Dvallismaia_M00000021587 -          p450                 PF00067.28   3.5e-49  167.9   0.1   8.8e-49  166.6   0.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000016194 stem=DROSOPHILA_VALLISMAIA line_no=392583
+Dvallismaia_M00000006958 -          p450                 PF00067.28   1.1e-48  166.3   0.3   1.4e-48  166.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005296 stem=DROSOPHILA_VALLISMAIA line_no=118234
+Dvallismaia_M00000005396 -          p450                 PF00067.28   1.8e-36  126.0   0.2     2e-36  125.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004066 stem=DROSOPHILA_VALLISMAIA line_no=93485
+Dvallismaia_M00000007782 -          p450                 PF00067.28   5.3e-25   88.2   0.0     7e-25   87.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005913 stem=DROSOPHILA_VALLISMAIA line_no=132972
+Dvallismaia_M00000007783 -          p450                 PF00067.28   1.1e-19   70.6   0.0   1.3e-19   70.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005913 stem=DROSOPHILA_VALLISMAIA line_no=132991
+Dvallismaia_M00000015820 -          p450                 PF00067.28   1.5e-17   63.6   0.0   1.8e-17   63.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011821 stem=DROSOPHILA_VALLISMAIA line_no=283331
+Dvallismaia_M00000010917 -          p450                 PF00067.28   1.6e-14   53.7   0.3   2.5e-14   53.0   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000008221 stem=DROSOPHILA_VALLISMAIA line_no=185943
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_VALLISMAIA/proteome/DROSOPHILA_VALLISMAIA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_VALLISMAIA/cypome/hmmer/DROSOPHILA_VALLISMAIA.tbl --domtblout /fly-data/DROSOPHILA_VALLISMAIA/cypome/hmmer/DROSOPHILA_VALLISMAIA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_VALLISMAIA/proteome/DROSOPHILA_VALLISMAIA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:59 2026
+# [ok]

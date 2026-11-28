@@ -1,0 +1,105 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Daldrichi_M00000011365 -          p450                 PF00067.28  5.2e-207  688.5   7.7  2.3e-105  353.4   1.6   2.0   2   0   0   2   2   2   2 gene=gene-G00000006999 stem=DROSOPHILA_ALDRICHI line_no=242777
+Daldrichi_M00000023498 -          p450                 PF00067.28  6.7e-167  556.3  14.6   1.3e-87  294.9   4.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000014381 stem=DROSOPHILA_ALDRICHI line_no=507429
+Daldrichi_M00000017795 -          p450                 PF00067.28  1.1e-115  387.4   0.0  1.2e-115  387.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010979 stem=DROSOPHILA_ALDRICHI line_no=381589
+Daldrichi_M00000017794 -          p450                 PF00067.28  1.8e-113  380.1   0.1    2e-113  380.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010979 stem=DROSOPHILA_ALDRICHI line_no=381578
+Daldrichi_M00000023516 -          p450                 PF00067.28  1.3e-112  377.3   1.0  1.6e-112  377.0   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014394 stem=DROSOPHILA_ALDRICHI line_no=507741
+Daldrichi_M00000011285 -          p450                 PF00067.28  9.5e-111  371.1   0.3  1.1e-110  370.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006936 stem=DROSOPHILA_ALDRICHI line_no=241484
+Daldrichi_M00000018909 -          p450                 PF00067.28  2.1e-109  366.7   0.0  2.6e-109  366.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011694 stem=DROSOPHILA_ALDRICHI line_no=403903
+Daldrichi_M00000018597 -          p450                 PF00067.28  2.4e-109  366.5   0.2  2.9e-109  366.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000011498 stem=DROSOPHILA_ALDRICHI line_no=397542
+Daldrichi_M00000023517 -          p450                 PF00067.28  2.5e-108  363.2   0.2  3.1e-108  362.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014395 stem=DROSOPHILA_ALDRICHI line_no=507752
+Daldrichi_M00000003459 -          p450                 PF00067.28  2.1e-107  360.1   0.0  2.4e-107  359.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002224 stem=DROSOPHILA_ALDRICHI line_no=66232
+Daldrichi_M00000011363 -          p450                 PF00067.28  2.8e-106  356.4   0.5  3.2e-106  356.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006997 stem=DROSOPHILA_ALDRICHI line_no=242756
+Daldrichi_M00000015211 -          p450                 PF00067.28  1.4e-105  354.1   0.2  1.9e-105  353.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009388 stem=DROSOPHILA_ALDRICHI line_no=322786
+Daldrichi_M00000011366 -          p450                 PF00067.28  2.1e-105  353.5   1.2  2.4e-105  353.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007000 stem=DROSOPHILA_ALDRICHI line_no=242794
+Daldrichi_M00000022325 -          p450                 PF00067.28  4.9e-105  352.3   0.0  5.8e-105  352.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013684 stem=DROSOPHILA_ALDRICHI line_no=481625
+Daldrichi_M00000011367 -          p450                 PF00067.28  1.7e-104  350.5   0.5  2.1e-104  350.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007001 stem=DROSOPHILA_ALDRICHI line_no=242805
+Daldrichi_M00000011492 -          p450                 PF00067.28  8.9e-104  348.2   0.1  1.1e-103  347.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007092 stem=DROSOPHILA_ALDRICHI line_no=244733
+Daldrichi_M00000016531 -          p450                 PF00067.28     2e-95  320.6   0.1   9.2e-64  216.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010208 stem=DROSOPHILA_ALDRICHI line_no=353753
+Daldrichi_M00000011333 -          p450                 PF00067.28   1.5e-94  317.7   0.0   1.8e-94  317.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006975 stem=DROSOPHILA_ALDRICHI line_no=242213
+Daldrichi_M00000019185 -          p450                 PF00067.28   6.7e-94  315.6   0.0     9e-94  315.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011830 stem=DROSOPHILA_ALDRICHI line_no=413292
+Daldrichi_M00000019186 -          p450                 PF00067.28   6.7e-94  315.6   0.0     9e-94  315.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011830 stem=DROSOPHILA_ALDRICHI line_no=413308
+Daldrichi_M00000015695 -          p450                 PF00067.28     2e-93  314.0   0.0   2.5e-93  313.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009727 stem=DROSOPHILA_ALDRICHI line_no=330764
+Daldrichi_M00000019187 -          p450                 PF00067.28   2.6e-93  313.6   0.0   3.5e-93  313.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011830 stem=DROSOPHILA_ALDRICHI line_no=413327
+Daldrichi_M00000000585 -          p450                 PF00067.28   3.6e-93  313.2   0.0   4.1e-93  313.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000392 stem=DROSOPHILA_ALDRICHI line_no=10539
+Daldrichi_M00000001996 -          p450                 PF00067.28   3.7e-93  313.1   3.7   4.5e-93  312.9   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001298 stem=DROSOPHILA_ALDRICHI line_no=37434
+Daldrichi_M00000011364 -          p450                 PF00067.28   3.8e-93  313.1   0.0   4.5e-93  312.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006998 stem=DROSOPHILA_ALDRICHI line_no=242766
+Daldrichi_M00000018431 -          p450                 PF00067.28   3.2e-92  310.0   0.0   4.1e-92  309.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011389 stem=DROSOPHILA_ALDRICHI line_no=394776
+Daldrichi_M00000007343 -          p450                 PF00067.28   1.8e-91  307.6   0.1   2.2e-91  307.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004570 stem=DROSOPHILA_ALDRICHI line_no=150135
+Daldrichi_M00000018594 -          p450                 PF00067.28     2e-91  307.4   0.0   2.3e-91  307.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011496 stem=DROSOPHILA_ALDRICHI line_no=397503
+Daldrichi_M00000018595 -          p450                 PF00067.28     2e-91  307.4   0.0   2.3e-91  307.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011496 stem=DROSOPHILA_ALDRICHI line_no=397519
+Daldrichi_M00000011346 -          p450                 PF00067.28   5.5e-91  306.0   0.1   6.5e-91  305.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006985 stem=DROSOPHILA_ALDRICHI line_no=242390
+Daldrichi_M00000002816 -          p450                 PF00067.28   9.2e-91  305.3   0.0     1e-90  305.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001816 stem=DROSOPHILA_ALDRICHI line_no=52807
+Daldrichi_M00000002817 -          p450                 PF00067.28     2e-89  300.9   0.0   2.2e-89  300.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001817 stem=DROSOPHILA_ALDRICHI line_no=52824
+Daldrichi_M00000007553 -          p450                 PF00067.28   2.8e-88  297.1   1.3   3.6e-88  296.7   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004691 stem=DROSOPHILA_ALDRICHI line_no=155925
+Daldrichi_M00000007552 -          p450                 PF00067.28   1.7e-87  294.5   0.7     2e-87  294.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004690 stem=DROSOPHILA_ALDRICHI line_no=155898
+Daldrichi_M00000016165 -          p450                 PF00067.28   2.3e-87  294.0   0.0   2.7e-87  293.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010046 stem=DROSOPHILA_ALDRICHI line_no=339238
+Daldrichi_M00000003251 -          p450                 PF00067.28   3.4e-87  293.5   0.0   4.6e-87  293.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002100 stem=DROSOPHILA_ALDRICHI line_no=61712
+Daldrichi_M00000011345 -          p450                 PF00067.28   8.6e-87  292.2   0.0   1.1e-86  291.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006984 stem=DROSOPHILA_ALDRICHI line_no=242358
+Daldrichi_M00000007702 -          p450                 PF00067.28   2.6e-86  290.5   0.0   3.2e-86  290.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004785 stem=DROSOPHILA_ALDRICHI line_no=159131
+Daldrichi_M00000016164 -          p450                 PF00067.28   4.1e-86  289.9   0.0   4.8e-86  289.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010046 stem=DROSOPHILA_ALDRICHI line_no=339232
+Daldrichi_M00000007551 -          p450                 PF00067.28   3.6e-85  286.8   1.6   4.7e-85  286.4   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004689 stem=DROSOPHILA_ALDRICHI line_no=155871
+Daldrichi_M00000007554 -          p450                 PF00067.28   5.1e-85  286.3   0.6   6.9e-85  285.9   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000004692 stem=DROSOPHILA_ALDRICHI line_no=155954
+Daldrichi_M00000019356 -          p450                 PF00067.28   2.9e-84  283.8   0.0   3.3e-84  283.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011935 stem=DROSOPHILA_ALDRICHI line_no=416269
+Daldrichi_M00000019357 -          p450                 PF00067.28   2.9e-84  283.8   0.0   3.3e-84  283.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011935 stem=DROSOPHILA_ALDRICHI line_no=416285
+Daldrichi_M00000007920 -          p450                 PF00067.28   9.4e-84  282.1   0.1   1.1e-83  281.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004919 stem=DROSOPHILA_ALDRICHI line_no=163845
+Daldrichi_M00000008005 -          p450                 PF00067.28   1.4e-83  281.5   0.9   1.8e-83  281.2   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000004979 stem=DROSOPHILA_ALDRICHI line_no=166139
+Daldrichi_M00000006752 -          p450                 PF00067.28     2e-83  281.1   0.0   2.5e-83  280.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004217 stem=DROSOPHILA_ALDRICHI line_no=136702
+Daldrichi_M00000024211 -          p450                 PF00067.28   4.1e-83  280.0   0.0   5.6e-83  279.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014898 stem=DROSOPHILA_ALDRICHI line_no=518107
+Daldrichi_M00000006753 -          p450                 PF00067.28   3.7e-82  276.9   0.0   4.7e-82  276.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004218 stem=DROSOPHILA_ALDRICHI line_no=136713
+Daldrichi_M00000011228 -          p450                 PF00067.28   9.6e-80  268.9   3.8   1.2e-79  268.6   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000006898 stem=DROSOPHILA_ALDRICHI line_no=240457
+Daldrichi_M00000005175 -          p450                 PF00067.28   1.4e-79  268.4   3.7   1.9e-79  268.0   3.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000003237 stem=DROSOPHILA_ALDRICHI line_no=103599
+Daldrichi_M00000012086 -          p450                 PF00067.28   1.9e-78  264.7   0.0   3.3e-68  230.9   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000007466 stem=DROSOPHILA_ALDRICHI line_no=256624
+Daldrichi_M00000012616 -          p450                 PF00067.28   2.4e-78  264.3   0.0   2.8e-78  264.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007770 stem=DROSOPHILA_ALDRICHI line_no=267911
+Daldrichi_M00000007988 -          p450                 PF00067.28   6.5e-78  262.9   0.0   7.8e-78  262.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004963 stem=DROSOPHILA_ALDRICHI line_no=165886
+Daldrichi_M00000015200 -          p450                 PF00067.28   2.7e-76  257.5   0.6   3.2e-76  257.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009379 stem=DROSOPHILA_ALDRICHI line_no=322611
+Daldrichi_M00000011369 -          p450                 PF00067.28     1e-75  255.6   0.4   1.3e-75  255.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007003 stem=DROSOPHILA_ALDRICHI line_no=242825
+Daldrichi_M00000005344 -          p450                 PF00067.28   1.2e-75  255.4   4.5   1.4e-75  255.2   4.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003344 stem=DROSOPHILA_ALDRICHI line_no=106433
+Daldrichi_M00000021627 -          p450                 PF00067.28   1.4e-75  255.2   0.2   1.6e-75  255.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013299 stem=DROSOPHILA_ALDRICHI line_no=465474
+Daldrichi_M00000005826 -          p450                 PF00067.28   2.4e-75  254.4   0.4   3.2e-75  254.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000003680 stem=DROSOPHILA_ALDRICHI line_no=114934
+Daldrichi_M00000023355 -          p450                 PF00067.28   3.7e-75  253.8   0.0   3.7e-75  253.8   0.0   1.6   2   0   0   2   2   1   1 gene=gene-G00000014326 stem=DROSOPHILA_ALDRICHI line_no=502408
+Daldrichi_M00000023356 -          p450                 PF00067.28   3.7e-75  253.8   0.0   3.7e-75  253.8   0.0   1.6   2   0   0   2   2   1   1 gene=gene-G00000014326 stem=DROSOPHILA_ALDRICHI line_no=502454
+Daldrichi_M00000023357 -          p450                 PF00067.28   3.7e-75  253.8   0.0   3.7e-75  253.8   0.0   1.5   2   0   0   2   2   1   1 gene=gene-G00000014326 stem=DROSOPHILA_ALDRICHI line_no=502497
+Daldrichi_M00000014260 -          p450                 PF00067.28   6.2e-75  253.1   0.0   7.7e-75  252.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008760 stem=DROSOPHILA_ALDRICHI line_no=302927
+Daldrichi_M00000005824 -          p450                 PF00067.28   8.7e-75  252.6   0.4   1.7e-74  251.7   0.4   1.5   1   0   0   1   1   1   1 gene=gene-G00000003680 stem=DROSOPHILA_ALDRICHI line_no=114913
+Daldrichi_M00000004054 -          p450                 PF00067.28   1.3e-74  252.0   0.3   1.5e-74  251.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002574 stem=DROSOPHILA_ALDRICHI line_no=79095
+Daldrichi_M00000003928 -          p450                 PF00067.28   3.8e-74  250.5   0.0     4e-73  247.1   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000002491 stem=DROSOPHILA_ALDRICHI line_no=76677
+Daldrichi_M00000002131 -          p450                 PF00067.28   4.2e-74  250.3   0.0   4.8e-74  250.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001357 stem=DROSOPHILA_ALDRICHI line_no=39910
+Daldrichi_M00000015201 -          p450                 PF00067.28   1.4e-73  248.6   0.2   1.6e-73  248.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009380 stem=DROSOPHILA_ALDRICHI line_no=322634
+Daldrichi_M00000012516 -          p450                 PF00067.28   2.4e-73  247.8   0.0   3.4e-73  247.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007705 stem=DROSOPHILA_ALDRICHI line_no=266316
+Daldrichi_M00000013689 -          p450                 PF00067.28   4.1e-73  247.1   0.0   4.5e-73  246.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008446 stem=DROSOPHILA_ALDRICHI line_no=289280
+Daldrichi_M00000004763 -          p450                 PF00067.28   4.3e-73  247.0   0.0   5.3e-73  246.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003020 stem=DROSOPHILA_ALDRICHI line_no=93989
+Daldrichi_M00000025346 -          p450                 PF00067.28   4.4e-73  247.0   0.0   4.9e-73  246.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015651 stem=DROSOPHILA_ALDRICHI line_no=538474
+Daldrichi_M00000008925 -          p450                 PF00067.28   5.7e-73  246.6   0.1   1.7e-72  245.0   0.1   1.7   1   1   0   1   1   1   1 gene=gene-G00000005532 stem=DROSOPHILA_ALDRICHI line_no=187713
+Daldrichi_M00000013017 -          p450                 PF00067.28   3.1e-72  244.2   0.0   4.1e-72  243.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007988 stem=DROSOPHILA_ALDRICHI line_no=276561
+Daldrichi_M00000005612 -          p450                 PF00067.28   1.3e-71  242.1   0.2   1.7e-71  241.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003529 stem=DROSOPHILA_ALDRICHI line_no=111278
+Daldrichi_M00000003874 -          p450                 PF00067.28   1.5e-71  241.9   0.0   1.9e-71  241.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002460 stem=DROSOPHILA_ALDRICHI line_no=75542
+Daldrichi_M00000007615 -          p450                 PF00067.28   8.1e-71  239.5   0.0   9.3e-71  239.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004731 stem=DROSOPHILA_ALDRICHI line_no=157097
+Daldrichi_M00000007616 -          p450                 PF00067.28   8.1e-71  239.5   0.0   9.3e-71  239.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004731 stem=DROSOPHILA_ALDRICHI line_no=157119
+Daldrichi_M00000006751 -          p450                 PF00067.28   1.5e-69  235.3   0.0   1.9e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004216 stem=DROSOPHILA_ALDRICHI line_no=136693
+Daldrichi_M00000008455 -          p450                 PF00067.28     2e-67  228.3   0.0     3e-67  227.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005248 stem=DROSOPHILA_ALDRICHI line_no=177829
+Daldrichi_M00000017166 -          p450                 PF00067.28   1.3e-66  225.6   0.2   1.6e-66  225.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010597 stem=DROSOPHILA_ALDRICHI line_no=366109
+Daldrichi_M00000013206 -          p450                 PF00067.28   2.6e-62  211.5   0.0   3.3e-62  211.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008123 stem=DROSOPHILA_ALDRICHI line_no=280454
+Daldrichi_M00000013208 -          p450                 PF00067.28   2.6e-62  211.5   0.0   3.3e-62  211.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008123 stem=DROSOPHILA_ALDRICHI line_no=280498
+Daldrichi_M00000013209 -          p450                 PF00067.28   2.6e-62  211.5   0.0   3.3e-62  211.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008123 stem=DROSOPHILA_ALDRICHI line_no=280520
+Daldrichi_M00000007303 -          p450                 PF00067.28     1e-60  206.2   0.0   1.3e-60  205.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004547 stem=DROSOPHILA_ALDRICHI line_no=149121
+Daldrichi_M00000018673 -          p450                 PF00067.28   6.1e-60  203.6   2.8   8.2e-60  203.2   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011557 stem=DROSOPHILA_ALDRICHI line_no=398849
+Daldrichi_M00000007304 -          p450                 PF00067.28   6.9e-60  203.5   0.0   9.3e-60  203.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004547 stem=DROSOPHILA_ALDRICHI line_no=149149
+Daldrichi_M00000003875 -          p450                 PF00067.28   1.1e-50  173.2   0.0   1.6e-50  172.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000002460 stem=DROSOPHILA_ALDRICHI line_no=75567
+Daldrichi_M00000022050 -          p450                 PF00067.28     3e-50  171.7   0.1   3.7e-50  171.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013539 stem=DROSOPHILA_ALDRICHI line_no=475256
+Daldrichi_M00000000446 -          p450                 PF00067.28   2.9e-46  158.5   0.1   1.7e-45  156.0   0.1   1.9   1   1   0   1   1   1   1 gene=gene-G00000000296 stem=DROSOPHILA_ALDRICHI line_no=8317
+Daldrichi_M00000013207 -          p450                 PF00067.28   7.3e-41  140.7   0.0   9.6e-41  140.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008123 stem=DROSOPHILA_ALDRICHI line_no=280479
+Daldrichi_M00000022051 -          p450                 PF00067.28   4.7e-34  118.3   0.1   5.7e-34  118.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013539 stem=DROSOPHILA_ALDRICHI line_no=475272
+Daldrichi_M00000017167 -          p450                 PF00067.28   4.3e-31  108.5   0.0   5.4e-31  108.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010598 stem=DROSOPHILA_ALDRICHI line_no=366130
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_ALDRICHI/proteome/DROSOPHILA_ALDRICHI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_ALDRICHI/cypome/hmmer/DROSOPHILA_ALDRICHI.tbl --domtblout /fly-data/DROSOPHILA_ALDRICHI/cypome/hmmer/DROSOPHILA_ALDRICHI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_ALDRICHI/proteome/DROSOPHILA_ALDRICHI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:26:39 2026
+# [ok]

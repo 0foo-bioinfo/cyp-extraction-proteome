@@ -424,21 +424,6 @@ JAEIGO010000163.1	CAT	intron	13072960	13073023	.	-	.	ID=intron-I00000026370;Pare
 JAEIGO010000163.1	CAT	start_codon	13073215	13073217	.	-	0	ID=start_codon-S00000009416;Parent=Daffchauvacae_M00000009987
 JAEIGO010000163.1	CAT	stop_codon	13071174	13071176	.	-	0	ID=stop_codon-ST00000009318;Parent=Daffchauvacae_M00000009987
 JAEIGO010000163.1	AGAT	three_prime_UTR	13071171	13071173	.	-	.	ID=three_prime_utr-T00000004352;Parent=Daffchauvacae_M00000009987
-JAEIGO010000163.1	AUGUSTUS	gene	13073503	13074193	.	-	.	ID=gene-G00000007736
-JAEIGO010000163.1	AUGUSTUS	mRNA	13073503	13074193	0.33	-	.	ID=Daffchauvacae_M00000009988;Parent=gene-G00000007736
-JAEIGO010000163.1	AUGUSTUS	exon	13073503	13073539	.	-	.	ID=exon-E00000036345;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	exon	13073790	13073890	.	-	.	ID=exon-E00000036346;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	exon	13073976	13074019	.	-	.	ID=exon-E00000036347;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	exon	13074082	13074193	.	-	.	ID=exon-E00000036348;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	CDS	13073503	13073539	0.39	-	1	ID=cds-C00000009864;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	CDS	13073790	13073890	0.51	-	0	ID=cds-C00000009864;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	CDS	13073976	13074019	0.8	-	2	ID=cds-C00000009864;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	CDS	13074082	13074193	1	-	0	ID=cds-C00000009864;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	intron	13073540	13073789	0.39	-	.	ID=intron-I00000026371;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	intron	13073891	13073975	0.8	-	.	ID=intron-I00000026372;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	intron	13074020	13074081	1	-	.	ID=intron-I00000026373;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	start_codon	13074191	13074193	.	-	0	ID=start_codon-S00000009417;Parent=Daffchauvacae_M00000009988
-JAEIGO010000163.1	AUGUSTUS	stop_codon	13073503	13073505	.	-	0	ID=stop_codon-ST00000009319;Parent=Daffchauvacae_M00000009988
 JAEIGO010000163.1	CAT	gene	13074932	13076886	.	+	.	ID=gene-G00000007737;Name=LOC108081355;gene_biotype=protein_coding;gene_id=DROSOPHILA_G0004152;gene_name=LOC108081355;source_gene=108081355;source_gene_common_name=LOC108081355;transcript_modes=augTM
 JAEIGO010000163.1	CAT	mRNA	13074932	13076886	8460	+	.	ID=Daffchauvacae_M00000009989;Parent=gene-G00000007737;Name=LOC108081355;adj_start=13074986;adj_stop=13076849;alignment_id=augTM-XM_017176501.1-0;dbxref=GeneID:108081355 Genbank:XM_017176501.1;dmel_orthologs=rna-NM_135067.3|rna-NM_135068.4;exon_annotation_support=0,1,1,1,1,0;exon_rna_support=0,0,0,0,0,0;frameshift=True;gbkey=mRNA;gene=LOC108081355;gene_biotype=protein_coding;gene_id=DROSOPHILA_G0004152;hog=N1.HOG0008383;intron_annotation_support=1,1,1,1,1;intron_rna_support=0,0,0,0,0;model_evidence=Supporting evidence includes similarity to: 15 Proteins, and 21%25 coverage of the annotated genomic feature by RNAseq alignments;paralogy=nan;product=probable cytochrome P450 28d2;proper_orf=False;source_gene=108081355;source_gene_common_name=LOC108081355;source_transcript=XM_017176501.1;source_transcript_name=XM_017176501.1;transcript_biotype=protein_coding;transcript_class=ortholog;transcript_id=DROSOPHILA_T0006076;transcript_modes=augTM;transcript_name=XM_017176501.1;unfiltered_paralogy=nan;valid_start=True;valid_stop=False
 JAEIGO010000163.1	CAT	exon	13074932	13075180	.	+	.	ID=exon-E00000036349;Parent=Daffchauvacae_M00000009989

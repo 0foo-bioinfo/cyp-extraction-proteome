@@ -1,0 +1,107 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dcardini_M00000003705 -          p450                 PF00067.28    5e-156  520.3   0.0   3.1e-85  286.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002765 stem=DROSOPHILA_CARDINI line_no=73827
+Dcardini_M00000013086 -          p450                 PF00067.28    1e-116  390.7   0.7  1.2e-116  390.5   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010007 stem=DROSOPHILA_CARDINI line_no=245084
+Dcardini_M00000000824 -          p450                 PF00067.28  4.4e-114  382.0   0.5  4.4e-114  382.0   0.5   1.3   2   0   0   2   2   1   1 gene=gene-G00000000598 stem=DROSOPHILA_CARDINI line_no=17225
+Dcardini_M00000000825 -          p450                 PF00067.28  5.2e-112  375.1   0.5  6.9e-112  374.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000599 stem=DROSOPHILA_CARDINI line_no=17235
+Dcardini_M00000003444 -          p450                 PF00067.28  5.4e-111  371.8   0.7  6.1e-111  371.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002563 stem=DROSOPHILA_CARDINI line_no=69527
+Dcardini_M00000000826 -          p450                 PF00067.28  1.2e-110  370.6   0.3  1.2e-110  370.6   0.3   1.3   2   0   0   2   2   1   1 gene=gene-G00000000600 stem=DROSOPHILA_CARDINI line_no=17244
+Dcardini_M00000003262 -          p450                 PF00067.28  7.3e-108  361.5   0.7  8.9e-108  361.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002417 stem=DROSOPHILA_CARDINI line_no=65917
+Dcardini_M00000020898 -          p450                 PF00067.28  3.7e-107  359.2   1.1  4.4e-107  358.9   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016418 stem=DROSOPHILA_CARDINI line_no=362837
+Dcardini_M00000008036 -          p450                 PF00067.28  5.7e-107  358.5   0.0    7e-107  358.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006096 stem=DROSOPHILA_CARDINI line_no=153859
+Dcardini_M00000018275 -          p450                 PF00067.28  7.9e-107  358.1   0.0  9.5e-107  357.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014482 stem=DROSOPHILA_CARDINI line_no=312982
+Dcardini_M00000018276 -          p450                 PF00067.28  7.9e-107  358.1   0.0  9.5e-107  357.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014482 stem=DROSOPHILA_CARDINI line_no=313004
+Dcardini_M00000017396 -          p450                 PF00067.28  1.4e-105  354.0   0.0  1.6e-105  353.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013798 stem=DROSOPHILA_CARDINI line_no=297806
+Dcardini_M00000007076 -          p450                 PF00067.28  2.1e-105  353.4   0.0  2.4e-105  353.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005361 stem=DROSOPHILA_CARDINI line_no=136481
+Dcardini_M00000003268 -          p450                 PF00067.28  3.5e-104  349.3   0.2  4.6e-104  348.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002422 stem=DROSOPHILA_CARDINI line_no=65969
+Dcardini_M00000003174 -          p450                 PF00067.28  3.1e-103  346.2   0.2  3.8e-103  345.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002343 stem=DROSOPHILA_CARDINI line_no=64561
+Dcardini_M00000003265 -          p450                 PF00067.28  8.9e-101  338.1   0.1  1.1e-100  337.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002419 stem=DROSOPHILA_CARDINI line_no=65944
+Dcardini_M00000003263 -          p450                 PF00067.28   9.7e-99  331.4   0.0   1.2e-98  331.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002418 stem=DROSOPHILA_CARDINI line_no=65927
+Dcardini_M00000003264 -          p450                 PF00067.28   1.1e-98  331.2   0.0   1.4e-98  330.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002418 stem=DROSOPHILA_CARDINI line_no=65935
+Dcardini_M00000009140 -          p450                 PF00067.28   2.2e-97  326.9   0.8   2.7e-97  326.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000006946 stem=DROSOPHILA_CARDINI line_no=173894
+Dcardini_M00000019059 -          p450                 PF00067.28   1.9e-96  323.8   1.5   2.2e-96  323.6   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000015050 stem=DROSOPHILA_CARDINI line_no=327934
+Dcardini_M00000003950 -          p450                 PF00067.28   2.2e-96  323.6   4.6     3e-96  323.2   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002943 stem=DROSOPHILA_CARDINI line_no=79831
+Dcardini_M00000003266 -          p450                 PF00067.28   5.8e-96  322.3   1.0   6.7e-96  322.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002420 stem=DROSOPHILA_CARDINI line_no=65954
+Dcardini_M00000005923 -          p450                 PF00067.28   9.1e-96  321.6   0.0   1.2e-95  321.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004485 stem=DROSOPHILA_CARDINI line_no=114220
+Dcardini_M00000008647 -          p450                 PF00067.28   5.9e-95  318.9   0.4   6.8e-95  318.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006582 stem=DROSOPHILA_CARDINI line_no=164865
+Dcardini_M00000017567 -          p450                 PF00067.28   1.6e-94  317.5   2.6   7.2e-64  216.4   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000013942 stem=DROSOPHILA_CARDINI line_no=300735
+Dcardini_M00000010512 -          p450                 PF00067.28     1e-93  314.9   0.1   1.3e-93  314.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008034 stem=DROSOPHILA_CARDINI line_no=198069
+Dcardini_M00000018274 -          p450                 PF00067.28   2.4e-93  313.6   0.0   3.2e-93  313.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014481 stem=DROSOPHILA_CARDINI line_no=312963
+Dcardini_M00000013057 -          p450                 PF00067.28   1.6e-92  311.0   0.2   2.1e-92  310.5   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000009981 stem=DROSOPHILA_CARDINI line_no=244747
+Dcardini_M00000003285 -          p450                 PF00067.28   7.5e-92  308.7   0.2   9.2e-92  308.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002439 stem=DROSOPHILA_CARDINI line_no=66199
+Dcardini_M00000007705 -          p450                 PF00067.28   1.8e-91  307.5   0.0   2.4e-91  307.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005828 stem=DROSOPHILA_CARDINI line_no=147837
+Dcardini_M00000003376 -          p450                 PF00067.28   1.8e-91  307.4   2.0   2.4e-91  307.0   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002513 stem=DROSOPHILA_CARDINI line_no=68025
+Dcardini_M00000019993 -          p450                 PF00067.28   3.2e-90  303.3   0.0   3.6e-90  303.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015774 stem=DROSOPHILA_CARDINI line_no=343898
+Dcardini_M00000002656 -          p450                 PF00067.28   4.4e-89  299.6   1.4   5.2e-89  299.3   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001957 stem=DROSOPHILA_CARDINI line_no=53611
+Dcardini_M00000000805 -          p450                 PF00067.28   1.2e-88  298.1   2.7   1.6e-88  297.8   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000585 stem=DROSOPHILA_CARDINI line_no=16768
+Dcardini_M00000003424 -          p450                 PF00067.28     1e-87  295.1   0.0   1.2e-87  294.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002547 stem=DROSOPHILA_CARDINI line_no=69196
+Dcardini_M00000003267 -          p450                 PF00067.28   2.3e-87  293.9   2.9   1.1e-74  252.1   1.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000002421 stem=DROSOPHILA_CARDINI line_no=65963
+Dcardini_M00000004309 -          p450                 PF00067.28   2.6e-87  293.7   0.0   3.1e-87  293.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003231 stem=DROSOPHILA_CARDINI line_no=86022
+Dcardini_M00000003704 -          p450                 PF00067.28   9.7e-87  291.8   0.0   1.2e-86  291.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002764 stem=DROSOPHILA_CARDINI line_no=73810
+Dcardini_M00000003951 -          p450                 PF00067.28   1.1e-86  291.7   0.1   1.4e-86  291.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002944 stem=DROSOPHILA_CARDINI line_no=79856
+Dcardini_M00000013882 -          p450                 PF00067.28   8.6e-85  285.4   0.0   1.2e-84  285.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010623 stem=DROSOPHILA_CARDINI line_no=259508
+Dcardini_M00000010350 -          p450                 PF00067.28   9.3e-85  285.3   2.8   1.1e-84  285.1   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007914 stem=DROSOPHILA_CARDINI line_no=195451
+Dcardini_M00000001369 -          p450                 PF00067.28   5.7e-84  282.7   0.1   5.8e-82  276.1   0.1   2.0   1   1   0   1   1   1   1 gene=gene-G00000001022 stem=DROSOPHILA_CARDINI line_no=26917
+Dcardini_M00000013881 -          p450                 PF00067.28   6.6e-84  282.5   0.2   8.7e-84  282.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010622 stem=DROSOPHILA_CARDINI line_no=259495
+Dcardini_M00000021666 -          p450                 PF00067.28   1.1e-83  281.8   0.0   1.5e-83  281.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000017065 stem=DROSOPHILA_CARDINI line_no=370111
+Dcardini_M00000007592 -          p450                 PF00067.28   2.2e-83  280.8   1.2   2.7e-83  280.5   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005738 stem=DROSOPHILA_CARDINI line_no=145548
+Dcardini_M00000001068 -          p450                 PF00067.28   3.6e-83  280.1   0.0   4.6e-83  279.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000796 stem=DROSOPHILA_CARDINI line_no=20996
+Dcardini_M00000001197 -          p450                 PF00067.28   5.2e-83  279.5   2.2   6.9e-83  279.1   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000900 stem=DROSOPHILA_CARDINI line_no=23327
+Dcardini_M00000022010 -          p450                 PF00067.28   6.8e-83  279.2   2.7     9e-83  278.8   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000017346 stem=DROSOPHILA_CARDINI line_no=373788
+Dcardini_M00000018467 -          p450                 PF00067.28   7.9e-83  278.9   0.0   9.1e-83  278.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014618 stem=DROSOPHILA_CARDINI line_no=316027
+Dcardini_M00000000804 -          p450                 PF00067.28   8.4e-83  278.9   4.7   1.1e-82  278.5   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000584 stem=DROSOPHILA_CARDINI line_no=16754
+Dcardini_M00000003706 -          p450                 PF00067.28   6.1e-81  272.7   0.1   7.7e-81  272.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002766 stem=DROSOPHILA_CARDINI line_no=73850
+Dcardini_M00000001198 -          p450                 PF00067.28   6.9e-81  272.5   3.9   8.8e-81  272.2   3.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000901 stem=DROSOPHILA_CARDINI line_no=23352
+Dcardini_M00000005813 -          p450                 PF00067.28     7e-80  269.2   0.0   8.8e-80  268.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004403 stem=DROSOPHILA_CARDINI line_no=112404
+Dcardini_M00000013885 -          p450                 PF00067.28   2.4e-79  267.5   1.1   3.1e-79  267.1   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010626 stem=DROSOPHILA_CARDINI line_no=259548
+Dcardini_M00000005918 -          p450                 PF00067.28   3.2e-79  267.1   1.0   3.7e-79  266.8   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004480 stem=DROSOPHILA_CARDINI line_no=114147
+Dcardini_M00000018634 -          p450                 PF00067.28   4.4e-79  266.6   0.7     5e-79  266.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000014729 stem=DROSOPHILA_CARDINI line_no=320096
+Dcardini_M00000006781 -          p450                 PF00067.28   5.7e-79  266.2   0.0   7.7e-79  265.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005149 stem=DROSOPHILA_CARDINI line_no=131008
+Dcardini_M00000001473 -          p450                 PF00067.28   2.2e-78  264.3   2.6   2.6e-78  264.0   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001101 stem=DROSOPHILA_CARDINI line_no=28975
+Dcardini_M00000002752 -          p450                 PF00067.28   2.4e-78  264.2   4.2   2.8e-78  264.0   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002027 stem=DROSOPHILA_CARDINI line_no=55409
+Dcardini_M00000018636 -          p450                 PF00067.28   9.4e-77  258.9   0.4   1.1e-76  258.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014731 stem=DROSOPHILA_CARDINI line_no=320128
+Dcardini_M00000020872 -          p450                 PF00067.28   1.8e-76  258.0   0.0   2.2e-76  257.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016397 stem=DROSOPHILA_CARDINI line_no=362406
+Dcardini_M00000000707 -          p450                 PF00067.28   2.6e-76  257.4   0.0   2.6e-76  257.4   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000000535 stem=DROSOPHILA_CARDINI line_no=13739
+Dcardini_M00000001140 -          p450                 PF00067.28   6.7e-76  256.1   0.0   8.3e-76  255.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000858 stem=DROSOPHILA_CARDINI line_no=22213
+Dcardini_M00000020873 -          p450                 PF00067.28   9.6e-76  255.6   0.1   1.2e-75  255.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016398 stem=DROSOPHILA_CARDINI line_no=362428
+Dcardini_M00000014019 -          p450                 PF00067.28   5.5e-75  253.1   0.6   7.3e-75  252.7   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000010726 stem=DROSOPHILA_CARDINI line_no=261873
+Dcardini_M00000018637 -          p450                 PF00067.28   6.8e-75  252.8   1.0   8.3e-75  252.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014732 stem=DROSOPHILA_CARDINI line_no=320141
+Dcardini_M00000010715 -          p450                 PF00067.28   2.9e-74  250.7   1.0   3.4e-74  250.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008190 stem=DROSOPHILA_CARDINI line_no=201654
+Dcardini_M00000019066 -          p450                 PF00067.28   4.1e-74  250.2   0.8   5.4e-74  249.8   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015057 stem=DROSOPHILA_CARDINI line_no=328052
+Dcardini_M00000001889 -          p450                 PF00067.28   6.7e-74  249.5   0.0   8.3e-74  249.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001414 stem=DROSOPHILA_CARDINI line_no=37783
+Dcardini_M00000000577 -          p450                 PF00067.28   1.3e-73  248.6   0.3   1.7e-73  248.2   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000000444 stem=DROSOPHILA_CARDINI line_no=11496
+Dcardini_M00000000578 -          p450                 PF00067.28   1.3e-73  248.6   0.3   1.7e-73  248.2   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000000444 stem=DROSOPHILA_CARDINI line_no=11512
+Dcardini_M00000019067 -          p450                 PF00067.28   2.1e-73  247.9   0.6   2.7e-73  247.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000015058 stem=DROSOPHILA_CARDINI line_no=328073
+Dcardini_M00000019365 -          p450                 PF00067.28   2.5e-73  247.6   1.1   4.5e-73  246.8   1.1   1.4   1   1   0   1   1   1   1 gene=gene-G00000015285 stem=DROSOPHILA_CARDINI line_no=333425
+Dcardini_M00000011759 -          p450                 PF00067.28   6.5e-73  246.3   0.0   8.1e-73  245.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009020 stem=DROSOPHILA_CARDINI line_no=219836
+Dcardini_M00000018633 -          p450                 PF00067.28   7.1e-73  246.1   0.1   8.7e-73  245.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014728 stem=DROSOPHILA_CARDINI line_no=320079
+Dcardini_M00000012087 -          p450                 PF00067.28   1.7e-70  238.3   0.0   2.1e-70  238.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009258 stem=DROSOPHILA_CARDINI line_no=226160
+Dcardini_M00000008820 -          p450                 PF00067.28   8.9e-70  235.9   3.1     1e-69  235.7   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006720 stem=DROSOPHILA_CARDINI line_no=167587
+Dcardini_M00000006823 -          p450                 PF00067.28   1.2e-69  235.5   0.0   1.5e-69  235.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005180 stem=DROSOPHILA_CARDINI line_no=131761
+Dcardini_M00000003260 -          p450                 PF00067.28     6e-69  233.2   1.0   7.5e-69  232.9   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002415 stem=DROSOPHILA_CARDINI line_no=65898
+Dcardini_M00000018619 -          p450                 PF00067.28   3.8e-68  230.5   0.0   4.3e-68  230.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014717 stem=DROSOPHILA_CARDINI line_no=319765
+Dcardini_M00000004709 -          p450                 PF00067.28   1.2e-65  222.3   0.1   1.6e-65  221.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003527 stem=DROSOPHILA_CARDINI line_no=94153
+Dcardini_M00000019334 -          p450                 PF00067.28   2.2e-65  221.4   0.0   3.3e-65  220.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000015263 stem=DROSOPHILA_CARDINI line_no=332783
+Dcardini_M00000004708 -          p450                 PF00067.28   2.7e-64  217.9   0.0   3.2e-64  217.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003526 stem=DROSOPHILA_CARDINI line_no=94132
+Dcardini_M00000010580 -          p450                 PF00067.28   5.3e-62  210.3   0.0     7e-62  209.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008081 stem=DROSOPHILA_CARDINI line_no=199373
+Dcardini_M00000010581 -          p450                 PF00067.28   5.3e-62  210.3   0.0     7e-62  209.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008081 stem=DROSOPHILA_CARDINI line_no=199398
+Dcardini_M00000003894 -          p450                 PF00067.28     4e-61  207.4   0.0   5.5e-61  207.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002894 stem=DROSOPHILA_CARDINI line_no=78899
+Dcardini_M00000012129 -          p450                 PF00067.28   7.8e-61  206.4   3.4     1e-60  206.1   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009290 stem=DROSOPHILA_CARDINI line_no=226830
+Dcardini_M00000012806 -          p450                 PF00067.28   7.7e-59  199.9   1.2   1.6e-50  172.4   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000009788 stem=DROSOPHILA_CARDINI line_no=239829
+Dcardini_M00000013883 -          p450                 PF00067.28   1.8e-58  198.7   0.0   2.1e-58  198.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010624 stem=DROSOPHILA_CARDINI line_no=259524
+Dcardini_M00000004148 -          p450                 PF00067.28   1.1e-51  176.2   2.2   2.7e-51  175.0   2.2   1.7   1   1   0   1   1   1   1 gene=gene-G00000003101 stem=DROSOPHILA_CARDINI line_no=83282
+Dcardini_M00000009141 -          p450                 PF00067.28   8.7e-50  170.0   0.5   1.1e-49  169.7   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000006947 stem=DROSOPHILA_CARDINI line_no=173909
+Dcardini_M00000010582 -          p450                 PF00067.28   1.1e-19   70.8   0.0   1.4e-19   70.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008081 stem=DROSOPHILA_CARDINI line_no=199423
+Dcardini_M00000013087 -          p450                 PF00067.28   2.3e-19   69.7   0.0   2.8e-19   69.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010008 stem=DROSOPHILA_CARDINI line_no=245096
+Dcardini_M00000013884 -          p450                 PF00067.28   2.6e-10   39.9   0.0     3e-10   39.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010625 stem=DROSOPHILA_CARDINI line_no=259533
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_CARDINI/proteome/DROSOPHILA_CARDINI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_CARDINI/cypome/hmmer/DROSOPHILA_CARDINI.tbl --domtblout /fly-data/DROSOPHILA_CARDINI/cypome/hmmer/DROSOPHILA_CARDINI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_CARDINI/proteome/DROSOPHILA_CARDINI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:15 2026
+# [ok]

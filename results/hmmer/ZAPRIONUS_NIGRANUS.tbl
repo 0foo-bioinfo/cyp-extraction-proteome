@@ -1,0 +1,129 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Znigranus_M00000006598 -          p450                 PF00067.28  1.3e-173  578.4   1.5   1.4e-95  321.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004685 stem=ZAPRIONUS_NIGRANUS line_no=140233
+Znigranus_M00000018298 -          p450                 PF00067.28    2e-117  393.2   0.0  2.2e-117  393.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013570 stem=ZAPRIONUS_NIGRANUS line_no=368360
+Znigranus_M00000018299 -          p450                 PF00067.28  5.6e-113  378.5   0.1  6.9e-113  378.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013571 stem=ZAPRIONUS_NIGRANUS line_no=368376
+Znigranus_M00000022799 -          p450                 PF00067.28  8.1e-110  368.1   1.2  9.4e-110  367.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016874 stem=ZAPRIONUS_NIGRANUS line_no=455041
+Znigranus_M00000022795 -          p450                 PF00067.28  1.4e-109  367.3   0.1  1.9e-109  366.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016870 stem=ZAPRIONUS_NIGRANUS line_no=454997
+Znigranus_M00000006600 -          p450                 PF00067.28    6e-107  358.6   0.3  6.8e-107  358.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004687 stem=ZAPRIONUS_NIGRANUS line_no=140257
+Znigranus_M00000018452 -          p450                 PF00067.28  8.5e-107  358.1   0.0  1.1e-106  357.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013656 stem=ZAPRIONUS_NIGRANUS line_no=372795
+Znigranus_M00000003685 -          p450                 PF00067.28  2.2e-106  356.8   0.0  2.5e-106  356.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002615 stem=ZAPRIONUS_NIGRANUS line_no=78550
+Znigranus_M00000006601 -          p450                 PF00067.28  4.3e-106  355.8   0.3    5e-106  355.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004688 stem=ZAPRIONUS_NIGRANUS line_no=140267
+Znigranus_M00000007211 -          p450                 PF00067.28  4.8e-106  355.7   0.0   1.4e-94  317.9   0.0   2.3   2   0   0   2   2   2   2 gene=gene-G00000005124 stem=ZAPRIONUS_NIGRANUS line_no=153176
+Znigranus_M00000006592 -          p450                 PF00067.28  4.3e-105  352.5   0.0    5e-105  352.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004679 stem=ZAPRIONUS_NIGRANUS line_no=140184
+Znigranus_M00000006599 -          p450                 PF00067.28  1.2e-104  351.1   0.4  1.4e-104  350.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004686 stem=ZAPRIONUS_NIGRANUS line_no=140246
+Znigranus_M00000023099 -          p450                 PF00067.28  3.9e-102  342.8   0.1  4.5e-102  342.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017126 stem=ZAPRIONUS_NIGRANUS line_no=458967
+Znigranus_M00000006529 -          p450                 PF00067.28  1.3e-101  341.0   0.3  1.7e-101  340.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004623 stem=ZAPRIONUS_NIGRANUS line_no=139085
+Znigranus_M00000007147 -          p450                 PF00067.28  6.6e-101  338.7   0.3  8.9e-101  338.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005089 stem=ZAPRIONUS_NIGRANUS line_no=151219
+Znigranus_M00000014455 -          p450                 PF00067.28   2.1e-99  333.8   1.5   2.5e-99  333.5   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010790 stem=ZAPRIONUS_NIGRANUS line_no=285728
+Znigranus_M00000006574 -          p450                 PF00067.28     1e-96  324.9   0.8   1.2e-96  324.6   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004664 stem=ZAPRIONUS_NIGRANUS line_no=139722
+Znigranus_M00000007212 -          p450                 PF00067.28   1.6e-95  320.9   0.0   2.2e-95  320.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005124 stem=ZAPRIONUS_NIGRANUS line_no=153208
+Znigranus_M00000018637 -          p450                 PF00067.28   2.2e-94  317.2   0.1   2.5e-94  317.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013794 stem=ZAPRIONUS_NIGRANUS line_no=375833
+Znigranus_M00000018638 -          p450                 PF00067.28   2.2e-94  317.2   0.1   2.5e-94  317.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013794 stem=ZAPRIONUS_NIGRANUS line_no=375842
+Znigranus_M00000006596 -          p450                 PF00067.28   2.8e-94  316.9   0.2   3.3e-94  316.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004683 stem=ZAPRIONUS_NIGRANUS line_no=140221
+Znigranus_M00000020209 -          p450                 PF00067.28   2.9e-93  313.5   0.0   4.2e-93  313.0   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000014979 stem=ZAPRIONUS_NIGRANUS line_no=405586
+Znigranus_M00000006575 -          p450                 PF00067.28     2e-92  310.8   1.0   2.3e-92  310.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004664 stem=ZAPRIONUS_NIGRANUS line_no=139745
+Znigranus_M00000020869 -          p450                 PF00067.28   2.7e-92  310.3   0.3   3.1e-92  310.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015471 stem=ZAPRIONUS_NIGRANUS line_no=418462
+Znigranus_M00000006578 -          p450                 PF00067.28   6.1e-92  309.2   0.0   7.4e-92  308.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004667 stem=ZAPRIONUS_NIGRANUS line_no=139805
+Znigranus_M00000008156 -          p450                 PF00067.28   2.8e-91  307.0   0.1   3.9e-91  306.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005751 stem=ZAPRIONUS_NIGRANUS line_no=175658
+Znigranus_M00000008157 -          p450                 PF00067.28   2.8e-91  307.0   0.1   3.9e-91  306.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000005752 stem=ZAPRIONUS_NIGRANUS line_no=175671
+Znigranus_M00000009963 -          p450                 PF00067.28   1.2e-89  301.6   0.0   1.4e-89  301.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007064 stem=ZAPRIONUS_NIGRANUS line_no=215399
+Znigranus_M00000009893 -          p450                 PF00067.28   5.6e-89  299.4   0.0   6.9e-89  299.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007008 stem=ZAPRIONUS_NIGRANUS line_no=214215
+Znigranus_M00000023957 -          p450                 PF00067.28   5.7e-87  292.8   0.5   6.5e-87  292.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000017838 stem=ZAPRIONUS_NIGRANUS line_no=466596
+Znigranus_M00000010544 -          p450                 PF00067.28   1.2e-86  291.8   0.3   1.4e-86  291.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007446 stem=ZAPRIONUS_NIGRANUS line_no=228213
+Znigranus_M00000005406 -          p450                 PF00067.28   1.8e-86  291.1   0.0   2.2e-86  290.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003855 stem=ZAPRIONUS_NIGRANUS line_no=115733
+Znigranus_M00000015591 -          p450                 PF00067.28   9.7e-85  285.4   0.0   1.3e-84  285.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011591 stem=ZAPRIONUS_NIGRANUS line_no=310977
+Znigranus_M00000009483 -          p450                 PF00067.28   1.6e-83  281.4   1.0     2e-83  281.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006731 stem=ZAPRIONUS_NIGRANUS line_no=202808
+Znigranus_M00000006941 -          p450                 PF00067.28   2.2e-83  280.9   7.7   2.9e-83  280.6   7.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004927 stem=ZAPRIONUS_NIGRANUS line_no=147684
+Znigranus_M00000000201 -          p450                 PF00067.28   5.2e-83  279.7   0.0   5.8e-83  279.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000124 stem=ZAPRIONUS_NIGRANUS line_no=5411
+Znigranus_M00000009892 -          p450                 PF00067.28   8.9e-83  279.0   0.1   1.1e-82  278.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007007 stem=ZAPRIONUS_NIGRANUS line_no=214206
+Znigranus_M00000006828 -          p450                 PF00067.28   9.2e-83  278.9   2.1   1.1e-82  278.7   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004871 stem=ZAPRIONUS_NIGRANUS line_no=144595
+Znigranus_M00000010564 -          p450                 PF00067.28   5.4e-80  269.8   0.0   7.4e-80  269.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007461 stem=ZAPRIONUS_NIGRANUS line_no=228597
+Znigranus_M00000019760 -          p450                 PF00067.28   8.6e-80  269.1   0.0     1e-79  268.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014604 stem=ZAPRIONUS_NIGRANUS line_no=398355
+Znigranus_M00000022796 -          p450                 PF00067.28   2.5e-79  267.6   9.2   1.2e-55  189.5   0.2   3.0   2   1   1   3   3   2   2 gene=gene-G00000016871 stem=ZAPRIONUS_NIGRANUS line_no=455008
+Znigranus_M00000022590 -          p450                 PF00067.28   4.2e-79  266.9   0.2   1.1e-45  156.7   0.0   3.0   3   0   0   3   3   2   2 gene=gene-G00000016731 stem=ZAPRIONUS_NIGRANUS line_no=450982
+Znigranus_M00000020806 -          p450                 PF00067.28   8.2e-79  265.9   0.7     1e-78  265.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015424 stem=ZAPRIONUS_NIGRANUS line_no=417177
+Znigranus_M00000007980 -          p450                 PF00067.28   6.9e-78  262.8   0.1   8.3e-78  262.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005629 stem=ZAPRIONUS_NIGRANUS line_no=171798
+Znigranus_M00000001393 -          p450                 PF00067.28   1.2e-77  262.1   0.0   1.4e-77  261.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000992 stem=ZAPRIONUS_NIGRANUS line_no=28881
+Znigranus_M00000008319 -          p450                 PF00067.28   5.7e-77  259.8   0.0   6.8e-77  259.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005858 stem=ZAPRIONUS_NIGRANUS line_no=179277
+Znigranus_M00000001392 -          p450                 PF00067.28   1.1e-76  258.8   0.0   1.5e-76  258.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000991 stem=ZAPRIONUS_NIGRANUS line_no=28868
+Znigranus_M00000007581 -          p450                 PF00067.28   1.2e-76  258.7   0.2   1.4e-76  258.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005371 stem=ZAPRIONUS_NIGRANUS line_no=161777
+Znigranus_M00000006827 -          p450                 PF00067.28   2.1e-76  257.9   0.4   4.4e-58  197.6   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000004870 stem=ZAPRIONUS_NIGRANUS line_no=144577
+Znigranus_M00000016103 -          p450                 PF00067.28   4.8e-76  256.8   0.4   6.3e-76  256.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011972 stem=ZAPRIONUS_NIGRANUS line_no=320427
+Znigranus_M00000016104 -          p450                 PF00067.28   4.8e-76  256.8   0.4   6.3e-76  256.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011972 stem=ZAPRIONUS_NIGRANUS line_no=320443
+Znigranus_M00000016105 -          p450                 PF00067.28   4.8e-76  256.8   0.4   6.3e-76  256.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011972 stem=ZAPRIONUS_NIGRANUS line_no=320456
+Znigranus_M00000015387 -          p450                 PF00067.28   5.3e-76  256.6   0.1   1.3e-66  225.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011444 stem=ZAPRIONUS_NIGRANUS line_no=305835
+Znigranus_M00000006829 -          p450                 PF00067.28   5.8e-76  256.5   4.7   6.7e-76  256.3   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004872 stem=ZAPRIONUS_NIGRANUS line_no=144610
+Znigranus_M00000005829 -          p450                 PF00067.28     6e-76  256.4   0.2   9.6e-76  255.8   0.2   1.3   1   1   0   1   1   1   1 gene=gene-G00000004169 stem=ZAPRIONUS_NIGRANUS line_no=123744
+Znigranus_M00000001602 -          p450                 PF00067.28   1.8e-75  254.9   0.0   2.2e-64  218.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001132 stem=ZAPRIONUS_NIGRANUS line_no=33450
+Znigranus_M00000010502 -          p450                 PF00067.28   2.3e-75  254.5   0.0   2.9e-75  254.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007417 stem=ZAPRIONUS_NIGRANUS line_no=227291
+Znigranus_M00000010503 -          p450                 PF00067.28   2.3e-75  254.5   0.0   2.9e-75  254.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007417 stem=ZAPRIONUS_NIGRANUS line_no=227306
+Znigranus_M00000018301 -          p450                 PF00067.28   6.6e-75  253.0   0.5   9.4e-75  252.5   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000013572 stem=ZAPRIONUS_NIGRANUS line_no=368424
+Znigranus_M00000018300 -          p450                 PF00067.28   6.6e-75  253.0   0.5   9.4e-75  252.5   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000013572 stem=ZAPRIONUS_NIGRANUS line_no=368391
+Znigranus_M00000022266 -          p450                 PF00067.28   1.2e-74  252.2   0.1   1.3e-68  232.2   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000016485 stem=ZAPRIONUS_NIGRANUS line_no=445671
+Znigranus_M00000006230 -          p450                 PF00067.28   1.9e-74  251.5   0.0   2.3e-74  251.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004429 stem=ZAPRIONUS_NIGRANUS line_no=133468
+Znigranus_M00000024036 -          p450                 PF00067.28   3.5e-74  250.6   2.0   4.3e-74  250.3   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017898 stem=ZAPRIONUS_NIGRANUS line_no=467893
+Znigranus_M00000006335 -          p450                 PF00067.28   1.2e-73  248.9   0.7   1.4e-73  248.6   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000004484 stem=ZAPRIONUS_NIGRANUS line_no=135429
+Znigranus_M00000015541 -          p450                 PF00067.28   1.4e-73  248.7   2.3   1.7e-73  248.3   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011567 stem=ZAPRIONUS_NIGRANUS line_no=308746
+Znigranus_M00000016793 -          p450                 PF00067.28   1.5e-72  245.2   0.0   1.8e-72  245.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012456 stem=ZAPRIONUS_NIGRANUS line_no=338596
+Znigranus_M00000016792 -          p450                 PF00067.28   1.5e-72  245.2   0.0   1.8e-72  245.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012456 stem=ZAPRIONUS_NIGRANUS line_no=338579
+Znigranus_M00000008727 -          p450                 PF00067.28   1.1e-71  242.4   0.0   1.3e-71  242.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006189 stem=ZAPRIONUS_NIGRANUS line_no=186797
+Znigranus_M00000007979 -          p450                 PF00067.28   3.4e-71  240.8   0.3   4.5e-71  240.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005628 stem=ZAPRIONUS_NIGRANUS line_no=171779
+Znigranus_M00000003318 -          p450                 PF00067.28   3.6e-71  240.7   1.9   5.7e-70  236.7   1.9   1.9   1   1   0   1   1   1   1 gene=gene-G00000002341 stem=ZAPRIONUS_NIGRANUS line_no=71495
+Znigranus_M00000001319 -          p450                 PF00067.28   5.4e-71  240.1   0.0   5.1e-70  236.9   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000000942 stem=ZAPRIONUS_NIGRANUS line_no=27406
+Znigranus_M00000009104 -          p450                 PF00067.28   1.2e-70  238.9   1.4   1.5e-70  238.7   1.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000006464 stem=ZAPRIONUS_NIGRANUS line_no=194373
+Znigranus_M00000009482 -          p450                 PF00067.28     2e-70  238.2   1.3   7.6e-68  229.7   1.3   2.0   1   1   0   1   1   1   1 gene=gene-G00000006730 stem=ZAPRIONUS_NIGRANUS line_no=202778
+Znigranus_M00000000202 -          p450                 PF00067.28   2.3e-70  238.0   0.0   2.8e-70  237.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000124 stem=ZAPRIONUS_NIGRANUS line_no=5427
+Znigranus_M00000010651 -          p450                 PF00067.28     5e-70  236.9   0.0   7.3e-70  236.4   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000007488 stem=ZAPRIONUS_NIGRANUS line_no=235032
+Znigranus_M00000008318 -          p450                 PF00067.28   7.4e-70  236.4   0.3   8.6e-70  236.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005858 stem=ZAPRIONUS_NIGRANUS line_no=179266
+Znigranus_M00000006486 -          p450                 PF00067.28   8.1e-70  236.2   0.7   9.9e-70  235.9   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000004588 stem=ZAPRIONUS_NIGRANUS line_no=138186
+Znigranus_M00000015543 -          p450                 PF00067.28     1e-69  235.9   1.7   1.2e-69  235.6   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011567 stem=ZAPRIONUS_NIGRANUS line_no=308777
+Znigranus_M00000006602 -          p450                 PF00067.28   1.9e-69  235.0   0.8   2.4e-69  234.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004689 stem=ZAPRIONUS_NIGRANUS line_no=140281
+Znigranus_M00000008293 -          p450                 PF00067.28     2e-69  234.9   0.0   2.5e-69  234.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005840 stem=ZAPRIONUS_NIGRANUS line_no=178673
+Znigranus_M00000006576 -          p450                 PF00067.28     1e-67  229.3   0.1   1.2e-67  229.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004665 stem=ZAPRIONUS_NIGRANUS line_no=139769
+Znigranus_M00000003317 -          p450                 PF00067.28   2.2e-67  228.2   0.6   2.3e-40  139.1   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000002341 stem=ZAPRIONUS_NIGRANUS line_no=71473
+Znigranus_M00000003697 -          p450                 PF00067.28   3.8e-67  227.4   0.1   5.4e-67  226.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002625 stem=ZAPRIONUS_NIGRANUS line_no=78737
+Znigranus_M00000010652 -          p450                 PF00067.28   7.8e-67  226.4   0.0   9.5e-67  226.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007488 stem=ZAPRIONUS_NIGRANUS line_no=235077
+Znigranus_M00000002751 -          p450                 PF00067.28   2.2e-65  221.6   0.0   2.8e-65  221.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001914 stem=ZAPRIONUS_NIGRANUS line_no=60745
+Znigranus_M00000009536 -          p450                 PF00067.28     1e-64  219.4   0.0   5.2e-59  200.6   0.0   2.0   1   1   1   2   2   1   1 gene=gene-G00000006771 stem=ZAPRIONUS_NIGRANUS line_no=203880
+Znigranus_M00000019493 -          p450                 PF00067.28   1.2e-62  212.6   0.0   1.5e-62  212.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014420 stem=ZAPRIONUS_NIGRANUS line_no=392587
+Znigranus_M00000019494 -          p450                 PF00067.28   1.2e-62  212.6   0.0   1.5e-62  212.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014420 stem=ZAPRIONUS_NIGRANUS line_no=392612
+Znigranus_M00000014355 -          p450                 PF00067.28   2.1e-62  211.8   0.1   9.2e-32  110.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010720 stem=ZAPRIONUS_NIGRANUS line_no=283564
+Znigranus_M00000005988 -          p450                 PF00067.28   3.5e-61  207.7   0.0   5.3e-61  207.2   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004286 stem=ZAPRIONUS_NIGRANUS line_no=127144
+Znigranus_M00000005837 -          p450                 PF00067.28     1e-60  206.2   1.5   1.3e-60  205.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004176 stem=ZAPRIONUS_NIGRANUS line_no=123882
+Znigranus_M00000002750 -          p450                 PF00067.28   7.7e-60  203.3   0.0     1e-59  203.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001913 stem=ZAPRIONUS_NIGRANUS line_no=60722
+Znigranus_M00000019252 -          p450                 PF00067.28   2.6e-59  201.6   0.9   3.5e-59  201.2   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000014255 stem=ZAPRIONUS_NIGRANUS line_no=387427
+Znigranus_M00000006595 -          p450                 PF00067.28   3.1e-59  201.3   0.1   3.8e-59  201.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004682 stem=ZAPRIONUS_NIGRANUS line_no=140212
+Znigranus_M00000015542 -          p450                 PF00067.28   7.2e-58  196.8   0.0   8.9e-58  196.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011567 stem=ZAPRIONUS_NIGRANUS line_no=308764
+Znigranus_M00000019492 -          p450                 PF00067.28   3.2e-57  194.7   0.0   3.8e-57  194.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014420 stem=ZAPRIONUS_NIGRANUS line_no=392565
+Znigranus_M00000006942 -          p450                 PF00067.28   1.5e-55  189.2   2.1     1e-52  179.9   0.8   2.5   1   1   1   2   2   1   1 gene=gene-G00000004928 stem=ZAPRIONUS_NIGRANUS line_no=147697
+Znigranus_M00000023061 -          p450                 PF00067.28   8.7e-53  180.1   1.0   4.7e-52  177.7   1.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000017097 stem=ZAPRIONUS_NIGRANUS line_no=458156
+Znigranus_M00000007146 -          p450                 PF00067.28     7e-52  177.1   0.0   1.7e-51  175.9   0.0   1.6   1   1   0   1   1   1   1 gene=gene-G00000005088 stem=ZAPRIONUS_NIGRANUS line_no=151204
+Znigranus_M00000007148 -          p450                 PF00067.28   2.1e-51  175.5   0.0   6.7e-32  111.2   0.1   2.1   2   0   0   2   2   2   2 gene=gene-G00000005090 stem=ZAPRIONUS_NIGRANUS line_no=151243
+Znigranus_M00000006593 -          p450                 PF00067.28   1.1e-48  166.6   5.7     3e-46  158.5   0.8   3.4   3   1   0   3   3   1   1 gene=gene-G00000004680 stem=ZAPRIONUS_NIGRANUS line_no=140191
+Znigranus_M00000005836 -          p450                 PF00067.28   8.7e-47  160.3   8.6   2.6e-23   82.9   1.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000004175 stem=ZAPRIONUS_NIGRANUS line_no=123861
+Znigranus_M00000022798 -          p450                 PF00067.28   1.1e-46  160.0   0.0   1.2e-46  159.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016873 stem=ZAPRIONUS_NIGRANUS line_no=455032
+Znigranus_M00000015544 -          p450                 PF00067.28   1.7e-41  142.8   3.6   6.3e-22   78.3   0.0   2.3   1   1   1   2   2   2   2 gene=gene-G00000011568 stem=ZAPRIONUS_NIGRANUS line_no=308790
+Znigranus_M00000019756 -          p450                 PF00067.28   8.1e-41  140.6   0.1   1.1e-40  140.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014600 stem=ZAPRIONUS_NIGRANUS line_no=398314
+Znigranus_M00000023956 -          p450                 PF00067.28   1.3e-38  133.3   0.3   1.3e-24   87.1   0.0   2.1   1   1   1   2   2   2   2 gene=gene-G00000017837 stem=ZAPRIONUS_NIGRANUS line_no=466578
+Znigranus_M00000017492 -          p450                 PF00067.28   3.1e-38  132.1   4.7   4.5e-35  121.7   4.7   2.8   1   1   0   1   1   1   1 gene=gene-G00000012965 stem=ZAPRIONUS_NIGRANUS line_no=352999
+Znigranus_M00000024035 -          p450                 PF00067.28   3.9e-35  121.9   0.3     5e-20   72.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000017897 stem=ZAPRIONUS_NIGRANUS line_no=467878
+Znigranus_M00000006594 -          p450                 PF00067.28   1.8e-30  106.6   0.0   2.1e-30  106.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004681 stem=ZAPRIONUS_NIGRANUS line_no=140206
+Znigranus_M00000019495 -          p450                 PF00067.28   7.1e-20   71.6   0.0   8.5e-20   71.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014420 stem=ZAPRIONUS_NIGRANUS line_no=392637
+Znigranus_M00000022797 -          p450                 PF00067.28   1.4e-19   70.7   0.4   1.5e-19   70.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016872 stem=ZAPRIONUS_NIGRANUS line_no=455023
+Znigranus_M00000000266 -          p450                 PF00067.28   2.6e-16   59.9   0.0   3.4e-07   29.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000171 stem=ZAPRIONUS_NIGRANUS line_no=6932
+Znigranus_M00000007210 -          p450                 PF00067.28   7.8e-10   38.5   0.2   1.6e-09   37.4   0.2   1.6   1   1   0   1   1   1   1 gene=gene-G00000005124 stem=ZAPRIONUS_NIGRANUS line_no=153156
+Znigranus_M00000006577 -          p450                 PF00067.28   9.7e-09   34.9   0.0   1.1e-08   34.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004666 stem=ZAPRIONUS_NIGRANUS line_no=139793
+Znigranus_M00000009891 -          p450                 PF00067.28   4.9e-06   26.0   0.0   5.5e-06   25.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007006 stem=ZAPRIONUS_NIGRANUS line_no=214201
+Znigranus_M00000024033 -          p450                 PF00067.28     1e-05   24.9   0.1   1.1e-05   24.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017896 stem=ZAPRIONUS_NIGRANUS line_no=467854
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/ZAPRIONUS_NIGRANUS/proteome/ZAPRIONUS_NIGRANUS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/ZAPRIONUS_NIGRANUS/cypome/hmmer/ZAPRIONUS_NIGRANUS.tbl --domtblout /fly-data/ZAPRIONUS_NIGRANUS/cypome/hmmer/ZAPRIONUS_NIGRANUS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/ZAPRIONUS_NIGRANUS/proteome/ZAPRIONUS_NIGRANUS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:26:58 2026
+# [ok]

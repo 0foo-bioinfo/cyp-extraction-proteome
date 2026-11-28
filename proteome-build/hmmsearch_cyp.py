@@ -6,16 +6,20 @@ Files only -- no database:
   proteome   /fly-data/<STEM>/proteome/<STEM>.faa  (one protein per mRNA, all isoforms;
              header: >mRNA-ID gene=... stem=... line_no=...)
 Output, per genome in /fly-data/<STEM>/cypome/:
+  <STEM>.faa                        the sequences of the proteins that passed
+and in results/ (this repo):
   hmmer/<STEM>.domtbl, <STEM>.tbl   raw HMMER tables (--domtblout, --tblout)
-  proteins.tsv                      one row per protein (mRNA) that passed
-  <STEM>.faa                        those proteins' sequences
-  genes.tsv                         one row per gene: its best-scoring isoform
-and for all genomes in /fly-data/shared/:
   cypome-summary.tsv                per genome: proteins searched, hits, CYP genes
-  cypome-all_proteins.tsv, cypome-all_genes.tsv   every genome together
+  cypome-all_proteins.tsv.zst       one row per protein (mRNA) that passed, every genome
+  cypome-all_genes.tsv.zst          one row per gene: its best-scoring isoform, every genome
+                                    (make_cyp_gff.py reads this)
+With --only, those genomes' rows in the tables are replaced; the rest are kept.
 
 Threshold: --cut_ga, Pfam's curated gathering threshold (22.8 bits, sequence
-and domain). A protein is a hit if it passes; nothing else is filtered.
+and domain). A protein is a hit if its whole-sequence score passes AND at least
+one domain passes on its own (DOM_GA). The second rule (2026-11-28) drops
+proteins that pass only by adding up weak partial matches: 12 genes of 27,730,
+all fragments of 97-247 aa or weak full-length non-P450s. Nothing else is filtered.
 
 Per protein:
   score, evalue        full-sequence bit score and E-value (tblout)
@@ -35,9 +39,11 @@ import time
 from multiprocessing import Pool
 
 FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
-SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
+SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
+RESULTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")  # all-genome tables, in this repo
 HMM = f"{SHARED}/PF00067.hmm"
 HMM_LEN = 462
+DOM_GA = 22.8                # PF00067's domain gathering threshold (GA line of the .hmm)
 
 PROT_COLS = ["stem", "mrna_id", "gene_id", "line_no", "protein_length", "score", "evalue",
              "n_domains", "best_domain_score", "hmm_coverage", "hmm_from", "hmm_to"]
@@ -69,13 +75,23 @@ def read_fasta(path):
         yield name, line_hdr, "".join(seq)
 
 
+def read_table(path):
+    """Rows of a results table (.tsv or .tsv.zst); none if it does not exist yet."""
+    if not os.path.exists(path):
+        return []
+    text = subprocess.run(["zstd", "-dc", path], capture_output=True, text=True, check=True).stdout \
+        if path.endswith(".zst") else open(path).read()
+    return list(csv.DictReader(text.splitlines(), delimiter="\t"))
+
+
 def search(job):
     stem, cpu = job
     t0 = time.time()
     cdir = f"{FLY}/{stem}/cypome"
-    os.makedirs(f"{cdir}/hmmer", exist_ok=True)
+    os.makedirs(cdir, exist_ok=True)
+    os.makedirs(f"{RESULTS}/hmmer", exist_ok=True)
     faa = f"{FLY}/{stem}/proteome/{stem}.faa"
-    dom, tbl = f"{cdir}/hmmer/{stem}.domtbl", f"{cdir}/hmmer/{stem}.tbl"
+    dom, tbl = f"{RESULTS}/hmmer/{stem}.domtbl", f"{RESULTS}/hmmer/{stem}.tbl"
     r = subprocess.run(["hmmsearch", "--cut_ga", "--cpu", str(cpu), "--noali",
                         "--domtblout", dom, "--tblout", tbl, "-o", os.devnull, HMM, faa],
                        capture_output=True, text=True)
@@ -96,6 +112,10 @@ def search(job):
         doms.setdefault(f[0], []).append(
             {"tlen": int(f[2]), "dscore": float(f[13]), "hfrom": int(f[15]), "hto": int(f[16])})
 
+    # a hit needs at least one domain at or above the domain threshold
+    hits = {pid: h for pid, h in hits.items()
+            if any(x["dscore"] >= DOM_GA for x in doms.get(pid, []))}
+
     prot_rows = []
     for pid, h in hits.items():
         d = doms.get(pid, [])
@@ -112,10 +132,6 @@ def search(job):
             "hmm_to": max((x["hto"] for x in d), default=None)})
     prot_rows.sort(key=lambda r: int(r["line_no"] or 0))
 
-    with open(f"{cdir}/proteins.tsv", "w") as f:
-        w = csv.DictWriter(f, PROT_COLS, delimiter="\t")
-        w.writeheader()
-        w.writerows(prot_rows)
     with open(f"{cdir}/{stem}.faa", "w") as f:
         for name, hdr, seq in read_fasta(faa):
             if name in hits:
@@ -136,10 +152,6 @@ def search(job):
                           "evalue": best["evalue"], "best_domain_score": best["best_domain_score"],
                           "hmm_coverage": best["hmm_coverage"]})
     gene_rows.sort(key=lambda r: int(r["line_no"] or 0))
-    with open(f"{cdir}/genes.tsv", "w") as f:
-        w = csv.DictWriter(f, GENE_COLS, delimiter="\t")
-        w.writeheader()
-        w.writerows(gene_rows)
 
     n_searched = sum(1 for line in open(faa) if line.startswith(">"))
     return {"stem": stem, "proteins_searched": n_searched, "protein_hits": len(prot_rows),
@@ -164,20 +176,26 @@ def main():
             summ.append(s); allp += p; allg += g
             print(f"{i:3d}/{len(stems)} {s['stem']:40s} {s['protein_hits']:>4} proteins  "
                   f"{s['cyp_genes']:>4} genes  {s['seconds']}s", flush=True)
-    suffix = "" if not a.only else ".only"
+    # the tables; with --only, keep the other genomes' rows from the existing tables
+    done = {s["stem"] for s in summ}
+    n_run, np_run = sum(s["proteins_searched"] for s in summ), len(allp)
+    ng = sum(s["cyp_genes"] for s in summ)
     cols = ["stem", "proteins_searched", "protein_hits", "cyp_genes", "genes_cov_ge_0.8", "seconds"]
-    with open(f"{SHARED}/cypome-summary{suffix}.tsv", "w") as f:
+    summ += [r for r in read_table(f"{RESULTS}/cypome-summary.tsv") if r["stem"] not in done]
+    with open(f"{RESULTS}/cypome-summary.tsv", "w") as f:
         f.write("\t".join(cols) + "\n")
         for s in sorted(summ, key=lambda s: s["stem"]):
             f.write("\t".join(str(s[c]) for c in cols) + "\n")
     for name, rows, cols_ in (("all_proteins", allp, PROT_COLS), ("all_genes", allg, GENE_COLS)):
-        with open(f"{SHARED}/cypome-{name}{suffix}.tsv", "w") as f:
+        path = f"{RESULTS}/cypome-{name}.tsv.zst"
+        rows += [r for r in read_table(path) if r["stem"] not in done]
+        with open(path[:-4], "w") as f:
             w = csv.DictWriter(f, cols_, delimiter="\t")
             w.writeheader()
             w.writerows(sorted(rows, key=lambda r: (r["stem"], int(r["line_no"] or 0))))
-    ng = sum(s["cyp_genes"] for s in summ)
-    print(f"done: {len(summ)} genomes, {sum(s['proteins_searched'] for s in summ):,} proteins searched, "
-          f"{len(allp):,} protein hits, {ng:,} CYP genes = {ng / max(len(summ), 1):.1f} per genome; "
+        subprocess.run(["zstd", "-q", "-f", "--rm", "-19", path[:-4]], check=True)
+    print(f"done: {len(done)} genomes, {n_run:,} proteins searched, "
+          f"{np_run:,} protein hits, {ng:,} CYP genes = {ng / max(len(done), 1):.1f} per genome; "
           f"{(time.time() - t0) / 60:.1f} min")
 
 

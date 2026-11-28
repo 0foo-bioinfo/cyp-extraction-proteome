@@ -1,0 +1,94 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dfulgida_M00000014822 -          p450                 PF00067.28  1.5e-202  673.5   2.8  6.4e-101  338.5   0.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000010481 stem=DROSOPHILA_FULGIDA line_no=302385
+Dfulgida_M00000011184 -          p450                 PF00067.28  1.3e-143  479.2   4.6  1.8e-110  369.9   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000007908 stem=DROSOPHILA_FULGIDA line_no=227721
+Dfulgida_M00000015914 -          p450                 PF00067.28  2.7e-115  385.9   0.2    3e-115  385.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011291 stem=DROSOPHILA_FULGIDA line_no=322669
+Dfulgida_M00000015741 -          p450                 PF00067.28  6.2e-109  364.9   0.1  7.7e-109  364.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011177 stem=DROSOPHILA_FULGIDA line_no=318306
+Dfulgida_M00000011185 -          p450                 PF00067.28  7.1e-109  364.7   0.3  9.4e-109  364.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007909 stem=DROSOPHILA_FULGIDA line_no=227737
+Dfulgida_M00000009408 -          p450                 PF00067.28  4.3e-107  358.8   0.0    5e-107  358.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006676 stem=DROSOPHILA_FULGIDA line_no=192513
+Dfulgida_M00000014884 -          p450                 PF00067.28  8.9e-107  357.7   0.1  1.1e-106  357.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010532 stem=DROSOPHILA_FULGIDA line_no=303446
+Dfulgida_M00000014820 -          p450                 PF00067.28  3.8e-105  352.4   0.6  4.3e-105  352.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010479 stem=DROSOPHILA_FULGIDA line_no=302365
+Dfulgida_M00000015567 -          p450                 PF00067.28  2.5e-104  349.7   0.2    3e-104  349.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011053 stem=DROSOPHILA_FULGIDA line_no=315342
+Dfulgida_M00000014824 -          p450                 PF00067.28  6.7e-103  345.0   2.2  8.1e-103  344.7   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010483 stem=DROSOPHILA_FULGIDA line_no=302416
+Dfulgida_M00000014825 -          p450                 PF00067.28  6.7e-103  345.0   2.2  8.1e-103  344.7   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010484 stem=DROSOPHILA_FULGIDA line_no=302425
+Dfulgida_M00000014724 -          p450                 PF00067.28    6e-102  341.8   0.1  7.9e-102  341.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010409 stem=DROSOPHILA_FULGIDA line_no=300691
+Dfulgida_M00000012666 -          p450                 PF00067.28   6.2e-98  328.6   0.2   7.1e-98  328.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008959 stem=DROSOPHILA_FULGIDA line_no=258424
+Dfulgida_M00000012667 -          p450                 PF00067.28   6.2e-98  328.6   0.2   7.1e-98  328.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008959 stem=DROSOPHILA_FULGIDA line_no=258434
+Dfulgida_M00000003917 -          p450                 PF00067.28   2.3e-96  323.4   0.0   3.2e-96  322.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002835 stem=DROSOPHILA_FULGIDA line_no=75709
+Dfulgida_M00000015065 -          p450                 PF00067.28   1.3e-95  321.0   0.2   4.1e-64  217.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010677 stem=DROSOPHILA_FULGIDA line_no=306473
+Dfulgida_M00000005694 -          p450                 PF00067.28   1.9e-95  320.4   1.3   2.3e-95  320.1   1.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000004070 stem=DROSOPHILA_FULGIDA line_no=111998
+Dfulgida_M00000001519 -          p450                 PF00067.28   4.1e-94  316.0   0.2     5e-94  315.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001121 stem=DROSOPHILA_FULGIDA line_no=26351
+Dfulgida_M00000014823 -          p450                 PF00067.28   8.6e-94  315.0   0.1     1e-93  314.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010482 stem=DROSOPHILA_FULGIDA line_no=302405
+Dfulgida_M00000014836 -          p450                 PF00067.28   3.4e-93  313.0   0.1   4.1e-93  312.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010494 stem=DROSOPHILA_FULGIDA line_no=302666
+Dfulgida_M00000014943 -          p450                 PF00067.28   4.9e-92  309.1   0.1   1.1e-91  308.0   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000010580 stem=DROSOPHILA_FULGIDA line_no=304463
+Dfulgida_M00000014337 -          p450                 PF00067.28   3.6e-91  306.3   0.0   4.7e-91  305.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010120 stem=DROSOPHILA_FULGIDA line_no=293360
+Dfulgida_M00000002624 -          p450                 PF00067.28   4.7e-91  305.9   0.0   5.8e-91  305.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001919 stem=DROSOPHILA_FULGIDA line_no=47992
+Dfulgida_M00000011120 -          p450                 PF00067.28   3.4e-90  303.1   0.5   4.2e-90  302.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007876 stem=DROSOPHILA_FULGIDA line_no=225570
+Dfulgida_M00000000893 -          p450                 PF00067.28   8.6e-90  301.8   0.4   9.8e-90  301.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000660 stem=DROSOPHILA_FULGIDA line_no=15943
+Dfulgida_M00000008441 -          p450                 PF00067.28   4.7e-87  292.7   0.0   6.1e-87  292.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006017 stem=DROSOPHILA_FULGIDA line_no=171962
+Dfulgida_M00000002123 -          p450                 PF00067.28   1.8e-85  287.5   1.0     2e-85  287.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001581 stem=DROSOPHILA_FULGIDA line_no=37105
+Dfulgida_M00000014838 -          p450                 PF00067.28     4e-85  286.4   0.0   4.9e-85  286.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010496 stem=DROSOPHILA_FULGIDA line_no=302698
+Dfulgida_M00000001884 -          p450                 PF00067.28   1.2e-84  284.8   0.0   1.5e-84  284.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001392 stem=DROSOPHILA_FULGIDA line_no=33081
+Dfulgida_M00000008442 -          p450                 PF00067.28   2.4e-84  283.8   0.0   2.9e-84  283.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006018 stem=DROSOPHILA_FULGIDA line_no=171974
+Dfulgida_M00000011618 -          p450                 PF00067.28   5.8e-84  282.5   0.0   7.7e-84  282.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008215 stem=DROSOPHILA_FULGIDA line_no=236299
+Dfulgida_M00000015913 -          p450                 PF00067.28   1.2e-83  281.5   0.1   1.2e-83  281.5   0.1   2.8   3   0   0   3   3   1   1 gene=gene-G00000011291 stem=DROSOPHILA_FULGIDA line_no=322649
+Dfulgida_M00000014196 -          p450                 PF00067.28   1.2e-83  281.5   0.1   1.4e-83  281.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010053 stem=DROSOPHILA_FULGIDA line_no=287706
+Dfulgida_M00000015740 -          p450                 PF00067.28   1.8e-83  280.9   0.0   2.6e-83  280.4   0.0   1.2   1   1   0   1   1   1   1 gene=gene-G00000011176 stem=DROSOPHILA_FULGIDA line_no=318294
+Dfulgida_M00000015739 -          p450                 PF00067.28   2.2e-83  280.7   0.0   3.1e-83  280.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000011176 stem=DROSOPHILA_FULGIDA line_no=318283
+Dfulgida_M00000019416 -          p450                 PF00067.28     4e-83  279.8   4.0   4.6e-83  279.6   4.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013749 stem=DROSOPHILA_FULGIDA line_no=391928
+Dfulgida_M00000005358 -          p450                 PF00067.28   4.9e-83  279.5   5.3   5.7e-83  279.3   5.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003839 stem=DROSOPHILA_FULGIDA line_no=106124
+Dfulgida_M00000007998 -          p450                 PF00067.28   6.5e-83  279.1   0.0   7.4e-83  278.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005724 stem=DROSOPHILA_FULGIDA line_no=161424
+Dfulgida_M00000002124 -          p450                 PF00067.28   2.7e-82  277.1   1.1   3.2e-82  276.8   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001582 stem=DROSOPHILA_FULGIDA line_no=37134
+Dfulgida_M00000019455 -          p450                 PF00067.28   4.1e-80  269.8   2.7   4.8e-80  269.6   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000013775 stem=DROSOPHILA_FULGIDA line_no=393041
+Dfulgida_M00000008440 -          p450                 PF00067.28     2e-79  267.6   0.0   2.4e-79  267.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006016 stem=DROSOPHILA_FULGIDA line_no=171951
+Dfulgida_M00000005357 -          p450                 PF00067.28     6e-79  266.0   3.2   7.7e-79  265.6   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003838 stem=DROSOPHILA_FULGIDA line_no=106110
+Dfulgida_M00000010736 -          p450                 PF00067.28   1.8e-77  261.2   0.8   2.2e-77  260.8   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007593 stem=DROSOPHILA_FULGIDA line_no=218060
+Dfulgida_M00000013026 -          p450                 PF00067.28   2.4e-77  260.7   0.1   2.9e-77  260.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009218 stem=DROSOPHILA_FULGIDA line_no=264743
+Dfulgida_M00000017208 -          p450                 PF00067.28   6.2e-77  259.4   0.0   3.6e-76  256.9   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000012231 stem=DROSOPHILA_FULGIDA line_no=346316
+Dfulgida_M00000018114 -          p450                 PF00067.28   1.4e-76  258.2   0.1   1.7e-76  257.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012849 stem=DROSOPHILA_FULGIDA line_no=365064
+Dfulgida_M00000016391 -          p450                 PF00067.28   4.4e-76  256.6   0.4   5.7e-76  256.2   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000011645 stem=DROSOPHILA_FULGIDA line_no=330900
+Dfulgida_M00000016736 -          p450                 PF00067.28   5.1e-76  256.3   0.0   6.1e-76  256.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011891 stem=DROSOPHILA_FULGIDA line_no=337625
+Dfulgida_M00000003526 -          p450                 PF00067.28   1.4e-74  251.6   0.0   1.4e-74  251.6   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000002548 stem=DROSOPHILA_FULGIDA line_no=68234
+Dfulgida_M00000010607 -          p450                 PF00067.28   2.4e-74  250.8   3.2   2.8e-74  250.6   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007499 stem=DROSOPHILA_FULGIDA line_no=215921
+Dfulgida_M00000014819 -          p450                 PF00067.28   4.5e-74  249.9   2.5   5.7e-74  249.6   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010478 stem=DROSOPHILA_FULGIDA line_no=302357
+Dfulgida_M00000011320 -          p450                 PF00067.28   1.7e-73  248.0   0.0   1.6e-63  215.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008008 stem=DROSOPHILA_FULGIDA line_no=230194
+Dfulgida_M00000011693 -          p450                 PF00067.28   4.7e-73  246.6   0.0   5.4e-73  246.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008270 stem=DROSOPHILA_FULGIDA line_no=237874
+Dfulgida_M00000009950 -          p450                 PF00067.28   1.9e-72  244.6   0.1   2.3e-72  244.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007054 stem=DROSOPHILA_FULGIDA line_no=203183
+Dfulgida_M00000015405 -          p450                 PF00067.28   4.2e-72  243.4   0.0   5.3e-72  243.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010926 stem=DROSOPHILA_FULGIDA line_no=312541
+Dfulgida_M00000013315 -          p450                 PF00067.28   7.5e-72  242.6   0.2   8.9e-72  242.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000009440 stem=DROSOPHILA_FULGIDA line_no=270045
+Dfulgida_M00000014429 -          p450                 PF00067.28   1.2e-71  242.0   4.5   9.5e-45  153.3   2.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000010175 stem=DROSOPHILA_FULGIDA line_no=295119
+Dfulgida_M00000003921 -          p450                 PF00067.28   2.6e-71  240.8   0.1     3e-71  240.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002839 stem=DROSOPHILA_FULGIDA line_no=75780
+Dfulgida_M00000012917 -          p450                 PF00067.28   2.8e-71  240.7   0.0   3.5e-71  240.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009138 stem=DROSOPHILA_FULGIDA line_no=263132
+Dfulgida_M00000008438 -          p450                 PF00067.28   1.3e-70  238.5   0.1   1.7e-70  238.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006015 stem=DROSOPHILA_FULGIDA line_no=171918
+Dfulgida_M00000008439 -          p450                 PF00067.28   1.3e-70  238.5   0.1   1.7e-70  238.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006015 stem=DROSOPHILA_FULGIDA line_no=171934
+Dfulgida_M00000011286 -          p450                 PF00067.28   6.5e-70  236.2   0.1   8.3e-70  235.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007989 stem=DROSOPHILA_FULGIDA line_no=229375
+Dfulgida_M00000006846 -          p450                 PF00067.28   1.5e-66  225.1   0.1   1.9e-66  224.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004891 stem=DROSOPHILA_FULGIDA line_no=136566
+Dfulgida_M00000002699 -          p450                 PF00067.28   2.8e-66  224.2   0.0   3.2e-66  224.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001973 stem=DROSOPHILA_FULGIDA line_no=49696
+Dfulgida_M00000002545 -          p450                 PF00067.28   4.9e-66  223.4   0.0     6e-66  223.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001865 stem=DROSOPHILA_FULGIDA line_no=46329
+Dfulgida_M00000019595 -          p450                 PF00067.28   8.7e-66  222.6   0.0   1.2e-65  222.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013859 stem=DROSOPHILA_FULGIDA line_no=395690
+Dfulgida_M00000006845 -          p450                 PF00067.28   4.8e-62  210.3   0.0   5.9e-62  210.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004890 stem=DROSOPHILA_FULGIDA line_no=136543
+Dfulgida_M00000002587 -          p450                 PF00067.28   1.1e-60  205.8   0.0   1.3e-60  205.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001897 stem=DROSOPHILA_FULGIDA line_no=47223
+Dfulgida_M00000012415 -          p450                 PF00067.28   1.2e-59  202.4   0.0   1.6e-59  202.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008773 stem=DROSOPHILA_FULGIDA line_no=253528
+Dfulgida_M00000002780 -          p450                 PF00067.28   1.9e-56  191.8   0.0   2.2e-56  191.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002031 stem=DROSOPHILA_FULGIDA line_no=51219
+Dfulgida_M00000007552 -          p450                 PF00067.28   2.2e-56  191.6   3.4   3.4e-56  191.0   3.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000005428 stem=DROSOPHILA_FULGIDA line_no=149432
+Dfulgida_M00000002788 -          p450                 PF00067.28   8.1e-56  189.8   0.0   9.5e-56  189.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002039 stem=DROSOPHILA_FULGIDA line_no=51294
+Dfulgida_M00000009949 -          p450                 PF00067.28   1.2e-50  172.7   0.4   1.5e-50  172.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007054 stem=DROSOPHILA_FULGIDA line_no=203170
+Dfulgida_M00000000894 -          p450                 PF00067.28   4.9e-50  170.7   0.0     6e-50  170.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000661 stem=DROSOPHILA_FULGIDA line_no=15958
+Dfulgida_M00000003922 -          p450                 PF00067.28   3.2e-47  161.4   0.4   3.6e-47  161.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002840 stem=DROSOPHILA_FULGIDA line_no=75802
+Dfulgida_M00000017151 -          p450                 PF00067.28   1.1e-44  153.1   1.4   6.1e-44  150.6   1.4   2.1   1   1   0   1   1   1   1 gene=gene-G00000012182 stem=DROSOPHILA_FULGIDA line_no=345499
+Dfulgida_M00000013019 -          p450                 PF00067.28   1.5e-37  129.5   2.1   1.6e-25   89.8   0.5   3.0   1   1   1   2   2   2   2 gene=gene-G00000009212 stem=DROSOPHILA_FULGIDA line_no=264643
+Dfulgida_M00000002779 -          p450                 PF00067.28   2.2e-22   79.5   0.1   2.8e-22   79.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002030 stem=DROSOPHILA_FULGIDA line_no=51210
+Dfulgida_M00000002787 -          p450                 PF00067.28   2.2e-22   79.5   0.1   2.8e-22   79.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002038 stem=DROSOPHILA_FULGIDA line_no=51285
+Dfulgida_M00000002778 -          p450                 PF00067.28   2.3e-22   79.5   0.1   2.8e-22   79.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002030 stem=DROSOPHILA_FULGIDA line_no=51202
+Dfulgida_M00000014821 -          p450                 PF00067.28   1.5e-11   43.8   1.0   2.7e-05   23.2   1.8   2.1   1   1   1   2   2   1   1 gene=gene-G00000010480 stem=DROSOPHILA_FULGIDA line_no=302376
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_FULGIDA/proteome/DROSOPHILA_FULGIDA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_FULGIDA/cypome/hmmer/DROSOPHILA_FULGIDA.tbl --domtblout /fly-data/DROSOPHILA_FULGIDA/cypome/hmmer/DROSOPHILA_FULGIDA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_FULGIDA/proteome/DROSOPHILA_FULGIDA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:23 2026
+# [ok]

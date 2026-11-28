@@ -1,0 +1,102 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Amariae_M00000011488 -          p450                 PF00067.28  3.6e-129  431.6   3.2     9e-72  242.3   0.3   2.4   1   1   1   2   2   2   2 gene=gene-G00000009425 stem=AMIOTA_MARIAE line_no=151781
+Amariae_M00000011879 -          p450                 PF00067.28  2.2e-115  386.1   0.2  2.5e-115  385.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009768 stem=AMIOTA_MARIAE line_no=156275
+Amariae_M00000002539 -          p450                 PF00067.28  7.3e-111  371.2   0.4  8.9e-111  370.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002051 stem=AMIOTA_MARIAE line_no=35359
+Amariae_M00000001788 -          p450                 PF00067.28  1.7e-110  370.0   1.2    2e-110  369.7   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001515 stem=AMIOTA_MARIAE line_no=19124
+Amariae_M00000000909 -          p450                 PF00067.28  1.8e-110  369.9   1.2  2.1e-110  369.7   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000778 stem=AMIOTA_MARIAE line_no=10143
+Amariae_M00000015962 -          p450                 PF00067.28  7.9e-109  364.5   0.0  9.1e-109  364.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013122 stem=AMIOTA_MARIAE line_no=208039
+Amariae_M00000005314 -          p450                 PF00067.28  2.8e-108  362.7   0.4  3.5e-108  362.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004379 stem=AMIOTA_MARIAE line_no=70033
+Amariae_M00000013503 -          p450                 PF00067.28    5e-108  361.9   0.2  5.9e-108  361.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011102 stem=AMIOTA_MARIAE line_no=176558
+Amariae_M00000017497 -          p450                 PF00067.28  5.9e-106  355.0   0.0  7.2e-106  354.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014246 stem=AMIOTA_MARIAE line_no=234963
+Amariae_M00000001790 -          p450                 PF00067.28  1.3e-105  353.9   0.5  1.5e-105  353.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001517 stem=AMIOTA_MARIAE line_no=19138
+Amariae_M00000017499 -          p450                 PF00067.28  5.5e-105  351.8   0.0  6.8e-105  351.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014248 stem=AMIOTA_MARIAE line_no=234990
+Amariae_M00000023472 -          p450                 PF00067.28  2.1e-104  349.9   1.7  2.6e-104  349.6   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000018993 stem=AMIOTA_MARIAE line_no=325586
+Amariae_M00000001789 -          p450                 PF00067.28  3.6e-103  345.8   0.1  4.1e-103  345.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001516 stem=AMIOTA_MARIAE line_no=19131
+Amariae_M00000014641 -          p450                 PF00067.28  7.3e-103  344.8   0.3  8.9e-103  344.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012032 stem=AMIOTA_MARIAE line_no=193576
+Amariae_M00000001792 -          p450                 PF00067.28  3.8e-102  342.5   0.2  4.6e-102  342.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001519 stem=AMIOTA_MARIAE line_no=19154
+Amariae_M00000001796 -          p450                 PF00067.28  1.7e-100  337.0   1.7    2e-100  336.8   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001521 stem=AMIOTA_MARIAE line_no=19185
+Amariae_M00000002540 -          p450                 PF00067.28  4.1e-100  335.8   1.0    5e-100  335.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002052 stem=AMIOTA_MARIAE line_no=35369
+Amariae_M00000001795 -          p450                 PF00067.28   7.2e-99  331.7   1.9   8.7e-99  331.4   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001521 stem=AMIOTA_MARIAE line_no=19180
+Amariae_M00000001791 -          p450                 PF00067.28   2.3e-98  330.0   0.1   2.6e-98  329.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001518 stem=AMIOTA_MARIAE line_no=19145
+Amariae_M00000007116 -          p450                 PF00067.28   1.6e-95  320.6   0.2   2.3e-95  320.1   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000005837 stem=AMIOTA_MARIAE line_no=96476
+Amariae_M00000001815 -          p450                 PF00067.28   6.1e-94  315.4   1.2   7.6e-94  315.1   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001536 stem=AMIOTA_MARIAE line_no=19591
+Amariae_M00000002468 -          p450                 PF00067.28   1.7e-93  314.0   0.0     2e-93  313.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002001 stem=AMIOTA_MARIAE line_no=34048
+Amariae_M00000018436 -          p450                 PF00067.28   2.5e-93  313.4   0.2   3.2e-93  313.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015031 stem=AMIOTA_MARIAE line_no=247597
+Amariae_M00000018437 -          p450                 PF00067.28   2.5e-93  313.4   0.2   3.2e-93  313.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015031 stem=AMIOTA_MARIAE line_no=247612
+Amariae_M00000001545 -          p450                 PF00067.28   8.4e-93  311.7   3.9   1.2e-92  311.2   3.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000001338 stem=AMIOTA_MARIAE line_no=14565
+Amariae_M00000000906 -          p450                 PF00067.28   3.1e-92  309.8   0.0   3.8e-92  309.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000776 stem=AMIOTA_MARIAE line_no=10101
+Amariae_M00000000907 -          p450                 PF00067.28   3.3e-92  309.7   0.0   4.1e-92  309.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000776 stem=AMIOTA_MARIAE line_no=10115
+Amariae_M00000001814 -          p450                 PF00067.28     2e-91  307.2   0.4   2.4e-91  306.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001535 stem=AMIOTA_MARIAE line_no=19561
+Amariae_M00000018048 -          p450                 PF00067.28   6.1e-91  305.5   0.1   7.1e-91  305.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014696 stem=AMIOTA_MARIAE line_no=242575
+Amariae_M00000001109 -          p450                 PF00067.28   1.8e-89  300.7   0.1   4.2e-88  296.2   0.1   2.0   1   1   0   1   1   1   1 gene=gene-G00000000961 stem=AMIOTA_MARIAE line_no=11651
+Amariae_M00000006875 -          p450                 PF00067.28   1.7e-88  297.4   0.0   2.3e-88  297.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005645 stem=AMIOTA_MARIAE line_no=92112
+Amariae_M00000012774 -          p450                 PF00067.28   1.8e-87  294.1   0.0   2.1e-87  293.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010501 stem=AMIOTA_MARIAE line_no=167474
+Amariae_M00000020647 -          p450                 PF00067.28   9.4e-87  291.7   2.4   1.2e-86  291.4   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016739 stem=AMIOTA_MARIAE line_no=283362
+Amariae_M00000020648 -          p450                 PF00067.28   9.4e-87  291.7   2.4   1.2e-86  291.4   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016740 stem=AMIOTA_MARIAE line_no=283385
+Amariae_M00000002754 -          p450                 PF00067.28   2.2e-86  290.5   0.4   2.6e-86  290.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002233 stem=AMIOTA_MARIAE line_no=38236
+Amariae_M00000007115 -          p450                 PF00067.28   4.7e-86  289.4   0.1     1e-85  288.3   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000005836 stem=AMIOTA_MARIAE line_no=96464
+Amariae_M00000007856 -          p450                 PF00067.28   4.7e-86  289.4   2.7   5.8e-86  289.1   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006431 stem=AMIOTA_MARIAE line_no=105938
+Amariae_M00000007857 -          p450                 PF00067.28   1.3e-85  288.0   4.7   1.5e-85  287.7   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006432 stem=AMIOTA_MARIAE line_no=105951
+Amariae_M00000001816 -          p450                 PF00067.28   4.4e-84  282.9   1.3   2.4e-83  280.5   1.3   1.8   1   1   0   1   1   1   1 gene=gene-G00000001537 stem=AMIOTA_MARIAE line_no=19619
+Amariae_M00000000583 -          p450                 PF00067.28   6.4e-84  282.4   0.6   7.3e-84  282.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000500 stem=AMIOTA_MARIAE line_no=7103
+Amariae_M00000000584 -          p450                 PF00067.28   1.8e-83  280.9   1.1   2.2e-83  280.6   0.6   1.4   2   0   0   2   2   1   1 gene=gene-G00000000500 stem=AMIOTA_MARIAE line_no=7117
+Amariae_M00000021781 -          p450                 PF00067.28   1.1e-82  278.3   0.0   1.3e-82  278.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017645 stem=AMIOTA_MARIAE line_no=298560
+Amariae_M00000006759 -          p450                 PF00067.28   1.7e-81  274.4   0.0     2e-81  274.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005553 stem=AMIOTA_MARIAE line_no=89703
+Amariae_M00000006757 -          p450                 PF00067.28   3.8e-80  269.9   0.0   4.4e-80  269.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005551 stem=AMIOTA_MARIAE line_no=89681
+Amariae_M00000011464 -          p450                 PF00067.28   3.1e-79  266.9   1.3   3.8e-79  266.6   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009405 stem=AMIOTA_MARIAE line_no=151482
+Amariae_M00000001793 -          p450                 PF00067.28   3.3e-79  266.9   0.0   3.8e-79  266.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001520 stem=AMIOTA_MARIAE line_no=19163
+Amariae_M00000001794 -          p450                 PF00067.28   3.5e-79  266.7   0.0   4.2e-79  266.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001520 stem=AMIOTA_MARIAE line_no=19171
+Amariae_M00000019706 -          p450                 PF00067.28   4.3e-79  266.5   0.2   5.4e-79  266.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016007 stem=AMIOTA_MARIAE line_no=267137
+Amariae_M00000002753 -          p450                 PF00067.28   4.6e-79  266.4   0.0   5.6e-79  266.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002232 stem=AMIOTA_MARIAE line_no=38221
+Amariae_M00000001599 -          p450                 PF00067.28   5.7e-79  266.1   0.0   7.5e-79  265.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001372 stem=AMIOTA_MARIAE line_no=15641
+Amariae_M00000001600 -          p450                 PF00067.28   5.7e-79  266.1   0.0   7.5e-79  265.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001372 stem=AMIOTA_MARIAE line_no=15680
+Amariae_M00000011549 -          p450                 PF00067.28   1.5e-78  264.7   0.0   1.8e-78  264.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009479 stem=AMIOTA_MARIAE line_no=152876
+Amariae_M00000016007 -          p450                 PF00067.28   1.9e-78  264.3   0.2   2.9e-78  263.7   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000013156 stem=AMIOTA_MARIAE line_no=208810
+Amariae_M00000019705 -          p450                 PF00067.28   2.4e-78  264.0   0.1   3.1e-78  263.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016006 stem=AMIOTA_MARIAE line_no=267118
+Amariae_M00000011486 -          p450                 PF00067.28   4.1e-76  256.6   1.8   5.4e-76  256.3   1.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000009423 stem=AMIOTA_MARIAE line_no=151729
+Amariae_M00000017624 -          p450                 PF00067.28     1e-75  255.4   5.8   1.1e-75  255.2   5.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014342 stem=AMIOTA_MARIAE line_no=236985
+Amariae_M00000008620 -          p450                 PF00067.28   1.2e-75  255.1   0.0   1.4e-75  254.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007085 stem=AMIOTA_MARIAE line_no=113372
+Amariae_M00000005256 -          p450                 PF00067.28   4.6e-75  253.2   2.7   5.9e-75  252.8   2.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000004326 stem=AMIOTA_MARIAE line_no=69433
+Amariae_M00000000025 -          p450                 PF00067.28   8.4e-75  252.3   0.6     1e-74  252.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000024 stem=AMIOTA_MARIAE line_no=36
+Amariae_M00000011490 -          p450                 PF00067.28   8.8e-75  252.3   0.4   1.1e-74  252.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009427 stem=AMIOTA_MARIAE line_no=151830
+Amariae_M00000014362 -          p450                 PF00067.28     1e-74  252.0   0.0   1.1e-74  251.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011808 stem=AMIOTA_MARIAE line_no=187830
+Amariae_M00000012878 -          p450                 PF00067.28   1.3e-74  251.7   0.6   1.5e-74  251.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010592 stem=AMIOTA_MARIAE line_no=168932
+Amariae_M00000006113 -          p450                 PF00067.28   2.8e-74  250.6   0.1   3.2e-74  250.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005039 stem=AMIOTA_MARIAE line_no=79331
+Amariae_M00000007349 -          p450                 PF00067.28   1.9e-73  247.9   0.1   1.4e-63  215.3   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000006016 stem=AMIOTA_MARIAE line_no=100519
+Amariae_M00000001786 -          p450                 PF00067.28   2.4e-73  247.5   1.5   3.2e-73  247.1   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001514 stem=AMIOTA_MARIAE line_no=19096
+Amariae_M00000001787 -          p450                 PF00067.28   2.4e-73  247.5   1.5   3.2e-73  247.1   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001514 stem=AMIOTA_MARIAE line_no=19114
+Amariae_M00000018060 -          p450                 PF00067.28   4.8e-73  246.5   0.1   6.1e-73  246.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014707 stem=AMIOTA_MARIAE line_no=242735
+Amariae_M00000013983 -          p450                 PF00067.28   2.1e-72  244.4   1.7   2.5e-72  244.2   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000011504 stem=AMIOTA_MARIAE line_no=181437
+Amariae_M00000008619 -          p450                 PF00067.28   5.9e-72  242.9   0.4   6.8e-72  242.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007084 stem=AMIOTA_MARIAE line_no=113348
+Amariae_M00000002752 -          p450                 PF00067.28   7.6e-72  242.6   0.0   9.6e-72  242.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002231 stem=AMIOTA_MARIAE line_no=38212
+Amariae_M00000002755 -          p450                 PF00067.28   7.7e-72  242.6   0.5   9.4e-72  242.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002234 stem=AMIOTA_MARIAE line_no=38246
+Amariae_M00000011465 -          p450                 PF00067.28   1.6e-71  241.5   0.7   1.9e-71  241.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000009406 stem=AMIOTA_MARIAE line_no=151506
+Amariae_M00000020733 -          p450                 PF00067.28   1.5e-70  238.3   0.0   1.9e-70  238.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016809 stem=AMIOTA_MARIAE line_no=284640
+Amariae_M00000011487 -          p450                 PF00067.28   1.5e-69  235.0   4.2   9.4e-60  202.7   0.3   2.0   1   1   1   2   2   2   2 gene=gene-G00000009424 stem=AMIOTA_MARIAE line_no=151756
+Amariae_M00000017438 -          p450                 PF00067.28   5.4e-68  229.9   0.0   6.6e-68  229.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014215 stem=AMIOTA_MARIAE line_no=233809
+Amariae_M00000022598 -          p450                 PF00067.28   7.8e-68  229.3   0.1   9.9e-68  229.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018318 stem=AMIOTA_MARIAE line_no=311033
+Amariae_M00000012187 -          p450                 PF00067.28   8.1e-67  226.0   0.0   9.4e-67  225.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010012 stem=AMIOTA_MARIAE line_no=160568
+Amariae_M00000011094 -          p450                 PF00067.28   1.1e-66  225.6   0.1     4e-66  223.7   0.1   1.7   1   1   0   1   1   1   1 gene=gene-G00000009108 stem=AMIOTA_MARIAE line_no=145248
+Amariae_M00000011489 -          p450                 PF00067.28     1e-64  219.1   0.7     5e-57  193.7   0.3   2.0   1   1   1   2   2   2   2 gene=gene-G00000009426 stem=AMIOTA_MARIAE line_no=151809
+Amariae_M00000002445 -          p450                 PF00067.28   2.7e-62  211.1   0.0   3.4e-62  210.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001989 stem=AMIOTA_MARIAE line_no=33317
+Amariae_M00000002446 -          p450                 PF00067.28   3.2e-62  210.8   0.0   4.4e-62  210.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001989 stem=AMIOTA_MARIAE line_no=33343
+Amariae_M00000012958 -          p450                 PF00067.28   6.1e-62  209.9   0.1   8.1e-62  209.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010661 stem=AMIOTA_MARIAE line_no=169887
+Amariae_M00000012959 -          p450                 PF00067.28   6.8e-62  209.7   0.1   9.2e-62  209.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010661 stem=AMIOTA_MARIAE line_no=169910
+Amariae_M00000016387 -          p450                 PF00067.28   8.2e-61  206.2   9.1   4.3e-25   88.4   0.0   4.0   2   2   1   3   3   3   3 gene=gene-G00000013450 stem=AMIOTA_MARIAE line_no=214764
+Amariae_M00000017786 -          p450                 PF00067.28   1.7e-60  205.1   0.0   2.4e-60  204.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014484 stem=AMIOTA_MARIAE line_no=238788
+Amariae_M00000008085 -          p450                 PF00067.28   1.6e-54  185.5   6.9     4e-53  180.8   6.9   2.5   1   1   0   1   1   1   1 gene=gene-G00000006626 stem=AMIOTA_MARIAE line_no=107811
+Amariae_M00000021782 -          p450                 PF00067.28   1.7e-49  168.9   0.9   3.2e-49  168.0   0.9   1.5   1   1   0   1   1   1   1 gene=gene-G00000017646 stem=AMIOTA_MARIAE line_no=298576
+Amariae_M00000000912 -          p450                 PF00067.28   1.4e-35  123.0   0.0   1.7e-35  122.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000781 stem=AMIOTA_MARIAE line_no=10174
+Amariae_M00000019703 -          p450                 PF00067.28   9.6e-22   77.4   0.1   1.1e-21   77.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016004 stem=AMIOTA_MARIAE line_no=267097
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/AMIOTA_MARIAE/proteome/AMIOTA_MARIAE.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/AMIOTA_MARIAE/cypome/hmmer/AMIOTA_MARIAE.tbl --domtblout /fly-data/AMIOTA_MARIAE/cypome/hmmer/AMIOTA_MARIAE.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/AMIOTA_MARIAE/proteome/AMIOTA_MARIAE.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:37 2026
+# [ok]

@@ -1,0 +1,112 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dercepeae_M00000002517 -          p450                 PF00067.28  3.8e-284  942.6   2.0   9.6e-98  328.1   0.0   3.0   3   0   0   3   3   3   3 gene=gene-G00000001899 stem=DROSOPHILA_ERCEPEAE line_no=42456
+Dercepeae_M00000001859 -          p450                 PF00067.28  4.6e-212  705.0   1.9  1.1e-106  357.6   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000001441 stem=DROSOPHILA_ERCEPEAE line_no=27823
+Dercepeae_M00000018872 -          p450                 PF00067.28  8.2e-146  486.6   1.2   8.8e-75  252.4   0.2   2.7   2   1   1   3   3   2   2 gene=gene-G00000013583 stem=DROSOPHILA_ERCEPEAE line_no=364047
+Dercepeae_M00000018873 -          p450                 PF00067.28  1.3e-140  469.4   0.9   4.4e-71  240.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013584 stem=DROSOPHILA_ERCEPEAE line_no=364089
+Dercepeae_M00000011274 -          p450                 PF00067.28  1.2e-119  400.4   0.0  1.3e-119  400.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008028 stem=DROSOPHILA_ERCEPEAE line_no=217702
+Dercepeae_M00000011275 -          p450                 PF00067.28    9e-119  397.4   0.0    1e-118  397.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008028 stem=DROSOPHILA_ERCEPEAE line_no=217715
+Dercepeae_M00000010698 -          p450                 PF00067.28  4.1e-115  385.4   0.1  4.9e-115  385.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007638 stem=DROSOPHILA_ERCEPEAE line_no=204987
+Dercepeae_M00000005047 -          p450                 PF00067.28  4.3e-115  385.3   0.3  5.7e-115  384.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003575 stem=DROSOPHILA_ERCEPEAE line_no=97893
+Dercepeae_M00000021225 -          p450                 PF00067.28    5e-108  362.0   0.2  5.9e-108  361.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015228 stem=DROSOPHILA_ERCEPEAE line_no=411656
+Dercepeae_M00000010697 -          p450                 PF00067.28  3.2e-107  359.4   0.2  3.9e-107  359.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007637 stem=DROSOPHILA_ERCEPEAE line_no=204970
+Dercepeae_M00000010699 -          p450                 PF00067.28  4.5e-107  358.8   0.0  5.4e-107  358.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007639 stem=DROSOPHILA_ERCEPEAE line_no=205006
+Dercepeae_M00000011237 -          p450                 PF00067.28  9.8e-107  357.7   0.1  1.2e-106  357.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007997 stem=DROSOPHILA_ERCEPEAE line_no=217134
+Dercepeae_M00000002503 -          p450                 PF00067.28  9.9e-107  357.7   0.4  1.1e-106  357.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001887 stem=DROSOPHILA_ERCEPEAE line_no=42126
+Dercepeae_M00000020040 -          p450                 PF00067.28  1.7e-106  356.9   0.0    2e-106  356.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014447 stem=DROSOPHILA_ERCEPEAE line_no=386529
+Dercepeae_M00000001856 -          p450                 PF00067.28  5.2e-106  355.4   0.1  5.8e-106  355.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001438 stem=DROSOPHILA_ERCEPEAE line_no=27793
+Dercepeae_M00000002502 -          p450                 PF00067.28  8.7e-106  354.6   0.1    1e-105  354.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001886 stem=DROSOPHILA_ERCEPEAE line_no=42117
+Dercepeae_M00000020041 -          p450                 PF00067.28    1e-103  347.8   0.0  1.2e-103  347.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014447 stem=DROSOPHILA_ERCEPEAE line_no=386557
+Dercepeae_M00000009246 -          p450                 PF00067.28  1.4e-102  344.1   0.0  1.7e-102  343.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006590 stem=DROSOPHILA_ERCEPEAE line_no=175507
+Dercepeae_M00000001858 -          p450                 PF00067.28  1.5e-102  344.0   1.9  1.7e-102  343.7   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000001440 stem=DROSOPHILA_ERCEPEAE line_no=27813
+Dercepeae_M00000001855 -          p450                 PF00067.28  2.3e-102  343.3   0.6  2.3e-102  343.3   0.6   1.3   2   0   0   2   2   1   1 gene=gene-G00000001437 stem=DROSOPHILA_ERCEPEAE line_no=27784
+Dercepeae_M00000001853 -          p450                 PF00067.28  2.5e-101  339.9   0.0  2.8e-101  339.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001435 stem=DROSOPHILA_ERCEPEAE line_no=27763
+Dercepeae_M00000001854 -          p450                 PF00067.28  3.3e-100  336.2   0.1  3.7e-100  336.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001436 stem=DROSOPHILA_ERCEPEAE line_no=27773
+Dercepeae_M00000014751 -          p450                 PF00067.28   1.4e-99  334.2   2.8   1.7e-99  333.9   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010663 stem=DROSOPHILA_ERCEPEAE line_no=280057
+Dercepeae_M00000021328 -          p450                 PF00067.28   2.7e-99  333.2   0.0   1.2e-66  225.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015303 stem=DROSOPHILA_ERCEPEAE line_no=413303
+Dercepeae_M00000021329 -          p450                 PF00067.28   2.7e-99  333.2   0.0   1.2e-66  225.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015303 stem=DROSOPHILA_ERCEPEAE line_no=413328
+Dercepeae_M00000008019 -          p450                 PF00067.28   3.2e-99  332.9   0.1   3.9e-99  332.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005694 stem=DROSOPHILA_ERCEPEAE line_no=152296
+Dercepeae_M00000002500 -          p450                 PF00067.28   4.3e-99  332.5   0.1   4.8e-99  332.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001885 stem=DROSOPHILA_ERCEPEAE line_no=42103
+Dercepeae_M00000002501 -          p450                 PF00067.28   1.8e-98  330.5   0.2     2e-98  330.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001885 stem=DROSOPHILA_ERCEPEAE line_no=42111
+Dercepeae_M00000013814 -          p450                 PF00067.28   4.9e-97  325.8   0.0     6e-97  325.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009917 stem=DROSOPHILA_ERCEPEAE line_no=263563
+Dercepeae_M00000007460 -          p450                 PF00067.28   4.9e-97  325.8   0.0   5.5e-97  325.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005278 stem=DROSOPHILA_ERCEPEAE line_no=143060
+Dercepeae_M00000001852 -          p450                 PF00067.28   5.3e-97  325.7   0.0   6.2e-97  325.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001434 stem=DROSOPHILA_ERCEPEAE line_no=27752
+Dercepeae_M00000002518 -          p450                 PF00067.28   5.8e-95  318.9   0.0   7.1e-95  318.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001900 stem=DROSOPHILA_ERCEPEAE line_no=42521
+Dercepeae_M00000010380 -          p450                 PF00067.28   5.9e-93  312.3   0.0   7.4e-93  312.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007394 stem=DROSOPHILA_ERCEPEAE line_no=199691
+Dercepeae_M00000009517 -          p450                 PF00067.28   7.6e-93  312.0   0.0   8.5e-93  311.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006803 stem=DROSOPHILA_ERCEPEAE line_no=179766
+Dercepeae_M00000000989 -          p450                 PF00067.28   1.5e-92  310.9   0.0   1.9e-92  310.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000816 stem=DROSOPHILA_ERCEPEAE line_no=11017
+Dercepeae_M00000007518 -          p450                 PF00067.28   5.4e-91  305.8   0.0   6.6e-91  305.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005321 stem=DROSOPHILA_ERCEPEAE line_no=144130
+Dercepeae_M00000002100 -          p450                 PF00067.28   2.9e-90  303.5   0.5   3.3e-90  303.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001607 stem=DROSOPHILA_ERCEPEAE line_no=32992
+Dercepeae_M00000003869 -          p450                 PF00067.28   7.8e-90  302.0   0.0   9.8e-90  301.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002806 stem=DROSOPHILA_ERCEPEAE line_no=72624
+Dercepeae_M00000005105 -          p450                 PF00067.28   7.9e-90  302.0   0.1   1.1e-89  301.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003610 stem=DROSOPHILA_ERCEPEAE line_no=99542
+Dercepeae_M00000005104 -          p450                 PF00067.28     2e-88  297.4   0.2   2.4e-88  297.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003609 stem=DROSOPHILA_ERCEPEAE line_no=99535
+Dercepeae_M00000017061 -          p450                 PF00067.28   3.1e-88  296.8   0.1   3.9e-88  296.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012311 stem=DROSOPHILA_ERCEPEAE line_no=325855
+Dercepeae_M00000017060 -          p450                 PF00067.28     8e-88  295.4   0.3   1.1e-87  295.0   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000012310 stem=DROSOPHILA_ERCEPEAE line_no=325842
+Dercepeae_M00000012062 -          p450                 PF00067.28   6.5e-87  292.4   0.0   7.8e-87  292.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008622 stem=DROSOPHILA_ERCEPEAE line_no=229542
+Dercepeae_M00000002099 -          p450                 PF00067.28   1.6e-86  291.1   0.5     2e-86  290.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001606 stem=DROSOPHILA_ERCEPEAE line_no=32963
+Dercepeae_M00000015837 -          p450                 PF00067.28   1.3e-82  278.2   5.2   1.5e-82  278.0   5.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011452 stem=DROSOPHILA_ERCEPEAE line_no=301400
+Dercepeae_M00000019245 -          p450                 PF00067.28   2.7e-82  277.1   0.0   3.7e-82  276.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013873 stem=DROSOPHILA_ERCEPEAE line_no=370738
+Dercepeae_M00000002711 -          p450                 PF00067.28   5.5e-82  276.2   0.7   7.6e-82  275.7   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002042 stem=DROSOPHILA_ERCEPEAE line_no=46604
+Dercepeae_M00000013551 -          p450                 PF00067.28     1e-81  275.3   0.0   1.2e-81  275.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009720 stem=DROSOPHILA_ERCEPEAE line_no=258963
+Dercepeae_M00000002102 -          p450                 PF00067.28   2.7e-81  273.8   0.1   3.3e-81  273.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001609 stem=DROSOPHILA_ERCEPEAE line_no=33048
+Dercepeae_M00000018366 -          p450                 PF00067.28   3.2e-81  273.6   0.0   3.6e-81  273.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013234 stem=DROSOPHILA_ERCEPEAE line_no=351230
+Dercepeae_M00000002519 -          p450                 PF00067.28   4.4e-81  273.2   0.0   5.4e-81  272.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001901 stem=DROSOPHILA_ERCEPEAE line_no=42540
+Dercepeae_M00000008165 -          p450                 PF00067.28   1.3e-80  271.6   0.0   1.9e-80  271.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005795 stem=DROSOPHILA_ERCEPEAE line_no=155440
+Dercepeae_M00000003375 -          p450                 PF00067.28   1.6e-80  271.3   1.0   1.9e-80  271.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002470 stem=DROSOPHILA_ERCEPEAE line_no=62406
+Dercepeae_M00000003868 -          p450                 PF00067.28   2.4e-80  270.7   0.6   2.8e-80  270.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002805 stem=DROSOPHILA_ERCEPEAE line_no=72615
+Dercepeae_M00000014744 -          p450                 PF00067.28   3.4e-79  266.9   0.1   3.9e-79  266.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010657 stem=DROSOPHILA_ERCEPEAE line_no=279942
+Dercepeae_M00000004361 -          p450                 PF00067.28   1.1e-78  265.3   3.2   1.4e-78  264.9   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003134 stem=DROSOPHILA_ERCEPEAE line_no=83015
+Dercepeae_M00000021226 -          p450                 PF00067.28   2.4e-78  264.2   0.0   6.9e-55  186.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015229 stem=DROSOPHILA_ERCEPEAE line_no=411679
+Dercepeae_M00000004380 -          p450                 PF00067.28   9.2e-78  262.2   0.0   1.1e-77  261.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003151 stem=DROSOPHILA_ERCEPEAE line_no=83312
+Dercepeae_M00000014743 -          p450                 PF00067.28   9.7e-78  262.1   0.2   1.2e-77  261.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010656 stem=DROSOPHILA_ERCEPEAE line_no=279919
+Dercepeae_M00000002101 -          p450                 PF00067.28   1.5e-76  258.2   1.8   1.7e-76  258.0   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001608 stem=DROSOPHILA_ERCEPEAE line_no=33021
+Dercepeae_M00000004360 -          p450                 PF00067.28     3e-76  257.2   1.3   3.8e-76  256.9   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003133 stem=DROSOPHILA_ERCEPEAE line_no=82999
+Dercepeae_M00000004957 -          p450                 PF00067.28   3.5e-76  257.0   0.9   4.8e-76  256.5   0.0   1.6   2   0   0   2   2   1   1 gene=gene-G00000003522 stem=DROSOPHILA_ERCEPEAE line_no=95935
+Dercepeae_M00000002330 -          p450                 PF00067.28   4.3e-76  256.7   0.4   5.6e-76  256.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001750 stem=DROSOPHILA_ERCEPEAE line_no=38726
+Dercepeae_M00000012434 -          p450                 PF00067.28   4.3e-76  256.7   0.0   5.3e-76  256.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008911 stem=DROSOPHILA_ERCEPEAE line_no=236828
+Dercepeae_M00000016034 -          p450                 PF00067.28   5.4e-76  256.4   0.0   6.7e-76  256.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011592 stem=DROSOPHILA_ERCEPEAE line_no=305598
+Dercepeae_M00000018884 -          p450                 PF00067.28   5.5e-76  256.4   0.0   6.9e-76  256.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013594 stem=DROSOPHILA_ERCEPEAE line_no=364239
+Dercepeae_M00000002103 -          p450                 PF00067.28     4e-75  253.5   1.5   4.5e-75  253.4   1.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000001610 stem=DROSOPHILA_ERCEPEAE line_no=33075
+Dercepeae_M00000004938 -          p450                 PF00067.28   1.3e-73  248.5   0.0   1.6e-73  248.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003506 stem=DROSOPHILA_ERCEPEAE line_no=95603
+Dercepeae_M00000015366 -          p450                 PF00067.28   1.7e-73  248.2   0.0   1.9e-73  248.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011106 stem=DROSOPHILA_ERCEPEAE line_no=291960
+Dercepeae_M00000021676 -          p450                 PF00067.28   1.7e-73  248.2   0.0   2.5e-73  247.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000015560 stem=DROSOPHILA_ERCEPEAE line_no=419654
+Dercepeae_M00000009448 -          p450                 PF00067.28   2.1e-73  247.9   0.0   2.8e-73  247.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006751 stem=DROSOPHILA_ERCEPEAE line_no=178619
+Dercepeae_M00000019581 -          p450                 PF00067.28   3.8e-73  247.0   0.1   4.2e-73  246.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014126 stem=DROSOPHILA_ERCEPEAE line_no=377415
+Dercepeae_M00000017651 -          p450                 PF00067.28   4.2e-73  246.9   0.5   5.5e-73  246.5   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000012735 stem=DROSOPHILA_ERCEPEAE line_no=337640
+Dercepeae_M00000006623 -          p450                 PF00067.28   1.7e-72  244.8   0.0   2.2e-72  244.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004664 stem=DROSOPHILA_ERCEPEAE line_no=128146
+Dercepeae_M00000017652 -          p450                 PF00067.28   2.3e-71  241.1   0.0   3.1e-71  240.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012736 stem=DROSOPHILA_ERCEPEAE line_no=337657
+Dercepeae_M00000018874 -          p450                 PF00067.28   1.2e-70  238.7   0.0   1.5e-70  238.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013585 stem=DROSOPHILA_ERCEPEAE line_no=364129
+Dercepeae_M00000016035 -          p450                 PF00067.28   2.9e-69  234.2   0.0   3.6e-69  233.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011593 stem=DROSOPHILA_ERCEPEAE line_no=305624
+Dercepeae_M00000001860 -          p450                 PF00067.28   1.3e-68  232.1   0.1   1.5e-68  231.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001442 stem=DROSOPHILA_ERCEPEAE line_no=27839
+Dercepeae_M00000011691 -          p450                 PF00067.28   1.9e-68  231.5   0.0   2.4e-68  231.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008372 stem=DROSOPHILA_ERCEPEAE line_no=221805
+Dercepeae_M00000012435 -          p450                 PF00067.28   1.9e-68  231.5   0.0   2.3e-68  231.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008912 stem=DROSOPHILA_ERCEPEAE line_no=236851
+Dercepeae_M00000001857 -          p450                 PF00067.28   6.4e-68  229.8   0.1   6.8e-68  229.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001439 stem=DROSOPHILA_ERCEPEAE line_no=27804
+Dercepeae_M00000003867 -          p450                 PF00067.28   1.2e-67  228.9   0.0   1.5e-67  228.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002804 stem=DROSOPHILA_ERCEPEAE line_no=72606
+Dercepeae_M00000004758 -          p450                 PF00067.28   1.9e-66  224.9   0.0   2.3e-66  224.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003391 stem=DROSOPHILA_ERCEPEAE line_no=91692
+Dercepeae_M00000018183 -          p450                 PF00067.28   2.4e-63  214.7   0.1   1.1e-62  212.5   0.1   1.8   1   1   0   1   1   1   1 gene=gene-G00000013102 stem=DROSOPHILA_ERCEPEAE line_no=347854
+Dercepeae_M00000009516 -          p450                 PF00067.28   4.9e-62  210.4   0.0   6.4e-62  210.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006802 stem=DROSOPHILA_ERCEPEAE line_no=179745
+Dercepeae_M00000007125 -          p450                 PF00067.28   6.6e-61  206.7   0.0   8.8e-61  206.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005055 stem=DROSOPHILA_ERCEPEAE line_no=136433
+Dercepeae_M00000002174 -          p450                 PF00067.28   9.8e-59  199.5   0.0   1.2e-58  199.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001649 stem=DROSOPHILA_ERCEPEAE line_no=34579
+Dercepeae_M00000011694 -          p450                 PF00067.28   1.6e-58  198.8   0.0     2e-58  198.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008374 stem=DROSOPHILA_ERCEPEAE line_no=221873
+Dercepeae_M00000011695 -          p450                 PF00067.28   1.6e-58  198.8   0.0     2e-58  198.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008375 stem=DROSOPHILA_ERCEPEAE line_no=221896
+Dercepeae_M00000011692 -          p450                 PF00067.28   4.2e-56  190.8   0.0   5.3e-56  190.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008373 stem=DROSOPHILA_ERCEPEAE line_no=221831
+Dercepeae_M00000011693 -          p450                 PF00067.28     2e-55  188.6   0.0   2.7e-55  188.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008374 stem=DROSOPHILA_ERCEPEAE line_no=221848
+Dercepeae_M00000021498 -          p450                 PF00067.28   6.5e-51  173.7   0.0   6.9e-50  170.3   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000015435 stem=DROSOPHILA_ERCEPEAE line_no=416006
+Dercepeae_M00000008020 -          p450                 PF00067.28   1.3e-50  172.7   0.2   1.6e-50  172.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005695 stem=DROSOPHILA_ERCEPEAE line_no=152308
+Dercepeae_M00000015093 -          p450                 PF00067.28   1.9e-48  165.6   0.1     3e-48  164.9   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000010911 stem=DROSOPHILA_ERCEPEAE line_no=286905
+Dercepeae_M00000007124 -          p450                 PF00067.28   6.3e-25   88.0   0.0   8.4e-25   87.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005055 stem=DROSOPHILA_ERCEPEAE line_no=136414
+Dercepeae_M00000007123 -          p450                 PF00067.28   1.2e-19   70.6   0.0   1.3e-19   70.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005055 stem=DROSOPHILA_ERCEPEAE line_no=136401
+Dercepeae_M00000015365 -          p450                 PF00067.28   1.8e-18   66.8   0.0   1.8e-18   66.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011105 stem=DROSOPHILA_ERCEPEAE line_no=291956
+Dercepeae_M00000005280 -          p450                 PF00067.28   5.2e-14   52.0   4.0   4.5e-09   35.8   0.1   2.1   2   0   0   2   2   1   1 gene=gene-G00000003736 stem=DROSOPHILA_ERCEPEAE line_no=102377
+Dercepeae_M00000005281 -          p450                 PF00067.28   3.8e-12   45.9   0.0   5.1e-12   45.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000003737 stem=DROSOPHILA_ERCEPEAE line_no=102383
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_ERCEPEAE/proteome/DROSOPHILA_ERCEPEAE.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_ERCEPEAE/cypome/hmmer/DROSOPHILA_ERCEPEAE.tbl --domtblout /fly-data/DROSOPHILA_ERCEPEAE/cypome/hmmer/DROSOPHILA_ERCEPEAE.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_ERCEPEAE/proteome/DROSOPHILA_ERCEPEAE.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:42 2026
+# [ok]

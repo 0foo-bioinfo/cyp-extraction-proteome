@@ -1,0 +1,117 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dtanythrix_M00000020485 -          p450                 PF00067.28  7.5e-203  674.6   1.4  1.9e-105  353.4   0.4   2.2   2   0   0   2   2   2   2 gene=gene-G00000014328 stem=DROSOPHILA_TANYTHRIX line_no=415251
+Dtanythrix_M00000017578 -          p450                 PF00067.28  3.6e-183  609.7   2.2     6e-91  305.6   0.3   2.1   2   0   0   2   2   2   2 gene=gene-G00000012244 stem=DROSOPHILA_TANYTHRIX line_no=355990
+Dtanythrix_M00000018312 -          p450                 PF00067.28  1.9e-167  557.8   0.5   1.6e-83  281.1   0.0   2.8   3   0   0   3   3   2   2 gene=gene-G00000012743 stem=DROSOPHILA_TANYTHRIX line_no=370981
+Dtanythrix_M00000016211 -          p450                 PF00067.28  1.4e-157  525.3  19.2     4e-83  279.8   6.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000011304 stem=DROSOPHILA_TANYTHRIX line_no=328724
+Dtanythrix_M00000015740 -          p450                 PF00067.28  1.7e-155  518.4  10.8   1.7e-78  264.6   2.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000011029 stem=DROSOPHILA_TANYTHRIX line_no=316674
+Dtanythrix_M00000016225 -          p450                 PF00067.28  2.2e-115  386.2   0.5    3e-115  385.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011317 stem=DROSOPHILA_TANYTHRIX line_no=328944
+Dtanythrix_M00000006378 -          p450                 PF00067.28  1.7e-114  383.3   0.6  1.9e-114  383.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004497 stem=DROSOPHILA_TANYTHRIX line_no=131371
+Dtanythrix_M00000016224 -          p450                 PF00067.28  2.1e-113  379.6   0.8    3e-113  379.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011316 stem=DROSOPHILA_TANYTHRIX line_no=328928
+Dtanythrix_M00000001005 -          p450                 PF00067.28  4.6e-112  375.2   0.2  6.2e-112  374.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000704 stem=DROSOPHILA_TANYTHRIX line_no=20720
+Dtanythrix_M00000006377 -          p450                 PF00067.28  4.7e-112  375.2   0.0  5.4e-112  375.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004497 stem=DROSOPHILA_TANYTHRIX line_no=131358
+Dtanythrix_M00000000100 -          p450                 PF00067.28  1.5e-109  366.9   0.1  1.9e-109  366.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000086 stem=DROSOPHILA_TANYTHRIX line_no=1218
+Dtanythrix_M00000001582 -          p450                 PF00067.28  8.9e-109  364.4   0.1  1.1e-108  364.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000001092 stem=DROSOPHILA_TANYTHRIX line_no=34400
+Dtanythrix_M00000008448 -          p450                 PF00067.28  3.8e-108  362.3   0.0  4.3e-108  362.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006006 stem=DROSOPHILA_TANYTHRIX line_no=169314
+Dtanythrix_M00000020472 -          p450                 PF00067.28  4.1e-106  355.6   0.8  4.7e-106  355.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014315 stem=DROSOPHILA_TANYTHRIX line_no=415153
+Dtanythrix_M00000020473 -          p450                 PF00067.28  4.1e-106  355.6   0.8  4.7e-106  355.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000014316 stem=DROSOPHILA_TANYTHRIX line_no=415163
+Dtanythrix_M00000020479 -          p450                 PF00067.28  4.3e-105  352.3   0.6  5.4e-105  351.9   0.1   1.4   2   0   0   2   2   1   1 gene=gene-G00000014322 stem=DROSOPHILA_TANYTHRIX line_no=415209
+Dtanythrix_M00000020475 -          p450                 PF00067.28  8.6e-105  351.3   0.6  1.1e-104  350.9   0.1   1.4   2   0   0   2   2   1   1 gene=gene-G00000014318 stem=DROSOPHILA_TANYTHRIX line_no=415182
+Dtanythrix_M00000020483 -          p450                 PF00067.28  1.7e-104  350.3   0.1  2.4e-104  349.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014326 stem=DROSOPHILA_TANYTHRIX line_no=415237
+Dtanythrix_M00000020480 -          p450                 PF00067.28  4.8e-104  348.8   0.1  6.5e-104  348.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014323 stem=DROSOPHILA_TANYTHRIX line_no=415216
+Dtanythrix_M00000020484 -          p450                 PF00067.28  1.3e-103  347.4   0.1  1.5e-103  347.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014327 stem=DROSOPHILA_TANYTHRIX line_no=415244
+Dtanythrix_M00000006343 -          p450                 PF00067.28  1.4e-103  347.3   0.2  1.7e-103  347.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004470 stem=DROSOPHILA_TANYTHRIX line_no=130825
+Dtanythrix_M00000020477 -          p450                 PF00067.28  1.9e-103  346.8   0.7  2.1e-103  346.7   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000014320 stem=DROSOPHILA_TANYTHRIX line_no=415195
+Dtanythrix_M00000020482 -          p450                 PF00067.28  2.2e-103  346.6   1.0  2.3e-103  346.6   0.2   1.4   2   0   0   2   2   1   1 gene=gene-G00000014325 stem=DROSOPHILA_TANYTHRIX line_no=415230
+Dtanythrix_M00000020368 -          p450                 PF00067.28  1.8e-101  340.3   0.1  2.4e-101  339.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014241 stem=DROSOPHILA_TANYTHRIX line_no=413457
+Dtanythrix_M00000001004 -          p450                 PF00067.28  6.1e-101  338.6   0.3   6.7e-99  331.8   0.3   2.0   1   1   0   1   1   1   1 gene=gene-G00000000703 stem=DROSOPHILA_TANYTHRIX line_no=20710
+Dtanythrix_M00000001818 -          p450                 PF00067.28   6.1e-99  332.0   0.0   7.4e-99  331.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001262 stem=DROSOPHILA_TANYTHRIX line_no=38888
+Dtanythrix_M00000001244 -          p450                 PF00067.28   7.7e-97  325.1   0.3   9.2e-97  324.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000846 stem=DROSOPHILA_TANYTHRIX line_no=28346
+Dtanythrix_M00000020486 -          p450                 PF00067.28     3e-96  323.1   0.0   3.5e-96  322.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014328 stem=DROSOPHILA_TANYTHRIX line_no=415263
+Dtanythrix_M00000004048 -          p450                 PF00067.28   5.5e-96  322.2   0.4   7.5e-96  321.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002846 stem=DROSOPHILA_TANYTHRIX line_no=83045
+Dtanythrix_M00000001927 -          p450                 PF00067.28   1.8e-95  320.5   0.3     4e-64  217.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001332 stem=DROSOPHILA_TANYTHRIX line_no=41234
+Dtanythrix_M00000000055 -          p450                 PF00067.28   1.9e-95  320.5   0.1   2.5e-95  320.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000051 stem=DROSOPHILA_TANYTHRIX line_no=471
+Dtanythrix_M00000004047 -          p450                 PF00067.28   2.2e-95  320.2   0.4     3e-95  319.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002845 stem=DROSOPHILA_TANYTHRIX line_no=83035
+Dtanythrix_M00000004046 -          p450                 PF00067.28   2.4e-95  320.1   0.7   2.8e-95  319.9   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002844 stem=DROSOPHILA_TANYTHRIX line_no=83025
+Dtanythrix_M00000016989 -          p450                 PF00067.28   5.1e-95  319.0   1.2   6.1e-95  318.8   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011843 stem=DROSOPHILA_TANYTHRIX line_no=344730
+Dtanythrix_M00000011660 -          p450                 PF00067.28   1.5e-94  317.5   0.2   1.7e-94  317.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008238 stem=DROSOPHILA_TANYTHRIX line_no=233284
+Dtanythrix_M00000000051 -          p450                 PF00067.28   1.6e-94  317.4   0.0   1.9e-94  317.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000047 stem=DROSOPHILA_TANYTHRIX line_no=385
+Dtanythrix_M00000000053 -          p450                 PF00067.28   5.6e-94  315.6   0.0   6.9e-94  315.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000049 stem=DROSOPHILA_TANYTHRIX line_no=420
+Dtanythrix_M00000016990 -          p450                 PF00067.28     8e-94  315.1   0.8   9.8e-94  314.8   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011843 stem=DROSOPHILA_TANYTHRIX line_no=344749
+Dtanythrix_M00000004050 -          p450                 PF00067.28   2.8e-93  313.3   0.4   3.7e-93  312.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002848 stem=DROSOPHILA_TANYTHRIX line_no=83065
+Dtanythrix_M00000004052 -          p450                 PF00067.28   6.5e-93  312.1   0.2   7.3e-93  311.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002850 stem=DROSOPHILA_TANYTHRIX line_no=83088
+Dtanythrix_M00000004049 -          p450                 PF00067.28   2.1e-92  310.4   0.5   2.4e-92  310.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002847 stem=DROSOPHILA_TANYTHRIX line_no=83055
+Dtanythrix_M00000000503 -          p450                 PF00067.28   2.2e-92  310.4   0.0   2.6e-92  310.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000378 stem=DROSOPHILA_TANYTHRIX line_no=8844
+Dtanythrix_M00000007594 -          p450                 PF00067.28   5.6e-92  309.0   0.0   1.1e-91  308.1   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000005397 stem=DROSOPHILA_TANYTHRIX line_no=152776
+Dtanythrix_M00000011989 -          p450                 PF00067.28   1.6e-91  307.5   0.1     2e-91  307.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008474 stem=DROSOPHILA_TANYTHRIX line_no=239766
+Dtanythrix_M00000005640 -          p450                 PF00067.28   6.6e-91  305.5   0.0   8.8e-91  305.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003984 stem=DROSOPHILA_TANYTHRIX line_no=114504
+Dtanythrix_M00000018967 -          p450                 PF00067.28   1.4e-90  304.4   0.1   1.9e-90  304.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013193 stem=DROSOPHILA_TANYTHRIX line_no=386154
+Dtanythrix_M00000000929 -          p450                 PF00067.28   3.2e-88  296.6   1.1   4.1e-88  296.3   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000669 stem=DROSOPHILA_TANYTHRIX line_no=18282
+Dtanythrix_M00000012680 -          p450                 PF00067.28   6.7e-87  292.3   0.5   7.6e-87  292.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008987 stem=DROSOPHILA_TANYTHRIX line_no=251147
+Dtanythrix_M00000001581 -          p450                 PF00067.28   6.9e-87  292.2   0.0   8.8e-87  291.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001091 stem=DROSOPHILA_TANYTHRIX line_no=34386
+Dtanythrix_M00000000054 -          p450                 PF00067.28   8.1e-87  292.0   0.1   9.8e-87  291.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000050 stem=DROSOPHILA_TANYTHRIX line_no=439
+Dtanythrix_M00000004358 -          p450                 PF00067.28   3.3e-86  290.0   0.1   4.3e-86  289.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003068 stem=DROSOPHILA_TANYTHRIX line_no=89496
+Dtanythrix_M00000000141 -          p450                 PF00067.28   7.3e-86  288.9   5.0   8.4e-86  288.7   5.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000121 stem=DROSOPHILA_TANYTHRIX line_no=1838
+Dtanythrix_M00000004051 -          p450                 PF00067.28   1.2e-85  288.2   0.5   1.4e-85  287.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002849 stem=DROSOPHILA_TANYTHRIX line_no=83075
+Dtanythrix_M00000009893 -          p450                 PF00067.28   1.2e-85  288.2   2.5   1.4e-85  287.9   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006993 stem=DROSOPHILA_TANYTHRIX line_no=198164
+Dtanythrix_M00000011121 -          p450                 PF00067.28   1.4e-85  287.9   0.0   1.6e-85  287.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007830 stem=DROSOPHILA_TANYTHRIX line_no=223968
+Dtanythrix_M00000004357 -          p450                 PF00067.28   7.2e-85  285.6   0.0   9.4e-85  285.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003067 stem=DROSOPHILA_TANYTHRIX line_no=89482
+Dtanythrix_M00000016210 -          p450                 PF00067.28   4.1e-84  283.1   6.5     5e-84  282.8   6.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011304 stem=DROSOPHILA_TANYTHRIX line_no=328708
+Dtanythrix_M00000009892 -          p450                 PF00067.28   6.3e-84  282.5   2.8   7.5e-84  282.2   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000006992 stem=DROSOPHILA_TANYTHRIX line_no=198147
+Dtanythrix_M00000005596 -          p450                 PF00067.28   2.4e-83  280.6   0.1   2.8e-83  280.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003950 stem=DROSOPHILA_TANYTHRIX line_no=113956
+Dtanythrix_M00000001683 -          p450                 PF00067.28   7.4e-83  278.9   0.1     9e-83  278.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001172 stem=DROSOPHILA_TANYTHRIX line_no=36135
+Dtanythrix_M00000004356 -          p450                 PF00067.28   2.3e-82  277.3   0.0   2.9e-82  277.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003066 stem=DROSOPHILA_TANYTHRIX line_no=89471
+Dtanythrix_M00000017469 -          p450                 PF00067.28   7.3e-82  275.7   0.1   8.6e-82  275.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012172 stem=DROSOPHILA_TANYTHRIX line_no=353428
+Dtanythrix_M00000016212 -          p450                 PF00067.28   1.1e-81  275.1   6.5   1.4e-81  274.7   6.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000011305 stem=DROSOPHILA_TANYTHRIX line_no=328743
+Dtanythrix_M00000015741 -          p450                 PF00067.28   1.2e-81  275.0   2.0   1.3e-81  274.8   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011029 stem=DROSOPHILA_TANYTHRIX line_no=316726
+Dtanythrix_M00000009929 -          p450                 PF00067.28     2e-81  274.2   0.0   2.7e-81  273.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007017 stem=DROSOPHILA_TANYTHRIX line_no=199157
+Dtanythrix_M00000015192 -          p450                 PF00067.28   1.4e-80  271.4   0.0   1.7e-80  271.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010698 stem=DROSOPHILA_TANYTHRIX line_no=302672
+Dtanythrix_M00000004053 -          p450                 PF00067.28   3.4e-80  270.2   0.1   4.6e-68  230.2   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000002851 stem=DROSOPHILA_TANYTHRIX line_no=83098
+Dtanythrix_M00000003608 -          p450                 PF00067.28   1.8e-76  257.9   7.3   2.1e-76  257.7   7.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002541 stem=DROSOPHILA_TANYTHRIX line_no=74232
+Dtanythrix_M00000009470 -          p450                 PF00067.28   3.1e-76  257.1   0.0   3.5e-67  227.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000006712 stem=DROSOPHILA_TANYTHRIX line_no=189590
+Dtanythrix_M00000010921 -          p450                 PF00067.28   4.1e-76  256.7   0.0   4.9e-76  256.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007686 stem=DROSOPHILA_TANYTHRIX line_no=219960
+Dtanythrix_M00000016209 -          p450                 PF00067.28   6.1e-76  256.1   4.3   7.8e-76  255.8   4.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011303 stem=DROSOPHILA_TANYTHRIX line_no=328695
+Dtanythrix_M00000003470 -          p450                 PF00067.28   1.4e-75  255.0   0.2   1.5e-75  254.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002446 stem=DROSOPHILA_TANYTHRIX line_no=71909
+Dtanythrix_M00000014120 -          p450                 PF00067.28   4.3e-75  253.4   0.1   4.9e-75  253.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009947 stem=DROSOPHILA_TANYTHRIX line_no=281623
+Dtanythrix_M00000016007 -          p450                 PF00067.28   1.1e-74  252.0   0.0   1.4e-74  251.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011188 stem=DROSOPHILA_TANYTHRIX line_no=323146
+Dtanythrix_M00000001240 -          p450                 PF00067.28   3.1e-74  250.5   0.4   3.8e-74  250.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000842 stem=DROSOPHILA_TANYTHRIX line_no=28260
+Dtanythrix_M00000011416 -          p450                 PF00067.28     4e-74  250.2   0.0     5e-74  249.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008056 stem=DROSOPHILA_TANYTHRIX line_no=228696
+Dtanythrix_M00000007997 -          p450                 PF00067.28   5.8e-74  249.6   0.2   8.3e-74  249.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000005695 stem=DROSOPHILA_TANYTHRIX line_no=160435
+Dtanythrix_M00000020471 -          p450                 PF00067.28   8.4e-74  249.1   1.2   1.1e-73  248.8   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014314 stem=DROSOPHILA_TANYTHRIX line_no=415145
+Dtanythrix_M00000017650 -          p450                 PF00067.28   3.3e-72  243.8   0.3   4.6e-72  243.4   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000012275 stem=DROSOPHILA_TANYTHRIX line_no=357774
+Dtanythrix_M00000017595 -          p450                 PF00067.28   2.2e-71  241.1   0.0   3.2e-62  210.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012255 stem=DROSOPHILA_TANYTHRIX line_no=356227
+Dtanythrix_M00000009423 -          p450                 PF00067.28   4.8e-71  240.0   0.2   5.9e-71  239.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006679 stem=DROSOPHILA_TANYTHRIX line_no=188738
+Dtanythrix_M00000006892 -          p450                 PF00067.28   7.4e-71  239.4   0.0     1e-70  238.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004889 stem=DROSOPHILA_TANYTHRIX line_no=140153
+Dtanythrix_M00000006893 -          p450                 PF00067.28   7.4e-71  239.4   0.0     1e-70  238.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004889 stem=DROSOPHILA_TANYTHRIX line_no=140172
+Dtanythrix_M00000017408 -          p450                 PF00067.28   4.2e-70  236.9   4.2   5.5e-44  150.8   1.7   2.0   1   1   1   2   2   2   2 gene=gene-G00000012129 stem=DROSOPHILA_TANYTHRIX line_no=352456
+Dtanythrix_M00000000424 -          p450                 PF00067.28   9.5e-70  235.7   0.0   1.1e-69  235.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000321 stem=DROSOPHILA_TANYTHRIX line_no=6841
+Dtanythrix_M00000018881 -          p450                 PF00067.28     1e-69  235.6   0.0   1.2e-69  235.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013132 stem=DROSOPHILA_TANYTHRIX line_no=384405
+Dtanythrix_M00000018880 -          p450                 PF00067.28     1e-69  235.6   0.0   1.2e-69  235.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013131 stem=DROSOPHILA_TANYTHRIX line_no=384383
+Dtanythrix_M00000004354 -          p450                 PF00067.28   1.1e-69  235.6   0.0   1.3e-69  235.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003065 stem=DROSOPHILA_TANYTHRIX line_no=89438
+Dtanythrix_M00000004355 -          p450                 PF00067.28   1.1e-69  235.6   0.0   1.3e-69  235.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003065 stem=DROSOPHILA_TANYTHRIX line_no=89454
+Dtanythrix_M00000002772 -          p450                 PF00067.28   1.1e-66  225.6   0.0   1.4e-66  225.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001901 stem=DROSOPHILA_TANYTHRIX line_no=59456
+Dtanythrix_M00000019655 -          p450                 PF00067.28     4e-66  223.8   0.0   5.4e-66  223.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013713 stem=DROSOPHILA_TANYTHRIX line_no=399607
+Dtanythrix_M00000000587 -          p450                 PF00067.28   2.2e-65  221.3   0.0   2.7e-65  221.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000433 stem=DROSOPHILA_TANYTHRIX line_no=10605
+Dtanythrix_M00000002771 -          p450                 PF00067.28   3.5e-65  220.7   0.0   4.4e-65  220.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001900 stem=DROSOPHILA_TANYTHRIX line_no=59435
+Dtanythrix_M00000012393 -          p450                 PF00067.28     3e-61  207.7   0.0   3.9e-61  207.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008765 stem=DROSOPHILA_TANYTHRIX line_no=246337
+Dtanythrix_M00000000544 -          p450                 PF00067.28   1.3e-60  205.6   0.0   1.6e-60  205.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000402 stem=DROSOPHILA_TANYTHRIX line_no=9701
+Dtanythrix_M00000007778 -          p450                 PF00067.28     2e-57  195.1   3.6     3e-57  194.5   3.6   1.2   1   0   0   1   1   1   1 gene=gene-G00000005535 stem=DROSOPHILA_TANYTHRIX line_no=156154
+Dtanythrix_M00000009424 -          p450                 PF00067.28   4.4e-49  167.6   0.3   5.3e-49  167.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006679 stem=DROSOPHILA_TANYTHRIX line_no=188763
+Dtanythrix_M00000003112 -          p450                 PF00067.28   1.1e-48  166.2   1.2   6.9e-48  163.7   1.2   2.1   1   1   0   1   1   1   1 gene=gene-G00000002162 stem=DROSOPHILA_TANYTHRIX line_no=65543
+Dtanythrix_M00000012679 -          p450                 PF00067.28   7.9e-48  163.5   0.6   9.5e-48  163.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008986 stem=DROSOPHILA_TANYTHRIX line_no=251131
+Dtanythrix_M00000020478 -          p450                 PF00067.28   8.7e-48  163.3   2.3   1.4e-43  149.4   0.4   2.0   1   1   1   2   2   1   1 gene=gene-G00000014321 stem=DROSOPHILA_TANYTHRIX line_no=415202
+Dtanythrix_M00000020474 -          p450                 PF00067.28   6.2e-41  140.7   1.6   6.8e-41  140.6   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014317 stem=DROSOPHILA_TANYTHRIX line_no=415173
+Dtanythrix_M00000020481 -          p450                 PF00067.28   1.9e-36  125.9   1.1     5e-34  118.0   0.5   2.0   1   1   1   2   2   1   1 gene=gene-G00000014324 stem=DROSOPHILA_TANYTHRIX line_no=415223
+Dtanythrix_M00000017910 -          p450                 PF00067.28     1e-23   84.0   0.2   2.3e-13   49.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012444 stem=DROSOPHILA_TANYTHRIX line_no=363063
+Dtanythrix_M00000017580 -          p450                 PF00067.28   1.5e-20   73.6   0.0   1.7e-20   73.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012246 stem=DROSOPHILA_TANYTHRIX line_no=356012
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_TANYTHRIX/proteome/DROSOPHILA_TANYTHRIX.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_TANYTHRIX/cypome/hmmer/DROSOPHILA_TANYTHRIX.tbl --domtblout /fly-data/DROSOPHILA_TANYTHRIX/cypome/hmmer/DROSOPHILA_TANYTHRIX.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_TANYTHRIX/proteome/DROSOPHILA_TANYTHRIX.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:54 2026
+# [ok]

@@ -1,0 +1,127 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dvarians_M00000016888 -          p450                 PF00067.28    1e-209  697.2   2.5  2.6e-104  349.7   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000012620 stem=DROSOPHILA_VARIANS line_no=309329
+Dvarians_M00000016246 -          p450                 PF00067.28  6.2e-203  674.8   6.3  9.9e-105  351.1   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000012177 stem=DROSOPHILA_VARIANS line_no=294761
+Dvarians_M00000006415 -          p450                 PF00067.28  1.1e-184  614.6  13.4   6.7e-96  322.0   2.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000004861 stem=DROSOPHILA_VARIANS line_no=114616
+Dvarians_M00000016646 -          p450                 PF00067.28  9.8e-175  581.9   3.1   6.8e-87  292.3   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000012457 stem=DROSOPHILA_VARIANS line_no=303960
+Dvarians_M00000014225 -          p450                 PF00067.28  1.3e-170  568.3   0.2     1e-87  295.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010777 stem=DROSOPHILA_VARIANS line_no=251221
+Dvarians_M00000004282 -          p450                 PF00067.28  1.3e-147  492.4   0.0   1.2e-74  251.8   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000003155 stem=DROSOPHILA_VARIANS line_no=83401
+Dvarians_M00000004280 -          p450                 PF00067.28  1.9e-144  482.0   0.0   1.7e-71  241.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000003155 stem=DROSOPHILA_VARIANS line_no=83349
+Dvarians_M00000010225 -          p450                 PF00067.28  5.6e-122  407.9   0.0  6.3e-122  407.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007857 stem=DROSOPHILA_VARIANS line_no=180482
+Dvarians_M00000010224 -          p450                 PF00067.28    8e-121  404.1   0.0  9.2e-121  403.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007857 stem=DROSOPHILA_VARIANS line_no=180469
+Dvarians_M00000010801 -          p450                 PF00067.28  1.2e-115  387.0   0.0  1.4e-115  386.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008244 stem=DROSOPHILA_VARIANS line_no=193359
+Dvarians_M00000013786 -          p450                 PF00067.28  3.4e-115  385.6   0.6  4.7e-115  385.1   0.6   1.2   1   0   0   1   1   1   1 gene=gene-G00000010490 stem=DROSOPHILA_VARIANS line_no=241813
+Dvarians_M00000016887 -          p450                 PF00067.28  4.2e-110  368.8   0.2  5.1e-110  368.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012619 stem=DROSOPHILA_VARIANS line_no=309320
+Dvarians_M00000016886 -          p450                 PF00067.28  9.9e-108  361.0   0.2  1.2e-107  360.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012618 stem=DROSOPHILA_VARIANS line_no=309310
+Dvarians_M00000016890 -          p450                 PF00067.28  1.1e-107  360.8   0.1  1.2e-107  360.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012622 stem=DROSOPHILA_VARIANS line_no=309354
+Dvarians_M00000010261 -          p450                 PF00067.28  1.1e-107  360.8   0.0  1.4e-107  360.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007886 stem=DROSOPHILA_VARIANS line_no=181059
+Dvarians_M00000001112 -          p450                 PF00067.28  1.7e-107  360.2   0.2    2e-107  360.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000855 stem=DROSOPHILA_VARIANS line_no=18294
+Dvarians_M00000016245 -          p450                 PF00067.28    3e-107  359.4   0.0  3.6e-107  359.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012176 stem=DROSOPHILA_VARIANS line_no=294752
+Dvarians_M00000002889 -          p450                 PF00067.28    8e-107  358.0   0.0  9.2e-107  357.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002181 stem=DROSOPHILA_VARIANS line_no=52466
+Dvarians_M00000010800 -          p450                 PF00067.28  2.1e-106  356.6   0.0  2.6e-106  356.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008243 stem=DROSOPHILA_VARIANS line_no=193342
+Dvarians_M00000016244 -          p450                 PF00067.28  4.3e-106  355.5   1.4  5.6e-106  355.2   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012175 stem=DROSOPHILA_VARIANS line_no=294741
+Dvarians_M00000010802 -          p450                 PF00067.28  4.2e-105  352.3   0.8  5.2e-105  352.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000008245 stem=DROSOPHILA_VARIANS line_no=193378
+Dvarians_M00000002890 -          p450                 PF00067.28  4.7e-104  348.8   0.0  5.7e-104  348.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002181 stem=DROSOPHILA_VARIANS line_no=52494
+Dvarians_M00000021818 -          p450                 PF00067.28    2e-103  346.8   0.0  2.5e-103  346.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016346 stem=DROSOPHILA_VARIANS line_no=396639
+Dvarians_M00000016894 -          p450                 PF00067.28  2.2e-103  346.6   0.1  2.5e-103  346.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012626 stem=DROSOPHILA_VARIANS line_no=309399
+Dvarians_M00000016889 -          p450                 PF00067.28  8.1e-103  344.8   1.2  1.1e-102  344.4   1.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000012621 stem=DROSOPHILA_VARIANS line_no=309345
+Dvarians_M00000016891 -          p450                 PF00067.28  3.5e-102  342.7   0.4  4.6e-102  342.3   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012623 stem=DROSOPHILA_VARIANS line_no=309365
+Dvarians_M00000000999 -          p450                 PF00067.28  6.8e-100  335.1   0.0   8.8e-67  226.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000768 stem=DROSOPHILA_VARIANS line_no=16594
+Dvarians_M00000001000 -          p450                 PF00067.28  6.8e-100  335.1   0.0   8.8e-67  226.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000768 stem=DROSOPHILA_VARIANS line_no=16622
+Dvarians_M00000020656 -          p450                 PF00067.28   1.7e-98  330.5   0.2   2.4e-98  330.0   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000015472 stem=DROSOPHILA_VARIANS line_no=374951
+Dvarians_M00000016892 -          p450                 PF00067.28     3e-98  329.7   0.1   3.3e-98  329.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012624 stem=DROSOPHILA_VARIANS line_no=309376
+Dvarians_M00000008951 -          p450                 PF00067.28   3.3e-98  329.6   0.1   4.1e-98  329.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006843 stem=DROSOPHILA_VARIANS line_no=161800
+Dvarians_M00000016247 -          p450                 PF00067.28   2.7e-97  326.5   2.4   3.2e-97  326.3   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012178 stem=DROSOPHILA_VARIANS line_no=294773
+Dvarians_M00000016895 -          p450                 PF00067.28   2.9e-97  326.5   0.0   3.5e-97  326.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012627 stem=DROSOPHILA_VARIANS line_no=309410
+Dvarians_M00000016226 -          p450                 PF00067.28   1.2e-94  317.9   0.0   1.4e-94  317.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012159 stem=DROSOPHILA_VARIANS line_no=294475
+Dvarians_M00000020140 -          p450                 PF00067.28   1.3e-94  317.7   0.0   1.5e-94  317.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015069 stem=DROSOPHILA_VARIANS line_no=366395
+Dvarians_M00000016225 -          p450                 PF00067.28     2e-94  317.1   0.0   2.4e-94  316.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012158 stem=DROSOPHILA_VARIANS line_no=294453
+Dvarians_M00000011957 -          p450                 PF00067.28   7.9e-94  315.1   0.0   8.9e-94  315.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009090 stem=DROSOPHILA_VARIANS line_no=217076
+Dvarians_M00000011764 -          p450                 PF00067.28   2.8e-93  313.3   0.0   3.3e-93  313.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008975 stem=DROSOPHILA_VARIANS line_no=210816
+Dvarians_M00000016223 -          p450                 PF00067.28   1.1e-92  311.3   0.1   1.5e-92  310.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012156 stem=DROSOPHILA_VARIANS line_no=294394
+Dvarians_M00000017682 -          p450                 PF00067.28   1.2e-92  311.2   0.0   1.4e-92  311.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013218 stem=DROSOPHILA_VARIANS line_no=324768
+Dvarians_M00000020192 -          p450                 PF00067.28   4.6e-90  302.7   0.1   5.9e-90  302.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015110 stem=DROSOPHILA_VARIANS line_no=367397
+Dvarians_M00000002530 -          p450                 PF00067.28   7.5e-89  298.7   0.3     1e-88  298.3   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000001918 stem=DROSOPHILA_VARIANS line_no=45588
+Dvarians_M00000014226 -          p450                 PF00067.28   5.5e-87  292.6   0.0   6.8e-87  292.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010778 stem=DROSOPHILA_VARIANS line_no=251244
+Dvarians_M00000013724 -          p450                 PF00067.28   1.3e-86  291.4   0.2   1.7e-86  291.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010454 stem=DROSOPHILA_VARIANS line_no=239935
+Dvarians_M00000009534 -          p450                 PF00067.28     3e-85  286.9   0.0   3.5e-85  286.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007281 stem=DROSOPHILA_VARIANS line_no=172894
+Dvarians_M00000001655 -          p450                 PF00067.28   3.1e-85  286.8   0.0     4e-85  286.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001234 stem=DROSOPHILA_VARIANS line_no=29121
+Dvarians_M00000001654 -          p450                 PF00067.28   8.7e-85  285.3   0.0   1.2e-84  284.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001233 stem=DROSOPHILA_VARIANS line_no=29103
+Dvarians_M00000001111 -          p450                 PF00067.28   6.6e-84  282.4   0.0   1.1e-59  202.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000854 stem=DROSOPHILA_VARIANS line_no=18280
+Dvarians_M00000016035 -          p450                 PF00067.28     8e-84  282.1   0.4   1.1e-83  281.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012016 stem=DROSOPHILA_VARIANS line_no=290441
+Dvarians_M00000003809 -          p450                 PF00067.28   1.9e-83  280.9   0.0   2.2e-83  280.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002820 stem=DROSOPHILA_VARIANS line_no=71037
+Dvarians_M00000005036 -          p450                 PF00067.28   3.6e-83  280.0   5.0   4.5e-83  279.7   5.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003748 stem=DROSOPHILA_VARIANS line_no=97842
+Dvarians_M00000007682 -          p450                 PF00067.28   5.1e-82  276.2   0.0     6e-82  276.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005866 stem=DROSOPHILA_VARIANS line_no=138074
+Dvarians_M00000015184 -          p450                 PF00067.28   9.4e-82  275.3   1.2   1.1e-81  275.1   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011442 stem=DROSOPHILA_VARIANS line_no=272653
+Dvarians_M00000002531 -          p450                 PF00067.28   4.7e-81  273.0   0.1   6.9e-81  272.5   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000001919 stem=DROSOPHILA_VARIANS line_no=45603
+Dvarians_M00000020796 -          p450                 PF00067.28   2.8e-80  270.5   0.0   4.2e-80  269.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000015571 stem=DROSOPHILA_VARIANS line_no=378106
+Dvarians_M00000014679 -          p450                 PF00067.28   7.6e-80  269.0   6.8   8.6e-80  268.9   6.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011101 stem=DROSOPHILA_VARIANS line_no=260144
+Dvarians_M00000016224 -          p450                 PF00067.28   2.1e-79  267.6   0.0   2.6e-79  267.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012157 stem=DROSOPHILA_VARIANS line_no=294421
+Dvarians_M00000016893 -          p450                 PF00067.28   6.5e-79  266.0   0.0   8.8e-79  265.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012625 stem=DROSOPHILA_VARIANS line_no=309387
+Dvarians_M00000014680 -          p450                 PF00067.28   7.4e-79  265.8   3.8     9e-79  265.5   3.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011102 stem=DROSOPHILA_VARIANS line_no=260161
+Dvarians_M00000006422 -          p450                 PF00067.28   1.3e-78  265.0   0.0   1.6e-78  264.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004867 stem=DROSOPHILA_VARIANS line_no=114753
+Dvarians_M00000004299 -          p450                 PF00067.28   2.5e-78  264.0   0.0   3.1e-78  263.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003170 stem=DROSOPHILA_VARIANS line_no=83640
+Dvarians_M00000006421 -          p450                 PF00067.28   2.7e-78  263.9   0.1   3.1e-78  263.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004866 stem=DROSOPHILA_VARIANS line_no=114733
+Dvarians_M00000015884 -          p450                 PF00067.28   4.4e-78  263.2   0.0   5.2e-78  263.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011904 stem=DROSOPHILA_VARIANS line_no=287867
+Dvarians_M00000002529 -          p450                 PF00067.28   1.4e-77  261.6   1.4     2e-75  254.4   1.4   2.1   1   1   0   1   1   1   1 gene=gene-G00000001917 stem=DROSOPHILA_VARIANS line_no=45573
+Dvarians_M00000014681 -          p450                 PF00067.28   2.1e-77  261.0   3.3   2.5e-77  260.7   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011103 stem=DROSOPHILA_VARIANS line_no=260177
+Dvarians_M00000006423 -          p450                 PF00067.28   2.5e-77  260.7   0.1     3e-77  260.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004868 stem=DROSOPHILA_VARIANS line_no=114772
+Dvarians_M00000016644 -          p450                 PF00067.28   4.2e-77  260.0   0.8   4.7e-77  259.8   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012455 stem=DROSOPHILA_VARIANS line_no=303905
+Dvarians_M00000016642 -          p450                 PF00067.28   6.9e-77  259.3   0.9   7.8e-77  259.1   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000012453 stem=DROSOPHILA_VARIANS line_no=303851
+Dvarians_M00000009662 -          p450                 PF00067.28   7.6e-77  259.1   0.1   8.7e-77  258.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007380 stem=DROSOPHILA_VARIANS line_no=175040
+Dvarians_M00000016645 -          p450                 PF00067.28   2.7e-76  257.3   1.2   3.3e-76  257.0   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012456 stem=DROSOPHILA_VARIANS line_no=303932
+Dvarians_M00000003350 -          p450                 PF00067.28   2.9e-76  257.2   0.2   3.8e-76  256.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002501 stem=DROSOPHILA_VARIANS line_no=61855
+Dvarians_M00000016421 -          p450                 PF00067.28   4.5e-76  256.6   0.1   5.1e-76  256.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012311 stem=DROSOPHILA_VARIANS line_no=298389
+Dvarians_M00000013879 -          p450                 PF00067.28   1.8e-75  254.6   0.0   2.6e-75  254.1   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000010542 stem=DROSOPHILA_VARIANS line_no=243641
+Dvarians_M00000016643 -          p450                 PF00067.28     2e-75  254.4   0.8   2.2e-75  254.3   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012454 stem=DROSOPHILA_VARIANS line_no=303878
+Dvarians_M00000000683 -          p450                 PF00067.28   5.4e-75  253.0   0.0   7.7e-75  252.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000519 stem=DROSOPHILA_VARIANS line_no=11583
+Dvarians_M00000004845 -          p450                 PF00067.28   6.4e-75  252.8   0.0   7.9e-75  252.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003605 stem=DROSOPHILA_VARIANS line_no=93682
+Dvarians_M00000012021 -          p450                 PF00067.28   6.7e-75  252.7   0.0   8.8e-75  252.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009134 stem=DROSOPHILA_VARIANS line_no=218183
+Dvarians_M00000001970 -          p450                 PF00067.28   8.8e-75  252.3   0.1   9.9e-75  252.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001484 stem=DROSOPHILA_VARIANS line_no=35520
+Dvarians_M00000013895 -          p450                 PF00067.28   6.5e-73  246.2   0.0   9.9e-73  245.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010555 stem=DROSOPHILA_VARIANS line_no=243975
+Dvarians_M00000019355 -          p450                 PF00067.28   4.1e-72  243.5   0.0   5.4e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014449 stem=DROSOPHILA_VARIANS line_no=352279
+Dvarians_M00000006424 -          p450                 PF00067.28   8.7e-72  242.5   0.0     1e-71  242.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004869 stem=DROSOPHILA_VARIANS line_no=114793
+Dvarians_M00000003351 -          p450                 PF00067.28   1.4e-71  241.7   0.0   1.9e-71  241.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002502 stem=DROSOPHILA_VARIANS line_no=61872
+Dvarians_M00000004283 -          p450                 PF00067.28   6.9e-71  239.5   0.1   8.3e-71  239.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003156 stem=DROSOPHILA_VARIANS line_no=83446
+Dvarians_M00000004284 -          p450                 PF00067.28   8.6e-71  239.2   0.1     1e-70  238.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003156 stem=DROSOPHILA_VARIANS line_no=83469
+Dvarians_M00000005494 -          p450                 PF00067.28   1.4e-70  238.5   0.0   1.7e-70  238.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004101 stem=DROSOPHILA_VARIANS line_no=106707
+Dvarians_M00000014224 -          p450                 PF00067.28   7.4e-70  236.1   0.0   9.4e-70  235.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010776 stem=DROSOPHILA_VARIANS line_no=251212
+Dvarians_M00000016885 -          p450                 PF00067.28   1.3e-69  235.3   0.1   1.6e-69  235.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012617 stem=DROSOPHILA_VARIANS line_no=309302
+Dvarians_M00000004278 -          p450                 PF00067.28   2.5e-69  234.4   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003153 stem=DROSOPHILA_VARIANS line_no=83304
+Dvarians_M00000009660 -          p450                 PF00067.28   4.8e-69  233.4   0.0     6e-69  233.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007378 stem=DROSOPHILA_VARIANS line_no=175002
+Dvarians_M00000004846 -          p450                 PF00067.28   1.2e-68  232.2   0.0   1.5e-68  231.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003606 stem=DROSOPHILA_VARIANS line_no=93708
+Dvarians_M00000015514 -          p450                 PF00067.28   3.9e-68  230.4   0.0   4.6e-68  230.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011669 stem=DROSOPHILA_VARIANS line_no=279389
+Dvarians_M00000016420 -          p450                 PF00067.28   1.2e-64  218.9   0.1   3.4e-63  214.1   0.1   2.0   1   1   0   1   1   1   1 gene=gene-G00000012310 stem=DROSOPHILA_VARIANS line_no=298371
+Dvarians_M00000011958 -          p450                 PF00067.28   2.3e-64  218.0   0.1     3e-64  217.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000009091 stem=DROSOPHILA_VARIANS line_no=217091
+Dvarians_M00000004285 -          p450                 PF00067.28   3.1e-64  217.6   0.0   3.8e-64  217.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003157 stem=DROSOPHILA_VARIANS line_no=83493
+Dvarians_M00000009317 -          p450                 PF00067.28   7.3e-64  216.3   0.0   9.4e-64  216.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007100 stem=DROSOPHILA_VARIANS line_no=169306
+Dvarians_M00000003352 -          p450                 PF00067.28   1.5e-62  212.0   0.2   1.8e-62  211.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002503 stem=DROSOPHILA_VARIANS line_no=61891
+Dvarians_M00000002265 -          p450                 PF00067.28   2.3e-62  211.4   0.1   9.2e-62  209.4   0.1   1.8   1   1   0   1   1   1   1 gene=gene-G00000001706 stem=DROSOPHILA_VARIANS line_no=40804
+Dvarians_M00000019828 -          p450                 PF00067.28   1.2e-60  205.8   0.0   1.4e-60  205.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014843 stem=DROSOPHILA_VARIANS line_no=359871
+Dvarians_M00000004279 -          p450                 PF00067.28   2.6e-60  204.6   0.1   3.1e-60  204.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003154 stem=DROSOPHILA_VARIANS line_no=83328
+Dvarians_M00000016579 -          p450                 PF00067.28   4.1e-59  200.7   0.0   5.2e-59  200.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012415 stem=DROSOPHILA_VARIANS line_no=302467
+Dvarians_M00000009314 -          p450                 PF00067.28   1.1e-58  199.2   0.0   1.4e-58  198.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007098 stem=DROSOPHILA_VARIANS line_no=169235
+Dvarians_M00000009315 -          p450                 PF00067.28   1.1e-58  199.2   0.0   1.4e-58  198.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007099 stem=DROSOPHILA_VARIANS line_no=169258
+Dvarians_M00000000465 -          p450                 PF00067.28   6.8e-57  193.4   0.0   1.3e-56  192.4   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000000358 stem=DROSOPHILA_VARIANS line_no=7465
+Dvarians_M00000009316 -          p450                 PF00067.28   2.8e-55  188.0   0.0   3.8e-55  187.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007099 stem=DROSOPHILA_VARIANS line_no=169280
+Dvarians_M00000009318 -          p450                 PF00067.28     2e-52  178.6   0.0   2.4e-52  178.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007101 stem=DROSOPHILA_VARIANS line_no=169329
+Dvarians_M00000004281 -          p450                 PF00067.28   3.5e-52  177.8   0.0     4e-52  177.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003155 stem=DROSOPHILA_VARIANS line_no=83393
+Dvarians_M00000007344 -          p450                 PF00067.28     2e-49  168.7   0.1   3.8e-49  167.8   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000005595 stem=DROSOPHILA_VARIANS line_no=131570
+Dvarians_M00000020658 -          p450                 PF00067.28   3.3e-35  121.9   0.1     1e-34  120.3   0.0   1.6   1   1   1   2   2   1   1 gene=gene-G00000015474 stem=DROSOPHILA_VARIANS line_no=374970
+Dvarians_M00000019827 -          p450                 PF00067.28     1e-24   87.3   0.0   1.4e-24   86.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014843 stem=DROSOPHILA_VARIANS line_no=359852
+Dvarians_M00000009663 -          p450                 PF00067.28   9.7e-20   70.9   0.1   1.5e-19   70.3   0.1   1.3   1   0   0   1   1   1   1 gene=gene-G00000007381 stem=DROSOPHILA_VARIANS line_no=175060
+Dvarians_M00000019826 -          p450                 PF00067.28   1.4e-19   70.4   0.0   1.7e-19   70.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014843 stem=DROSOPHILA_VARIANS line_no=359839
+Dvarians_M00000004286 -          p450                 PF00067.28   1.1e-17   64.2   0.0   1.1e-17   64.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003158 stem=DROSOPHILA_VARIANS line_no=83517
+Dvarians_M00000016419 -          p450                 PF00067.28   3.7e-08   32.7   0.0   4.3e-08   32.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012310 stem=DROSOPHILA_VARIANS line_no=298357
+Dvarians_M00000004287 -          p450                 PF00067.28   6.7e-08   31.8   0.0     7e-08   31.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003159 stem=DROSOPHILA_VARIANS line_no=83526
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_VARIANS/proteome/DROSOPHILA_VARIANS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_VARIANS/cypome/hmmer/DROSOPHILA_VARIANS.tbl --domtblout /fly-data/DROSOPHILA_VARIANS/cypome/hmmer/DROSOPHILA_VARIANS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_VARIANS/proteome/DROSOPHILA_VARIANS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:08 2026
+# [ok]

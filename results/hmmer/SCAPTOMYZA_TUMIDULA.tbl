@@ -1,0 +1,100 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Stumidula_M00000003580 -          p450                 PF00067.28  1.3e-136  456.1   1.0   4.1e-98  329.2   0.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000002656 stem=SCAPTOMYZA_TUMIDULA line_no=70480
+Stumidula_M00000018568 -          p450                 PF00067.28  1.3e-116  390.2   0.3  1.5e-116  390.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013753 stem=SCAPTOMYZA_TUMIDULA line_no=362127
+Stumidula_M00000018567 -          p450                 PF00067.28  1.4e-115  386.8   0.1  1.6e-115  386.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013753 stem=SCAPTOMYZA_TUMIDULA line_no=362116
+Stumidula_M00000014972 -          p450                 PF00067.28  1.1e-110  370.6   0.5  1.4e-110  370.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011100 stem=SCAPTOMYZA_TUMIDULA line_no=292105
+Stumidula_M00000003579 -          p450                 PF00067.28  1.1e-110  370.6   0.2  1.4e-110  370.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002655 stem=SCAPTOMYZA_TUMIDULA line_no=70471
+Stumidula_M00000001937 -          p450                 PF00067.28  7.7e-110  367.8   0.1  9.6e-110  367.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000001407 stem=SCAPTOMYZA_TUMIDULA line_no=39454
+Stumidula_M00000018529 -          p450                 PF00067.28  1.7e-108  363.4   0.1    2e-108  363.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013722 stem=SCAPTOMYZA_TUMIDULA line_no=361525
+Stumidula_M00000004223 -          p450                 PF00067.28    1e-107  360.8   0.0  1.2e-107  360.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003134 stem=SCAPTOMYZA_TUMIDULA line_no=82839
+Stumidula_M00000014911 -          p450                 PF00067.28  1.2e-106  357.3   0.9  1.5e-106  357.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000011047 stem=SCAPTOMYZA_TUMIDULA line_no=291188
+Stumidula_M00000014904 -          p450                 PF00067.28  7.9e-106  354.6   0.8    9e-106  354.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011040 stem=SCAPTOMYZA_TUMIDULA line_no=291124
+Stumidula_M00000014903 -          p450                 PF00067.28  9.8e-104  347.7   0.3  1.1e-103  347.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011039 stem=SCAPTOMYZA_TUMIDULA line_no=291113
+Stumidula_M00000014906 -          p450                 PF00067.28    3e-102  342.8   0.2    4e-102  342.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011042 stem=SCAPTOMYZA_TUMIDULA line_no=291144
+Stumidula_M00000013969 -          p450                 PF00067.28  5.5e-102  341.9   0.1  6.8e-102  341.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010353 stem=SCAPTOMYZA_TUMIDULA line_no=270341
+Stumidula_M00000016186 -          p450                 PF00067.28  6.7e-102  341.7   0.2  9.9e-102  341.1   0.0   1.3   2   0   0   2   2   1   1 gene=gene-G00000011969 stem=SCAPTOMYZA_TUMIDULA line_no=316093
+Stumidula_M00000014905 -          p450                 PF00067.28  1.4e-101  340.6   0.0  1.7e-101  340.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011041 stem=SCAPTOMYZA_TUMIDULA line_no=291135
+Stumidula_M00000014930 -          p450                 PF00067.28  2.1e-101  340.0   0.1  2.9e-101  339.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011064 stem=SCAPTOMYZA_TUMIDULA line_no=291520
+Stumidula_M00000008537 -          p450                 PF00067.28  3.4e-101  339.3   1.1  4.1e-101  339.1   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006317 stem=SCAPTOMYZA_TUMIDULA line_no=167633
+Stumidula_M00000007048 -          p450                 PF00067.28  1.2e-100  337.5   0.0  1.4e-100  337.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005238 stem=SCAPTOMYZA_TUMIDULA line_no=137199
+Stumidula_M00000014907 -          p450                 PF00067.28  4.1e-100  335.8   0.2  5.3e-100  335.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011043 stem=SCAPTOMYZA_TUMIDULA line_no=291154
+Stumidula_M00000014908 -          p450                 PF00067.28  4.1e-100  335.8   0.2  5.3e-100  335.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011044 stem=SCAPTOMYZA_TUMIDULA line_no=291163
+Stumidula_M00000014909 -          p450                 PF00067.28   1.5e-98  330.6   0.2   1.7e-98  330.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011045 stem=SCAPTOMYZA_TUMIDULA line_no=291170
+Stumidula_M00000003436 -          p450                 PF00067.28   1.6e-98  330.6   1.1   2.6e-98  329.8   1.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000002538 stem=SCAPTOMYZA_TUMIDULA line_no=67957
+Stumidula_M00000018331 -          p450                 PF00067.28   1.9e-98  330.3   0.1   2.2e-98  330.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013565 stem=SCAPTOMYZA_TUMIDULA line_no=358146
+Stumidula_M00000008423 -          p450                 PF00067.28   6.5e-98  328.5   2.9   8.2e-98  328.2   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000006258 stem=SCAPTOMYZA_TUMIDULA line_no=162529
+Stumidula_M00000014910 -          p450                 PF00067.28   8.7e-98  328.1   3.4   9.8e-98  327.9   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011046 stem=SCAPTOMYZA_TUMIDULA line_no=291180
+Stumidula_M00000008424 -          p450                 PF00067.28   4.9e-97  325.6   1.9   6.3e-97  325.3   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000006258 stem=SCAPTOMYZA_TUMIDULA line_no=162548
+Stumidula_M00000019222 -          p450                 PF00067.28   1.7e-96  323.8   0.2   1.1e-64  219.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014243 stem=SCAPTOMYZA_TUMIDULA line_no=374371
+Stumidula_M00000001494 -          p450                 PF00067.28   3.8e-95  319.4   0.0   4.8e-95  319.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001077 stem=SCAPTOMYZA_TUMIDULA line_no=30597
+Stumidula_M00000002681 -          p450                 PF00067.28   3.1e-94  316.4   0.4   3.5e-94  316.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001975 stem=SCAPTOMYZA_TUMIDULA line_no=53289
+Stumidula_M00000018811 -          p450                 PF00067.28   4.3e-94  315.9   0.1   9.5e-94  314.8   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000013928 stem=SCAPTOMYZA_TUMIDULA line_no=366595
+Stumidula_M00000007535 -          p450                 PF00067.28   3.8e-93  312.8   0.1   4.7e-93  312.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005601 stem=SCAPTOMYZA_TUMIDULA line_no=145698
+Stumidula_M00000014111 -          p450                 PF00067.28     6e-92  308.9   0.1   7.3e-92  308.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010459 stem=SCAPTOMYZA_TUMIDULA line_no=273489
+Stumidula_M00000014925 -          p450                 PF00067.28   7.9e-92  308.4   0.2   1.1e-91  308.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011060 stem=SCAPTOMYZA_TUMIDULA line_no=291440
+Stumidula_M00000014923 -          p450                 PF00067.28   1.6e-91  307.5   0.8   1.9e-91  307.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011058 stem=SCAPTOMYZA_TUMIDULA line_no=291386
+Stumidula_M00000017906 -          p450                 PF00067.28   1.9e-90  303.9   0.0   2.5e-90  303.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013237 stem=SCAPTOMYZA_TUMIDULA line_no=349854
+Stumidula_M00000014471 -          p450                 PF00067.28   2.1e-89  300.4   1.0   3.3e-89  299.8   1.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010731 stem=SCAPTOMYZA_TUMIDULA line_no=280613
+Stumidula_M00000001475 -          p450                 PF00067.28   3.1e-89  299.9   0.3   3.4e-89  299.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001062 stem=SCAPTOMYZA_TUMIDULA line_no=30217
+Stumidula_M00000014924 -          p450                 PF00067.28   1.3e-88  297.9   0.1   1.6e-88  297.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011059 stem=SCAPTOMYZA_TUMIDULA line_no=291408
+Stumidula_M00000010772 -          p450                 PF00067.28   4.3e-88  296.1   0.1   5.6e-88  295.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007954 stem=SCAPTOMYZA_TUMIDULA line_no=210889
+Stumidula_M00000015867 -          p450                 PF00067.28     2e-87  293.9   0.7   2.5e-87  293.6   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000011751 stem=SCAPTOMYZA_TUMIDULA line_no=309604
+Stumidula_M00000016148 -          p450                 PF00067.28   2.3e-87  293.7   0.1     3e-87  293.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011938 stem=SCAPTOMYZA_TUMIDULA line_no=315563
+Stumidula_M00000002933 -          p450                 PF00067.28   3.9e-87  293.0   2.4   4.5e-87  292.8   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002160 stem=SCAPTOMYZA_TUMIDULA line_no=57825
+Stumidula_M00000015016 -          p450                 PF00067.28   8.9e-87  291.8   1.8   1.1e-86  291.5   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011135 stem=SCAPTOMYZA_TUMIDULA line_no=292733
+Stumidula_M00000015017 -          p450                 PF00067.28   8.9e-87  291.8   1.8   1.1e-86  291.5   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011135 stem=SCAPTOMYZA_TUMIDULA line_no=292761
+Stumidula_M00000001936 -          p450                 PF00067.28   3.3e-86  289.9   0.0   3.9e-86  289.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001406 stem=SCAPTOMYZA_TUMIDULA line_no=39442
+Stumidula_M00000016441 -          p450                 PF00067.28   5.6e-86  289.2   0.0   7.2e-86  288.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012149 stem=SCAPTOMYZA_TUMIDULA line_no=321569
+Stumidula_M00000011276 -          p450                 PF00067.28   1.8e-85  287.5   0.0   2.1e-85  287.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008362 stem=SCAPTOMYZA_TUMIDULA line_no=219543
+Stumidula_M00000016442 -          p450                 PF00067.28     2e-85  287.3   0.0   2.5e-85  287.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012150 stem=SCAPTOMYZA_TUMIDULA line_no=321582
+Stumidula_M00000000614 -          p450                 PF00067.28   6.7e-85  285.6   0.0   7.6e-85  285.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000456 stem=SCAPTOMYZA_TUMIDULA line_no=11592
+Stumidula_M00000016979 -          p450                 PF00067.28   5.6e-84  282.6   0.1   6.8e-84  282.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012539 stem=SCAPTOMYZA_TUMIDULA line_no=332607
+Stumidula_M00000006048 -          p450                 PF00067.28   9.8e-84  281.8   0.0   1.4e-83  281.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004474 stem=SCAPTOMYZA_TUMIDULA line_no=120060
+Stumidula_M00000006047 -          p450                 PF00067.28   1.7e-83  281.0   0.0   2.3e-83  280.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004473 stem=SCAPTOMYZA_TUMIDULA line_no=120042
+Stumidula_M00000014751 -          p450                 PF00067.28   1.2e-82  278.2   0.0   1.5e-82  277.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010913 stem=SCAPTOMYZA_TUMIDULA line_no=288507
+Stumidula_M00000006081 -          p450                 PF00067.28   5.9e-82  275.9   4.1   7.3e-82  275.6   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004496 stem=SCAPTOMYZA_TUMIDULA line_no=121035
+Stumidula_M00000009743 -          p450                 PF00067.28   3.2e-80  270.2   0.0   4.2e-80  269.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007194 stem=SCAPTOMYZA_TUMIDULA line_no=190711
+Stumidula_M00000016440 -          p450                 PF00067.28   2.7e-79  267.1   0.0   3.2e-79  266.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012148 stem=SCAPTOMYZA_TUMIDULA line_no=321558
+Stumidula_M00000003432 -          p450                 PF00067.28   3.7e-77  260.1   0.0   4.3e-77  259.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002534 stem=SCAPTOMYZA_TUMIDULA line_no=67874
+Stumidula_M00000000314 -          p450                 PF00067.28   8.2e-77  259.0   0.3   9.9e-77  258.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000235 stem=SCAPTOMYZA_TUMIDULA line_no=5923
+Stumidula_M00000000307 -          p450                 PF00067.28   2.7e-76  257.2   0.1   3.3e-76  257.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000229 stem=SCAPTOMYZA_TUMIDULA line_no=5832
+Stumidula_M00000017830 -          p450                 PF00067.28   4.5e-76  256.5   2.3   7.4e-75  252.5   2.3   1.9   1   1   0   1   1   1   1 gene=gene-G00000013186 stem=SCAPTOMYZA_TUMIDULA line_no=347988
+Stumidula_M00000005690 -          p450                 PF00067.28   5.7e-76  256.2   0.0   6.4e-67  226.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004217 stem=SCAPTOMYZA_TUMIDULA line_no=112786
+Stumidula_M00000004431 -          p450                 PF00067.28   6.8e-76  255.9   0.5   8.6e-76  255.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003300 stem=SCAPTOMYZA_TUMIDULA line_no=86951
+Stumidula_M00000013504 -          p450                 PF00067.28   1.2e-75  255.2   4.6   1.4e-75  254.9   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009999 stem=SCAPTOMYZA_TUMIDULA line_no=262143
+Stumidula_M00000011567 -          p450                 PF00067.28   1.5e-75  254.8   0.3   1.7e-75  254.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008591 stem=SCAPTOMYZA_TUMIDULA line_no=225199
+Stumidula_M00000013636 -          p450                 PF00067.28   1.8e-75  254.5   0.3   2.2e-75  254.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010092 stem=SCAPTOMYZA_TUMIDULA line_no=264460
+Stumidula_M00000001252 -          p450                 PF00067.28   1.2e-74  251.8   0.9   1.5e-74  251.4   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000000894 stem=SCAPTOMYZA_TUMIDULA line_no=26361
+Stumidula_M00000004936 -          p450                 PF00067.28   4.5e-74  249.9   0.0   6.5e-74  249.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000003675 stem=SCAPTOMYZA_TUMIDULA line_no=96917
+Stumidula_M00000006489 -          p450                 PF00067.28   7.5e-74  249.2   0.0   9.5e-74  248.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004817 stem=SCAPTOMYZA_TUMIDULA line_no=127962
+Stumidula_M00000014902 -          p450                 PF00067.28   1.4e-73  248.3   1.5   1.8e-73  247.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011038 stem=SCAPTOMYZA_TUMIDULA line_no=291106
+Stumidula_M00000005646 -          p450                 PF00067.28   1.1e-72  245.4   0.0   1.3e-72  245.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004183 stem=SCAPTOMYZA_TUMIDULA line_no=111987
+Stumidula_M00000002517 -          p450                 PF00067.28   5.4e-72  243.1   0.0   7.2e-72  242.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001865 stem=SCAPTOMYZA_TUMIDULA line_no=49831
+Stumidula_M00000000822 -          p450                 PF00067.28   1.6e-71  241.5   0.3     2e-71  241.2   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000000577 stem=SCAPTOMYZA_TUMIDULA line_no=18176
+Stumidula_M00000014678 -          p450                 PF00067.28   9.1e-71  239.0   0.0   1.1e-70  238.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010863 stem=SCAPTOMYZA_TUMIDULA line_no=286936
+Stumidula_M00000000802 -          p450                 PF00067.28   1.2e-70  238.6   0.0   1.4e-70  238.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000562 stem=SCAPTOMYZA_TUMIDULA line_no=17759
+Stumidula_M00000014183 -          p450                 PF00067.28   5.9e-70  236.4   0.0   7.2e-70  236.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010514 stem=SCAPTOMYZA_TUMIDULA line_no=274863
+Stumidula_M00000016439 -          p450                 PF00067.28   1.6e-69  234.9   0.0   1.9e-69  234.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012147 stem=SCAPTOMYZA_TUMIDULA line_no=321545
+Stumidula_M00000009024 -          p450                 PF00067.28   1.5e-67  228.4   0.0   1.9e-67  228.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006665 stem=SCAPTOMYZA_TUMIDULA line_no=176723
+Stumidula_M00000015868 -          p450                 PF00067.28   3.6e-65  220.6   0.5   4.1e-65  220.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011752 stem=SCAPTOMYZA_TUMIDULA line_no=309629
+Stumidula_M00000010493 -          p450                 PF00067.28   1.1e-64  218.9   0.2   4.1e-54  184.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007746 stem=SCAPTOMYZA_TUMIDULA line_no=205925
+Stumidula_M00000018125 -          p450                 PF00067.28   1.8e-63  215.0   0.0   2.6e-63  214.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013400 stem=SCAPTOMYZA_TUMIDULA line_no=354170
+Stumidula_M00000012516 -          p450                 PF00067.28   9.3e-63  212.6   0.0   1.2e-62  212.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009294 stem=SCAPTOMYZA_TUMIDULA line_no=242183
+Stumidula_M00000009025 -          p450                 PF00067.28   4.5e-62  210.4   0.0   5.9e-62  210.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006666 stem=SCAPTOMYZA_TUMIDULA line_no=176745
+Stumidula_M00000014148 -          p450                 PF00067.28   1.9e-61  208.3   0.0   2.4e-61  207.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010482 stem=SCAPTOMYZA_TUMIDULA line_no=274281
+Stumidula_M00000018855 -          p450                 PF00067.28   1.3e-56  192.3   2.7   1.9e-56  191.8   2.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000013966 stem=SCAPTOMYZA_TUMIDULA line_no=367347
+Stumidula_M00000002680 -          p450                 PF00067.28   5.8e-53  180.3   0.1   6.9e-53  180.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001974 stem=SCAPTOMYZA_TUMIDULA line_no=53272
+Stumidula_M00000005647 -          p450                 PF00067.28   1.4e-50  172.5   0.0   1.7e-50  172.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004183 stem=SCAPTOMYZA_TUMIDULA line_no=112012
+Stumidula_M00000010936 -          p450                 PF00067.28   4.7e-49  167.4   0.6   6.4e-48  163.7   0.6   2.2   1   1   0   1   1   1   1 gene=gene-G00000008085 stem=SCAPTOMYZA_TUMIDULA line_no=213699
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/SCAPTOMYZA_TUMIDULA/proteome/SCAPTOMYZA_TUMIDULA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/SCAPTOMYZA_TUMIDULA/cypome/hmmer/SCAPTOMYZA_TUMIDULA.tbl --domtblout /fly-data/SCAPTOMYZA_TUMIDULA/cypome/hmmer/SCAPTOMYZA_TUMIDULA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/SCAPTOMYZA_TUMIDULA/proteome/SCAPTOMYZA_TUMIDULA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:31 2026
+# [ok]

@@ -1,0 +1,110 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dnigrodunni_M00000015992 -          p450                 PF00067.28  8.2e-155  516.1   0.0   4.3e-83  279.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012319 stem=DROSOPHILA_NIGRODUNNI line_no=289685
+Dnigrodunni_M00000007169 -          p450                 PF00067.28  1.7e-117  393.0   0.5  1.9e-117  392.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005481 stem=DROSOPHILA_NIGRODUNNI line_no=130156
+Dnigrodunni_M00000012949 -          p450                 PF00067.28  5.3e-116  388.1   3.7  2.9e-105  352.7   0.9   2.0   1   1   1   2   2   2   2 gene=gene-G00000009964 stem=DROSOPHILA_NIGRODUNNI line_no=232152
+Dnigrodunni_M00000012948 -          p450                 PF00067.28  1.2e-112  377.1   1.0  1.6e-112  376.6   1.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000009963 stem=DROSOPHILA_NIGRODUNNI line_no=232143
+Dnigrodunni_M00000012950 -          p450                 PF00067.28  1.3e-112  377.0   0.4  2.2e-112  376.2   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000009965 stem=DROSOPHILA_NIGRODUNNI line_no=232165
+Dnigrodunni_M00000015582 -          p450                 PF00067.28  1.4e-110  370.3   0.9  2.1e-110  369.7   0.9   1.2   1   0   0   1   1   1   1 gene=gene-G00000011987 stem=DROSOPHILA_NIGRODUNNI line_no=282064
+Dnigrodunni_M00000014932 -          p450                 PF00067.28  2.3e-109  366.2   0.5  2.6e-109  366.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011508 stem=DROSOPHILA_NIGRODUNNI line_no=269233
+Dnigrodunni_M00000007644 -          p450                 PF00067.28  3.9e-109  365.5   0.0  4.8e-109  365.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005839 stem=DROSOPHILA_NIGRODUNNI line_no=139152
+Dnigrodunni_M00000012401 -          p450                 PF00067.28  2.7e-108  362.7   1.6  3.1e-108  362.5   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009593 stem=DROSOPHILA_NIGRODUNNI line_no=220256
+Dnigrodunni_M00000012408 -          p450                 PF00067.28  2.6e-107  359.5   0.2  3.2e-107  359.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009600 stem=DROSOPHILA_NIGRODUNNI line_no=220324
+Dnigrodunni_M00000012402 -          p450                 PF00067.28  1.2e-106  357.2   0.3  1.5e-106  357.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009594 stem=DROSOPHILA_NIGRODUNNI line_no=220268
+Dnigrodunni_M00000018758 -          p450                 PF00067.28  1.4e-105  353.7   0.0  1.7e-105  353.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014517 stem=DROSOPHILA_NIGRODUNNI line_no=337649
+Dnigrodunni_M00000018759 -          p450                 PF00067.28  1.4e-105  353.7   0.0  1.7e-105  353.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014517 stem=DROSOPHILA_NIGRODUNNI line_no=337668
+Dnigrodunni_M00000006856 -          p450                 PF00067.28  9.5e-105  351.0   0.0  1.2e-104  350.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005228 stem=DROSOPHILA_NIGRODUNNI line_no=125008
+Dnigrodunni_M00000003817 -          p450                 PF00067.28  9.6e-105  351.0   0.0  1.1e-104  350.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002867 stem=DROSOPHILA_NIGRODUNNI line_no=73574
+Dnigrodunni_M00000015628 -          p450                 PF00067.28  2.4e-104  349.7   0.3  3.1e-104  349.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012028 stem=DROSOPHILA_NIGRODUNNI line_no=282651
+Dnigrodunni_M00000012407 -          p450                 PF00067.28  4.4e-104  348.8   0.2  5.3e-104  348.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009599 stem=DROSOPHILA_NIGRODUNNI line_no=220313
+Dnigrodunni_M00000012404 -          p450                 PF00067.28  6.7e-101  338.3   0.2  7.5e-101  338.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009596 stem=DROSOPHILA_NIGRODUNNI line_no=220288
+Dnigrodunni_M00000012403 -          p450                 PF00067.28   1.5e-99  333.9   0.0   1.9e-99  333.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009595 stem=DROSOPHILA_NIGRODUNNI line_no=220277
+Dnigrodunni_M00000012406 -          p450                 PF00067.28   3.8e-99  332.6   1.9   4.3e-99  332.4   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009598 stem=DROSOPHILA_NIGRODUNNI line_no=220307
+Dnigrodunni_M00000012405 -          p450                 PF00067.28   1.5e-98  330.6   1.4   1.8e-98  330.4   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009597 stem=DROSOPHILA_NIGRODUNNI line_no=220298
+Dnigrodunni_M00000008792 -          p450                 PF00067.28   8.9e-98  328.0   0.8   1.1e-97  327.8   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000006755 stem=DROSOPHILA_NIGRODUNNI line_no=158792
+Dnigrodunni_M00000018760 -          p450                 PF00067.28   3.6e-97  326.0   0.0   4.8e-97  325.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014518 stem=DROSOPHILA_NIGRODUNNI line_no=337688
+Dnigrodunni_M00000019639 -          p450                 PF00067.28   4.1e-96  322.5   4.0   4.9e-96  322.3   4.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015216 stem=DROSOPHILA_NIGRODUNNI line_no=349477
+Dnigrodunni_M00000008261 -          p450                 PF00067.28   5.5e-96  322.1   0.8   6.3e-96  321.9   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000006329 stem=DROSOPHILA_NIGRODUNNI line_no=150027
+Dnigrodunni_M00000016225 -          p450                 PF00067.28   4.3e-95  319.2   2.8   5.6e-95  318.8   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012500 stem=DROSOPHILA_NIGRODUNNI line_no=294076
+Dnigrodunni_M00000009389 -          p450                 PF00067.28   4.6e-95  319.1   0.1   5.8e-95  318.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007194 stem=DROSOPHILA_NIGRODUNNI line_no=169984
+Dnigrodunni_M00000005496 -          p450                 PF00067.28   7.3e-94  315.1   3.5   1.4e-63  215.3   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000004164 stem=DROSOPHILA_NIGRODUNNI line_no=101684
+Dnigrodunni_M00000012081 -          p450                 PF00067.28   9.6e-94  314.8   0.1   1.3e-93  314.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009314 stem=DROSOPHILA_NIGRODUNNI line_no=215585
+Dnigrodunni_M00000012428 -          p450                 PF00067.28   4.6e-93  312.5   0.3   5.5e-93  312.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009619 stem=DROSOPHILA_NIGRODUNNI line_no=220553
+Dnigrodunni_M00000007106 -          p450                 PF00067.28     2e-92  310.4   0.1   2.9e-92  309.9   0.1   1.3   1   0   0   1   1   1   1 gene=gene-G00000005435 stem=DROSOPHILA_NIGRODUNNI line_no=129115
+Dnigrodunni_M00000016226 -          p450                 PF00067.28   9.4e-91  304.9   2.8   1.1e-90  304.6   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012500 stem=DROSOPHILA_NIGRODUNNI line_no=294099
+Dnigrodunni_M00000014998 -          p450                 PF00067.28   2.2e-90  303.7   3.0   2.9e-90  303.3   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011559 stem=DROSOPHILA_NIGRODUNNI line_no=270575
+Dnigrodunni_M00000006186 -          p450                 PF00067.28   3.8e-90  302.9   0.2   4.3e-90  302.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004699 stem=DROSOPHILA_NIGRODUNNI line_no=113277
+Dnigrodunni_M00000004441 -          p450                 PF00067.28   1.7e-89  300.8   0.0   2.4e-89  300.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003332 stem=DROSOPHILA_NIGRODUNNI line_no=84444
+Dnigrodunni_M00000012509 -          p450                 PF00067.28   4.9e-88  295.9   1.4   6.2e-88  295.6   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009680 stem=DROSOPHILA_NIGRODUNNI line_no=222160
+Dnigrodunni_M00000014953 -          p450                 PF00067.28   1.1e-87  294.8   0.0   1.3e-87  294.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011524 stem=DROSOPHILA_NIGRODUNNI line_no=269590
+Dnigrodunni_M00000013464 -          p450                 PF00067.28   4.5e-87  292.8   0.1   5.4e-87  292.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010383 stem=DROSOPHILA_NIGRODUNNI line_no=240924
+Dnigrodunni_M00000016227 -          p450                 PF00067.28   4.6e-87  292.7   0.0   5.7e-87  292.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012501 stem=DROSOPHILA_NIGRODUNNI line_no=294123
+Dnigrodunni_M00000011069 -          p450                 PF00067.28   6.1e-87  292.3   0.0   7.5e-87  292.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008493 stem=DROSOPHILA_NIGRODUNNI line_no=199141
+Dnigrodunni_M00000012930 -          p450                 PF00067.28   2.7e-86  290.2   1.5   3.5e-86  289.8   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009950 stem=DROSOPHILA_NIGRODUNNI line_no=231721
+Dnigrodunni_M00000009224 -          p450                 PF00067.28   6.3e-86  289.0   2.1   7.3e-86  288.8   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007070 stem=DROSOPHILA_NIGRODUNNI line_no=167273
+Dnigrodunni_M00000015991 -          p450                 PF00067.28   2.5e-85  287.0   0.0   3.1e-85  286.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012318 stem=DROSOPHILA_NIGRODUNNI line_no=289673
+Dnigrodunni_M00000013310 -          p450                 PF00067.28   4.8e-84  282.8   1.5   6.3e-84  282.4   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010260 stem=DROSOPHILA_NIGRODUNNI line_no=237929
+Dnigrodunni_M00000012928 -          p450                 PF00067.28   5.7e-84  282.5   5.1   7.2e-84  282.2   5.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009948 stem=DROSOPHILA_NIGRODUNNI line_no=231697
+Dnigrodunni_M00000012929 -          p450                 PF00067.28   6.5e-84  282.3   1.9   8.2e-84  282.0   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009949 stem=DROSOPHILA_NIGRODUNNI line_no=231711
+Dnigrodunni_M00000015993 -          p450                 PF00067.28   6.8e-83  279.0   0.1   8.4e-83  278.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012320 stem=DROSOPHILA_NIGRODUNNI line_no=289708
+Dnigrodunni_M00000013311 -          p450                 PF00067.28   6.1e-82  275.8   4.4   8.1e-82  275.4   4.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010261 stem=DROSOPHILA_NIGRODUNNI line_no=237954
+Dnigrodunni_M00000013179 -          p450                 PF00067.28   4.7e-81  272.9   0.0   6.3e-81  272.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010157 stem=DROSOPHILA_NIGRODUNNI line_no=235655
+Dnigrodunni_M00000003138 -          p450                 PF00067.28   6.3e-81  272.5   4.7   8.5e-81  272.1   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002354 stem=DROSOPHILA_NIGRODUNNI line_no=60914
+Dnigrodunni_M00000000869 -          p450                 PF00067.28   7.4e-81  272.3   0.0   8.4e-81  272.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000647 stem=DROSOPHILA_NIGRODUNNI line_no=18075
+Dnigrodunni_M00000004333 -          p450                 PF00067.28   3.5e-80  270.1   0.7   4.2e-80  269.8   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003243 stem=DROSOPHILA_NIGRODUNNI line_no=82547
+Dnigrodunni_M00000001491 -          p450                 PF00067.28   4.9e-80  269.6   0.0     6e-80  269.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001117 stem=DROSOPHILA_NIGRODUNNI line_no=29334
+Dnigrodunni_M00000000676 -          p450                 PF00067.28     1e-79  268.5   0.2   1.2e-79  268.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000537 stem=DROSOPHILA_NIGRODUNNI line_no=12633
+Dnigrodunni_M00000012077 -          p450                 PF00067.28     2e-79  267.6   0.9   2.4e-79  267.3   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009310 stem=DROSOPHILA_NIGRODUNNI line_no=215501
+Dnigrodunni_M00000009597 -          p450                 PF00067.28   6.8e-79  265.8   0.2   7.8e-79  265.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007350 stem=DROSOPHILA_NIGRODUNNI line_no=173637
+Dnigrodunni_M00000015107 -          p450                 PF00067.28   1.8e-78  264.4   5.1   2.1e-78  264.2   5.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011644 stem=DROSOPHILA_NIGRODUNNI line_no=272614
+Dnigrodunni_M00000013569 -          p450                 PF00067.28   2.7e-78  263.8   2.9   3.3e-78  263.5   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000010462 stem=DROSOPHILA_NIGRODUNNI line_no=243021
+Dnigrodunni_M00000003258 -          p450                 PF00067.28     1e-77  261.9   0.3   1.2e-77  261.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002449 stem=DROSOPHILA_NIGRODUNNI line_no=62981
+Dnigrodunni_M00000003257 -          p450                 PF00067.28   1.5e-77  261.3   0.5   1.8e-77  261.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002448 stem=DROSOPHILA_NIGRODUNNI line_no=62963
+Dnigrodunni_M00000011975 -          p450                 PF00067.28     5e-77  259.6   0.0   6.3e-77  259.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009233 stem=DROSOPHILA_NIGRODUNNI line_no=213748
+Dnigrodunni_M00000012853 -          p450                 PF00067.28   6.4e-77  259.3   0.0   8.5e-77  258.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009899 stem=DROSOPHILA_NIGRODUNNI line_no=229788
+Dnigrodunni_M00000001727 -          p450                 PF00067.28   3.6e-76  256.8   0.1   1.6e-67  228.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001300 stem=DROSOPHILA_NIGRODUNNI line_no=33613
+Dnigrodunni_M00000014076 -          p450                 PF00067.28   5.2e-76  256.3   0.5   6.7e-76  255.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000010842 stem=DROSOPHILA_NIGRODUNNI line_no=253160
+Dnigrodunni_M00000014077 -          p450                 PF00067.28   5.2e-76  256.3   0.5   6.7e-76  255.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000010842 stem=DROSOPHILA_NIGRODUNNI line_no=253176
+Dnigrodunni_M00000013256 -          p450                 PF00067.28   1.2e-75  255.1   0.0   1.6e-75  254.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010223 stem=DROSOPHILA_NIGRODUNNI line_no=236874
+Dnigrodunni_M00000003259 -          p450                 PF00067.28   3.1e-75  253.7   0.3   1.6e-61  208.5   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000002450 stem=DROSOPHILA_NIGRODUNNI line_no=62999
+Dnigrodunni_M00000000678 -          p450                 PF00067.28   5.5e-75  252.9   0.1   6.6e-75  252.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000538 stem=DROSOPHILA_NIGRODUNNI line_no=12658
+Dnigrodunni_M00000006251 -          p450                 PF00067.28     6e-75  252.8   0.5   7.9e-75  252.4   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000004753 stem=DROSOPHILA_NIGRODUNNI line_no=114247
+Dnigrodunni_M00000000675 -          p450                 PF00067.28   6.4e-75  252.7   0.5   7.7e-75  252.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000536 stem=DROSOPHILA_NIGRODUNNI line_no=12620
+Dnigrodunni_M00000013994 -          p450                 PF00067.28     4e-73  246.8   0.0   4.9e-73  246.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010777 stem=DROSOPHILA_NIGRODUNNI line_no=251985
+Dnigrodunni_M00000017014 -          p450                 PF00067.28   4.3e-73  246.7   0.0   5.4e-73  246.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013121 stem=DROSOPHILA_NIGRODUNNI line_no=309018
+Dnigrodunni_M00000000989 -          p450                 PF00067.28   5.7e-72  243.0   0.7   9.6e-71  238.9   0.7   1.9   1   1   0   1   1   1   1 gene=gene-G00000000735 stem=DROSOPHILA_NIGRODUNNI line_no=20305
+Dnigrodunni_M00000007217 -          p450                 PF00067.28   7.9e-71  239.2   0.0   9.5e-71  238.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005523 stem=DROSOPHILA_NIGRODUNNI line_no=131102
+Dnigrodunni_M00000012400 -          p450                 PF00067.28   4.1e-70  236.8   1.0   5.2e-70  236.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009592 stem=DROSOPHILA_NIGRODUNNI line_no=220248
+Dnigrodunni_M00000008431 -          p450                 PF00067.28   1.3e-69  235.2   3.4   1.5e-69  235.0   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006467 stem=DROSOPHILA_NIGRODUNNI line_no=152700
+Dnigrodunni_M00000000694 -          p450                 PF00067.28   9.3e-68  229.1   0.0     1e-67  228.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000549 stem=DROSOPHILA_NIGRODUNNI line_no=12978
+Dnigrodunni_M00000003568 -          p450                 PF00067.28     1e-66  225.7   0.0   1.2e-66  225.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002687 stem=DROSOPHILA_NIGRODUNNI line_no=68924
+Dnigrodunni_M00000000960 -          p450                 PF00067.28   1.5e-65  221.8   0.0   2.1e-65  221.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000713 stem=DROSOPHILA_NIGRODUNNI line_no=19707
+Dnigrodunni_M00000010663 -          p450                 PF00067.28   5.8e-65  219.9   0.2   7.7e-65  219.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008189 stem=DROSOPHILA_NIGRODUNNI line_no=191014
+Dnigrodunni_M00000010664 -          p450                 PF00067.28   1.6e-64  218.4   0.0   1.9e-64  218.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008190 stem=DROSOPHILA_NIGRODUNNI line_no=191035
+Dnigrodunni_M00000003110 -          p450                 PF00067.28   3.1e-63  214.2   0.0   3.8e-63  213.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002328 stem=DROSOPHILA_NIGRODUNNI line_no=60503
+Dnigrodunni_M00000009460 -          p450                 PF00067.28   3.5e-63  214.0   0.0   4.6e-63  213.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007240 stem=DROSOPHILA_NIGRODUNNI line_no=171354
+Dnigrodunni_M00000009461 -          p450                 PF00067.28   3.5e-63  214.0   0.0   4.6e-63  213.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007240 stem=DROSOPHILA_NIGRODUNNI line_no=171379
+Dnigrodunni_M00000019630 -          p450                 PF00067.28   1.7e-62  211.7   8.4   3.3e-58  197.6   0.1   3.3   2   1   0   3   3   1   1 gene=gene-G00000015208 stem=DROSOPHILA_NIGRODUNNI line_no=349315
+Dnigrodunni_M00000016166 -          p450                 PF00067.28   2.1e-62  211.4   0.0   2.7e-62  211.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012450 stem=DROSOPHILA_NIGRODUNNI line_no=293047
+Dnigrodunni_M00000001490 -          p450                 PF00067.28   1.8e-61  208.3   0.1   2.4e-61  207.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001116 stem=DROSOPHILA_NIGRODUNNI line_no=29315
+Dnigrodunni_M00000005839 -          p450                 PF00067.28     1e-60  205.9   3.2   1.3e-60  205.5   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004434 stem=DROSOPHILA_NIGRODUNNI line_no=107336
+Dnigrodunni_M00000008791 -          p450                 PF00067.28   4.1e-52  177.5   1.3   5.2e-52  177.2   1.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000006754 stem=DROSOPHILA_NIGRODUNNI line_no=158777
+Dnigrodunni_M00000010319 -          p450                 PF00067.28   2.5e-51  174.9   1.5   8.9e-51  173.1   1.5   1.9   1   1   0   1   1   1   1 gene=gene-G00000007920 stem=DROSOPHILA_NIGRODUNNI line_no=185030
+Dnigrodunni_M00000003528 -          p450                 PF00067.28   3.9e-51  174.3   0.0   4.7e-51  174.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002658 stem=DROSOPHILA_NIGRODUNNI line_no=68199
+Dnigrodunni_M00000000679 -          p450                 PF00067.28   9.7e-49  166.4   0.2     1e-48  166.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000538 stem=DROSOPHILA_NIGRODUNNI line_no=12674
+Dnigrodunni_M00000003527 -          p450                 PF00067.28   3.4e-33  115.1   0.0     4e-33  114.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002658 stem=DROSOPHILA_NIGRODUNNI line_no=68191
+Dnigrodunni_M00000009462 -          p450                 PF00067.28   3.1e-20   72.4   0.0   3.8e-20   72.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007240 stem=DROSOPHILA_NIGRODUNNI line_no=171404
+Dnigrodunni_M00000007170 -          p450                 PF00067.28     1e-19   70.7   0.0   1.2e-19   70.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005482 stem=DROSOPHILA_NIGRODUNNI line_no=130168
+Dnigrodunni_M00000003111 -          p450                 PF00067.28   2.4e-17   62.9   0.0   2.9e-17   62.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002329 stem=DROSOPHILA_NIGRODUNNI line_no=60515
+Dnigrodunni_M00000000677 -          p450                 PF00067.28   1.3e-16   60.5   0.0   1.7e-16   60.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000538 stem=DROSOPHILA_NIGRODUNNI line_no=12646
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_NIGRODUNNI/proteome/DROSOPHILA_NIGRODUNNI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_NIGRODUNNI/cypome/hmmer/DROSOPHILA_NIGRODUNNI.tbl --domtblout /fly-data/DROSOPHILA_NIGRODUNNI/cypome/hmmer/DROSOPHILA_NIGRODUNNI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_NIGRODUNNI/proteome/DROSOPHILA_NIGRODUNNI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:39 2026
+# [ok]

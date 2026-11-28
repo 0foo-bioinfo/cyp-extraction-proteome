@@ -1,0 +1,107 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dwillistoni_M00000007878 -          p450                 PF00067.28    1e-261  868.7   0.2   1.2e-87  294.9   0.0   3.9   2   2   1   3   3   3   3 gene=gene-G00000005609 stem=DROSOPHILA_WILLISTONI line_no=122735
+Dwillistoni_M00000008413 -          p450                 PF00067.28    7e-226  750.6   9.2  9.9e-114  380.8   1.6   2.1   2   0   0   2   2   2   2 gene=gene-G00000006092 stem=DROSOPHILA_WILLISTONI line_no=131062
+Dwillistoni_M00000006453 -          p450                 PF00067.28  1.6e-203  676.9   0.2  1.2e-100  337.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004601 stem=DROSOPHILA_WILLISTONI line_no=100824
+Dwillistoni_M00000008411 -          p450                 PF00067.28  2.3e-202  673.0   7.4  1.9e-101  340.3   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000006090 stem=DROSOPHILA_WILLISTONI line_no=131043
+Dwillistoni_M00000008384 -          p450                 PF00067.28  1.1e-195  651.0   6.9     2e-99  333.7   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000006064 stem=DROSOPHILA_WILLISTONI line_no=130706
+Dwillistoni_M00000009307 -          p450                 PF00067.28  1.8e-167  558.0  10.0   1.5e-87  294.6   1.8   2.0   2   0   0   2   2   2   2 gene=gene-G00000006672 stem=DROSOPHILA_WILLISTONI line_no=146054
+Dwillistoni_M00000004420 -          p450                 PF00067.28  6.4e-136  454.0   0.0   1.6e-76  258.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003122 stem=DROSOPHILA_WILLISTONI line_no=68763
+Dwillistoni_M00000013739 -          p450                 PF00067.28  3.6e-116  388.9   0.3    4e-116  388.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010070 stem=DROSOPHILA_WILLISTONI line_no=211786
+Dwillistoni_M00000006054 -          p450                 PF00067.28  8.9e-113  377.7   0.7  1.1e-112  377.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004304 stem=DROSOPHILA_WILLISTONI line_no=94650
+Dwillistoni_M00000015795 -          p450                 PF00067.28  7.5e-112  374.6   0.6  9.3e-112  374.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011596 stem=DROSOPHILA_WILLISTONI line_no=242003
+Dwillistoni_M00000014299 -          p450                 PF00067.28  3.8e-110  369.0   0.4  5.5e-110  368.5   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000010466 stem=DROSOPHILA_WILLISTONI line_no=220389
+Dwillistoni_M00000006053 -          p450                 PF00067.28  1.2e-108  364.1   0.6  1.5e-108  363.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004303 stem=DROSOPHILA_WILLISTONI line_no=94643
+Dwillistoni_M00000008412 -          p450                 PF00067.28  1.6e-108  363.7   1.0  1.9e-108  363.4   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006091 stem=DROSOPHILA_WILLISTONI line_no=131054
+Dwillistoni_M00000001481 -          p450                 PF00067.28  2.1e-108  363.3   0.0  2.4e-108  363.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001003 stem=DROSOPHILA_WILLISTONI line_no=23968
+Dwillistoni_M00000015181 -          p450                 PF00067.28  2.8e-108  362.9   0.2  3.2e-108  362.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011121 stem=DROSOPHILA_WILLISTONI line_no=232976
+Dwillistoni_M00000006452 -          p450                 PF00067.28    2e-107  360.1   0.1  2.5e-107  359.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004600 stem=DROSOPHILA_WILLISTONI line_no=100816
+Dwillistoni_M00000015182 -          p450                 PF00067.28  3.2e-107  359.4   0.0  4.3e-107  359.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011122 stem=DROSOPHILA_WILLISTONI line_no=232990
+Dwillistoni_M00000008410 -          p450                 PF00067.28  5.1e-106  355.4   2.0  5.7e-106  355.3   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006089 stem=DROSOPHILA_WILLISTONI line_no=131036
+Dwillistoni_M00000008404 -          p450                 PF00067.28  5.1e-105  352.1   0.1  5.8e-105  351.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006083 stem=DROSOPHILA_WILLISTONI line_no=130991
+Dwillistoni_M00000008408 -          p450                 PF00067.28  3.5e-104  349.3   0.1    4e-104  349.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006087 stem=DROSOPHILA_WILLISTONI line_no=131020
+Dwillistoni_M00000008407 -          p450                 PF00067.28  1.9e-103  346.9   0.3  2.2e-103  346.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006086 stem=DROSOPHILA_WILLISTONI line_no=131013
+Dwillistoni_M00000008409 -          p450                 PF00067.28  3.1e-103  346.3   0.1  3.5e-103  346.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006088 stem=DROSOPHILA_WILLISTONI line_no=131028
+Dwillistoni_M00000016249 -          p450                 PF00067.28  3.4e-101  339.5   0.0  4.1e-101  339.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011910 stem=DROSOPHILA_WILLISTONI line_no=249383
+Dwillistoni_M00000006454 -          p450                 PF00067.28  4.2e-100  335.9   0.6  5.9e-100  335.4   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000004602 stem=DROSOPHILA_WILLISTONI line_no=100836
+Dwillistoni_M00000008405 -          p450                 PF00067.28   1.2e-98  331.1   0.2   1.5e-98  330.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006084 stem=DROSOPHILA_WILLISTONI line_no=130999
+Dwillistoni_M00000006461 -          p450                 PF00067.28   4.9e-98  329.1   0.7     6e-98  328.8   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004607 stem=DROSOPHILA_WILLISTONI line_no=100940
+Dwillistoni_M00000015176 -          p450                 PF00067.28   5.9e-98  328.8   0.0   7.3e-98  328.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011116 stem=DROSOPHILA_WILLISTONI line_no=232934
+Dwillistoni_M00000008406 -          p450                 PF00067.28   2.9e-97  326.5   0.0   3.6e-97  326.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006085 stem=DROSOPHILA_WILLISTONI line_no=131005
+Dwillistoni_M00000014470 -          p450                 PF00067.28   1.5e-96  324.2   0.1   2.3e-64  218.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010582 stem=DROSOPHILA_WILLISTONI line_no=223048
+Dwillistoni_M00000001888 -          p450                 PF00067.28   2.3e-96  323.6   1.9   2.7e-96  323.4   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001286 stem=DROSOPHILA_WILLISTONI line_no=29834
+Dwillistoni_M00000008391 -          p450                 PF00067.28   1.6e-95  320.9   1.4   1.8e-95  320.7   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006071 stem=DROSOPHILA_WILLISTONI line_no=130795
+Dwillistoni_M00000018230 -          p450                 PF00067.28     6e-95  318.9   0.2   6.7e-95  318.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013393 stem=DROSOPHILA_WILLISTONI line_no=282978
+Dwillistoni_M00000004230 -          p450                 PF00067.28   6.4e-95  318.8   0.5   8.3e-95  318.5   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000002986 stem=DROSOPHILA_WILLISTONI line_no=66083
+Dwillistoni_M00000016924 -          p450                 PF00067.28   6.9e-95  318.7   0.0     9e-95  318.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012411 stem=DROSOPHILA_WILLISTONI line_no=259226
+Dwillistoni_M00000013405 -          p450                 PF00067.28   4.5e-94  316.0   0.0   6.6e-94  315.5   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000009844 stem=DROSOPHILA_WILLISTONI line_no=205983
+Dwillistoni_M00000005936 -          p450                 PF00067.28   5.1e-94  315.8   0.0   6.4e-94  315.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004224 stem=DROSOPHILA_WILLISTONI line_no=92663
+Dwillistoni_M00000013632 -          p450                 PF00067.28   1.3e-93  314.6   0.0   1.4e-93  314.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009995 stem=DROSOPHILA_WILLISTONI line_no=210352
+Dwillistoni_M00000017968 -          p450                 PF00067.28     1e-92  311.5   0.0   1.2e-92  311.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013188 stem=DROSOPHILA_WILLISTONI line_no=278902
+Dwillistoni_M00000008896 -          p450                 PF00067.28   9.1e-91  305.1   0.3   1.2e-90  304.7   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000006412 stem=DROSOPHILA_WILLISTONI line_no=138856
+Dwillistoni_M00000010535 -          p450                 PF00067.28   1.1e-90  304.9   1.4   1.3e-90  304.6   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007571 stem=DROSOPHILA_WILLISTONI line_no=164942
+Dwillistoni_M00000010536 -          p450                 PF00067.28   1.9e-90  304.1   1.1   2.4e-90  303.8   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007571 stem=DROSOPHILA_WILLISTONI line_no=164954
+Dwillistoni_M00000007879 -          p450                 PF00067.28   1.8e-88  297.6   0.1   2.4e-88  297.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005610 stem=DROSOPHILA_WILLISTONI line_no=122759
+Dwillistoni_M00000014298 -          p450                 PF00067.28   4.1e-86  289.8   0.0   4.7e-86  289.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010465 stem=DROSOPHILA_WILLISTONI line_no=220379
+Dwillistoni_M00000001511 -          p450                 PF00067.28   5.4e-86  289.4   0.2   6.8e-86  289.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001025 stem=DROSOPHILA_WILLISTONI line_no=24323
+Dwillistoni_M00000004703 -          p450                 PF00067.28   1.5e-84  284.6   0.0     2e-84  284.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003336 stem=DROSOPHILA_WILLISTONI line_no=73181
+Dwillistoni_M00000004270 -          p450                 PF00067.28   3.2e-84  283.6   1.9   3.7e-84  283.4   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000003009 stem=DROSOPHILA_WILLISTONI line_no=66705
+Dwillistoni_M00000008390 -          p450                 PF00067.28   4.2e-84  283.2   0.0   5.1e-84  282.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006070 stem=DROSOPHILA_WILLISTONI line_no=130773
+Dwillistoni_M00000003543 -          p450                 PF00067.28   8.2e-84  282.2   1.1     1e-83  281.9   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002495 stem=DROSOPHILA_WILLISTONI line_no=55318
+Dwillistoni_M00000010276 -          p450                 PF00067.28   2.4e-83  280.6   0.0   2.9e-83  280.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007362 stem=DROSOPHILA_WILLISTONI line_no=161364
+Dwillistoni_M00000008249 -          p450                 PF00067.28   5.5e-83  279.5   0.0   6.5e-83  279.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005958 stem=DROSOPHILA_WILLISTONI line_no=128620
+Dwillistoni_M00000005982 -          p450                 PF00067.28     7e-83  279.1   0.2     8e-83  278.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004258 stem=DROSOPHILA_WILLISTONI line_no=93254
+Dwillistoni_M00000002655 -          p450                 PF00067.28   2.1e-82  277.6   0.0   2.4e-82  277.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001853 stem=DROSOPHILA_WILLISTONI line_no=41480
+Dwillistoni_M00000005983 -          p450                 PF00067.28   3.3e-82  276.9   0.0   3.9e-82  276.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004259 stem=DROSOPHILA_WILLISTONI line_no=93261
+Dwillistoni_M00000006559 -          p450                 PF00067.28   1.1e-80  272.0   2.3   1.4e-80  271.6   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004683 stem=DROSOPHILA_WILLISTONI line_no=102151
+Dwillistoni_M00000018448 -          p450                 PF00067.28   2.3e-80  270.8   0.0   2.9e-80  270.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013557 stem=DROSOPHILA_WILLISTONI line_no=286539
+Dwillistoni_M00000009202 -          p450                 PF00067.28   1.4e-78  265.0   0.0     2e-78  264.4   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000006600 stem=DROSOPHILA_WILLISTONI line_no=144372
+Dwillistoni_M00000009653 -          p450                 PF00067.28   1.9e-78  264.5   0.0   2.2e-78  264.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006878 stem=DROSOPHILA_WILLISTONI line_no=152418
+Dwillistoni_M00000008181 -          p450                 PF00067.28   4.1e-78  263.4   1.8   4.9e-78  263.2   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000005903 stem=DROSOPHILA_WILLISTONI line_no=127486
+Dwillistoni_M00000004704 -          p450                 PF00067.28   7.8e-78  262.5   0.0     1e-77  262.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003337 stem=DROSOPHILA_WILLISTONI line_no=73195
+Dwillistoni_M00000017049 -          p450                 PF00067.28   1.2e-77  261.9   0.4   1.5e-77  261.6   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012486 stem=DROSOPHILA_WILLISTONI line_no=260964
+Dwillistoni_M00000012303 -          p450                 PF00067.28   2.2e-77  261.0   0.3     3e-77  260.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009013 stem=DROSOPHILA_WILLISTONI line_no=188522
+Dwillistoni_M00000008468 -          p450                 PF00067.28   6.8e-77  259.4   1.7   7.9e-77  259.2   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006132 stem=DROSOPHILA_WILLISTONI line_no=131831
+Dwillistoni_M00000019891 -          p450                 PF00067.28   2.7e-76  257.4   0.4   3.2e-76  257.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014660 stem=DROSOPHILA_WILLISTONI line_no=305789
+Dwillistoni_M00000004422 -          p450                 PF00067.28   1.1e-75  255.4   0.8   1.4e-75  255.1   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003124 stem=DROSOPHILA_WILLISTONI line_no=68809
+Dwillistoni_M00000015203 -          p450                 PF00067.28   1.6e-75  254.9   0.0     2e-75  254.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011141 stem=DROSOPHILA_WILLISTONI line_no=233265
+Dwillistoni_M00000012285 -          p450                 PF00067.28   1.7e-75  254.8   0.1   2.1e-75  254.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008997 stem=DROSOPHILA_WILLISTONI line_no=188307
+Dwillistoni_M00000017102 -          p450                 PF00067.28   4.4e-75  253.4   0.3   5.3e-75  253.2   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000012524 stem=DROSOPHILA_WILLISTONI line_no=261719
+Dwillistoni_M00000014726 -          p450                 PF00067.28   1.6e-74  251.5   0.7     2e-74  251.2   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000010776 stem=DROSOPHILA_WILLISTONI line_no=226365
+Dwillistoni_M00000003404 -          p450                 PF00067.28   1.8e-74  251.4   0.0   1.5e-65  222.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002395 stem=DROSOPHILA_WILLISTONI line_no=53410
+Dwillistoni_M00000004421 -          p450                 PF00067.28   5.2e-74  249.9   0.3   6.4e-74  249.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003123 stem=DROSOPHILA_WILLISTONI line_no=68791
+Dwillistoni_M00000002206 -          p450                 PF00067.28   8.9e-74  249.1   0.2   1.1e-73  248.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000001536 stem=DROSOPHILA_WILLISTONI line_no=34313
+Dwillistoni_M00000010514 -          p450                 PF00067.28   1.4e-73  248.4   0.3   2.1e-73  247.9   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000007549 stem=DROSOPHILA_WILLISTONI line_no=164720
+Dwillistoni_M00000004850 -          p450                 PF00067.28   1.6e-73  248.3   0.2   2.1e-73  247.9   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000003427 stem=DROSOPHILA_WILLISTONI line_no=75782
+Dwillistoni_M00000005282 -          p450                 PF00067.28   5.2e-73  246.6   1.3   6.2e-73  246.3   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003757 stem=DROSOPHILA_WILLISTONI line_no=81635
+Dwillistoni_M00000012159 -          p450                 PF00067.28   6.4e-73  246.3   0.0   1.2e-72  245.5   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000008904 stem=DROSOPHILA_WILLISTONI line_no=186579
+Dwillistoni_M00000008503 -          p450                 PF00067.28   8.9e-73  245.8   0.1   1.1e-72  245.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006163 stem=DROSOPHILA_WILLISTONI line_no=132272
+Dwillistoni_M00000001237 -          p450                 PF00067.28   6.7e-72  242.9   0.2   7.7e-72  242.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000806 stem=DROSOPHILA_WILLISTONI line_no=20682
+Dwillistoni_M00000000266 -          p450                 PF00067.28   3.4e-71  240.6   0.0   4.2e-71  240.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000144 stem=DROSOPHILA_WILLISTONI line_no=5682
+Dwillistoni_M00000015436 -          p450                 PF00067.28   6.2e-71  239.8   0.0   7.5e-71  239.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011330 stem=DROSOPHILA_WILLISTONI line_no=236571
+Dwillistoni_M00000016357 -          p450                 PF00067.28   1.4e-70  238.6   0.0   1.7e-70  238.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011973 stem=DROSOPHILA_WILLISTONI line_no=251307
+Dwillistoni_M00000005981 -          p450                 PF00067.28   2.3e-70  237.8   0.0   3.1e-70  237.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004257 stem=DROSOPHILA_WILLISTONI line_no=93247
+Dwillistoni_M00000008414 -          p450                 PF00067.28   7.3e-69  232.9   0.6   8.9e-69  232.6   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006093 stem=DROSOPHILA_WILLISTONI line_no=131074
+Dwillistoni_M00000005411 -          p450                 PF00067.28     2e-68  231.5   0.0   2.3e-68  231.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003841 stem=DROSOPHILA_WILLISTONI line_no=84201
+Dwillistoni_M00000002364 -          p450                 PF00067.28   6.9e-67  226.4   0.1   1.1e-66  225.7   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000001647 stem=DROSOPHILA_WILLISTONI line_no=37152
+Dwillistoni_M00000012478 -          p450                 PF00067.28   3.2e-65  220.9   0.0   4.2e-65  220.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009141 stem=DROSOPHILA_WILLISTONI line_no=191152
+Dwillistoni_M00000016552 -          p450                 PF00067.28   1.4e-63  215.5   0.0   1.8e-63  215.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012104 stem=DROSOPHILA_WILLISTONI line_no=254371
+Dwillistoni_M00000015175 -          p450                 PF00067.28   2.2e-63  214.8   0.0   2.8e-63  214.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011116 stem=DROSOPHILA_WILLISTONI line_no=232923
+Dwillistoni_M00000006667 -          p450                 PF00067.28   1.1e-62  212.5   0.0   1.5e-62  212.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004777 stem=DROSOPHILA_WILLISTONI line_no=103399
+Dwillistoni_M00000012479 -          p450                 PF00067.28   1.8e-60  205.3   0.0   2.3e-60  204.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009142 stem=DROSOPHILA_WILLISTONI line_no=191168
+Dwillistoni_M00000015643 -          p450                 PF00067.28   3.3e-58  197.8   3.5   4.6e-58  197.3   3.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000011492 stem=DROSOPHILA_WILLISTONI line_no=239541
+Dwillistoni_M00000000265 -          p450                 PF00067.28   4.5e-50  171.0   0.1   5.6e-50  170.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000144 stem=DROSOPHILA_WILLISTONI line_no=5671
+Dwillistoni_M00000018231 -          p450                 PF00067.28     2e-48  165.6   1.8   2.3e-48  165.3   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013394 stem=DROSOPHILA_WILLISTONI line_no=282990
+Dwillistoni_M00000012613 -          p450                 PF00067.28   2.2e-45  155.5   0.6   3.9e-45  154.7   0.6   1.5   1   1   0   1   1   1   1 gene=gene-G00000009241 stem=DROSOPHILA_WILLISTONI line_no=193415
+Dwillistoni_M00000002365 -          p450                 PF00067.28   8.6e-27   94.2   0.0   1.1e-26   93.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001647 stem=DROSOPHILA_WILLISTONI line_no=37167
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_WILLISTONI/proteome/DROSOPHILA_WILLISTONI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_WILLISTONI/cypome/hmmer/DROSOPHILA_WILLISTONI.tbl --domtblout /fly-data/DROSOPHILA_WILLISTONI/cypome/hmmer/DROSOPHILA_WILLISTONI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_WILLISTONI/proteome/DROSOPHILA_WILLISTONI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:32 2026
+# [ok]

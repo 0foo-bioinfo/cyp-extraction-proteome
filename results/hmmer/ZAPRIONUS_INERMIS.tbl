@@ -1,0 +1,111 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Zinermis_M00000002449 -          p450                 PF00067.28  3.3e-147  491.1   0.2   7.3e-96  321.8   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000001639 stem=ZAPRIONUS_INERMIS line_no=55689
+Zinermis_M00000007094 -          p450                 PF00067.28  5.1e-134  447.6  10.8   1.6e-80  271.3   2.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000004830 stem=ZAPRIONUS_INERMIS line_no=153868
+Zinermis_M00000010119 -          p450                 PF00067.28  1.2e-115  387.1   0.0  1.3e-115  386.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006901 stem=ZAPRIONUS_INERMIS line_no=217647
+Zinermis_M00000010120 -          p450                 PF00067.28  1.5e-113  380.1   0.0  1.8e-113  379.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006901 stem=ZAPRIONUS_INERMIS line_no=217658
+Zinermis_M00000002736 -          p450                 PF00067.28  1.8e-111  373.3   0.2  2.2e-111  373.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001839 stem=ZAPRIONUS_INERMIS line_no=62145
+Zinermis_M00000003062 -          p450                 PF00067.28  2.2e-109  366.4   0.1  2.6e-109  366.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002030 stem=ZAPRIONUS_INERMIS line_no=69596
+Zinermis_M00000002446 -          p450                 PF00067.28  1.3e-108  363.9   0.4  1.6e-108  363.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001637 stem=ZAPRIONUS_INERMIS line_no=55662
+Zinermis_M00000002453 -          p450                 PF00067.28  2.3e-108  363.1   0.1  2.6e-108  362.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001643 stem=ZAPRIONUS_INERMIS line_no=55726
+Zinermis_M00000002518 -          p450                 PF00067.28  1.6e-107  360.2   0.2  1.9e-107  360.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001701 stem=ZAPRIONUS_INERMIS line_no=56786
+Zinermis_M00000002451 -          p450                 PF00067.28  2.3e-106  356.4   0.2  2.7e-106  356.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001641 stem=ZAPRIONUS_INERMIS line_no=55708
+Zinermis_M00000012580 -          p450                 PF00067.28  2.8e-106  356.2   0.0  3.1e-106  356.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008566 stem=ZAPRIONUS_INERMIS line_no=270283
+Zinermis_M00000004268 -          p450                 PF00067.28  4.1e-105  352.3   0.0    5e-105  352.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002831 stem=ZAPRIONUS_INERMIS line_no=95426
+Zinermis_M00000000486 -          p450                 PF00067.28  1.7e-103  347.0   0.0  1.9e-103  346.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000319 stem=ZAPRIONUS_INERMIS line_no=12513
+Zinermis_M00000010439 -          p450                 PF00067.28  3.6e-103  345.9   0.1   2.1e-97  326.9   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000007095 stem=ZAPRIONUS_INERMIS line_no=228016
+Zinermis_M00000002447 -          p450                 PF00067.28  1.6e-101  340.5   0.1    2e-101  340.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001638 stem=ZAPRIONUS_INERMIS line_no=55672
+Zinermis_M00000002448 -          p450                 PF00067.28  1.9e-101  340.3   0.1  2.3e-101  340.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001638 stem=ZAPRIONUS_INERMIS line_no=55680
+Zinermis_M00000018353 -          p450                 PF00067.28  8.2e-101  338.2   0.7  9.3e-101  338.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012682 stem=ZAPRIONUS_INERMIS line_no=382927
+Zinermis_M00000002738 -          p450                 PF00067.28  3.2e-100  336.2   0.6   2.5e-56  191.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000001841 stem=ZAPRIONUS_INERMIS line_no=62162
+Zinermis_M00000006335 -          p450                 PF00067.28   4.6e-99  332.4   2.7   5.7e-99  332.1   2.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004285 stem=ZAPRIONUS_INERMIS line_no=137582
+Zinermis_M00000002472 -          p450                 PF00067.28     1e-96  324.6   0.8   1.3e-96  324.4   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001658 stem=ZAPRIONUS_INERMIS line_no=56190
+Zinermis_M00000002471 -          p450                 PF00067.28   2.1e-96  323.6   0.6   2.5e-96  323.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001658 stem=ZAPRIONUS_INERMIS line_no=56167
+Zinermis_M00000018554 -          p450                 PF00067.28   8.1e-96  321.7   0.7   9.2e-96  321.5   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000012828 stem=ZAPRIONUS_INERMIS line_no=386177
+Zinermis_M00000010600 -          p450                 PF00067.28   1.6e-95  320.7   0.1   7.2e-64  216.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007203 stem=ZAPRIONUS_INERMIS line_no=231419
+Zinermis_M00000002450 -          p450                 PF00067.28   1.7e-95  320.6   0.1     2e-95  320.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001640 stem=ZAPRIONUS_INERMIS line_no=55702
+Zinermis_M00000003319 -          p450                 PF00067.28   4.4e-94  316.0   0.0   6.1e-94  315.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002217 stem=ZAPRIONUS_INERMIS line_no=74299
+Zinermis_M00000020925 -          p450                 PF00067.28   1.9e-93  313.9   0.0   2.2e-93  313.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014481 stem=ZAPRIONUS_INERMIS line_no=430970
+Zinermis_M00000010512 -          p450                 PF00067.28   3.8e-93  312.9   0.0   4.8e-93  312.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007136 stem=ZAPRIONUS_INERMIS line_no=229750
+Zinermis_M00000000706 -          p450                 PF00067.28   3.6e-91  306.4   0.0   4.3e-91  306.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000466 stem=ZAPRIONUS_INERMIS line_no=17458
+Zinermis_M00000002469 -          p450                 PF00067.28   5.5e-90  302.5   0.0   6.7e-90  302.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001656 stem=ZAPRIONUS_INERMIS line_no=56116
+Zinermis_M00000014099 -          p450                 PF00067.28   4.2e-89  299.5   8.5   4.3e-77  260.0   6.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000009684 stem=ZAPRIONUS_INERMIS line_no=297201
+Zinermis_M00000008340 -          p450                 PF00067.28   1.5e-88  297.7   0.0   2.1e-88  297.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005608 stem=ZAPRIONUS_INERMIS line_no=183050
+Zinermis_M00000006705 -          p450                 PF00067.28   1.4e-87  294.6   0.0   1.6e-87  294.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004545 stem=ZAPRIONUS_INERMIS line_no=145236
+Zinermis_M00000020484 -          p450                 PF00067.28   1.5e-86  291.1   0.2   1.7e-86  290.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014175 stem=ZAPRIONUS_INERMIS line_no=423177
+Zinermis_M00000002755 -          p450                 PF00067.28   2.3e-85  287.2   1.4   2.8e-85  286.9   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001854 stem=ZAPRIONUS_INERMIS line_no=62429
+Zinermis_M00000007050 -          p450                 PF00067.28   4.1e-85  286.4   0.0   5.6e-85  286.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004808 stem=ZAPRIONUS_INERMIS line_no=151834
+Zinermis_M00000003061 -          p450                 PF00067.28   1.1e-84  285.0   0.0   1.2e-84  284.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002029 stem=ZAPRIONUS_INERMIS line_no=69584
+Zinermis_M00000001946 -          p450                 PF00067.28   1.8e-84  284.3   0.3   2.2e-84  284.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001273 stem=ZAPRIONUS_INERMIS line_no=46190
+Zinermis_M00000001793 -          p450                 PF00067.28   2.4e-84  283.9   0.0     3e-84  283.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001191 stem=ZAPRIONUS_INERMIS line_no=40787
+Zinermis_M00000002470 -          p450                 PF00067.28   3.1e-84  283.5   0.0   3.8e-84  283.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001657 stem=ZAPRIONUS_INERMIS line_no=56137
+Zinermis_M00000001798 -          p450                 PF00067.28   2.7e-83  280.4   0.3   3.4e-83  280.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001193 stem=ZAPRIONUS_INERMIS line_no=40847
+Zinermis_M00000011398 -          p450                 PF00067.28   3.1e-83  280.2   0.3   3.8e-83  279.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007779 stem=ZAPRIONUS_INERMIS line_no=245051
+Zinermis_M00000016340 -          p450                 PF00067.28   4.7e-83  279.6   0.0   2.9e-81  273.7   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000011275 stem=ZAPRIONUS_INERMIS line_no=342178
+Zinermis_M00000002756 -          p450                 PF00067.28   5.4e-83  279.4   5.2   6.8e-83  279.1   5.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001855 stem=ZAPRIONUS_INERMIS line_no=62442
+Zinermis_M00000001309 -          p450                 PF00067.28     1e-82  278.5   0.0   1.2e-82  278.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000868 stem=ZAPRIONUS_INERMIS line_no=30595
+Zinermis_M00000005230 -          p450                 PF00067.28   1.7e-82  277.8   0.0   1.9e-82  277.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003463 stem=ZAPRIONUS_INERMIS line_no=116860
+Zinermis_M00000005231 -          p450                 PF00067.28   1.7e-82  277.8   0.0   1.9e-82  277.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003463 stem=ZAPRIONUS_INERMIS line_no=116876
+Zinermis_M00000011205 -          p450                 PF00067.28   1.8e-82  277.7   0.0   2.2e-82  277.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007640 stem=ZAPRIONUS_INERMIS line_no=241504
+Zinermis_M00000007095 -          p450                 PF00067.28   3.2e-82  276.9   1.7   4.3e-82  276.4   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004831 stem=ZAPRIONUS_INERMIS line_no=153887
+Zinermis_M00000002564 -          p450                 PF00067.28   2.8e-81  273.7   2.0   3.3e-81  273.5   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001736 stem=ZAPRIONUS_INERMIS line_no=57770
+Zinermis_M00000002452 -          p450                 PF00067.28   1.1e-80  271.9   0.1   1.2e-80  271.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001642 stem=ZAPRIONUS_INERMIS line_no=55717
+Zinermis_M00000000947 -          p450                 PF00067.28   1.7e-80  271.1   2.9   2.1e-80  270.9   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000608 stem=ZAPRIONUS_INERMIS line_no=23299
+Zinermis_M00000011397 -          p450                 PF00067.28   2.9e-79  267.1   0.1   3.6e-79  266.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007778 stem=ZAPRIONUS_INERMIS line_no=245036
+Zinermis_M00000006468 -          p450                 PF00067.28   3.5e-79  266.8   0.3   4.3e-79  266.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004395 stem=ZAPRIONUS_INERMIS line_no=139082
+Zinermis_M00000014030 -          p450                 PF00067.28   1.9e-78  264.4   0.0   2.4e-78  264.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009634 stem=ZAPRIONUS_INERMIS line_no=296057
+Zinermis_M00000014031 -          p450                 PF00067.28   1.9e-78  264.4   0.0   2.4e-78  264.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009634 stem=ZAPRIONUS_INERMIS line_no=296076
+Zinermis_M00000017958 -          p450                 PF00067.28   1.1e-76  258.6   0.0   1.4e-76  258.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012399 stem=ZAPRIONUS_INERMIS line_no=375115
+Zinermis_M00000011826 -          p450                 PF00067.28   1.6e-76  258.1   0.1   2.1e-76  257.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008043 stem=ZAPRIONUS_INERMIS line_no=254700
+Zinermis_M00000007857 -          p450                 PF00067.28   2.1e-76  257.7   0.0   2.5e-76  257.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005335 stem=ZAPRIONUS_INERMIS line_no=168942
+Zinermis_M00000011592 -          p450                 PF00067.28     5e-76  256.4   0.0   6.6e-67  226.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007901 stem=ZAPRIONUS_INERMIS line_no=249030
+Zinermis_M00000002883 -          p450                 PF00067.28   6.6e-76  256.1   0.0     1e-75  255.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001912 stem=ZAPRIONUS_INERMIS line_no=66826
+Zinermis_M00000008404 -          p450                 PF00067.28   5.2e-75  253.1   0.1   6.4e-75  252.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005658 stem=ZAPRIONUS_INERMIS line_no=184324
+Zinermis_M00000001393 -          p450                 PF00067.28   1.5e-74  251.6   0.0   1.8e-74  251.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000923 stem=ZAPRIONUS_INERMIS line_no=32054
+Zinermis_M00000019609 -          p450                 PF00067.28   2.8e-74  250.7   0.0   3.4e-74  250.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013586 stem=ZAPRIONUS_INERMIS line_no=406088
+Zinermis_M00000013696 -          p450                 PF00067.28     3e-74  250.6   0.2   3.9e-74  250.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000009377 stem=ZAPRIONUS_INERMIS line_no=290313
+Zinermis_M00000013697 -          p450                 PF00067.28     3e-74  250.6   0.2   3.9e-74  250.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000009377 stem=ZAPRIONUS_INERMIS line_no=290329
+Zinermis_M00000013698 -          p450                 PF00067.28     3e-74  250.6   0.2   3.9e-74  250.2   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000009377 stem=ZAPRIONUS_INERMIS line_no=290342
+Zinermis_M00000006343 -          p450                 PF00067.28   1.7e-73  248.1   0.1     2e-73  247.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004292 stem=ZAPRIONUS_INERMIS line_no=137708
+Zinermis_M00000007858 -          p450                 PF00067.28   3.3e-73  247.1   0.1     4e-73  246.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005336 stem=ZAPRIONUS_INERMIS line_no=168966
+Zinermis_M00000001004 -          p450                 PF00067.28   1.7e-72  244.8   0.0   2.2e-72  244.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000649 stem=ZAPRIONUS_INERMIS line_no=24496
+Zinermis_M00000002882 -          p450                 PF00067.28   1.8e-72  244.7   0.0   2.3e-72  244.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001912 stem=ZAPRIONUS_INERMIS line_no=66795
+Zinermis_M00000007524 -          p450                 PF00067.28   5.8e-72  243.0   1.7   3.3e-71  240.6   1.7   1.8   1   1   0   1   1   1   1 gene=gene-G00000005105 stem=ZAPRIONUS_INERMIS line_no=162788
+Zinermis_M00000010054 -          p450                 PF00067.28   1.1e-70  238.8   0.0   1.4e-70  238.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006855 stem=ZAPRIONUS_INERMIS line_no=216433
+Zinermis_M00000005819 -          p450                 PF00067.28   1.2e-70  238.8   0.0   1.7e-70  238.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003914 stem=ZAPRIONUS_INERMIS line_no=127039
+Zinermis_M00000010053 -          p450                 PF00067.28   1.2e-70  238.7   0.0   1.5e-70  238.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006855 stem=ZAPRIONUS_INERMIS line_no=216416
+Zinermis_M00000012148 -          p450                 PF00067.28   6.6e-70  236.3   0.0   9.5e-70  235.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000008280 stem=ZAPRIONUS_INERMIS line_no=260980
+Zinermis_M00000001794 -          p450                 PF00067.28   2.6e-69  234.3   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001192 stem=ZAPRIONUS_INERMIS line_no=40804
+Zinermis_M00000001795 -          p450                 PF00067.28   2.6e-69  234.3   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001192 stem=ZAPRIONUS_INERMIS line_no=40817
+Zinermis_M00000001796 -          p450                 PF00067.28   2.6e-69  234.3   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001192 stem=ZAPRIONUS_INERMIS line_no=40826
+Zinermis_M00000001797 -          p450                 PF00067.28   2.6e-69  234.3   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001192 stem=ZAPRIONUS_INERMIS line_no=40836
+Zinermis_M00000011374 -          p450                 PF00067.28   3.6e-69  233.8   0.0   4.1e-69  233.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007762 stem=ZAPRIONUS_INERMIS line_no=244523
+Zinermis_M00000019848 -          p450                 PF00067.28     1e-68  232.4   2.0   1.2e-68  232.1   2.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013736 stem=ZAPRIONUS_INERMIS line_no=411152
+Zinermis_M00000007523 -          p450                 PF00067.28   9.8e-68  229.1   0.6     1e-40  140.0   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000005105 stem=ZAPRIONUS_INERMIS line_no=162766
+Zinermis_M00000002445 -          p450                 PF00067.28   1.4e-67  228.6   1.0   1.7e-67  228.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001636 stem=ZAPRIONUS_INERMIS line_no=55648
+Zinermis_M00000005820 -          p450                 PF00067.28     2e-62  211.6   0.0   2.6e-62  211.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003915 stem=ZAPRIONUS_INERMIS line_no=127064
+Zinermis_M00000007359 -          p450                 PF00067.28     2e-62  211.6   0.0   2.3e-62  211.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004998 stem=ZAPRIONUS_INERMIS line_no=159428
+Zinermis_M00000007360 -          p450                 PF00067.28     2e-62  211.6   0.0   2.3e-62  211.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004998 stem=ZAPRIONUS_INERMIS line_no=159437
+Zinermis_M00000018734 -          p450                 PF00067.28   2.1e-62  211.5   0.0   2.7e-62  211.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012959 stem=ZAPRIONUS_INERMIS line_no=389452
+Zinermis_M00000018736 -          p450                 PF00067.28   2.1e-62  211.5   0.0   2.7e-62  211.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012959 stem=ZAPRIONUS_INERMIS line_no=389487
+Zinermis_M00000001310 -          p450                 PF00067.28   1.5e-61  208.8   0.1   1.7e-61  208.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000868 stem=ZAPRIONUS_INERMIS line_no=30604
+Zinermis_M00000000668 -          p450                 PF00067.28   6.2e-61  206.7   0.0   7.9e-61  206.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000442 stem=ZAPRIONUS_INERMIS line_no=16593
+Zinermis_M00000009945 -          p450                 PF00067.28   2.8e-58  197.9   1.3   3.8e-58  197.5   1.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000006793 stem=ZAPRIONUS_INERMIS line_no=212693
+Zinermis_M00000018737 -          p450                 PF00067.28   5.8e-57  193.6   0.0   6.9e-57  193.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012959 stem=ZAPRIONUS_INERMIS line_no=389509
+Zinermis_M00000003064 -          p450                 PF00067.28   1.3e-53  182.6   0.0   9.4e-40  136.9   0.0   2.3   2   1   0   2   2   2   2 gene=gene-G00000002032 stem=ZAPRIONUS_INERMIS line_no=69628
+Zinermis_M00000014100 -          p450                 PF00067.28   1.6e-49  169.0   0.1   1.6e-27   96.5   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000009685 stem=ZAPRIONUS_INERMIS line_no=297223
+Zinermis_M00000005919 -          p450                 PF00067.28     1e-48  166.4   0.1   1.8e-48  165.6   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000003980 stem=ZAPRIONUS_INERMIS line_no=129605
+Zinermis_M00000002737 -          p450                 PF00067.28   1.2e-22   80.5   0.0   1.3e-22   80.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001840 stem=ZAPRIONUS_INERMIS line_no=62158
+Zinermis_M00000018735 -          p450                 PF00067.28   1.2e-19   70.6   0.0   1.4e-19   70.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012959 stem=ZAPRIONUS_INERMIS line_no=389477
+Zinermis_M00000003318 -          p450                 PF00067.28   4.1e-18   65.5   0.0   1.9e-13   50.1   0.0   3.0   3   0   0   3   3   1   1 gene=gene-G00000002216 stem=ZAPRIONUS_INERMIS line_no=74281
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/ZAPRIONUS_INERMIS/proteome/ZAPRIONUS_INERMIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/ZAPRIONUS_INERMIS/cypome/hmmer/ZAPRIONUS_INERMIS.tbl --domtblout /fly-data/ZAPRIONUS_INERMIS/cypome/hmmer/ZAPRIONUS_INERMIS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/ZAPRIONUS_INERMIS/proteome/ZAPRIONUS_INERMIS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:33 2026
+# [ok]

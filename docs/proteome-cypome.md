@@ -35,6 +35,10 @@ Output `/bioinformatics/proteome/<STEM>.faa`, header:
 `proteome-build/hmmsearch_cyp.py` — HMMER 3.4, `hmmsearch --cut_ga` (Pfam's
 gathering threshold, 22.8 bits). 2.3 min.
 
+2026-11-28: a hit must also have one domain >= 22.8 on its own. Rerun; dropped 12
+genes (12 proteins) in 11 species, all fragments (97-247 aa) or weak non-P450s.
+Their GFFs were rebuilt; the other 290 species are unchanged.
+
 Output `/bioinformatics/cypome/via-proteome/`:
 
 - `genes/<STEM>.tsv` — one row per CYP gene (its best isoform)
@@ -44,8 +48,8 @@ Output `/bioinformatics/cypome/via-proteome/`:
 
 ## Result
 
-- 31,137 proteins hit, from 27,730 genes: 92.1 per genome (67–171)
-- 25,672 genes cover at least 80% of the model; 1,059 cover less than half
+- 31,125 proteins hit, from 27,718 genes: 92.1 per genome (67–171)
+- 25,672 genes cover at least 80% of the model; 1,047 cover less than half
 - For comparison: annotation + pure-HOG route 27,086 genes (90.0 per genome);
   earlier proteome catalogue 27,631
 

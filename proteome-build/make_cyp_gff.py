@@ -2,7 +2,7 @@
 """One GFF per genome of the CYP genes found by hmmsearch (the proteome route).
 
 Files only -- no database:
-  genes   /fly-data/<STEM>/cypome/genes.tsv  (one row per CYP gene)
+  genes   results/cypome-all_genes.tsv.zst (this repo; one row per CYP gene, from hmmsearch_cyp.py)
   GFFs    /fly-data/<STEM>/genome/<STEM>_final.gff  (name from /fly-data/shared/assembly_map.tsv)
 Output:
   /fly-data/<STEM>/cypome/<STEM>.gff
@@ -15,9 +15,12 @@ Usage:  python3 make_cyp_gff.py [--only STEM ...]
 import argparse
 import csv
 import os
+import subprocess
 
 FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
-SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
+SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
+GENES = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results",
+                     "cypome-all_genes.tsv.zst")
 
 
 def attrs(col9):
@@ -34,12 +37,15 @@ def main():
     ap.add_argument("--only", nargs="*")
     a_only = ap.parse_args().only
     gffs = {r["stem"]: r["gff"] for r in csv.DictReader(open(f"{SHARED}/assembly_map.tsv"), delimiter="\t")}
+    genes = {}
+    text = subprocess.run(["zstd", "-dc", GENES], capture_output=True, text=True, check=True).stdout
+    for r in csv.DictReader(text.splitlines(), delimiter="\t"):
+        genes.setdefault(r["stem"], set()).add(r["gene_id"])
     tot_genes = tot_lines = n_gffs = 0
     problems = []
-    for stem in sorted(s for s in os.listdir(FLY) if os.path.isfile(f"{FLY}/{s}/cypome/genes.tsv")
-                       and (not a_only or s in a_only)):
+    for stem in sorted(s for s in genes if not a_only or s in a_only):
         cdir = f"{FLY}/{stem}/cypome"
-        want = {r["gene_id"] for r in csv.DictReader(open(f"{cdir}/genes.tsv"), delimiter="\t")}
+        want = genes[stem]
         path = f"{FLY}/{stem}/genome/{gffs[stem]}"
         # pass 1: every feature ID's parents, so descendants are found whatever the line order
         kids = {}

@@ -1,16 +1,4 @@
 ##gff-version 3
-contig_4	AUGUSTUS	gene	5764875	5765599	.	+	.	ID=gene-G00000000457
-contig_4	AUGUSTUS	mRNA	5764875	5765599	0.39	+	.	ID=Danceps_M00000000686;Parent=gene-G00000000457
-contig_4	AUGUSTUS	exon	5764875	5765246	.	+	.	ID=exon-E00000004877;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	exon	5765318	5765401	.	+	.	ID=exon-E00000004878;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	exon	5765492	5765599	.	+	.	ID=exon-E00000004879;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	CDS	5764875	5765246	0.91	+	0	ID=cds-C00000000675;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	CDS	5765318	5765401	0.47	+	0	ID=cds-C00000000675;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	CDS	5765492	5765599	0.64	+	0	ID=cds-C00000000675;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	intron	5765247	5765317	1	+	.	ID=intron-I00000004192;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	intron	5765402	5765491	0.42	+	.	ID=intron-I00000004193;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	start_codon	5764875	5764877	.	+	0	ID=start_codon-S00000000634;Parent=Danceps_M00000000686
-contig_4	AUGUSTUS	stop_codon	5765597	5765599	.	+	0	ID=stop_codon-ST00000000625;Parent=Danceps_M00000000686
 contig_4	CAT	gene	5766298	5769052	.	+	.	ID=gene-G00000000458;Name=LOC111596762;gene_biotype=protein_coding;gene_id=DROSOPHILA_G0009457;gene_name=LOC111596762;source_gene=111596762;source_gene_common_name=LOC111596762;transcript_modes=augTM,transMap
 contig_4	CAT	mRNA	5766298	5769052	8490	+	.	ID=Danceps_M00000000687;Parent=gene-G00000000458;Name=LOC111596762;adj_start=5766372;adj_stop=5768579;alignment_id=XM_023311111.2-0;dbxref=GeneID:111596762 Genbank:XM_023311111.2;dmel_orthologs=rna-NM_080305.4;exon_annotation_support=1,1,1,1,1;exon_rna_support=0,0,0,0,0;frameshift=True;gbkey=mRNA;gene=LOC111596762;gene_biotype=protein_coding;gene_id=DROSOPHILA_G0009457;hog=N1.HOG0014583;intron_annotation_support=1,1,1,1;intron_rna_support=0,0,0,0;model_evidence=Supporting evidence includes similarity to: 55 Proteins, and 100%25 coverage of the annotated genomic feature by RNAseq alignments, including 4 samples with support for all annotated introns;paralogy=nan;product=cytochrome P450 4ae1;proper_orf=True;source_gene=111596762;source_gene_common_name=LOC111596762;source_transcript=XM_023311111.2;source_transcript_name=XM_023311111.2;transcript_biotype=protein_coding;transcript_class=ortholog;transcript_id=DROSOPHILA_T0014694;transcript_modes=augTM,transMap;transcript_name=XM_023311111.2;unfiltered_paralogy=nan;valid_start=True;valid_stop=True
 contig_4	CAT	exon	5766298	5766375	.	+	.	ID=exon-E00000004880;Parent=Danceps_M00000000687

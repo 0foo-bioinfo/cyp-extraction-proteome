@@ -1,0 +1,136 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Ztaronus_M00000005082 -          p450                 PF00067.28  1.6e-138  462.6  15.7   3.6e-81  273.5   2.9   3.0   3   0   0   3   3   3   3 gene=gene-G00000003634 stem=ZAPRIONUS_TARONUS line_no=101526
+Ztaronus_M00000020011 -          p450                 PF00067.28    4e-117  392.0   0.0  4.6e-117  391.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014535 stem=ZAPRIONUS_TARONUS line_no=388686
+Ztaronus_M00000020012 -          p450                 PF00067.28    7e-113  378.0   0.1  9.2e-113  377.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014536 stem=ZAPRIONUS_TARONUS line_no=388702
+Ztaronus_M00000004970 -          p450                 PF00067.28  8.8e-113  377.7   1.2    1e-112  377.5   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003567 stem=ZAPRIONUS_TARONUS line_no=99020
+Ztaronus_M00000020536 -          p450                 PF00067.28  1.5e-110  370.4   0.1  1.7e-110  370.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014909 stem=ZAPRIONUS_TARONUS line_no=399748
+Ztaronus_M00000017104 -          p450                 PF00067.28  7.7e-109  364.7   0.9  9.4e-109  364.4   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000012379 stem=ZAPRIONUS_TARONUS line_no=333903
+Ztaronus_M00000005325 -          p450                 PF00067.28  1.6e-107  360.4   0.0  1.8e-107  360.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003832 stem=ZAPRIONUS_TARONUS line_no=105806
+Ztaronus_M00000007436 -          p450                 PF00067.28  4.5e-107  358.9   0.0  5.2e-107  358.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005311 stem=ZAPRIONUS_TARONUS line_no=148291
+Ztaronus_M00000005318 -          p450                 PF00067.28  1.9e-106  356.8   0.4  2.2e-106  356.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003825 stem=ZAPRIONUS_TARONUS line_no=105749
+Ztaronus_M00000013340 -          p450                 PF00067.28  2.3e-106  356.6   0.0  2.7e-106  356.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009672 stem=ZAPRIONUS_TARONUS line_no=260057
+Ztaronus_M00000020158 -          p450                 PF00067.28  2.3e-106  356.6   0.1  2.7e-106  356.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014624 stem=ZAPRIONUS_TARONUS line_no=392371
+Ztaronus_M00000020159 -          p450                 PF00067.28  4.6e-106  355.6   0.1  5.6e-106  355.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014624 stem=ZAPRIONUS_TARONUS line_no=392385
+Ztaronus_M00000005323 -          p450                 PF00067.28  3.1e-105  352.8   0.2  3.9e-105  352.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003830 stem=ZAPRIONUS_TARONUS line_no=105790
+Ztaronus_M00000005319 -          p450                 PF00067.28  6.3e-105  351.8   0.5  7.3e-105  351.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003826 stem=ZAPRIONUS_TARONUS line_no=105759
+Ztaronus_M00000005317 -          p450                 PF00067.28  1.7e-103  347.1   0.2    2e-103  346.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003824 stem=ZAPRIONUS_TARONUS line_no=105735
+Ztaronus_M00000015913 -          p450                 PF00067.28  2.6e-102  343.2   6.0   2.9e-70  237.5   3.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000011530 stem=ZAPRIONUS_TARONUS line_no=313244
+Ztaronus_M00000003988 -          p450                 PF00067.28  7.5e-101  338.4   0.1  9.5e-101  338.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002934 stem=ZAPRIONUS_TARONUS line_no=73273
+Ztaronus_M00000005324 -          p450                 PF00067.28   2.3e-99  333.5   0.1   2.7e-99  333.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003831 stem=ZAPRIONUS_TARONUS line_no=105799
+Ztaronus_M00000005321 -          p450                 PF00067.28   4.9e-97  325.8   0.3   5.6e-97  325.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003828 stem=ZAPRIONUS_TARONUS line_no=105777
+Ztaronus_M00000018186 -          p450                 PF00067.28   2.8e-96  323.3   0.2   3.1e-96  323.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013173 stem=ZAPRIONUS_TARONUS line_no=353030
+Ztaronus_M00000018187 -          p450                 PF00067.28   2.8e-96  323.3   0.2   3.1e-96  323.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013173 stem=ZAPRIONUS_TARONUS line_no=353039
+Ztaronus_M00000000438 -          p450                 PF00067.28   2.4e-95  320.2   0.1   7.7e-64  216.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000341 stem=ZAPRIONUS_TARONUS line_no=7242
+Ztaronus_M00000009026 -          p450                 PF00067.28   3.2e-95  319.8   2.9   3.8e-95  319.5   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000006460 stem=ZAPRIONUS_TARONUS line_no=180300
+Ztaronus_M00000014300 -          p450                 PF00067.28   4.6e-95  319.3   0.3   5.5e-95  319.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010347 stem=ZAPRIONUS_TARONUS line_no=280512
+Ztaronus_M00000022392 -          p450                 PF00067.28   6.2e-95  318.9   5.3   2.6e-75  254.2   1.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000016247 stem=ZAPRIONUS_TARONUS line_no=438469
+Ztaronus_M00000005322 -          p450                 PF00067.28     7e-95  318.7   0.2   8.3e-95  318.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003829 stem=ZAPRIONUS_TARONUS line_no=105784
+Ztaronus_M00000020596 -          p450                 PF00067.28   1.6e-94  317.5   0.0   2.4e-94  317.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014945 stem=ZAPRIONUS_TARONUS line_no=401595
+Ztaronus_M00000021902 -          p450                 PF00067.28   3.5e-93  313.1   0.1   4.8e-93  312.6   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000015917 stem=ZAPRIONUS_TARONUS line_no=427225
+Ztaronus_M00000005342 -          p450                 PF00067.28   5.2e-93  312.5   0.6   6.2e-93  312.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000003845 stem=ZAPRIONUS_TARONUS line_no=106259
+Ztaronus_M00000009027 -          p450                 PF00067.28     8e-93  311.9   3.4   1.1e-92  311.4   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006461 stem=ZAPRIONUS_TARONUS line_no=180316
+Ztaronus_M00000015915 -          p450                 PF00067.28   4.1e-92  309.6  11.7   9.6e-72  242.4   3.4   2.9   2   1   1   3   3   2   2 gene=gene-G00000011530 stem=ZAPRIONUS_TARONUS line_no=313277
+Ztaronus_M00000022396 -          p450                 PF00067.28   1.3e-91  307.9   0.8   2.5e-89  300.4   0.8   2.0   1   1   0   1   1   1   1 gene=gene-G00000016250 stem=ZAPRIONUS_TARONUS line_no=438594
+Ztaronus_M00000005339 -          p450                 PF00067.28     2e-91  307.3   0.0   2.5e-91  307.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003843 stem=ZAPRIONUS_TARONUS line_no=106180
+Ztaronus_M00000015132 -          p450                 PF00067.28   4.4e-91  306.2   0.1   5.5e-91  305.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010966 stem=ZAPRIONUS_TARONUS line_no=296449
+Ztaronus_M00000015133 -          p450                 PF00067.28   4.4e-91  306.2   0.1   5.5e-91  305.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010967 stem=ZAPRIONUS_TARONUS line_no=296462
+Ztaronus_M00000005320 -          p450                 PF00067.28   6.3e-91  305.6   0.1   8.3e-91  305.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003827 stem=ZAPRIONUS_TARONUS line_no=105770
+Ztaronus_M00000005341 -          p450                 PF00067.28     1e-89  301.6   0.7   1.3e-89  301.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003845 stem=ZAPRIONUS_TARONUS line_no=106236
+Ztaronus_M00000004799 -          p450                 PF00067.28   3.4e-89  299.9   0.1   4.2e-89  299.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003454 stem=ZAPRIONUS_TARONUS line_no=94596
+Ztaronus_M00000004247 -          p450                 PF00067.28   1.6e-87  294.4   0.1     2e-87  294.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003081 stem=ZAPRIONUS_TARONUS line_no=82784
+Ztaronus_M00000005340 -          p450                 PF00067.28   1.7e-87  294.3   0.1   2.1e-87  294.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003844 stem=ZAPRIONUS_TARONUS line_no=106204
+Ztaronus_M00000015867 -          p450                 PF00067.28   4.3e-87  293.0   0.0   5.7e-87  292.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011507 stem=ZAPRIONUS_TARONUS line_no=311116
+Ztaronus_M00000009467 -          p450                 PF00067.28   8.6e-87  292.0   0.0     1e-86  291.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006789 stem=ZAPRIONUS_TARONUS line_no=189563
+Ztaronus_M00000022397 -          p450                 PF00067.28   2.3e-86  290.6   0.2   2.5e-86  290.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016251 stem=ZAPRIONUS_TARONUS line_no=438606
+Ztaronus_M00000018557 -          p450                 PF00067.28   8.7e-86  288.7   0.3   9.8e-86  288.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013457 stem=ZAPRIONUS_TARONUS line_no=359243
+Ztaronus_M00000002654 -          p450                 PF00067.28   1.2e-85  288.2   0.0   1.5e-85  288.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001955 stem=ZAPRIONUS_TARONUS line_no=47053
+Ztaronus_M00000004985 -          p450                 PF00067.28   9.4e-84  282.0   7.7   1.2e-83  281.6   7.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003579 stem=ZAPRIONUS_TARONUS line_no=99260
+Ztaronus_M00000007067 -          p450                 PF00067.28   2.4e-83  280.7   0.0   2.7e-83  280.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005042 stem=ZAPRIONUS_TARONUS line_no=141892
+Ztaronus_M00000020537 -          p450                 PF00067.28   2.8e-83  280.4   0.0   3.8e-83  280.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014910 stem=ZAPRIONUS_TARONUS line_no=399774
+Ztaronus_M00000001811 -          p450                 PF00067.28     1e-82  278.6   1.5   1.2e-82  278.4   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001345 stem=ZAPRIONUS_TARONUS line_no=31537
+Ztaronus_M00000004870 -          p450                 PF00067.28     1e-82  278.6   0.2   1.3e-82  278.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003509 stem=ZAPRIONUS_TARONUS line_no=96056
+Ztaronus_M00000015917 -          p450                 PF00067.28   3.1e-82  277.0   2.4     4e-82  276.6   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011530 stem=ZAPRIONUS_TARONUS line_no=313310
+Ztaronus_M00000004227 -          p450                 PF00067.28   5.7e-82  276.1   0.2   2.1e-79  267.7   0.2   2.0   1   1   0   1   1   1   1 gene=gene-G00000003065 stem=ZAPRIONUS_TARONUS line_no=82458
+Ztaronus_M00000017060 -          p450                 PF00067.28     6e-82  276.1   2.1   6.9e-82  275.9   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012342 stem=ZAPRIONUS_TARONUS line_no=333024
+Ztaronus_M00000004286 -          p450                 PF00067.28   2.4e-80  270.8   0.0   3.1e-80  270.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003107 stem=ZAPRIONUS_TARONUS line_no=83697
+Ztaronus_M00000004287 -          p450                 PF00067.28   2.4e-80  270.8   0.0   3.1e-80  270.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003107 stem=ZAPRIONUS_TARONUS line_no=83715
+Ztaronus_M00000001812 -          p450                 PF00067.28   1.3e-79  268.3   0.8   1.6e-79  268.1   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001346 stem=ZAPRIONUS_TARONUS line_no=31566
+Ztaronus_M00000014955 -          p450                 PF00067.28   4.5e-79  266.6   0.1   5.5e-79  266.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010843 stem=ZAPRIONUS_TARONUS line_no=292689
+Ztaronus_M00000016911 -          p450                 PF00067.28   8.1e-79  265.7   0.5     1e-78  265.4   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000012237 stem=ZAPRIONUS_TARONUS line_no=330342
+Ztaronus_M00000014561 -          p450                 PF00067.28   1.5e-78  264.9   0.1   1.7e-78  264.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010577 stem=ZAPRIONUS_TARONUS line_no=283005
+Ztaronus_M00000009034 -          p450                 PF00067.28   2.5e-78  264.1   0.1   2.9e-78  263.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006468 stem=ZAPRIONUS_TARONUS line_no=180421
+Ztaronus_M00000014236 -          p450                 PF00067.28   2.8e-78  264.0   1.1   3.5e-78  263.6   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010300 stem=ZAPRIONUS_TARONUS line_no=279196
+Ztaronus_M00000015916 -          p450                 PF00067.28   2.5e-77  260.8   2.1   3.1e-77  260.5   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011530 stem=ZAPRIONUS_TARONUS line_no=313298
+Ztaronus_M00000005834 -          p450                 PF00067.28   4.2e-77  260.1   0.1     5e-77  259.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004178 stem=ZAPRIONUS_TARONUS line_no=116455
+Ztaronus_M00000017316 -          p450                 PF00067.28   4.3e-76  256.7   0.4   5.7e-76  256.3   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012545 stem=ZAPRIONUS_TARONUS line_no=337035
+Ztaronus_M00000017317 -          p450                 PF00067.28   4.3e-76  256.7   0.4   5.7e-76  256.3   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012545 stem=ZAPRIONUS_TARONUS line_no=337050
+Ztaronus_M00000017318 -          p450                 PF00067.28   4.3e-76  256.7   0.4   5.7e-76  256.3   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000012545 stem=ZAPRIONUS_TARONUS line_no=337062
+Ztaronus_M00000016804 -          p450                 PF00067.28   4.4e-76  256.7   0.0   5.6e-76  256.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012181 stem=ZAPRIONUS_TARONUS line_no=327903
+Ztaronus_M00000004869 -          p450                 PF00067.28   8.3e-76  255.8   0.0   9.7e-76  255.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003508 stem=ZAPRIONUS_TARONUS line_no=96042
+Ztaronus_M00000005930 -          p450                 PF00067.28   2.8e-74  250.8   0.5   3.5e-74  250.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004223 stem=ZAPRIONUS_TARONUS line_no=119237
+Ztaronus_M00000001753 -          p450                 PF00067.28   6.5e-74  249.6   0.0   7.5e-74  249.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001305 stem=ZAPRIONUS_TARONUS line_no=30382
+Ztaronus_M00000001754 -          p450                 PF00067.28   6.5e-74  249.6   0.0   7.5e-74  249.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001305 stem=ZAPRIONUS_TARONUS line_no=30404
+Ztaronus_M00000005621 -          p450                 PF00067.28   2.2e-73  247.8   0.0   4.3e-63  213.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004035 stem=ZAPRIONUS_TARONUS line_no=111785
+Ztaronus_M00000005833 -          p450                 PF00067.28   4.7e-73  246.7   0.0   1.5e-72  245.1   0.0   1.6   1   1   0   1   1   1   1 gene=gene-G00000004177 stem=ZAPRIONUS_TARONUS line_no=116435
+Ztaronus_M00000009028 -          p450                 PF00067.28   5.5e-73  246.5   2.7   6.3e-52  177.1   0.9   2.0   1   1   1   2   2   2   2 gene=gene-G00000006462 stem=ZAPRIONUS_TARONUS line_no=180337
+Ztaronus_M00000004964 -          p450                 PF00067.28     8e-73  246.0   0.0   9.6e-73  245.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003561 stem=ZAPRIONUS_TARONUS line_no=98962
+Ztaronus_M00000018918 -          p450                 PF00067.28   3.7e-72  243.8   0.0   4.4e-72  243.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013741 stem=ZAPRIONUS_TARONUS line_no=365897
+Ztaronus_M00000022503 -          p450                 PF00067.28   4.3e-72  243.6   0.0   5.9e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016327 stem=ZAPRIONUS_TARONUS line_no=440787
+Ztaronus_M00000014954 -          p450                 PF00067.28   7.1e-72  242.8   0.2   9.7e-72  242.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010842 stem=ZAPRIONUS_TARONUS line_no=292671
+Ztaronus_M00000015272 -          p450                 PF00067.28   1.5e-71  241.8   0.0   1.7e-71  241.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011054 stem=ZAPRIONUS_TARONUS line_no=299448
+Ztaronus_M00000004157 -          p450                 PF00067.28     4e-71  240.4   2.2   1.4e-70  238.6   0.0   2.3   2   1   0   2   2   1   1 gene=gene-G00000003038 stem=ZAPRIONUS_TARONUS line_no=77900
+Ztaronus_M00000007068 -          p450                 PF00067.28   5.8e-71  239.8   0.0   7.1e-71  239.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005042 stem=ZAPRIONUS_TARONUS line_no=141908
+Ztaronus_M00000008268 -          p450                 PF00067.28   1.4e-70  238.6   1.8     2e-69  234.8   1.8   1.9   1   1   0   1   1   1   1 gene=gene-G00000005893 stem=ZAPRIONUS_TARONUS line_no=166647
+Ztaronus_M00000018917 -          p450                 PF00067.28   1.4e-70  238.6   0.0   2.1e-70  238.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013740 stem=ZAPRIONUS_TARONUS line_no=365870
+Ztaronus_M00000019722 -          p450                 PF00067.28   3.1e-70  237.4   0.0   4.2e-70  237.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014328 stem=ZAPRIONUS_TARONUS line_no=382890
+Ztaronus_M00000004871 -          p450                 PF00067.28   5.1e-70  236.7   0.0   5.9e-70  236.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003510 stem=ZAPRIONUS_TARONUS line_no=96065
+Ztaronus_M00000004872 -          p450                 PF00067.28   5.1e-70  236.7   0.0   5.9e-70  236.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003510 stem=ZAPRIONUS_TARONUS line_no=96074
+Ztaronus_M00000002655 -          p450                 PF00067.28   5.8e-70  236.5   0.0   7.5e-70  236.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001956 stem=ZAPRIONUS_TARONUS line_no=47070
+Ztaronus_M00000007448 -          p450                 PF00067.28   1.6e-69  235.1   0.0   2.3e-69  234.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005320 stem=ZAPRIONUS_TARONUS line_no=148499
+Ztaronus_M00000004156 -          p450                 PF00067.28   3.9e-69  233.8   0.0   4.7e-69  233.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003038 stem=ZAPRIONUS_TARONUS line_no=77862
+Ztaronus_M00000020836 -          p450                 PF00067.28   1.4e-68  232.0   0.0   1.8e-68  231.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015087 stem=ZAPRIONUS_TARONUS line_no=407705
+Ztaronus_M00000005316 -          p450                 PF00067.28   3.5e-68  230.7   0.7   4.4e-68  230.3   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003823 stem=ZAPRIONUS_TARONUS line_no=105728
+Ztaronus_M00000005086 -          p450                 PF00067.28   1.3e-67  228.8   0.1   1.6e-67  228.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003635 stem=ZAPRIONUS_TARONUS line_no=101589
+Ztaronus_M00000012864 -          p450                 PF00067.28   1.7e-67  228.4   0.0   2.3e-67  228.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009356 stem=ZAPRIONUS_TARONUS line_no=250473
+Ztaronus_M00000004984 -          p450                 PF00067.28   4.4e-67  227.0   2.1     2e-35  122.7   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000003578 stem=ZAPRIONUS_TARONUS line_no=99245
+Ztaronus_M00000004966 -          p450                 PF00067.28   2.2e-65  221.5   0.1   2.8e-65  221.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003563 stem=ZAPRIONUS_TARONUS line_no=98977
+Ztaronus_M00000008269 -          p450                 PF00067.28   5.8e-65  220.0   0.7   1.5e-38  133.0   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000005893 stem=ZAPRIONUS_TARONUS line_no=166672
+Ztaronus_M00000014112 -          p450                 PF00067.28   2.2e-62  211.5   0.0   2.8e-62  211.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010221 stem=ZAPRIONUS_TARONUS line_no=276170
+Ztaronus_M00000014113 -          p450                 PF00067.28   2.2e-62  211.5   0.0   2.8e-62  211.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010221 stem=ZAPRIONUS_TARONUS line_no=276192
+Ztaronus_M00000020837 -          p450                 PF00067.28   1.8e-61  208.6   0.0   2.3e-61  208.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015088 stem=ZAPRIONUS_TARONUS line_no=407726
+Ztaronus_M00000016553 -          p450                 PF00067.28   5.7e-61  206.9   0.0   9.6e-61  206.1   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000012037 stem=ZAPRIONUS_TARONUS line_no=321384
+Ztaronus_M00000005084 -          p450                 PF00067.28   6.3e-61  206.8   0.1   6.8e-61  206.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003634 stem=ZAPRIONUS_TARONUS line_no=101572
+Ztaronus_M00000021268 -          p450                 PF00067.28   8.2e-60  203.1   0.9   1.1e-59  202.7   0.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000015438 stem=ZAPRIONUS_TARONUS line_no=415106
+Ztaronus_M00000005083 -          p450                 PF00067.28   1.2e-59  202.5   4.9   3.9e-34  118.4   3.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000003634 stem=ZAPRIONUS_TARONUS line_no=101555
+Ztaronus_M00000016910 -          p450                 PF00067.28   2.7e-59  201.4   0.5   3.1e-59  201.2   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000012237 stem=ZAPRIONUS_TARONUS line_no=330336
+Ztaronus_M00000004866 -          p450                 PF00067.28   8.2e-58  196.5   0.0   1.2e-57  196.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000003505 stem=ZAPRIONUS_TARONUS line_no=96004
+Ztaronus_M00000000358 -          p450                 PF00067.28   1.4e-57  195.7   0.0   1.9e-57  195.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000281 stem=ZAPRIONUS_TARONUS line_no=5750
+Ztaronus_M00000014111 -          p450                 PF00067.28     6e-57  193.6   0.0   7.1e-57  193.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010221 stem=ZAPRIONUS_TARONUS line_no=276148
+Ztaronus_M00000015291 -          p450                 PF00067.28     4e-54  184.3   0.1   4.4e-54  184.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011069 stem=ZAPRIONUS_TARONUS line_no=299965
+Ztaronus_M00000019297 -          p450                 PF00067.28   6.4e-54  183.6   1.8   5.2e-52  177.3   1.8   2.0   1   1   0   1   1   1   1 gene=gene-G00000014012 stem=ZAPRIONUS_TARONUS line_no=373596
+Ztaronus_M00000012263 -          p450                 PF00067.28   1.1e-52  179.6   0.7   4.6e-52  177.5   0.7   1.8   1   1   0   1   1   1   1 gene=gene-G00000008883 stem=ZAPRIONUS_TARONUS line_no=241668
+Ztaronus_M00000020535 -          p450                 PF00067.28   4.5e-52  177.5   0.0   1.1e-51  176.2   0.0   1.6   1   1   0   1   1   1   1 gene=gene-G00000014908 stem=ZAPRIONUS_TARONUS line_no=399733
+Ztaronus_M00000018556 -          p450                 PF00067.28   1.4e-47  162.8   0.1   1.7e-47  162.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013456 stem=ZAPRIONUS_TARONUS line_no=359226
+Ztaronus_M00000004968 -          p450                 PF00067.28   9.6e-47  160.0   0.0   1.1e-46  159.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003565 stem=ZAPRIONUS_TARONUS line_no=99002
+Ztaronus_M00000004965 -          p450                 PF00067.28   8.8e-32  110.7   0.0   1.2e-31  110.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003562 stem=ZAPRIONUS_TARONUS line_no=98971
+Ztaronus_M00000004969 -          p450                 PF00067.28   1.1e-27   97.2   1.2   1.3e-27   96.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003566 stem=ZAPRIONUS_TARONUS line_no=99011
+Ztaronus_M00000015914 -          p450                 PF00067.28   2.5e-24   86.1   3.5   4.4e-20   72.1   0.9   2.1   2   0   0   2   2   1   1 gene=gene-G00000011530 stem=ZAPRIONUS_TARONUS line_no=313262
+Ztaronus_M00000006999 -          p450                 PF00067.28   1.4e-21   77.0   0.0   2.2e-12   46.7   0.0   2.5   1   1   1   2   2   2   2 gene=gene-G00000004993 stem=ZAPRIONUS_TARONUS line_no=140413
+Ztaronus_M00000014114 -          p450                 PF00067.28   6.7e-20   71.5   0.0     8e-20   71.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010221 stem=ZAPRIONUS_TARONUS line_no=276217
+Ztaronus_M00000004967 -          p450                 PF00067.28   1.2e-19   70.7   0.4   1.3e-19   70.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003564 stem=ZAPRIONUS_TARONUS line_no=98993
+Ztaronus_M00000005085 -          p450                 PF00067.28   9.7e-19   67.7   0.3   1.2e-18   67.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003634 stem=ZAPRIONUS_TARONUS line_no=101580
+Ztaronus_M00000015292 -          p450                 PF00067.28   3.1e-10   39.6   0.1   6.3e-10   38.6   0.1   1.6   1   1   0   1   1   1   1 gene=gene-G00000011070 stem=ZAPRIONUS_TARONUS line_no=299970
+Ztaronus_M00000000361 -          p450                 PF00067.28   2.1e-07   30.3   0.0   2.4e-07   30.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000283 stem=ZAPRIONUS_TARONUS line_no=5801
+Ztaronus_M00000000360 -          p450                 PF00067.28   2.2e-07   30.2   0.0   2.5e-07   30.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000283 stem=ZAPRIONUS_TARONUS line_no=5793
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/ZAPRIONUS_TARONUS/proteome/ZAPRIONUS_TARONUS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/ZAPRIONUS_TARONUS/cypome/hmmer/ZAPRIONUS_TARONUS.tbl --domtblout /fly-data/ZAPRIONUS_TARONUS/cypome/hmmer/ZAPRIONUS_TARONUS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/ZAPRIONUS_TARONUS/proteome/ZAPRIONUS_TARONUS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:37 2026
+# [ok]

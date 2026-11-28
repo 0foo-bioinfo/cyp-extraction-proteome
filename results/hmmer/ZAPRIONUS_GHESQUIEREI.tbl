@@ -1,0 +1,129 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Zghesquiere_M00000012187 -          p450                 PF00067.28  2.8e-195  649.6   3.7   1.5e-98  330.8   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000008720 stem=ZAPRIONUS_GHESQUIEREI line_no=233101
+Zghesquiere_M00000012190 -          p450                 PF00067.28  2.8e-195  649.6   3.7   1.5e-98  330.8   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000008721 stem=ZAPRIONUS_GHESQUIEREI line_no=233132
+Zghesquiere_M00000012780 -          p450                 PF00067.28  2.3e-156  521.4  11.1   1.5e-78  264.8   1.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000009102 stem=ZAPRIONUS_GHESQUIEREI line_no=246621
+Zghesquiere_M00000003326 -          p450                 PF00067.28  8.7e-122  407.4   9.0   6.2e-74  249.6   1.3   2.0   1   1   1   2   2   2   2 gene=gene-G00000002428 stem=ZAPRIONUS_GHESQUIEREI line_no=64627
+Zghesquiere_M00000006425 -          p450                 PF00067.28  1.7e-117  393.3   0.0  1.9e-117  393.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004720 stem=ZAPRIONUS_GHESQUIEREI line_no=116487
+Zghesquiere_M00000006426 -          p450                 PF00067.28  1.7e-117  393.3   0.0  1.9e-117  393.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004720 stem=ZAPRIONUS_GHESQUIEREI line_no=116499
+Zghesquiere_M00000006424 -          p450                 PF00067.28  7.1e-115  384.6   0.0  9.7e-115  384.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004719 stem=ZAPRIONUS_GHESQUIEREI line_no=116472
+Zghesquiere_M00000012304 -          p450                 PF00067.28  3.7e-113  378.9   1.5  4.3e-113  378.7   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008790 stem=ZAPRIONUS_GHESQUIEREI line_no=235782
+Zghesquiere_M00000012305 -          p450                 PF00067.28    2e-111  373.2   0.8  2.6e-111  372.9   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000008791 stem=ZAPRIONUS_GHESQUIEREI line_no=235796
+Zghesquiere_M00000012301 -          p450                 PF00067.28  4.4e-111  372.1   0.8  5.5e-111  371.8   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000008787 stem=ZAPRIONUS_GHESQUIEREI line_no=235753
+Zghesquiere_M00000012297 -          p450                 PF00067.28  4.6e-111  372.0   1.0  5.8e-111  371.7   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008785 stem=ZAPRIONUS_GHESQUIEREI line_no=235711
+Zghesquiere_M00000013012 -          p450                 PF00067.28  7.9e-111  371.2   0.4    9e-111  371.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009268 stem=ZAPRIONUS_GHESQUIEREI line_no=251028
+Zghesquiere_M00000012300 -          p450                 PF00067.28  8.9e-111  371.1   1.1  1.1e-110  370.7   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008787 stem=ZAPRIONUS_GHESQUIEREI line_no=235742
+Zghesquiere_M00000007158 -          p450                 PF00067.28  1.5e-110  370.3   0.1  1.8e-110  370.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005227 stem=ZAPRIONUS_GHESQUIEREI line_no=130702
+Zghesquiere_M00000012182 -          p450                 PF00067.28  8.4e-110  367.9   0.0  9.5e-110  367.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008716 stem=ZAPRIONUS_GHESQUIEREI line_no=233060
+Zghesquiere_M00000012303 -          p450                 PF00067.28  1.6e-109  366.9   0.1  2.3e-109  366.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000008789 stem=ZAPRIONUS_GHESQUIEREI line_no=235769
+Zghesquiere_M00000015323 -          p450                 PF00067.28  9.7e-109  364.4   0.0  1.1e-108  364.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010889 stem=ZAPRIONUS_GHESQUIEREI line_no=296359
+Zghesquiere_M00000012194 -          p450                 PF00067.28  1.4e-108  363.8   0.5  1.7e-108  363.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008724 stem=ZAPRIONUS_GHESQUIEREI line_no=233176
+Zghesquiere_M00000012184 -          p450                 PF00067.28  2.4e-108  363.0   0.2  3.1e-108  362.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008718 stem=ZAPRIONUS_GHESQUIEREI line_no=233078
+Zghesquiere_M00000006778 -          p450                 PF00067.28  1.1e-106  357.5   0.0   1.2e-95  321.2   0.0   3.1   3   0   0   3   3   1   1 gene=gene-G00000004968 stem=ZAPRIONUS_GHESQUIEREI line_no=123525
+Zghesquiere_M00000012195 -          p450                 PF00067.28  1.5e-106  357.1   0.2  1.8e-106  356.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008725 stem=ZAPRIONUS_GHESQUIEREI line_no=233185
+Zghesquiere_M00000006602 -          p450                 PF00067.28    3e-106  356.1   0.1  3.6e-106  355.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004853 stem=ZAPRIONUS_GHESQUIEREI line_no=119656
+Zghesquiere_M00000021219 -          p450                 PF00067.28  2.1e-105  353.4   0.0  2.6e-105  353.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015239 stem=ZAPRIONUS_GHESQUIEREI line_no=397825
+Zghesquiere_M00000012192 -          p450                 PF00067.28  3.6e-103  346.0   0.2  4.2e-103  345.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008722 stem=ZAPRIONUS_GHESQUIEREI line_no=233155
+Zghesquiere_M00000009483 -          p450                 PF00067.28  3.8e-103  345.9   0.1  4.3e-103  345.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006916 stem=ZAPRIONUS_GHESQUIEREI line_no=170745
+Zghesquiere_M00000017084 -          p450                 PF00067.28  1.5e-100  337.4   2.3  1.7e-100  337.2   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012182 stem=ZAPRIONUS_GHESQUIEREI line_no=330330
+Zghesquiere_M00000012193 -          p450                 PF00067.28  7.3e-100  335.1   0.4  8.7e-100  334.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008723 stem=ZAPRIONUS_GHESQUIEREI line_no=233169
+Zghesquiere_M00000012188 -          p450                 PF00067.28   1.7e-99  333.9   0.4   1.9e-99  333.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008720 stem=ZAPRIONUS_GHESQUIEREI line_no=233115
+Zghesquiere_M00000012191 -          p450                 PF00067.28   1.7e-99  333.9   0.4   1.9e-99  333.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008721 stem=ZAPRIONUS_GHESQUIEREI line_no=233146
+Zghesquiere_M00000017083 -          p450                 PF00067.28   4.8e-99  332.4   0.4   5.7e-99  332.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012181 stem=ZAPRIONUS_GHESQUIEREI line_no=330311
+Zghesquiere_M00000015750 -          p450                 PF00067.28   4.1e-98  329.3   1.3   5.6e-98  328.9   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011196 stem=ZAPRIONUS_GHESQUIEREI line_no=303795
+Zghesquiere_M00000012183 -          p450                 PF00067.28   6.1e-98  328.8   0.1   7.2e-98  328.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008717 stem=ZAPRIONUS_GHESQUIEREI line_no=233069
+Zghesquiere_M00000012185 -          p450                 PF00067.28   9.3e-97  324.9   0.2   1.1e-96  324.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008719 stem=ZAPRIONUS_GHESQUIEREI line_no=233087
+Zghesquiere_M00000006777 -          p450                 PF00067.28   1.6e-96  324.0   0.0   2.2e-96  323.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004968 stem=ZAPRIONUS_GHESQUIEREI line_no=123511
+Zghesquiere_M00000012186 -          p450                 PF00067.28   2.6e-96  323.4   0.2     3e-96  323.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008720 stem=ZAPRIONUS_GHESQUIEREI line_no=233093
+Zghesquiere_M00000012189 -          p450                 PF00067.28   2.6e-96  323.4   0.2     3e-96  323.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008721 stem=ZAPRIONUS_GHESQUIEREI line_no=233124
+Zghesquiere_M00000012166 -          p450                 PF00067.28   2.6e-96  323.4   1.4   3.2e-96  323.1   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008701 stem=ZAPRIONUS_GHESQUIEREI line_no=232708
+Zghesquiere_M00000012299 -          p450                 PF00067.28     1e-95  321.4   1.1   1.1e-95  321.4   0.2   1.3   2   0   0   2   2   1   1 gene=gene-G00000008786 stem=ZAPRIONUS_GHESQUIEREI line_no=235730
+Zghesquiere_M00000012298 -          p450                 PF00067.28   1.5e-95  320.9   0.2   1.9e-95  320.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008786 stem=ZAPRIONUS_GHESQUIEREI line_no=235722
+Zghesquiere_M00000005009 -          p450                 PF00067.28   3.3e-95  319.7   0.1   3.8e-95  319.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003714 stem=ZAPRIONUS_GHESQUIEREI line_no=90142
+Zghesquiere_M00000007582 -          p450                 PF00067.28   9.4e-95  318.2   0.1   5.5e-63  213.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005493 stem=ZAPRIONUS_GHESQUIEREI line_no=141566
+Zghesquiere_M00000023658 -          p450                 PF00067.28   2.8e-93  313.4   0.4   3.2e-93  313.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016941 stem=ZAPRIONUS_GHESQUIEREI line_no=445017
+Zghesquiere_M00000006526 -          p450                 PF00067.28   4.1e-93  312.8   0.0   5.1e-93  312.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004811 stem=ZAPRIONUS_GHESQUIEREI line_no=117843
+Zghesquiere_M00000010157 -          p450                 PF00067.28   1.6e-91  307.6   0.0     2e-91  307.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007337 stem=ZAPRIONUS_GHESQUIEREI line_no=186146
+Zghesquiere_M00000012168 -          p450                 PF00067.28   1.7e-91  307.5   0.1   2.1e-91  307.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008703 stem=ZAPRIONUS_GHESQUIEREI line_no=232769
+Zghesquiere_M00000012323 -          p450                 PF00067.28   9.6e-89  298.4   1.2   1.2e-88  298.1   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008806 stem=ZAPRIONUS_GHESQUIEREI line_no=236048
+Zghesquiere_M00000023020 -          p450                 PF00067.28     1e-88  298.3   0.2   1.1e-88  298.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016499 stem=ZAPRIONUS_GHESQUIEREI line_no=432132
+Zghesquiere_M00000011976 -          p450                 PF00067.28   1.8e-88  297.5   0.0   2.2e-88  297.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008577 stem=ZAPRIONUS_GHESQUIEREI line_no=228396
+Zghesquiere_M00000023019 -          p450                 PF00067.28     6e-88  295.8   0.6   7.3e-88  295.5   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000016498 stem=ZAPRIONUS_GHESQUIEREI line_no=432115
+Zghesquiere_M00000011795 -          p450                 PF00067.28   7.7e-88  295.5   0.2   9.4e-88  295.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008489 stem=ZAPRIONUS_GHESQUIEREI line_no=220825
+Zghesquiere_M00000004037 -          p450                 PF00067.28   1.5e-86  291.2   0.0   2.3e-86  290.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002950 stem=ZAPRIONUS_GHESQUIEREI line_no=77644
+Zghesquiere_M00000017736 -          p450                 PF00067.28   2.7e-86  290.4   0.0   3.1e-86  290.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012649 stem=ZAPRIONUS_GHESQUIEREI line_no=343307
+Zghesquiere_M00000003296 -          p450                 PF00067.28   4.7e-86  289.6   0.0   6.2e-86  289.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002402 stem=ZAPRIONUS_GHESQUIEREI line_no=63955
+Zghesquiere_M00000011975 -          p450                 PF00067.28   1.8e-85  287.6   0.2   2.3e-85  287.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008576 stem=ZAPRIONUS_GHESQUIEREI line_no=228387
+Zghesquiere_M00000011820 -          p450                 PF00067.28     2e-85  287.5   0.0   1.1e-84  285.1   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000008506 stem=ZAPRIONUS_GHESQUIEREI line_no=221265
+Zghesquiere_M00000007365 -          p450                 PF00067.28   6.8e-85  285.7   0.0   7.7e-85  285.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005357 stem=ZAPRIONUS_GHESQUIEREI line_no=134411
+Zghesquiere_M00000003297 -          p450                 PF00067.28   7.9e-85  285.5   0.0   1.1e-84  285.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002403 stem=ZAPRIONUS_GHESQUIEREI line_no=63971
+Zghesquiere_M00000012167 -          p450                 PF00067.28   9.5e-85  285.3   0.1   1.1e-84  285.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008702 stem=ZAPRIONUS_GHESQUIEREI line_no=232738
+Zghesquiere_M00000013011 -          p450                 PF00067.28   3.3e-84  283.5   0.5   3.7e-84  283.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009267 stem=ZAPRIONUS_GHESQUIEREI line_no=251019
+Zghesquiere_M00000003521 -          p450                 PF00067.28   7.8e-84  282.2   0.0   9.1e-84  282.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002570 stem=ZAPRIONUS_GHESQUIEREI line_no=68338
+Zghesquiere_M00000007159 -          p450                 PF00067.28   1.1e-83  281.7   0.0   1.3e-83  281.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005228 stem=ZAPRIONUS_GHESQUIEREI line_no=130722
+Zghesquiere_M00000003520 -          p450                 PF00067.28   4.9e-83  279.6   0.0   5.6e-83  279.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002569 stem=ZAPRIONUS_GHESQUIEREI line_no=68323
+Zghesquiere_M00000012324 -          p450                 PF00067.28   1.4e-82  278.2   7.9   1.8e-82  277.8   7.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000008807 stem=ZAPRIONUS_GHESQUIEREI line_no=236064
+Zghesquiere_M00000009907 -          p450                 PF00067.28   3.2e-82  276.9   0.2   3.9e-82  276.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007181 stem=ZAPRIONUS_GHESQUIEREI line_no=180450
+Zghesquiere_M00000001103 -          p450                 PF00067.28   3.9e-81  273.4   0.2   4.7e-81  273.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000864 stem=ZAPRIONUS_GHESQUIEREI line_no=17769
+Zghesquiere_M00000011605 -          p450                 PF00067.28   3.2e-80  270.3   1.6     4e-80  270.0   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008341 stem=ZAPRIONUS_GHESQUIEREI line_no=217675
+Zghesquiere_M00000010954 -          p450                 PF00067.28   2.5e-79  267.4   2.6   2.9e-79  267.2   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007871 stem=ZAPRIONUS_GHESQUIEREI line_no=203198
+Zghesquiere_M00000000379 -          p450                 PF00067.28     4e-79  266.7   0.3   4.7e-79  266.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000319 stem=ZAPRIONUS_GHESQUIEREI line_no=4345
+Zghesquiere_M00000007220 -          p450                 PF00067.28   8.2e-78  262.4   0.4   1.1e-77  262.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000005266 stem=ZAPRIONUS_GHESQUIEREI line_no=131689
+Zghesquiere_M00000007221 -          p450                 PF00067.28   8.2e-78  262.4   0.4   1.1e-77  262.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000005266 stem=ZAPRIONUS_GHESQUIEREI line_no=131705
+Zghesquiere_M00000007222 -          p450                 PF00067.28   8.2e-78  262.4   0.4   1.1e-77  262.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000005266 stem=ZAPRIONUS_GHESQUIEREI line_no=131721
+Zghesquiere_M00000023596 -          p450                 PF00067.28   1.8e-77  261.3   0.5   2.1e-77  261.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000016894 stem=ZAPRIONUS_GHESQUIEREI line_no=443761
+Zghesquiere_M00000017077 -          p450                 PF00067.28     2e-77  261.1   0.3   2.3e-77  260.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012175 stem=ZAPRIONUS_GHESQUIEREI line_no=330209
+Zghesquiere_M00000003327 -          p450                 PF00067.28   3.5e-77  260.3   1.2   4.4e-77  260.0   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002428 stem=ZAPRIONUS_GHESQUIEREI line_no=64645
+Zghesquiere_M00000012451 -          p450                 PF00067.28     9e-77  259.0   0.0   1.2e-76  258.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000008863 stem=ZAPRIONUS_GHESQUIEREI line_no=240741
+Zghesquiere_M00000012857 -          p450                 PF00067.28   1.2e-76  258.6   0.1   1.5e-76  258.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009160 stem=ZAPRIONUS_GHESQUIEREI line_no=247914
+Zghesquiere_M00000001022 -          p450                 PF00067.28   1.5e-76  258.2   0.0   6.2e-67  226.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000801 stem=ZAPRIONUS_GHESQUIEREI line_no=16259
+Zghesquiere_M00000002169 -          p450                 PF00067.28   2.4e-76  257.5   0.4   2.9e-76  257.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001619 stem=ZAPRIONUS_GHESQUIEREI line_no=37890
+Zghesquiere_M00000016004 -          p450                 PF00067.28   3.2e-76  257.2   0.0   4.4e-76  256.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011387 stem=ZAPRIONUS_GHESQUIEREI line_no=308501
+Zghesquiere_M00000002170 -          p450                 PF00067.28   5.9e-76  256.3   0.1   8.7e-76  255.7   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000001620 stem=ZAPRIONUS_GHESQUIEREI line_no=37905
+Zghesquiere_M00000022303 -          p450                 PF00067.28   1.4e-75  255.0   0.8   1.7e-75  254.7   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015988 stem=ZAPRIONUS_GHESQUIEREI line_no=418367
+Zghesquiere_M00000011007 -          p450                 PF00067.28   6.1e-75  252.9   0.0   6.8e-75  252.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007909 stem=ZAPRIONUS_GHESQUIEREI line_no=204425
+Zghesquiere_M00000006364 -          p450                 PF00067.28   1.1e-74  252.1   0.0   1.3e-74  251.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004675 stem=ZAPRIONUS_GHESQUIEREI line_no=115380
+Zghesquiere_M00000023391 -          p450                 PF00067.28   2.8e-74  250.8   0.0   3.3e-74  250.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016758 stem=ZAPRIONUS_GHESQUIEREI line_no=439515
+Zghesquiere_M00000015746 -          p450                 PF00067.28   7.5e-74  249.3   0.6   8.8e-74  249.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011193 stem=ZAPRIONUS_GHESQUIEREI line_no=303682
+Zghesquiere_M00000012450 -          p450                 PF00067.28   1.3e-73  248.6   0.0   1.5e-73  248.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008863 stem=ZAPRIONUS_GHESQUIEREI line_no=240704
+Zghesquiere_M00000014539 -          p450                 PF00067.28     2e-73  248.0   0.0   8.1e-64  216.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010306 stem=ZAPRIONUS_GHESQUIEREI line_no=284351
+Zghesquiere_M00000009820 -          p450                 PF00067.28   3.6e-73  247.1   0.0   4.5e-73  246.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007125 stem=ZAPRIONUS_GHESQUIEREI line_no=179008
+Zghesquiere_M00000002067 -          p450                 PF00067.28   1.1e-72  245.4   0.7   5.1e-72  243.3   0.7   1.7   1   1   0   1   1   1   1 gene=gene-G00000001544 stem=ZAPRIONUS_GHESQUIEREI line_no=35827
+Zghesquiere_M00000012781 -          p450                 PF00067.28   2.3e-71  241.1   1.6   3.6e-55  187.8   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000009103 stem=ZAPRIONUS_GHESQUIEREI line_no=246652
+Zghesquiere_M00000002148 -          p450                 PF00067.28   4.2e-71  240.3   0.0   4.7e-71  240.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001603 stem=ZAPRIONUS_GHESQUIEREI line_no=37399
+Zghesquiere_M00000012196 -          p450                 PF00067.28   7.9e-71  239.4   2.1     1e-70  239.0   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008726 stem=ZAPRIONUS_GHESQUIEREI line_no=233194
+Zghesquiere_M00000013449 -          p450                 PF00067.28   2.2e-70  237.9   0.1   1.7e-69  235.0   0.1   1.9   1   1   0   1   1   1   1 gene=gene-G00000009560 stem=ZAPRIONUS_GHESQUIEREI line_no=262500
+Zghesquiere_M00000017273 -          p450                 PF00067.28   7.1e-70  236.2   0.0   9.2e-70  235.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012329 stem=ZAPRIONUS_GHESQUIEREI line_no=333397
+Zghesquiere_M00000011972 -          p450                 PF00067.28   7.1e-70  236.2   0.0   8.5e-70  236.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008575 stem=ZAPRIONUS_GHESQUIEREI line_no=228357
+Zghesquiere_M00000011974 -          p450                 PF00067.28   7.1e-70  236.2   0.0   8.5e-70  236.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008575 stem=ZAPRIONUS_GHESQUIEREI line_no=228374
+Zghesquiere_M00000011973 -          p450                 PF00067.28   7.8e-70  236.1   0.0   9.4e-70  235.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008575 stem=ZAPRIONUS_GHESQUIEREI line_no=228366
+Zghesquiere_M00000000843 -          p450                 PF00067.28   3.4e-68  230.7   0.0   5.2e-68  230.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000673 stem=ZAPRIONUS_GHESQUIEREI line_no=12583
+Zghesquiere_M00000002066 -          p450                 PF00067.28   5.1e-67  226.8   0.3   2.5e-40  138.8   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000001544 stem=ZAPRIONUS_GHESQUIEREI line_no=35806
+Zghesquiere_M00000003968 -          p450                 PF00067.28   3.1e-64  217.7   1.2   7.8e-64  216.3   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000002897 stem=ZAPRIONUS_GHESQUIEREI line_no=76262
+Zghesquiere_M00000002749 -          p450                 PF00067.28   5.4e-64  216.8   0.4   2.5e-63  214.6   0.4   1.8   1   1   0   1   1   1   1 gene=gene-G00000002004 stem=ZAPRIONUS_GHESQUIEREI line_no=51746
+Zghesquiere_M00000014986 -          p450                 PF00067.28   9.1e-62  209.5   0.0   1.1e-61  209.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010620 stem=ZAPRIONUS_GHESQUIEREI line_no=292882
+Zghesquiere_M00000014987 -          p450                 PF00067.28   9.1e-62  209.5   0.0   1.1e-61  209.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010620 stem=ZAPRIONUS_GHESQUIEREI line_no=292906
+Zghesquiere_M00000017272 -          p450                 PF00067.28   3.8e-61  207.5   0.2   7.6e-61  206.5   0.2   1.4   1   1   0   1   1   1   1 gene=gene-G00000012328 stem=ZAPRIONUS_GHESQUIEREI line_no=333381
+Zghesquiere_M00000010196 -          p450                 PF00067.28   1.6e-60  205.4   0.0     2e-60  205.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007361 stem=ZAPRIONUS_GHESQUIEREI line_no=187065
+Zghesquiere_M00000017274 -          p450                 PF00067.28   1.8e-60  205.2   0.0   2.4e-60  204.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012330 stem=ZAPRIONUS_GHESQUIEREI line_no=333418
+Zghesquiere_M00000009906 -          p450                 PF00067.28   2.2e-60  205.0   0.2   2.5e-60  204.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007181 stem=ZAPRIONUS_GHESQUIEREI line_no=180444
+Zghesquiere_M00000014985 -          p450                 PF00067.28   2.8e-56  191.4   0.0   3.3e-56  191.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010620 stem=ZAPRIONUS_GHESQUIEREI line_no=292864
+Zghesquiere_M00000007157 -          p450                 PF00067.28   1.3e-53  182.6   0.0   4.5e-52  177.5   0.0   2.1   1   1   0   1   1   1   1 gene=gene-G00000005226 stem=ZAPRIONUS_GHESQUIEREI line_no=130687
+Zghesquiere_M00000017370 -          p450                 PF00067.28   5.3e-53  180.6   0.3   6.9e-53  180.2   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000012401 stem=ZAPRIONUS_GHESQUIEREI line_no=335254
+Zghesquiere_M00000013140 -          p450                 PF00067.28   2.1e-52  178.6   2.0   1.1e-30  107.0   0.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000009354 stem=ZAPRIONUS_GHESQUIEREI line_no=254264
+Zghesquiere_M00000023021 -          p450                 PF00067.28   2.8e-51  174.9   0.7   3.5e-51  174.6   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000016500 stem=ZAPRIONUS_GHESQUIEREI line_no=432148
+Zghesquiere_M00000005437 -          p450                 PF00067.28   2.2e-44  152.2   0.6   2.8e-44  151.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000004020 stem=ZAPRIONUS_GHESQUIEREI line_no=97311
+Zghesquiere_M00000012296 -          p450                 PF00067.28   1.8e-28   99.7   2.8   2.2e-21   76.4   0.3   2.7   2   1   1   3   3   1   1 gene=gene-G00000008784 stem=ZAPRIONUS_GHESQUIEREI line_no=235699
+Zghesquiere_M00000014988 -          p450                 PF00067.28   6.5e-20   71.5   0.0   7.6e-20   71.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010620 stem=ZAPRIONUS_GHESQUIEREI line_no=292933
+Zghesquiere_M00000005439 -          p450                 PF00067.28   4.2e-09   35.9   0.0   5.3e-09   35.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004022 stem=ZAPRIONUS_GHESQUIEREI line_no=97332
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/ZAPRIONUS_GHESQUIEREI/proteome/ZAPRIONUS_GHESQUIEREI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/ZAPRIONUS_GHESQUIEREI/cypome/hmmer/ZAPRIONUS_GHESQUIEREI.tbl --domtblout /fly-data/ZAPRIONUS_GHESQUIEREI/cypome/hmmer/ZAPRIONUS_GHESQUIEREI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/ZAPRIONUS_GHESQUIEREI/proteome/ZAPRIONUS_GHESQUIEREI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:17 2026
+# [ok]

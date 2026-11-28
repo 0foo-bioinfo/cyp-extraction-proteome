@@ -744,19 +744,6 @@ NW_017127685.1	Gnomon	CDS	10832888	10833038	.	-	1	ID=cds-C00000014267;Parent=Dar
 NW_017127685.1	Gnomon	CDS	10834116	10834453	.	-	0	ID=cds-C00000014267;Parent=Darizonae_M00000014387
 NW_017127685.1	AGAT	five_prime_UTR	10834454	10834777	.	-	.	ID=five_prime_utr-F00000012795;Parent=Darizonae_M00000014387
 NW_017127685.1	AGAT	three_prime_UTR	10831116	10831166	.	-	.	ID=three_prime_utr-T00000012723;Parent=Darizonae_M00000014387
-NW_017127685.1	Gnomon	gene	13392468	13395975	.	-	.	ID=gene-G00000009922;Name=LOC108614933;dbxref=GeneID:108614933;gbkey=Gene;gene=LOC108614933;gene_biotype=protein_coding;gene_id=108614933;gene_name=LOC108614933;transcript_biotype=protein_coding;transcript_id=XP_017864639.1;transcript_name=XP_017864639.1
-NW_017127685.1	Gnomon	mRNA	13392468	13395975	.	-	.	ID=Darizonae_M00000014888;Parent=gene-G00000009922;Name=XM_018009150.1;dbxref=GeneID:108614933 Genbank:XM_018009150.1;gbkey=mRNA;gene=LOC108614933;gene_biotype=protein_coding;gene_id=108614933;gene_name=LOC108614933;model_evidence=Supporting evidence includes similarity to: 3 Proteins%2C and 16%25 coverage of the annotated genomic feature by RNAseq alignments;product=uncharacterized LOC108614933;transcript_biotype=protein_coding;transcript_id=XM_018009150.1;transcript_name=XM_018009150.1
-NW_017127685.1	Gnomon	exon	13392468	13392586	.	-	.	ID=exon-E00000087977;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	exon	13393142	13393291	.	-	.	ID=exon-E00000087978;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	exon	13393360	13393833	.	-	.	ID=exon-E00000087979;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	exon	13393899	13395405	.	-	.	ID=exon-E00000087980;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	exon	13395526	13395975	.	-	.	ID=exon-E00000087981;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	CDS	13392468	13392586	.	-	2	ID=cds-C00000014762;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	CDS	13393142	13393291	.	-	2	ID=cds-C00000014762;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	CDS	13393360	13393833	.	-	2	ID=cds-C00000014762;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	CDS	13393899	13395405	.	-	0	ID=cds-C00000014762;Parent=Darizonae_M00000014888
-NW_017127685.1	Gnomon	CDS	13395526	13395936	.	-	0	ID=cds-C00000014762;Parent=Darizonae_M00000014888
-NW_017127685.1	AGAT	five_prime_UTR	13395937	13395975	.	-	.	ID=five_prime_utr-F00000013257;Parent=Darizonae_M00000014888
 NW_017127685.1	Gnomon	gene	13396285	13398253	.	+	.	ID=gene-G00000009923;Name=LOC108616800;dbxref=GeneID:108616800;gbkey=Gene;gene=LOC108616800;gene_biotype=protein_coding;gene_id=108616800;gene_name=LOC108616800;transcript_biotype=protein_coding;transcript_id=XP_017867722.1;transcript_name=XP_017867722.1
 NW_017127685.1	Gnomon	mRNA	13396285	13398253	.	+	.	ID=Darizonae_M00000014889;Parent=gene-G00000009923;Name=XM_018012233.1;dbxref=GeneID:108616800 Genbank:XM_018012233.1;dmel_orthologs=rna-NM_136901.2;gbkey=mRNA;gene=LOC108616800;gene_biotype=protein_coding;gene_id=108616800;gene_name=LOC108616800;hog=N1.HOG0016885;model_evidence=Supporting evidence includes similarity to: 101 Proteins%2C and 100%25 coverage of the annotated genomic feature by RNAseq alignments%2C including 5 samples with support for all annotated introns;product=probable cytochrome P450 6t3;transcript_biotype=protein_coding;transcript_id=XM_018012233.1;transcript_name=XM_018012233.1
 NW_017127685.1	Gnomon	exon	13396285	13397521	.	+	.	ID=exon-E00000087982;Parent=Darizonae_M00000014889

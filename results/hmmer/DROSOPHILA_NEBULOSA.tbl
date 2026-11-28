@@ -1,0 +1,126 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dnebulosa_M00000005827 -          p450                 PF00067.28  7.9e-223  740.6   6.5  2.5e-112  376.3   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000004442 stem=DROSOPHILA_NEBULOSA line_no=105563
+Dnebulosa_M00000005831 -          p450                 PF00067.28  5.7e-205  681.7   7.6  2.3e-102  343.4   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000004445 stem=DROSOPHILA_NEBULOSA line_no=105608
+Dnebulosa_M00000006619 -          p450                 PF00067.28  3.2e-171  570.4  12.0   1.8e-87  294.3   1.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000005009 stem=DROSOPHILA_NEBULOSA line_no=122185
+Dnebulosa_M00000006618 -          p450                 PF00067.28  3.2e-171  570.4  12.0   1.8e-87  294.3   1.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000005009 stem=DROSOPHILA_NEBULOSA line_no=122135
+Dnebulosa_M00000013337 -          p450                 PF00067.28    2e-142  475.5   4.4   4.3e-82  276.6   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000010031 stem=DROSOPHILA_NEBULOSA line_no=252132
+Dnebulosa_M00000015719 -          p450                 PF00067.28  2.1e-120  402.9   0.4  2.4e-120  402.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011847 stem=DROSOPHILA_NEBULOSA line_no=294727
+Dnebulosa_M00000015718 -          p450                 PF00067.28  2.1e-114  383.1   0.0  2.4e-114  382.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011847 stem=DROSOPHILA_NEBULOSA line_no=294716
+Dnebulosa_M00000007324 -          p450                 PF00067.28    9e-113  377.7   1.6  1.1e-112  377.4   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005508 stem=DROSOPHILA_NEBULOSA line_no=137334
+Dnebulosa_M00000007325 -          p450                 PF00067.28  2.7e-112  376.1   0.7  3.5e-112  375.8   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000005509 stem=DROSOPHILA_NEBULOSA line_no=137343
+Dnebulosa_M00000008786 -          p450                 PF00067.28  1.8e-110  370.1   0.2  2.1e-110  369.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006596 stem=DROSOPHILA_NEBULOSA line_no=164397
+Dnebulosa_M00000009690 -          p450                 PF00067.28    3e-110  369.4   0.1  3.7e-110  369.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007331 stem=DROSOPHILA_NEBULOSA line_no=181129
+Dnebulosa_M00000009689 -          p450                 PF00067.28  7.1e-110  368.2   0.1  8.3e-110  368.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007330 stem=DROSOPHILA_NEBULOSA line_no=181110
+Dnebulosa_M00000002311 -          p450                 PF00067.28  4.9e-109  365.4   0.1  5.9e-109  365.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001776 stem=DROSOPHILA_NEBULOSA line_no=41172
+Dnebulosa_M00000012007 -          p450                 PF00067.28  4.3e-108  362.3   0.0  4.9e-108  362.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009062 stem=DROSOPHILA_NEBULOSA line_no=226175
+Dnebulosa_M00000009691 -          p450                 PF00067.28  1.4e-106  357.3   0.2  1.7e-106  357.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007332 stem=DROSOPHILA_NEBULOSA line_no=181142
+Dnebulosa_M00000003691 -          p450                 PF00067.28  4.2e-106  355.7   0.1  5.2e-106  355.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002857 stem=DROSOPHILA_NEBULOSA line_no=65509
+Dnebulosa_M00000005828 -          p450                 PF00067.28  4.3e-106  355.7   0.8  5.7e-106  355.3   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004443 stem=DROSOPHILA_NEBULOSA line_no=105580
+Dnebulosa_M00000005832 -          p450                 PF00067.28  5.6e-106  355.3   4.9  6.6e-106  355.1   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000004446 stem=DROSOPHILA_NEBULOSA line_no=105624
+Dnebulosa_M00000005836 -          p450                 PF00067.28    8e-105  351.5   0.2  9.6e-105  351.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004450 stem=DROSOPHILA_NEBULOSA line_no=105662
+Dnebulosa_M00000005833 -          p450                 PF00067.28  1.2e-104  350.9   0.2  1.4e-104  350.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004447 stem=DROSOPHILA_NEBULOSA line_no=105634
+Dnebulosa_M00000003690 -          p450                 PF00067.28  9.5e-103  344.7   1.1  1.2e-102  344.4   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002856 stem=DROSOPHILA_NEBULOSA line_no=65498
+Dnebulosa_M00000003692 -          p450                 PF00067.28  1.7e-102  343.8   0.1    2e-102  343.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002858 stem=DROSOPHILA_NEBULOSA line_no=65518
+Dnebulosa_M00000015010 -          p450                 PF00067.28  6.9e-102  341.8   0.0  7.9e-102  341.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011294 stem=DROSOPHILA_NEBULOSA line_no=282978
+Dnebulosa_M00000009688 -          p450                 PF00067.28  1.4e-101  340.8   0.0  1.7e-101  340.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007329 stem=DROSOPHILA_NEBULOSA line_no=181095
+Dnebulosa_M00000003693 -          p450                 PF00067.28  5.7e-101  338.8   0.0  7.4e-101  338.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002859 stem=DROSOPHILA_NEBULOSA line_no=65527
+Dnebulosa_M00000005829 -          p450                 PF00067.28  4.4e-100  335.9   0.5  5.5e-100  335.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004444 stem=DROSOPHILA_NEBULOSA line_no=105591
+Dnebulosa_M00000005830 -          p450                 PF00067.28    5e-100  335.7   0.5  6.3e-100  335.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004444 stem=DROSOPHILA_NEBULOSA line_no=105599
+Dnebulosa_M00000005835 -          p450                 PF00067.28   3.3e-99  333.0   0.3   4.5e-99  332.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004449 stem=DROSOPHILA_NEBULOSA line_no=105654
+Dnebulosa_M00000009054 -          p450                 PF00067.28   6.6e-99  332.0   1.7   8.2e-99  331.7   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006825 stem=DROSOPHILA_NEBULOSA line_no=168829
+Dnebulosa_M00000005834 -          p450                 PF00067.28   5.4e-98  329.0   0.0   6.6e-98  328.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004448 stem=DROSOPHILA_NEBULOSA line_no=105643
+Dnebulosa_M00000013530 -          p450                 PF00067.28   3.7e-96  322.9   0.1     5e-96  322.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010173 stem=DROSOPHILA_NEBULOSA line_no=255852
+Dnebulosa_M00000015666 -          p450                 PF00067.28   4.6e-96  322.7   0.4   1.1e-64  219.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011810 stem=DROSOPHILA_NEBULOSA line_no=293802
+Dnebulosa_M00000005848 -          p450                 PF00067.28   4.3e-95  319.4   0.7   5.3e-95  319.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004460 stem=DROSOPHILA_NEBULOSA line_no=105922
+Dnebulosa_M00000008117 -          p450                 PF00067.28   5.7e-95  319.0   0.0   6.5e-95  318.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006083 stem=DROSOPHILA_NEBULOSA line_no=152220
+Dnebulosa_M00000004989 -          p450                 PF00067.28   3.9e-94  316.3   0.0   4.8e-94  316.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003821 stem=DROSOPHILA_NEBULOSA line_no=89648
+Dnebulosa_M00000016241 -          p450                 PF00067.28   8.4e-94  315.2   0.1   1.1e-93  314.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012239 stem=DROSOPHILA_NEBULOSA line_no=304410
+Dnebulosa_M00000017929 -          p450                 PF00067.28     1e-93  314.9   0.0   1.3e-93  314.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013504 stem=DROSOPHILA_NEBULOSA line_no=336659
+Dnebulosa_M00000011395 -          p450                 PF00067.28   1.6e-93  314.3   1.8   1.9e-93  314.0   1.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000008601 stem=DROSOPHILA_NEBULOSA line_no=214508
+Dnebulosa_M00000018485 -          p450                 PF00067.28   5.6e-93  312.5   0.0   6.7e-93  312.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013895 stem=DROSOPHILA_NEBULOSA line_no=347693
+Dnebulosa_M00000001144 -          p450                 PF00067.28   8.5e-93  311.9   4.7   9.9e-93  311.6   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000910 stem=DROSOPHILA_NEBULOSA line_no=19160
+Dnebulosa_M00000013531 -          p450                 PF00067.28   8.8e-93  311.8   0.2   1.3e-92  311.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010174 stem=DROSOPHILA_NEBULOSA line_no=255867
+Dnebulosa_M00000004853 -          p450                 PF00067.28   1.8e-92  310.8   0.4   2.5e-92  310.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000003725 stem=DROSOPHILA_NEBULOSA line_no=86972
+Dnebulosa_M00000011444 -          p450                 PF00067.28   4.9e-91  306.1   0.2   4.9e-89  299.5   0.2   2.0   1   1   0   1   1   1   1 gene=gene-G00000008640 stem=DROSOPHILA_NEBULOSA line_no=215512
+Dnebulosa_M00000005264 -          p450                 PF00067.28   3.6e-90  303.2   0.0   4.5e-90  302.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004038 stem=DROSOPHILA_NEBULOSA line_no=94653
+Dnebulosa_M00000010018 -          p450                 PF00067.28   6.5e-90  302.4   0.0   8.4e-90  302.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007599 stem=DROSOPHILA_NEBULOSA line_no=186878
+Dnebulosa_M00000005263 -          p450                 PF00067.28     2e-89  300.8   0.0   2.4e-89  300.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004037 stem=DROSOPHILA_NEBULOSA line_no=94641
+Dnebulosa_M00000006617 -          p450                 PF00067.28   1.7e-88  297.7   1.5   2.3e-88  297.2   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005009 stem=DROSOPHILA_NEBULOSA line_no=122109
+Dnebulosa_M00000002038 -          p450                 PF00067.28   3.3e-88  296.7   1.4   4.2e-88  296.4   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001576 stem=DROSOPHILA_NEBULOSA line_no=36769
+Dnebulosa_M00000005850 -          p450                 PF00067.28   4.1e-88  296.4   1.1     5e-88  296.1   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004462 stem=DROSOPHILA_NEBULOSA line_no=105974
+Dnebulosa_M00000011980 -          p450                 PF00067.28   1.1e-86  291.7   0.7   1.4e-86  291.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000009039 stem=DROSOPHILA_NEBULOSA line_no=225802
+Dnebulosa_M00000009053 -          p450                 PF00067.28   9.1e-86  288.7   0.0   1.2e-85  288.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006824 stem=DROSOPHILA_NEBULOSA line_no=168817
+Dnebulosa_M00000012097 -          p450                 PF00067.28   3.1e-85  286.9   0.0   3.5e-85  286.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009133 stem=DROSOPHILA_NEBULOSA line_no=227747
+Dnebulosa_M00000004059 -          p450                 PF00067.28   5.6e-85  286.1   0.1   6.7e-85  285.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003133 stem=DROSOPHILA_NEBULOSA line_no=71613
+Dnebulosa_M00000012362 -          p450                 PF00067.28     9e-85  285.4   3.4   1.1e-84  285.2   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009307 stem=DROSOPHILA_NEBULOSA line_no=233631
+Dnebulosa_M00000006620 -          p450                 PF00067.28   1.7e-84  284.5   3.3   2.2e-84  284.1   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005009 stem=DROSOPHILA_NEBULOSA line_no=122235
+Dnebulosa_M00000000988 -          p450                 PF00067.28   1.9e-84  284.3   0.0   2.3e-84  284.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000790 stem=DROSOPHILA_NEBULOSA line_no=16208
+Dnebulosa_M00000007038 -          p450                 PF00067.28   8.8e-84  282.1   0.0   1.1e-83  281.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005289 stem=DROSOPHILA_NEBULOSA line_no=131527
+Dnebulosa_M00000005849 -          p450                 PF00067.28   1.6e-83  281.3   0.0   1.9e-83  281.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004461 stem=DROSOPHILA_NEBULOSA line_no=105942
+Dnebulosa_M00000019819 -          p450                 PF00067.28   6.1e-83  279.4   0.0   8.2e-83  278.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014906 stem=DROSOPHILA_NEBULOSA line_no=372787
+Dnebulosa_M00000015114 -          p450                 PF00067.28   1.9e-82  277.8   0.2   2.3e-82  277.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000011372 stem=DROSOPHILA_NEBULOSA line_no=284494
+Dnebulosa_M00000004060 -          p450                 PF00067.28   2.4e-81  274.1   0.3   2.9e-81  273.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003134 stem=DROSOPHILA_NEBULOSA line_no=71623
+Dnebulosa_M00000013491 -          p450                 PF00067.28     1e-80  272.0   3.2   1.2e-80  271.8   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010150 stem=DROSOPHILA_NEBULOSA line_no=254998
+Dnebulosa_M00000007307 -          p450                 PF00067.28   1.4e-80  271.6   0.7   1.7e-80  271.3   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000005495 stem=DROSOPHILA_NEBULOSA line_no=136921
+Dnebulosa_M00000004925 -          p450                 PF00067.28   6.9e-80  269.3   1.3   8.4e-80  269.0   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003775 stem=DROSOPHILA_NEBULOSA line_no=88605
+Dnebulosa_M00000001137 -          p450                 PF00067.28   1.1e-79  268.7   0.1   1.4e-79  268.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000905 stem=DROSOPHILA_NEBULOSA line_no=19046
+Dnebulosa_M00000019818 -          p450                 PF00067.28   6.1e-79  266.2   0.0   7.9e-79  265.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014905 stem=DROSOPHILA_NEBULOSA line_no=372770
+Dnebulosa_M00000019820 -          p450                 PF00067.28   8.6e-79  265.7   0.0     1e-78  265.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014907 stem=DROSOPHILA_NEBULOSA line_no=372807
+Dnebulosa_M00000016170 -          p450                 PF00067.28   2.2e-78  264.3   0.2   2.5e-78  264.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012183 stem=DROSOPHILA_NEBULOSA line_no=303159
+Dnebulosa_M00000002319 -          p450                 PF00067.28   2.3e-78  264.3   0.0   2.7e-78  264.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001779 stem=DROSOPHILA_NEBULOSA line_no=41409
+Dnebulosa_M00000011435 -          p450                 PF00067.28   9.9e-78  262.2   0.0   1.2e-77  261.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008632 stem=DROSOPHILA_NEBULOSA line_no=215297
+Dnebulosa_M00000005265 -          p450                 PF00067.28     1e-77  262.1   0.1   1.5e-77  261.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004039 stem=DROSOPHILA_NEBULOSA line_no=94666
+Dnebulosa_M00000013333 -          p450                 PF00067.28   1.2e-77  261.9   0.5   1.4e-77  261.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010029 stem=DROSOPHILA_NEBULOSA line_no=252069
+Dnebulosa_M00000005775 -          p450                 PF00067.28   3.6e-77  260.4   1.8   4.3e-77  260.1   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004404 stem=DROSOPHILA_NEBULOSA line_no=104669
+Dnebulosa_M00000006521 -          p450                 PF00067.28   4.1e-77  260.2   0.0   6.1e-77  259.6   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000004939 stem=DROSOPHILA_NEBULOSA line_no=120055
+Dnebulosa_M00000001136 -          p450                 PF00067.28     2e-76  257.9   0.0   2.6e-76  257.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000904 stem=DROSOPHILA_NEBULOSA line_no=19025
+Dnebulosa_M00000011737 -          p450                 PF00067.28   7.5e-76  256.0   0.5     9e-76  255.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008865 stem=DROSOPHILA_NEBULOSA line_no=221219
+Dnebulosa_M00000011738 -          p450                 PF00067.28   7.5e-76  256.0   0.5     9e-76  255.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008866 stem=DROSOPHILA_NEBULOSA line_no=221239
+Dnebulosa_M00000009282 -          p450                 PF00067.28   1.5e-75  255.0   0.3   1.8e-75  254.7   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000007009 stem=DROSOPHILA_NEBULOSA line_no=172670
+Dnebulosa_M00000013335 -          p450                 PF00067.28   3.9e-75  253.6   0.1   4.7e-75  253.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010030 stem=DROSOPHILA_NEBULOSA line_no=252100
+Dnebulosa_M00000005776 -          p450                 PF00067.28     8e-75  252.6   2.1   9.7e-75  252.3   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004405 stem=DROSOPHILA_NEBULOSA line_no=104686
+Dnebulosa_M00000002569 -          p450                 PF00067.28   1.5e-74  251.7   0.2     2e-74  251.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000001978 stem=DROSOPHILA_NEBULOSA line_no=45789
+Dnebulosa_M00000011888 -          p450                 PF00067.28   9.6e-74  249.1   0.0   9.1e-65  219.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008969 stem=DROSOPHILA_NEBULOSA line_no=224232
+Dnebulosa_M00000011889 -          p450                 PF00067.28   1.1e-73  248.9   0.0   9.9e-65  219.3   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000008969 stem=DROSOPHILA_NEBULOSA line_no=224246
+Dnebulosa_M00000013300 -          p450                 PF00067.28   1.5e-73  248.5   1.0   1.9e-73  248.0   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010001 stem=DROSOPHILA_NEBULOSA line_no=251488
+Dnebulosa_M00000005733 -          p450                 PF00067.28   3.4e-73  247.2   0.2     4e-73  247.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004365 stem=DROSOPHILA_NEBULOSA line_no=103990
+Dnebulosa_M00000011793 -          p450                 PF00067.28   1.1e-72  245.6   0.1   1.3e-72  245.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008905 stem=DROSOPHILA_NEBULOSA line_no=222268
+Dnebulosa_M00000003471 -          p450                 PF00067.28   1.6e-72  245.0   2.3   1.9e-72  244.8   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002680 stem=DROSOPHILA_NEBULOSA line_no=62264
+Dnebulosa_M00000016997 -          p450                 PF00067.28   1.9e-72  244.8   0.4   2.9e-72  244.2   0.4   1.2   1   0   0   1   1   1   1 gene=gene-G00000012787 stem=DROSOPHILA_NEBULOSA line_no=318961
+Dnebulosa_M00000017846 -          p450                 PF00067.28   5.1e-72  243.4   0.0   6.4e-72  243.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013434 stem=DROSOPHILA_NEBULOSA line_no=335451
+Dnebulosa_M00000010674 -          p450                 PF00067.28   7.7e-71  239.5   0.0   9.4e-71  239.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008066 stem=DROSOPHILA_NEBULOSA line_no=200797
+Dnebulosa_M00000004061 -          p450                 PF00067.28   1.3e-69  235.4   0.0   1.7e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003135 stem=DROSOPHILA_NEBULOSA line_no=71633
+Dnebulosa_M00000006037 -          p450                 PF00067.28   1.6e-69  235.1   0.0     2e-69  234.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004606 stem=DROSOPHILA_NEBULOSA line_no=109286
+Dnebulosa_M00000005826 -          p450                 PF00067.28   2.5e-69  234.5   1.3   3.2e-69  234.2   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004441 stem=DROSOPHILA_NEBULOSA line_no=105555
+Dnebulosa_M00000019347 -          p450                 PF00067.28   3.1e-69  234.2   0.1   4.7e-69  233.6   0.1   1.3   1   0   0   1   1   1   1 gene=gene-G00000014555 stem=DROSOPHILA_NEBULOSA line_no=363345
+Dnebulosa_M00000001390 -          p450                 PF00067.28   3.7e-68  230.7   0.0   4.7e-68  230.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001103 stem=DROSOPHILA_NEBULOSA line_no=23782
+Dnebulosa_M00000001389 -          p450                 PF00067.28   4.3e-68  230.4   0.0   5.5e-68  230.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001103 stem=DROSOPHILA_NEBULOSA line_no=23762
+Dnebulosa_M00000013307 -          p450                 PF00067.28   1.2e-65  222.3   0.0   1.4e-65  222.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010006 stem=DROSOPHILA_NEBULOSA line_no=251634
+Dnebulosa_M00000014412 -          p450                 PF00067.28   4.3e-64  217.2   0.0   2.1e-59  201.7   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000010878 stem=DROSOPHILA_NEBULOSA line_no=271271
+Dnebulosa_M00000001391 -          p450                 PF00067.28   1.1e-63  215.8   0.0   1.5e-63  215.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001104 stem=DROSOPHILA_NEBULOSA line_no=23803
+Dnebulosa_M00000015541 -          p450                 PF00067.28     5e-63  213.7   0.0   6.4e-63  213.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011714 stem=DROSOPHILA_NEBULOSA line_no=291906
+Dnebulosa_M00000004235 -          p450                 PF00067.28   2.9e-61  207.9   0.0   3.7e-61  207.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003271 stem=DROSOPHILA_NEBULOSA line_no=74717
+Dnebulosa_M00000008944 -          p450                 PF00067.28   3.7e-60  204.3   0.0   4.5e-60  204.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006731 stem=DROSOPHILA_NEBULOSA line_no=166773
+Dnebulosa_M00000010294 -          p450                 PF00067.28   4.9e-60  203.9   3.9   8.5e-60  203.1   3.9   1.3   1   0   0   1   1   1   1 gene=gene-G00000007820 stem=DROSOPHILA_NEBULOSA line_no=191691
+Dnebulosa_M00000005262 -          p450                 PF00067.28   8.4e-52  176.7   0.2     1e-51  176.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000004036 stem=DROSOPHILA_NEBULOSA line_no=94632
+Dnebulosa_M00000000205 -          p450                 PF00067.28   6.3e-50  170.5   2.4   1.1e-49  169.7   2.4   1.5   1   1   0   1   1   1   1 gene=gene-G00000000158 stem=DROSOPHILA_NEBULOSA line_no=3611
+Dnebulosa_M00000018484 -          p450                 PF00067.28   2.3e-46  158.8   0.2   2.8e-46  158.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013894 stem=DROSOPHILA_NEBULOSA line_no=347678
+Dnebulosa_M00000013334 -          p450                 PF00067.28   9.2e-40  137.0   0.0   9.9e-40  136.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010030 stem=DROSOPHILA_NEBULOSA line_no=252092
+Dnebulosa_M00000006616 -          p450                 PF00067.28     1e-35  123.7   1.7   7.1e-21   74.8   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000005008 stem=DROSOPHILA_NEBULOSA line_no=122082
+Dnebulosa_M00000014413 -          p450                 PF00067.28   2.2e-30  106.1   0.0   3.6e-25   88.9   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000010878 stem=DROSOPHILA_NEBULOSA line_no=271279
+Dnebulosa_M00000019346 -          p450                 PF00067.28   5.9e-29  101.4   0.0     8e-29  101.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014555 stem=DROSOPHILA_NEBULOSA line_no=363326
+Dnebulosa_M00000005261 -          p450                 PF00067.28   8.9e-24   84.3   1.2     1e-23   84.1   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004035 stem=DROSOPHILA_NEBULOSA line_no=94623
+Dnebulosa_M00000013336 -          p450                 PF00067.28     4e-15   55.8   0.0   4.7e-15   55.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010030 stem=DROSOPHILA_NEBULOSA line_no=252120
+Dnebulosa_M00000009052 -          p450                 PF00067.28   1.8e-13   50.4   0.0   1.9e-13   50.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006824 stem=DROSOPHILA_NEBULOSA line_no=168809
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_NEBULOSA/proteome/DROSOPHILA_NEBULOSA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_NEBULOSA/cypome/hmmer/DROSOPHILA_NEBULOSA.tbl --domtblout /fly-data/DROSOPHILA_NEBULOSA/cypome/hmmer/DROSOPHILA_NEBULOSA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_NEBULOSA/proteome/DROSOPHILA_NEBULOSA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:50 2026
+# [ok]

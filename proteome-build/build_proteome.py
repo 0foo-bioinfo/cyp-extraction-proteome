@@ -10,7 +10,7 @@ Output:
   /fly-data/<STEM>/proteome/<STEM>.faa
       >rna-XM_034632315.1 gene=gene-LOC117... stem=AMIOTA_COMMUNIS line_no=345
       first word = the mRNA's ID; gene = its Parent; line_no = its line in the GFF
-  /fly-data/shared/proteome-summary.tsv   per genome: mRNAs, with CDS, proteins written, flags
+  results/proteome-summary.tsv (this repo)   per genome: mRNAs, with CDS, proteins written, flags
 
 Translation by gffread 0.12.7 (biocontainers image), `-y -S`: each mRNA's CDS
 pieces joined in order, reverse-complemented on the minus strand, translated
@@ -34,7 +34,8 @@ import time
 from multiprocessing import Pool
 
 FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
-SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
+SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
+RESULTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")  # all-genome tables, in this repo
 IMAGE = "quay.io/biocontainers/gffread:0.12.7--hdcf5f25_4"
 WRAP = 60
 
@@ -145,7 +146,7 @@ def main():
                   f"istop {res['internal_stop']}  {res['seconds']}s", flush=True)
     cols = ["stem", "assembly", "n_mrna", "n_mrna_with_cds", "proteins", "missing",
             "internal_stop", "no_start_m", "has_x", "not_an_mrna", "aa", "seconds"]
-    summary = f"{SHARED}/proteome-summary.tsv" if not a.only else f"{SHARED}/proteome-summary.only.tsv"
+    summary = f"{RESULTS}/proteome-summary.tsv" if not a.only else f"{RESULTS}/proteome-summary.only.tsv"
     with open(summary, "w") as f:
         f.write("\t".join(cols) + "\n")
         for r in sorted(results, key=lambda r: r["stem"]):

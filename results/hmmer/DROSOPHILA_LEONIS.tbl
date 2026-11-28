@@ -1,0 +1,107 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dleonis_M00000001351 -          p450                 PF00067.28  1.2e-296  983.9   9.1  3.7e-104  349.3   0.2   3.0   3   0   0   3   3   3   3 gene=gene-G00000001000 stem=DROSOPHILA_LEONIS line_no=23507
+Dleonis_M00000020738 -          p450                 PF00067.28  1.3e-117  393.6   0.1  1.5e-117  393.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014769 stem=DROSOPHILA_LEONIS line_no=392412
+Dleonis_M00000003277 -          p450                 PF00067.28  4.3e-113  378.7   1.1  5.5e-113  378.4   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002290 stem=DROSOPHILA_LEONIS line_no=65921
+Dleonis_M00000003278 -          p450                 PF00067.28  3.5e-112  375.7   0.5  4.4e-112  375.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002291 stem=DROSOPHILA_LEONIS line_no=65935
+Dleonis_M00000003279 -          p450                 PF00067.28  3.7e-112  375.7   0.6  4.7e-112  375.3   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000002292 stem=DROSOPHILA_LEONIS line_no=65946
+Dleonis_M00000020739 -          p450                 PF00067.28  1.1e-111  374.1   0.0  1.3e-111  373.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014770 stem=DROSOPHILA_LEONIS line_no=392425
+Dleonis_M00000001280 -          p450                 PF00067.28  5.9e-111  371.7   0.7  7.1e-111  371.4   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000936 stem=DROSOPHILA_LEONIS line_no=22415
+Dleonis_M00000015477 -          p450                 PF00067.28  2.1e-109  366.6   0.2  2.6e-109  366.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010942 stem=DROSOPHILA_LEONIS line_no=298820
+Dleonis_M00000015184 -          p450                 PF00067.28  2.2e-107  359.9   0.2  2.9e-107  359.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010724 stem=DROSOPHILA_LEONIS line_no=293761
+Dleonis_M00000009554 -          p450                 PF00067.28  6.3e-107  358.4   0.0  7.2e-107  358.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006780 stem=DROSOPHILA_LEONIS line_no=180217
+Dleonis_M00000001354 -          p450                 PF00067.28  4.3e-105  352.4   0.2  4.9e-105  352.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001003 stem=DROSOPHILA_LEONIS line_no=23550
+Dleonis_M00000001355 -          p450                 PF00067.28  1.8e-104  350.3   0.3    2e-104  350.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001004 stem=DROSOPHILA_LEONIS line_no=23559
+Dleonis_M00000009553 -          p450                 PF00067.28  7.5e-104  348.3   0.0  9.1e-104  348.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006780 stem=DROSOPHILA_LEONIS line_no=180189
+Dleonis_M00000009555 -          p450                 PF00067.28  7.5e-104  348.3   0.0  9.1e-104  348.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006780 stem=DROSOPHILA_LEONIS line_no=180245
+Dleonis_M00000013212 -          p450                 PF00067.28  8.2e-103  344.9   0.0  9.7e-103  344.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009443 stem=DROSOPHILA_LEONIS line_no=250193
+Dleonis_M00000001472 -          p450                 PF00067.28  1.8e-102  343.7   0.2  2.3e-102  343.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001091 stem=DROSOPHILA_LEONIS line_no=25409
+Dleonis_M00000001353 -          p450                 PF00067.28  9.4e-101  338.1   0.3  1.1e-100  337.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001002 stem=DROSOPHILA_LEONIS line_no=23541
+Dleonis_M00000021263 -          p450                 PF00067.28  7.1e-100  335.2   0.2  8.6e-100  334.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015152 stem=DROSOPHILA_LEONIS line_no=401217
+Dleonis_M00000001328 -          p450                 PF00067.28   1.3e-96  324.4   0.1   1.5e-96  324.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000977 stem=DROSOPHILA_LEONIS line_no=23141
+Dleonis_M00000022832 -          p450                 PF00067.28   1.4e-95  321.0   0.1   5.3e-64  216.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016206 stem=DROSOPHILA_LEONIS line_no=431378
+Dleonis_M00000007396 -          p450                 PF00067.28   1.6e-94  317.5   0.1   1.8e-94  317.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005227 stem=DROSOPHILA_LEONIS line_no=142033
+Dleonis_M00000007617 -          p450                 PF00067.28   2.1e-94  317.1   0.1   2.6e-94  316.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005390 stem=DROSOPHILA_LEONIS line_no=145649
+Dleonis_M00000001352 -          p450                 PF00067.28   6.3e-94  315.6   0.1   7.8e-94  315.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001001 stem=DROSOPHILA_LEONIS line_no=23530
+Dleonis_M00000014912 -          p450                 PF00067.28   9.5e-94  315.0   0.0   1.3e-93  314.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010593 stem=DROSOPHILA_LEONIS line_no=284243
+Dleonis_M00000021610 -          p450                 PF00067.28   1.1e-93  314.7   4.6   1.3e-93  314.5   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000015408 stem=DROSOPHILA_LEONIS line_no=406732
+Dleonis_M00000015624 -          p450                 PF00067.28   3.6e-93  313.1   0.0   4.4e-93  312.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011053 stem=DROSOPHILA_LEONIS line_no=301075
+Dleonis_M00000013446 -          p450                 PF00067.28   5.2e-93  312.5   0.6   6.2e-93  312.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009592 stem=DROSOPHILA_LEONIS line_no=255119
+Dleonis_M00000015478 -          p450                 PF00067.28   1.6e-91  307.6   0.0   1.8e-91  307.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010943 stem=DROSOPHILA_LEONIS line_no=298840
+Dleonis_M00000002735 -          p450                 PF00067.28   2.5e-91  307.0   0.1   3.1e-91  306.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001937 stem=DROSOPHILA_LEONIS line_no=52784
+Dleonis_M00000001340 -          p450                 PF00067.28   9.7e-91  305.1   0.5   1.2e-90  304.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000989 stem=DROSOPHILA_LEONIS line_no=23290
+Dleonis_M00000002941 -          p450                 PF00067.28   6.5e-90  302.3   0.3   8.2e-90  302.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002054 stem=DROSOPHILA_LEONIS line_no=59004
+Dleonis_M00000002940 -          p450                 PF00067.28   2.9e-89  300.2   2.6   3.5e-89  299.9   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002053 stem=DROSOPHILA_LEONIS line_no=58975
+Dleonis_M00000006329 -          p450                 PF00067.28     3e-87  293.5   0.0   4.4e-87  293.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004444 stem=DROSOPHILA_LEONIS line_no=124931
+Dleonis_M00000011094 -          p450                 PF00067.28   6.2e-87  292.5   0.0     9e-87  292.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007846 stem=DROSOPHILA_LEONIS line_no=212967
+Dleonis_M00000000097 -          p450                 PF00067.28   2.8e-86  290.3   0.0   3.2e-86  290.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000085 stem=DROSOPHILA_LEONIS line_no=576
+Dleonis_M00000009909 -          p450                 PF00067.28   2.8e-86  290.3   0.0   3.2e-86  290.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007039 stem=DROSOPHILA_LEONIS line_no=186674
+Dleonis_M00000009908 -          p450                 PF00067.28     6e-86  289.3   0.0   6.8e-86  289.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007038 stem=DROSOPHILA_LEONIS line_no=186658
+Dleonis_M00000014756 -          p450                 PF00067.28   6.4e-86  289.2   0.0   7.2e-86  289.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010484 stem=DROSOPHILA_LEONIS line_no=281493
+Dleonis_M00000018628 -          p450                 PF00067.28   1.1e-85  288.4   0.0   1.3e-85  288.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013296 stem=DROSOPHILA_LEONIS line_no=352612
+Dleonis_M00000002173 -          p450                 PF00067.28   2.5e-84  283.9   0.0   3.3e-84  283.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001561 stem=DROSOPHILA_LEONIS line_no=40761
+Dleonis_M00000001339 -          p450                 PF00067.28   5.4e-84  282.8   0.0   6.5e-84  282.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000988 stem=DROSOPHILA_LEONIS line_no=23258
+Dleonis_M00000002939 -          p450                 PF00067.28   9.3e-84  282.0   3.3   1.2e-83  281.7   3.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000002052 stem=DROSOPHILA_LEONIS line_no=58946
+Dleonis_M00000019735 -          p450                 PF00067.28   1.5e-83  281.3   0.9   1.9e-83  281.1   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000014048 stem=DROSOPHILA_LEONIS line_no=373109
+Dleonis_M00000003072 -          p450                 PF00067.28   1.8e-83  281.1   0.0   2.1e-83  280.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002151 stem=DROSOPHILA_LEONIS line_no=61603
+Dleonis_M00000003073 -          p450                 PF00067.28   2.3e-83  280.7   0.0   3.1e-83  280.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002152 stem=DROSOPHILA_LEONIS line_no=61624
+Dleonis_M00000002172 -          p450                 PF00067.28   8.3e-83  278.9   0.0     1e-82  278.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001560 stem=DROSOPHILA_LEONIS line_no=40754
+Dleonis_M00000019767 -          p450                 PF00067.28   2.4e-82  277.4   0.1   3.1e-82  277.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014073 stem=DROSOPHILA_LEONIS line_no=373629
+Dleonis_M00000001227 -          p450                 PF00067.28     1e-81  275.3   2.9   1.2e-81  275.1   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000896 stem=DROSOPHILA_LEONIS line_no=21474
+Dleonis_M00000003299 -          p450                 PF00067.28   1.7e-79  268.0   3.4   2.2e-79  267.6   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002311 stem=DROSOPHILA_LEONIS line_no=66162
+Dleonis_M00000003731 -          p450                 PF00067.28   2.4e-79  267.5   1.2   3.2e-79  267.1   1.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000002595 stem=DROSOPHILA_LEONIS line_no=76007
+Dleonis_M00000008715 -          p450                 PF00067.28   4.9e-79  266.5   0.5     6e-79  266.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006174 stem=DROSOPHILA_LEONIS line_no=166145
+Dleonis_M00000023237 -          p450                 PF00067.28   5.5e-78  263.0   1.5   6.7e-78  262.7   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000016485 stem=DROSOPHILA_LEONIS line_no=439948
+Dleonis_M00000019409 -          p450                 PF00067.28     6e-78  262.9   0.1   1.1e-67  229.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013809 stem=DROSOPHILA_LEONIS line_no=368181
+Dleonis_M00000005666 -          p450                 PF00067.28   7.7e-78  262.5   0.0   9.2e-78  262.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003948 stem=DROSOPHILA_LEONIS line_no=114113
+Dleonis_M00000014450 -          p450                 PF00067.28   1.3e-77  261.8   0.4   1.6e-77  261.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010260 stem=DROSOPHILA_LEONIS line_no=275836
+Dleonis_M00000023236 -          p450                 PF00067.28   1.4e-77  261.6   0.1   1.7e-77  261.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016484 stem=DROSOPHILA_LEONIS line_no=439923
+Dleonis_M00000001166 -          p450                 PF00067.28     4e-77  260.2   0.0   4.9e-77  259.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000844 stem=DROSOPHILA_LEONIS line_no=20529
+Dleonis_M00000001167 -          p450                 PF00067.28     4e-77  260.2   0.0   4.9e-77  259.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000844 stem=DROSOPHILA_LEONIS line_no=20548
+Dleonis_M00000022329 -          p450                 PF00067.28   1.6e-76  258.2   0.0   2.1e-76  257.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015872 stem=DROSOPHILA_LEONIS line_no=420083
+Dleonis_M00000021275 -          p450                 PF00067.28   3.4e-76  257.1   1.5   3.9e-76  256.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000015161 stem=DROSOPHILA_LEONIS line_no=401321
+Dleonis_M00000013804 -          p450                 PF00067.28   3.8e-76  257.0   1.0   4.3e-76  256.8   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009839 stem=DROSOPHILA_LEONIS line_no=261958
+Dleonis_M00000016530 -          p450                 PF00067.28   2.4e-75  254.3   0.8   2.9e-75  254.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000011743 stem=DROSOPHILA_LEONIS line_no=314335
+Dleonis_M00000023238 -          p450                 PF00067.28     1e-74  252.2   1.1   1.2e-74  252.0   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016486 stem=DROSOPHILA_LEONIS line_no=439980
+Dleonis_M00000003408 -          p450                 PF00067.28   1.3e-74  251.9   0.0   2.1e-74  251.2   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000002378 stem=DROSOPHILA_LEONIS line_no=69123
+Dleonis_M00000004466 -          p450                 PF00067.28   1.5e-74  251.7   0.0   1.8e-74  251.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003084 stem=DROSOPHILA_LEONIS line_no=90483
+Dleonis_M00000021978 -          p450                 PF00067.28   1.9e-74  251.4   0.4   2.5e-74  251.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000015669 stem=DROSOPHILA_LEONIS line_no=413109
+Dleonis_M00000001356 -          p450                 PF00067.28   2.7e-74  250.8   0.5   3.4e-74  250.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001005 stem=DROSOPHILA_LEONIS line_no=23568
+Dleonis_M00000003891 -          p450                 PF00067.28     6e-74  249.7   4.6     7e-74  249.5   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002714 stem=DROSOPHILA_LEONIS line_no=78608
+Dleonis_M00000003892 -          p450                 PF00067.28     6e-74  249.7   4.6     7e-74  249.5   4.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002715 stem=DROSOPHILA_LEONIS line_no=78625
+Dleonis_M00000006811 -          p450                 PF00067.28   2.1e-73  247.9   0.0   2.8e-73  247.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004803 stem=DROSOPHILA_LEONIS line_no=131450
+Dleonis_M00000004446 -          p450                 PF00067.28   2.5e-73  247.6   0.1   2.9e-73  247.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003070 stem=DROSOPHILA_LEONIS line_no=90052
+Dleonis_M00000021276 -          p450                 PF00067.28   2.6e-73  247.6   0.3     3e-73  247.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015162 stem=DROSOPHILA_LEONIS line_no=401343
+Dleonis_M00000004447 -          p450                 PF00067.28   2.7e-73  247.5   0.1   3.2e-73  247.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003070 stem=DROSOPHILA_LEONIS line_no=90068
+Dleonis_M00000002995 -          p450                 PF00067.28   1.3e-72  245.3   0.0   1.5e-72  245.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002095 stem=DROSOPHILA_LEONIS line_no=60040
+Dleonis_M00000010488 -          p450                 PF00067.28   2.5e-72  244.4   0.0   3.1e-72  244.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007442 stem=DROSOPHILA_LEONIS line_no=198124
+Dleonis_M00000017644 -          p450                 PF00067.28   3.4e-72  243.9   0.7     2e-71  241.4   0.7   1.8   1   1   0   1   1   1   1 gene=gene-G00000012607 stem=DROSOPHILA_LEONIS line_no=330682
+Dleonis_M00000010445 -          p450                 PF00067.28   9.6e-72  242.4   0.0   4.8e-71  240.1   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000007410 stem=DROSOPHILA_LEONIS line_no=197398
+Dleonis_M00000021415 -          p450                 PF00067.28   2.4e-69  234.5   0.1   2.9e-69  234.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015267 stem=DROSOPHILA_LEONIS line_no=403587
+Dleonis_M00000012382 -          p450                 PF00067.28   1.2e-68  232.3   0.0   5.4e-39  134.5   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000008836 stem=DROSOPHILA_LEONIS line_no=234831
+Dleonis_M00000018061 -          p450                 PF00067.28   2.1e-68  231.4   0.0   3.3e-68  230.8   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000012887 stem=DROSOPHILA_LEONIS line_no=339049
+Dleonis_M00000015840 -          p450                 PF00067.28   2.8e-68  231.0   0.0   3.4e-68  230.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011183 stem=DROSOPHILA_LEONIS line_no=305478
+Dleonis_M00000002171 -          p450                 PF00067.28   4.6e-68  230.3   0.0   6.2e-68  229.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001559 stem=DROSOPHILA_LEONIS line_no=40745
+Dleonis_M00000003296 -          p450                 PF00067.28   7.7e-68  229.6   1.5     9e-68  229.3   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002308 stem=DROSOPHILA_LEONIS line_no=66144
+Dleonis_M00000018899 -          p450                 PF00067.28   6.4e-66  223.2   0.1   8.1e-66  222.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013462 stem=DROSOPHILA_LEONIS line_no=359600
+Dleonis_M00000002699 -          p450                 PF00067.28   1.6e-61  208.8   0.0     2e-61  208.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001913 stem=DROSOPHILA_LEONIS line_no=52029
+Dleonis_M00000006999 -          p450                 PF00067.28   3.8e-61  207.5   0.0   4.8e-61  207.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004933 stem=DROSOPHILA_LEONIS line_no=135234
+Dleonis_M00000007000 -          p450                 PF00067.28   3.8e-61  207.5   0.0   4.8e-61  207.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004933 stem=DROSOPHILA_LEONIS line_no=135259
+Dleonis_M00000015388 -          p450                 PF00067.28   7.6e-59  199.9   5.8   1.1e-58  199.4   5.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000010870 stem=DROSOPHILA_LEONIS line_no=297434
+Dleonis_M00000018898 -          p450                 PF00067.28   2.8e-58  198.0   0.0   3.6e-58  197.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013461 stem=DROSOPHILA_LEONIS line_no=359577
+Dleonis_M00000012119 -          p450                 PF00067.28   9.6e-49  166.6   0.3   3.3e-48  164.8   0.3   1.8   1   1   0   1   1   1   1 gene=gene-G00000008617 stem=DROSOPHILA_LEONIS line_no=231309
+Dleonis_M00000013444 -          p450                 PF00067.28   3.5e-48  164.8   0.0   4.4e-48  164.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009590 stem=DROSOPHILA_LEONIS line_no=255098
+Dleonis_M00000019384 -          p450                 PF00067.28   5.7e-29  101.4   1.1   8.8e-21   74.4   0.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000013786 stem=DROSOPHILA_LEONIS line_no=368033
+Dleonis_M00000006998 -          p450                 PF00067.28   3.5e-20   72.4   0.0   4.1e-20   72.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004933 stem=DROSOPHILA_LEONIS line_no=135221
+Dleonis_M00000014911 -          p450                 PF00067.28   1.5e-17   63.8   0.0   2.4e-16   59.8   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000010592 stem=DROSOPHILA_LEONIS line_no=284222
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_LEONIS/proteome/DROSOPHILA_LEONIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_LEONIS/cypome/hmmer/DROSOPHILA_LEONIS.tbl --domtblout /fly-data/DROSOPHILA_LEONIS/cypome/hmmer/DROSOPHILA_LEONIS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_LEONIS/proteome/DROSOPHILA_LEONIS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:30 2026
+# [ok]

@@ -1,0 +1,101 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dguanche_M00000007342 -          p450                 PF00067.28  1.3e-208  693.8   0.0  8.8e-112  374.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004391 stem=DROSOPHILA_GUANCHE line_no=124483
+Dguanche_M00000000583 -          p450                 PF00067.28  5.1e-113  378.7   1.2    6e-113  378.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000315 stem=DROSOPHILA_GUANCHE line_no=10126
+Dguanche_M00000004090 -          p450                 PF00067.28  4.1e-109  365.8   0.4    5e-109  365.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002415 stem=DROSOPHILA_GUANCHE line_no=72380
+Dguanche_M00000007472 -          p450                 PF00067.28  3.5e-108  362.7   0.2  4.1e-108  362.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004468 stem=DROSOPHILA_GUANCHE line_no=126402
+Dguanche_M00000008726 -          p450                 PF00067.28  2.8e-105  353.2   0.1  3.8e-105  352.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005203 stem=DROSOPHILA_GUANCHE line_no=145576
+Dguanche_M00000004089 -          p450                 PF00067.28    4e-105  352.6   0.3  4.6e-105  352.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000002414 stem=DROSOPHILA_GUANCHE line_no=72372
+Dguanche_M00000011346 -          p450                 PF00067.28  4.4e-105  352.5   0.0  5.1e-105  352.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006857 stem=DROSOPHILA_GUANCHE line_no=185105
+Dguanche_M00000020404 -          p450                 PF00067.28  4.3e-104  349.2   0.0  4.9e-104  349.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012438 stem=DROSOPHILA_GUANCHE line_no=332750
+Dguanche_M00000004088 -          p450                 PF00067.28  7.5e-104  348.4   0.2    1e-103  348.0   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000002413 stem=DROSOPHILA_GUANCHE line_no=72364
+Dguanche_M00000007341 -          p450                 PF00067.28  2.5e-103  346.7   0.3  3.1e-103  346.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004390 stem=DROSOPHILA_GUANCHE line_no=124471
+Dguanche_M00000008181 -          p450                 PF00067.28  3.5e-103  346.2   1.7   8.5e-67  226.3   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000004872 stem=DROSOPHILA_GUANCHE line_no=137320
+Dguanche_M00000004087 -          p450                 PF00067.28    3e-102  343.2   0.4  3.4e-102  343.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002412 stem=DROSOPHILA_GUANCHE line_no=72356
+Dguanche_M00000004084 -          p450                 PF00067.28  5.1e-101  339.1   0.0    6e-101  338.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002409 stem=DROSOPHILA_GUANCHE line_no=72334
+Dguanche_M00000004085 -          p450                 PF00067.28   1.4e-99  334.3   0.2   1.7e-99  334.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002410 stem=DROSOPHILA_GUANCHE line_no=72342
+Dguanche_M00000009657 -          p450                 PF00067.28   6.4e-98  328.9   1.3   7.7e-98  328.6   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005782 stem=DROSOPHILA_GUANCHE line_no=159441
+Dguanche_M00000019407 -          p450                 PF00067.28   6.7e-98  328.8   0.0   2.3e-66  224.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011847 stem=DROSOPHILA_GUANCHE line_no=316617
+Dguanche_M00000006452 -          p450                 PF00067.28   2.8e-97  326.8   0.0   3.4e-97  326.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003889 stem=DROSOPHILA_GUANCHE line_no=108288
+Dguanche_M00000004086 -          p450                 PF00067.28   4.9e-96  322.7   0.0   5.9e-96  322.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002411 stem=DROSOPHILA_GUANCHE line_no=72348
+Dguanche_M00000017838 -          p450                 PF00067.28   5.2e-96  322.6   0.1   6.4e-96  322.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010822 stem=DROSOPHILA_GUANCHE line_no=292804
+Dguanche_M00000001516 -          p450                 PF00067.28   2.3e-95  320.5   0.0   2.8e-95  320.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000873 stem=DROSOPHILA_GUANCHE line_no=27292
+Dguanche_M00000001518 -          p450                 PF00067.28   7.5e-95  318.8   0.1   9.3e-95  318.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000875 stem=DROSOPHILA_GUANCHE line_no=27319
+Dguanche_M00000001517 -          p450                 PF00067.28   7.5e-94  315.5   0.7   9.2e-94  315.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000000874 stem=DROSOPHILA_GUANCHE line_no=27305
+Dguanche_M00000007910 -          p450                 PF00067.28   2.3e-93  313.8   0.0   2.6e-93  313.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004722 stem=DROSOPHILA_GUANCHE line_no=133132
+Dguanche_M00000009658 -          p450                 PF00067.28   1.1e-92  311.6   1.5   1.3e-92  311.4   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005783 stem=DROSOPHILA_GUANCHE line_no=159455
+Dguanche_M00000006526 -          p450                 PF00067.28   6.8e-92  309.0   0.0   7.7e-92  308.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003931 stem=DROSOPHILA_GUANCHE line_no=109446
+Dguanche_M00000014129 -          p450                 PF00067.28   1.4e-91  308.0   0.2   2.1e-91  307.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000008617 stem=DROSOPHILA_GUANCHE line_no=232982
+Dguanche_M00000022159 -          p450                 PF00067.28   1.5e-91  307.9   0.0   2.1e-91  307.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000013471 stem=DROSOPHILA_GUANCHE line_no=363455
+Dguanche_M00000006232 -          p450                 PF00067.28   5.8e-90  302.6   1.8   7.2e-90  302.3   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003721 stem=DROSOPHILA_GUANCHE line_no=105468
+Dguanche_M00000000965 -          p450                 PF00067.28   2.6e-89  300.5   0.0   3.2e-89  300.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000511 stem=DROSOPHILA_GUANCHE line_no=19253
+Dguanche_M00000001022 -          p450                 PF00067.28   3.9e-88  296.6   0.1   5.1e-88  296.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000542 stem=DROSOPHILA_GUANCHE line_no=20207
+Dguanche_M00000003463 -          p450                 PF00067.28   2.2e-87  294.1   0.0   2.9e-87  293.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002050 stem=DROSOPHILA_GUANCHE line_no=60584
+Dguanche_M00000001519 -          p450                 PF00067.28   1.9e-84  284.5   0.0   2.3e-84  284.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000876 stem=DROSOPHILA_GUANCHE line_no=27333
+Dguanche_M00000000437 -          p450                 PF00067.28   1.9e-84  284.5   2.8   2.2e-84  284.3   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000000240 stem=DROSOPHILA_GUANCHE line_no=7311
+Dguanche_M00000000436 -          p450                 PF00067.28   2.3e-84  284.2   4.0   2.7e-84  284.0   4.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000240 stem=DROSOPHILA_GUANCHE line_no=7290
+Dguanche_M00000012160 -          p450                 PF00067.28   3.7e-83  280.2   0.0   4.5e-83  279.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007357 stem=DROSOPHILA_GUANCHE line_no=200627
+Dguanche_M00000003464 -          p450                 PF00067.28   7.2e-83  279.2   0.1   8.4e-83  279.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002051 stem=DROSOPHILA_GUANCHE line_no=60596
+Dguanche_M00000021075 -          p450                 PF00067.28   1.1e-82  278.7   0.0   1.5e-82  278.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012851 stem=DROSOPHILA_GUANCHE line_no=343677
+Dguanche_M00000020875 -          p450                 PF00067.28   3.2e-82  277.1   0.0   3.6e-82  276.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012723 stem=DROSOPHILA_GUANCHE line_no=340932
+Dguanche_M00000018270 -          p450                 PF00067.28   5.1e-82  276.5   0.2   5.7e-82  276.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011128 stem=DROSOPHILA_GUANCHE line_no=299068
+Dguanche_M00000010859 -          p450                 PF00067.28   6.6e-82  276.1   2.6   8.2e-82  275.8   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006559 stem=DROSOPHILA_GUANCHE line_no=177193
+Dguanche_M00000000438 -          p450                 PF00067.28   1.4e-81  275.0   3.5   1.6e-81  274.8   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000241 stem=DROSOPHILA_GUANCHE line_no=7329
+Dguanche_M00000018238 -          p450                 PF00067.28   9.4e-80  269.0   0.0   1.1e-79  268.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011107 stem=DROSOPHILA_GUANCHE line_no=298533
+Dguanche_M00000004205 -          p450                 PF00067.28   3.9e-79  266.9   0.2   4.7e-79  266.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002478 stem=DROSOPHILA_GUANCHE line_no=73986
+Dguanche_M00000003285 -          p450                 PF00067.28   1.7e-78  264.9   1.0   2.1e-78  264.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001953 stem=DROSOPHILA_GUANCHE line_no=55854
+Dguanche_M00000006095 -          p450                 PF00067.28   1.9e-78  264.7   0.0   2.3e-78  264.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003626 stem=DROSOPHILA_GUANCHE line_no=102837
+Dguanche_M00000000324 -          p450                 PF00067.28     2e-78  264.6   0.0   2.5e-78  264.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000175 stem=DROSOPHILA_GUANCHE line_no=5683
+Dguanche_M00000021181 -          p450                 PF00067.28   4.2e-78  263.5   0.0   5.1e-78  263.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012924 stem=DROSOPHILA_GUANCHE line_no=345111
+Dguanche_M00000002083 -          p450                 PF00067.28   6.5e-78  262.9   0.0   7.6e-78  262.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001204 stem=DROSOPHILA_GUANCHE line_no=37541
+Dguanche_M00000021180 -          p450                 PF00067.28   9.1e-78  262.4   0.0   1.1e-77  262.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012924 stem=DROSOPHILA_GUANCHE line_no=345094
+Dguanche_M00000020466 -          p450                 PF00067.28   1.4e-77  261.8   0.3   1.8e-77  261.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012496 stem=DROSOPHILA_GUANCHE line_no=333757
+Dguanche_M00000007473 -          p450                 PF00067.28   5.7e-77  259.8   0.0   5.9e-58  197.1   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000004469 stem=DROSOPHILA_GUANCHE line_no=126416
+Dguanche_M00000020468 -          p450                 PF00067.28     8e-77  259.3   0.8     1e-76  259.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000012498 stem=DROSOPHILA_GUANCHE line_no=333781
+Dguanche_M00000016138 -          p450                 PF00067.28   2.1e-76  258.0   0.0   2.4e-76  257.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009829 stem=DROSOPHILA_GUANCHE line_no=265217
+Dguanche_M00000020467 -          p450                 PF00067.28   3.4e-76  257.2   0.4   4.4e-76  256.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012497 stem=DROSOPHILA_GUANCHE line_no=333769
+Dguanche_M00000009652 -          p450                 PF00067.28   7.9e-76  256.0   0.2     1e-75  255.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005778 stem=DROSOPHILA_GUANCHE line_no=159376
+Dguanche_M00000020465 -          p450                 PF00067.28   8.5e-76  255.9   0.0   1.1e-75  255.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000012495 stem=DROSOPHILA_GUANCHE line_no=333745
+Dguanche_M00000001264 -          p450                 PF00067.28   9.3e-75  252.5   0.0   1.2e-74  252.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000708 stem=DROSOPHILA_GUANCHE line_no=23755
+Dguanche_M00000000679 -          p450                 PF00067.28   1.3e-74  252.1   0.4   1.7e-74  251.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000367 stem=DROSOPHILA_GUANCHE line_no=12186
+Dguanche_M00000022240 -          p450                 PF00067.28   4.7e-74  250.2   0.0   5.7e-74  249.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013522 stem=DROSOPHILA_GUANCHE line_no=364545
+Dguanche_M00000021182 -          p450                 PF00067.28     6e-74  249.9   0.0   7.2e-74  249.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012925 stem=DROSOPHILA_GUANCHE line_no=345129
+Dguanche_M00000006608 -          p450                 PF00067.28   7.4e-74  249.5   0.0   8.5e-74  249.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003978 stem=DROSOPHILA_GUANCHE line_no=110643
+Dguanche_M00000019182 -          p450                 PF00067.28   8.5e-74  249.3   0.3   1.1e-73  249.0   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000011705 stem=DROSOPHILA_GUANCHE line_no=312899
+Dguanche_M00000021962 -          p450                 PF00067.28     1e-73  249.1   0.1   1.2e-73  248.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013373 stem=DROSOPHILA_GUANCHE line_no=357851
+Dguanche_M00000000643 -          p450                 PF00067.28   4.5e-73  247.0   0.0   5.3e-73  246.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000334 stem=DROSOPHILA_GUANCHE line_no=11761
+Dguanche_M00000021416 -          p450                 PF00067.28   9.6e-73  245.9   0.0   1.6e-63  215.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013052 stem=DROSOPHILA_GUANCHE line_no=348594
+Dguanche_M00000001859 -          p450                 PF00067.28   1.3e-72  245.5   0.0   1.5e-72  245.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001092 stem=DROSOPHILA_GUANCHE line_no=32817
+Dguanche_M00000016851 -          p450                 PF00067.28   8.2e-72  242.8   0.0   9.8e-72  242.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010239 stem=DROSOPHILA_GUANCHE line_no=277858
+Dguanche_M00000003465 -          p450                 PF00067.28   3.4e-71  240.8   0.0   4.2e-71  240.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002052 stem=DROSOPHILA_GUANCHE line_no=60604
+Dguanche_M00000014319 -          p450                 PF00067.28   6.6e-69  233.2   0.0   7.4e-69  233.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008722 stem=DROSOPHILA_GUANCHE line_no=236238
+Dguanche_M00000004091 -          p450                 PF00067.28     8e-69  232.9   0.1     1e-68  232.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002416 stem=DROSOPHILA_GUANCHE line_no=72388
+Dguanche_M00000012695 -          p450                 PF00067.28   3.4e-67  227.6   0.0   4.5e-67  227.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007705 stem=DROSOPHILA_GUANCHE line_no=208517
+Dguanche_M00000016137 -          p450                 PF00067.28   5.2e-67  227.0   0.3   6.1e-67  226.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009828 stem=DROSOPHILA_GUANCHE line_no=265202
+Dguanche_M00000020484 -          p450                 PF00067.28   1.3e-66  225.6   0.0   1.6e-66  225.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012512 stem=DROSOPHILA_GUANCHE line_no=334059
+Dguanche_M00000015034 -          p450                 PF00067.28     2e-65  221.8   0.0   3.6e-65  220.9   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000009163 stem=DROSOPHILA_GUANCHE line_no=247362
+Dguanche_M00000018687 -          p450                 PF00067.28   6.3e-63  213.5   0.2   8.3e-63  213.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011425 stem=DROSOPHILA_GUANCHE line_no=304873
+Dguanche_M00000002250 -          p450                 PF00067.28   1.6e-60  205.5   0.0   2.1e-60  205.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001297 stem=DROSOPHILA_GUANCHE line_no=40025
+Dguanche_M00000012696 -          p450                 PF00067.28   1.1e-58  199.5   0.0   1.4e-58  199.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007706 stem=DROSOPHILA_GUANCHE line_no=208533
+Dguanche_M00000004852 -          p450                 PF00067.28   1.3e-58  199.3   0.0   1.5e-58  199.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002872 stem=DROSOPHILA_GUANCHE line_no=84806
+Dguanche_M00000004853 -          p450                 PF00067.28   1.3e-58  199.3   0.0   1.5e-58  199.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002872 stem=DROSOPHILA_GUANCHE line_no=84823
+Dguanche_M00000004854 -          p450                 PF00067.28   1.3e-58  199.3   0.0   1.5e-58  199.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002872 stem=DROSOPHILA_GUANCHE line_no=84840
+Dguanche_M00000021179 -          p450                 PF00067.28   5.7e-56  190.6   0.1   6.8e-56  190.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012924 stem=DROSOPHILA_GUANCHE line_no=345083
+Dguanche_M00000006451 -          p450                 PF00067.28   7.6e-54  183.6   0.2   9.2e-54  183.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003888 stem=DROSOPHILA_GUANCHE line_no=108276
+Dguanche_M00000008951 -          p450                 PF00067.28   3.9e-50  171.3   0.8   1.7e-49  169.2   0.8   1.8   1   1   0   1   1   1   1 gene=gene-G00000005336 stem=DROSOPHILA_GUANCHE line_no=149065
+Dguanche_M00000007470 -          p450                 PF00067.28   8.4e-50  170.2   0.0     7e-49  167.2   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000004467 stem=DROSOPHILA_GUANCHE line_no=126381
+Dguanche_M00000000677 -          p450                 PF00067.28   2.4e-36  125.9   0.0   2.7e-36  125.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000365 stem=DROSOPHILA_GUANCHE line_no=12168
+Dguanche_M00000004855 -          p450                 PF00067.28   1.7e-18   67.0   0.0     2e-18   66.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002872 stem=DROSOPHILA_GUANCHE line_no=84857
+Dguanche_M00000000678 -          p450                 PF00067.28   1.9e-13   50.4   1.0   2.3e-13   50.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000366 stem=DROSOPHILA_GUANCHE line_no=12174
+Dguanche_M00000007471 -          p450                 PF00067.28     1e-06   28.2   0.0   1.2e-06   27.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004467 stem=DROSOPHILA_GUANCHE line_no=126392
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_GUANCHE/proteome/DROSOPHILA_GUANCHE.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_GUANCHE/cypome/hmmer/DROSOPHILA_GUANCHE.tbl --domtblout /fly-data/DROSOPHILA_GUANCHE/cypome/hmmer/DROSOPHILA_GUANCHE.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_GUANCHE/proteome/DROSOPHILA_GUANCHE.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:26:23 2026
+# [ok]

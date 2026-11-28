@@ -1,0 +1,101 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dmojavensis_M00000023912 -          p450                 PF00067.28         0 1022.5  14.2  5.6e-104  348.9   1.1   3.0   3   0   0   3   3   3   3 gene=gene-G00000015267 stem=DROSOPHILA_MOJAVENSIS line_no=380321
+Dmojavensis_M00000000504 -          p450                 PF00067.28  6.6e-229  760.7   1.1  1.7e-113  380.3   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000000362 stem=DROSOPHILA_MOJAVENSIS line_no=6069
+Dmojavensis_M00000022148 -          p450                 PF00067.28  9.4e-170  565.7  10.0   3.1e-85  287.1   2.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000014235 stem=DROSOPHILA_MOJAVENSIS line_no=348416
+Dmojavensis_M00000021755 -          p450                 PF00067.28  3.2e-166  554.1  16.1   3.6e-89  300.0   5.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000013993 stem=DROSOPHILA_MOJAVENSIS line_no=342370
+Dmojavensis_M00000022937 -          p450                 PF00067.28  5.8e-153  510.4   0.0   8.4e-81  272.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014703 stem=DROSOPHILA_MOJAVENSIS line_no=362157
+Dmojavensis_M00000011073 -          p450                 PF00067.28  1.1e-130  436.9   0.0     5e-65  220.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000007043 stem=DROSOPHILA_MOJAVENSIS line_no=177540
+Dmojavensis_M00000021778 -          p450                 PF00067.28  4.2e-113  379.0   0.5  5.2e-113  378.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014007 stem=DROSOPHILA_MOJAVENSIS line_no=342769
+Dmojavensis_M00000021776 -          p450                 PF00067.28  1.1e-112  377.6   0.7  1.3e-112  377.3   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000014005 stem=DROSOPHILA_MOJAVENSIS line_no=342753
+Dmojavensis_M00000023991 -          p450                 PF00067.28  2.6e-112  376.3   0.1  3.2e-112  376.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015327 stem=DROSOPHILA_MOJAVENSIS line_no=381293
+Dmojavensis_M00000021777 -          p450                 PF00067.28  4.8e-112  375.5   0.9    6e-112  375.1   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000014006 stem=DROSOPHILA_MOJAVENSIS line_no=342761
+Dmojavensis_M00000001572 -          p450                 PF00067.28  3.6e-110  369.3   0.0  4.5e-110  369.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001065 stem=DROSOPHILA_MOJAVENSIS line_no=22686
+Dmojavensis_M00000001285 -          p450                 PF00067.28  1.9e-109  366.9   0.2  2.3e-109  366.6   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000879 stem=DROSOPHILA_MOJAVENSIS line_no=18006
+Dmojavensis_M00000023911 -          p450                 PF00067.28  3.4e-109  366.1   0.8    4e-109  365.8   0.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000015266 stem=DROSOPHILA_MOJAVENSIS line_no=380313
+Dmojavensis_M00000023910 -          p450                 PF00067.28  8.9e-109  364.7   0.5  1.1e-108  364.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000015265 stem=DROSOPHILA_MOJAVENSIS line_no=380305
+Dmojavensis_M00000009166 -          p450                 PF00067.28  1.8e-107  360.4   0.0    2e-107  360.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005824 stem=DROSOPHILA_MOJAVENSIS line_no=148660
+Dmojavensis_M00000023914 -          p450                 PF00067.28  2.7e-105  353.2   0.2    3e-105  353.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015269 stem=DROSOPHILA_MOJAVENSIS line_no=380347
+Dmojavensis_M00000023909 -          p450                 PF00067.28  2.7e-104  349.9   0.4    3e-104  349.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015264 stem=DROSOPHILA_MOJAVENSIS line_no=380297
+Dmojavensis_M00000016451 -          p450                 PF00067.28  1.4e-103  347.6   0.0  1.6e-103  347.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010715 stem=DROSOPHILA_MOJAVENSIS line_no=257268
+Dmojavensis_M00000023792 -          p450                 PF00067.28  1.4e-103  347.6   0.2  1.8e-103  347.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015177 stem=DROSOPHILA_MOJAVENSIS line_no=378853
+Dmojavensis_M00000012932 -          p450                 PF00067.28  1.9e-103  347.1   0.0  2.4e-103  346.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008276 stem=DROSOPHILA_MOJAVENSIS line_no=206042
+Dmojavensis_M00000009821 -          p450                 PF00067.28   1.1e-95  321.5   3.2   1.4e-95  321.2   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006226 stem=DROSOPHILA_MOJAVENSIS line_no=158546
+Dmojavensis_M00000003561 -          p450                 PF00067.28   2.1e-95  320.6   0.1   9.6e-64  216.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002295 stem=DROSOPHILA_MOJAVENSIS line_no=57526
+Dmojavensis_M00000019221 -          p450                 PF00067.28   8.8e-95  318.6   0.1   9.9e-95  318.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012402 stem=DROSOPHILA_MOJAVENSIS line_no=301105
+Dmojavensis_M00000023913 -          p450                 PF00067.28   1.4e-94  317.9   0.0   1.6e-94  317.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015268 stem=DROSOPHILA_MOJAVENSIS line_no=380339
+Dmojavensis_M00000001840 -          p450                 PF00067.28     1e-92  311.8   0.0   1.4e-92  311.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001205 stem=DROSOPHILA_MOJAVENSIS line_no=29252
+Dmojavensis_M00000001841 -          p450                 PF00067.28     1e-92  311.8   0.0   1.4e-92  311.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001205 stem=DROSOPHILA_MOJAVENSIS line_no=29265
+Dmojavensis_M00000023933 -          p450                 PF00067.28   1.5e-92  311.2   0.1   1.9e-92  310.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015284 stem=DROSOPHILA_MOJAVENSIS line_no=380666
+Dmojavensis_M00000006408 -          p450                 PF00067.28   1.6e-92  311.1   0.0   1.8e-92  310.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004079 stem=DROSOPHILA_MOJAVENSIS line_no=103588
+Dmojavensis_M00000001126 -          p450                 PF00067.28     7e-92  309.0   0.0   9.1e-92  308.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000773 stem=DROSOPHILA_MOJAVENSIS line_no=15970
+Dmojavensis_M00000023931 -          p450                 PF00067.28   7.1e-92  309.0   0.3   8.5e-92  308.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015282 stem=DROSOPHILA_MOJAVENSIS line_no=380628
+Dmojavensis_M00000022365 -          p450                 PF00067.28   8.1e-92  308.8   0.1   9.8e-92  308.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014353 stem=DROSOPHILA_MOJAVENSIS line_no=352682
+Dmojavensis_M00000018974 -          p450                 PF00067.28   1.2e-91  308.2   0.0   1.4e-91  308.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012225 stem=DROSOPHILA_MOJAVENSIS line_no=297840
+Dmojavensis_M00000016716 -          p450                 PF00067.28   1.7e-90  304.5   0.1     2e-90  304.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010867 stem=DROSOPHILA_MOJAVENSIS line_no=261690
+Dmojavensis_M00000006407 -          p450                 PF00067.28   2.4e-89  300.7   0.0   2.7e-89  300.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004078 stem=DROSOPHILA_MOJAVENSIS line_no=103576
+Dmojavensis_M00000001282 -          p450                 PF00067.28   3.5e-89  300.1   0.0   4.1e-89  299.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000877 stem=DROSOPHILA_MOJAVENSIS line_no=17977
+Dmojavensis_M00000001283 -          p450                 PF00067.28   3.5e-89  300.1   0.0   4.1e-89  299.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000877 stem=DROSOPHILA_MOJAVENSIS line_no=17988
+Dmojavensis_M00000022147 -          p450                 PF00067.28   2.7e-88  297.2   1.4   3.6e-88  296.8   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014234 stem=DROSOPHILA_MOJAVENSIS line_no=348396
+Dmojavensis_M00000006028 -          p450                 PF00067.28   3.1e-88  297.0   0.0   4.2e-88  296.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003838 stem=DROSOPHILA_MOJAVENSIS line_no=98474
+Dmojavensis_M00000011343 -          p450                 PF00067.28     8e-88  295.6   0.0   9.4e-88  295.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007212 stem=DROSOPHILA_MOJAVENSIS line_no=182698
+Dmojavensis_M00000011344 -          p450                 PF00067.28   3.2e-86  290.3   0.0   3.7e-86  290.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007212 stem=DROSOPHILA_MOJAVENSIS line_no=182705
+Dmojavensis_M00000023932 -          p450                 PF00067.28   3.3e-86  290.3   0.0     4e-86  290.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015283 stem=DROSOPHILA_MOJAVENSIS line_no=380644
+Dmojavensis_M00000002008 -          p450                 PF00067.28     5e-85  286.4   0.0   5.5e-85  286.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001317 stem=DROSOPHILA_MOJAVENSIS line_no=31438
+Dmojavensis_M00000004990 -          p450                 PF00067.28   1.3e-83  281.8   1.1   1.5e-83  281.5   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003157 stem=DROSOPHILA_MOJAVENSIS line_no=81967
+Dmojavensis_M00000021998 -          p450                 PF00067.28   1.6e-83  281.5   0.0   1.9e-83  281.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014140 stem=DROSOPHILA_MOJAVENSIS line_no=346100
+Dmojavensis_M00000004949 -          p450                 PF00067.28   1.6e-83  281.4   0.2   2.1e-83  281.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003135 stem=DROSOPHILA_MOJAVENSIS line_no=80526
+Dmojavensis_M00000022938 -          p450                 PF00067.28   2.7e-82  277.4   0.0   3.3e-82  277.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014704 stem=DROSOPHILA_MOJAVENSIS line_no=362175
+Dmojavensis_M00000022146 -          p450                 PF00067.28   4.3e-81  273.4   0.3   5.4e-81  273.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014233 stem=DROSOPHILA_MOJAVENSIS line_no=348376
+Dmojavensis_M00000012556 -          p450                 PF00067.28   4.2e-80  270.2   0.0     5e-80  269.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008009 stem=DROSOPHILA_MOJAVENSIS line_no=200505
+Dmojavensis_M00000007324 -          p450                 PF00067.28     2e-79  267.9   0.1   3.5e-69  234.1   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000004682 stem=DROSOPHILA_MOJAVENSIS line_no=120095
+Dmojavensis_M00000021013 -          p450                 PF00067.28   3.6e-79  267.1   3.6   4.7e-79  266.7   3.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000013546 stem=DROSOPHILA_MOJAVENSIS line_no=330115
+Dmojavensis_M00000017135 -          p450                 PF00067.28   1.1e-78  265.4   0.2   1.4e-78  265.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011113 stem=DROSOPHILA_MOJAVENSIS line_no=268743
+Dmojavensis_M00000002009 -          p450                 PF00067.28   6.8e-78  262.9   0.1   2.4e-47  162.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001317 stem=DROSOPHILA_MOJAVENSIS line_no=31449
+Dmojavensis_M00000023908 -          p450                 PF00067.28   8.5e-77  259.3   0.4   1.1e-76  259.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015263 stem=DROSOPHILA_MOJAVENSIS line_no=380291
+Dmojavensis_M00000024048 -          p450                 PF00067.28   1.4e-76  258.5   2.0   1.8e-76  258.2   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015364 stem=DROSOPHILA_MOJAVENSIS line_no=382063
+Dmojavensis_M00000009670 -          p450                 PF00067.28   1.6e-76  258.4   0.3   1.8e-76  258.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006165 stem=DROSOPHILA_MOJAVENSIS line_no=156378
+Dmojavensis_M00000021626 -          p450                 PF00067.28   3.1e-76  257.4   2.0     4e-75  253.7   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000013942 stem=DROSOPHILA_MOJAVENSIS line_no=338943
+Dmojavensis_M00000021627 -          p450                 PF00067.28   3.1e-76  257.4   2.0     4e-75  253.7   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000013942 stem=DROSOPHILA_MOJAVENSIS line_no=338974
+Dmojavensis_M00000021174 -          p450                 PF00067.28   5.7e-76  256.5   3.7   6.6e-76  256.3   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000013656 stem=DROSOPHILA_MOJAVENSIS line_no=332187
+Dmojavensis_M00000012940 -          p450                 PF00067.28   7.2e-76  256.2   0.7   8.4e-76  256.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000008282 stem=DROSOPHILA_MOJAVENSIS line_no=206138
+Dmojavensis_M00000002564 -          p450                 PF00067.28   3.1e-75  254.1   0.6     4e-75  253.7   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000001640 stem=DROSOPHILA_MOJAVENSIS line_no=40478
+Dmojavensis_M00000024973 -          p450                 PF00067.28   8.7e-75  252.6   0.0   1.1e-74  252.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015954 stem=DROSOPHILA_MOJAVENSIS line_no=398779
+Dmojavensis_M00000006989 -          p450                 PF00067.28   3.7e-74  250.6   0.4   4.5e-74  250.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004473 stem=DROSOPHILA_MOJAVENSIS line_no=112493
+Dmojavensis_M00000010668 -          p450                 PF00067.28   5.4e-73  246.7   0.2   4.9e-72  243.6   0.2   1.9   1   1   0   1   1   1   1 gene=gene-G00000006756 stem=DROSOPHILA_MOJAVENSIS line_no=171451
+Dmojavensis_M00000008700 -          p450                 PF00067.28   1.2e-72  245.6   0.0   5.2e-64  217.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005552 stem=DROSOPHILA_MOJAVENSIS line_no=141257
+Dmojavensis_M00000019816 -          p450                 PF00067.28   1.6e-72  245.2   0.0   2.2e-72  244.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012832 stem=DROSOPHILA_MOJAVENSIS line_no=309385
+Dmojavensis_M00000007008 -          p450                 PF00067.28   2.1e-72  244.8   0.0   2.3e-72  244.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004490 stem=DROSOPHILA_MOJAVENSIS line_no=112767
+Dmojavensis_M00000002190 -          p450                 PF00067.28   2.9e-72  244.3   0.0   4.2e-72  243.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001448 stem=DROSOPHILA_MOJAVENSIS line_no=34049
+Dmojavensis_M00000022083 -          p450                 PF00067.28   1.1e-71  242.4   0.0   1.3e-71  242.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014193 stem=DROSOPHILA_MOJAVENSIS line_no=347486
+Dmojavensis_M00000022084 -          p450                 PF00067.28   1.1e-71  242.4   0.0   1.3e-71  242.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014193 stem=DROSOPHILA_MOJAVENSIS line_no=347503
+Dmojavensis_M00000008755 -          p450                 PF00067.28   1.6e-71  241.8   0.0     2e-71  241.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005584 stem=DROSOPHILA_MOJAVENSIS line_no=142057
+Dmojavensis_M00000020442 -          p450                 PF00067.28     4e-69  234.0   0.0   4.8e-69  233.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013203 stem=DROSOPHILA_MOJAVENSIS line_no=319237
+Dmojavensis_M00000010197 -          p450                 PF00067.28   1.5e-67  228.8   0.0   2.4e-67  228.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000006470 stem=DROSOPHILA_MOJAVENSIS line_no=163992
+Dmojavensis_M00000005405 -          p450                 PF00067.28   1.2e-64  219.2   0.2   1.5e-64  218.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003424 stem=DROSOPHILA_MOJAVENSIS line_no=87862
+Dmojavensis_M00000019617 -          p450                 PF00067.28   8.1e-63  213.2   0.0   1.1e-62  212.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012695 stem=DROSOPHILA_MOJAVENSIS line_no=306095
+Dmojavensis_M00000019618 -          p450                 PF00067.28   8.1e-63  213.2   0.0   1.1e-62  212.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012695 stem=DROSOPHILA_MOJAVENSIS line_no=306112
+Dmojavensis_M00000022406 -          p450                 PF00067.28   9.8e-61  206.3   0.0   1.2e-60  206.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014376 stem=DROSOPHILA_MOJAVENSIS line_no=353426
+Dmojavensis_M00000001361 -          p450                 PF00067.28     2e-60  205.3   2.6   2.6e-60  204.9   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000000937 stem=DROSOPHILA_MOJAVENSIS line_no=18986
+Dmojavensis_M00000024049 -          p450                 PF00067.28   2.5e-60  205.0   0.5   3.2e-34  118.9   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000015364 stem=DROSOPHILA_MOJAVENSIS line_no=382080
+Dmojavensis_M00000022405 -          p450                 PF00067.28   6.1e-60  203.7   0.0   8.2e-60  203.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014376 stem=DROSOPHILA_MOJAVENSIS line_no=353407
+Dmojavensis_M00000008754 -          p450                 PF00067.28   1.4e-50  172.8   0.1   2.7e-50  171.9   0.1   1.3   1   1   0   1   1   1   1 gene=gene-G00000005584 stem=DROSOPHILA_MOJAVENSIS line_no=142046
+Dmojavensis_M00000016715 -          p450                 PF00067.28   2.5e-48  165.4   0.0   3.1e-48  165.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010866 stem=DROSOPHILA_MOJAVENSIS line_no=261678
+Dmojavensis_M00000014397 -          p450                 PF00067.28   1.4e-45  156.3   0.0   6.3e-45  154.2   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000009304 stem=DROSOPHILA_MOJAVENSIS line_no=226793
+Dmojavensis_M00000019619 -          p450                 PF00067.28   2.1e-41  142.6   0.0   2.8e-41  142.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012695 stem=DROSOPHILA_MOJAVENSIS line_no=306129
+Dmojavensis_M00000024050 -          p450                 PF00067.28   3.5e-35  122.1   0.1   4.7e-35  121.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015364 stem=DROSOPHILA_MOJAVENSIS line_no=382099
+Dmojavensis_M00000016714 -          p450                 PF00067.28   4.1e-33  115.3   0.1     5e-33  115.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010866 stem=DROSOPHILA_MOJAVENSIS line_no=261667
+Dmojavensis_M00000010196 -          p450                 PF00067.28   4.4e-27   95.4   0.0   5.8e-27   95.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006470 stem=DROSOPHILA_MOJAVENSIS line_no=163979
+Dmojavensis_M00000019620 -          p450                 PF00067.28   2.8e-20   73.0   0.0   3.4e-20   72.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012695 stem=DROSOPHILA_MOJAVENSIS line_no=306144
+Dmojavensis_M00000024972 -          p450                 PF00067.28   4.1e-11   42.7   0.0   5.4e-11   42.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015954 stem=DROSOPHILA_MOJAVENSIS line_no=398766
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_MOJAVENSIS/proteome/DROSOPHILA_MOJAVENSIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_MOJAVENSIS/cypome/hmmer/DROSOPHILA_MOJAVENSIS.tbl --domtblout /fly-data/DROSOPHILA_MOJAVENSIS/cypome/hmmer/DROSOPHILA_MOJAVENSIS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_MOJAVENSIS/proteome/DROSOPHILA_MOJAVENSIS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:26:26 2026
+# [ok]

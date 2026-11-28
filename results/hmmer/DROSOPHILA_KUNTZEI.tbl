@@ -1,0 +1,126 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dkuntzei_M00000013406 -          p450                 PF00067.28  7.4e-194  644.9   1.1   5.8e-96  322.2   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000010173 stem=DROSOPHILA_KUNTZEI line_no=234927
+Dkuntzei_M00000007403 -          p450                 PF00067.28  2.6e-193  643.1   7.3  3.9e-103  345.8   3.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005503 stem=DROSOPHILA_KUNTZEI line_no=132993
+Dkuntzei_M00000018336 -          p450                 PF00067.28  9.5e-156  519.3   0.0   3.9e-85  286.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013842 stem=DROSOPHILA_KUNTZEI line_no=323544
+Dkuntzei_M00000015586 -          p450                 PF00067.28  2.4e-115  386.1   2.3  2.7e-115  385.9   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011794 stem=DROSOPHILA_KUNTZEI line_no=272768
+Dkuntzei_M00000010679 -          p450                 PF00067.28  3.5e-113  378.9   0.0    4e-113  378.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008029 stem=DROSOPHILA_KUNTZEI line_no=191362
+Dkuntzei_M00000015588 -          p450                 PF00067.28  2.4e-112  376.2   0.5    3e-112  375.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011796 stem=DROSOPHILA_KUNTZEI line_no=272793
+Dkuntzei_M00000015570 -          p450                 PF00067.28  8.4e-112  374.4   0.5  1.3e-111  373.8   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000011783 stem=DROSOPHILA_KUNTZEI line_no=272351
+Dkuntzei_M00000015587 -          p450                 PF00067.28  2.6e-111  372.8   2.0  3.1e-111  372.5   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011795 stem=DROSOPHILA_KUNTZEI line_no=272779
+Dkuntzei_M00000000164 -          p450                 PF00067.28  1.4e-110  370.3   0.3  1.7e-110  370.1   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000000129 stem=DROSOPHILA_KUNTZEI line_no=2629
+Dkuntzei_M00000007361 -          p450                 PF00067.28  2.2e-110  369.7   0.4  2.5e-110  369.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005463 stem=DROSOPHILA_KUNTZEI line_no=132437
+Dkuntzei_M00000002946 -          p450                 PF00067.28  3.3e-106  355.9   0.0    4e-106  355.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002238 stem=DROSOPHILA_KUNTZEI line_no=51783
+Dkuntzei_M00000007428 -          p450                 PF00067.28  7.9e-106  354.7   0.5  9.3e-106  354.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005526 stem=DROSOPHILA_KUNTZEI line_no=133438
+Dkuntzei_M00000002409 -          p450                 PF00067.28  4.7e-105  352.1   0.0  5.4e-105  351.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001836 stem=DROSOPHILA_KUNTZEI line_no=42392
+Dkuntzei_M00000007433 -          p450                 PF00067.28  4.9e-105  352.1   0.3  5.8e-105  351.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005529 stem=DROSOPHILA_KUNTZEI line_no=133482
+Dkuntzei_M00000013811 -          p450                 PF00067.28  4.9e-105  352.1   0.3  5.8e-105  351.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010496 stem=DROSOPHILA_KUNTZEI line_no=240774
+Dkuntzei_M00000009828 -          p450                 PF00067.28  6.4e-105  351.7   0.0  7.9e-105  351.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007347 stem=DROSOPHILA_KUNTZEI line_no=177647
+Dkuntzei_M00000009829 -          p450                 PF00067.28  6.4e-105  351.7   0.0  7.9e-105  351.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007347 stem=DROSOPHILA_KUNTZEI line_no=177669
+Dkuntzei_M00000007524 -          p450                 PF00067.28  3.5e-103  346.0   0.2  4.2e-103  345.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005602 stem=DROSOPHILA_KUNTZEI line_no=134889
+Dkuntzei_M00000007425 -          p450                 PF00067.28  5.4e-103  345.3   0.6  6.5e-103  345.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005524 stem=DROSOPHILA_KUNTZEI line_no=133410
+Dkuntzei_M00000007434 -          p450                 PF00067.28  2.3e-102  343.3   0.1  2.5e-102  343.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005530 stem=DROSOPHILA_KUNTZEI line_no=133489
+Dkuntzei_M00000007422 -          p450                 PF00067.28  3.8e-102  342.5   0.4  4.7e-102  342.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005521 stem=DROSOPHILA_KUNTZEI line_no=133384
+Dkuntzei_M00000007427 -          p450                 PF00067.28  8.4e-101  338.1   0.0  1.1e-100  337.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005525 stem=DROSOPHILA_KUNTZEI line_no=133429
+Dkuntzei_M00000007431 -          p450                 PF00067.28  8.4e-101  338.1   0.0  1.1e-100  337.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005528 stem=DROSOPHILA_KUNTZEI line_no=133465
+Dkuntzei_M00000007426 -          p450                 PF00067.28  1.1e-100  337.7   0.0  1.5e-100  337.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005525 stem=DROSOPHILA_KUNTZEI line_no=133421
+Dkuntzei_M00000013812 -          p450                 PF00067.28  4.4e-100  335.7   0.1  5.9e-100  335.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010497 stem=DROSOPHILA_KUNTZEI line_no=240785
+Dkuntzei_M00000007432 -          p450                 PF00067.28     4e-98  329.3   0.0   5.2e-98  328.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005528 stem=DROSOPHILA_KUNTZEI line_no=133473
+Dkuntzei_M00000007423 -          p450                 PF00067.28   4.9e-98  329.0   0.4   5.5e-98  328.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005522 stem=DROSOPHILA_KUNTZEI line_no=133395
+Dkuntzei_M00000007424 -          p450                 PF00067.28   2.4e-97  326.7   0.6   2.7e-97  326.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005523 stem=DROSOPHILA_KUNTZEI line_no=133401
+Dkuntzei_M00000005791 -          p450                 PF00067.28   2.7e-95  320.0   1.7   3.3e-95  319.7   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004295 stem=DROSOPHILA_KUNTZEI line_no=104146
+Dkuntzei_M00000011475 -          p450                 PF00067.28   1.3e-94  317.7   0.3   1.5e-94  317.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008658 stem=DROSOPHILA_KUNTZEI line_no=204912
+Dkuntzei_M00000008246 -          p450                 PF00067.28   1.8e-94  317.2   0.2   5.7e-88  295.8   0.2   2.0   1   1   1   2   2   1   1 gene=gene-G00000006134 stem=DROSOPHILA_KUNTZEI line_no=149643
+Dkuntzei_M00000000163 -          p450                 PF00067.28   1.8e-93  314.0   0.0     2e-93  313.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000128 stem=DROSOPHILA_KUNTZEI line_no=2616
+Dkuntzei_M00000005790 -          p450                 PF00067.28   2.8e-93  313.3   0.8   3.3e-93  313.1   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000004295 stem=DROSOPHILA_KUNTZEI line_no=104128
+Dkuntzei_M00000019352 -          p450                 PF00067.28   1.1e-92  311.3   0.0   1.5e-92  310.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014615 stem=DROSOPHILA_KUNTZEI line_no=341558
+Dkuntzei_M00000005949 -          p450                 PF00067.28   4.6e-92  309.3   0.2   2.4e-91  307.0   0.2   1.8   1   1   0   1   1   1   1 gene=gene-G00000004420 stem=DROSOPHILA_KUNTZEI line_no=106689
+Dkuntzei_M00000005259 -          p450                 PF00067.28     7e-92  308.7   0.2   8.8e-92  308.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003925 stem=DROSOPHILA_KUNTZEI line_no=94171
+Dkuntzei_M00000009830 -          p450                 PF00067.28   1.3e-91  307.8   0.0   1.7e-91  307.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007348 stem=DROSOPHILA_KUNTZEI line_no=177692
+Dkuntzei_M00000009529 -          p450                 PF00067.28   2.4e-90  303.6   0.1   3.2e-90  303.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007121 stem=DROSOPHILA_KUNTZEI line_no=172031
+Dkuntzei_M00000015569 -          p450                 PF00067.28   2.6e-90  303.5   3.6   3.1e-90  303.3   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011782 stem=DROSOPHILA_KUNTZEI line_no=272336
+Dkuntzei_M00000005547 -          p450                 PF00067.28   2.3e-89  300.4   1.7   2.7e-89  300.2   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000004116 stem=DROSOPHILA_KUNTZEI line_no=100043
+Dkuntzei_M00000015568 -          p450                 PF00067.28   3.9e-89  299.7   3.4   4.8e-89  299.4   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011782 stem=DROSOPHILA_KUNTZEI line_no=272325
+Dkuntzei_M00000018061 -          p450                 PF00067.28   6.3e-89  299.0   0.0   7.8e-89  298.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013633 stem=DROSOPHILA_KUNTZEI line_no=317962
+Dkuntzei_M00000007408 -          p450                 PF00067.28   1.4e-88  297.9   0.0   1.6e-88  297.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005508 stem=DROSOPHILA_KUNTZEI line_no=133075
+Dkuntzei_M00000002038 -          p450                 PF00067.28   1.7e-88  297.5   0.0   2.1e-88  297.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001557 stem=DROSOPHILA_KUNTZEI line_no=35479
+Dkuntzei_M00000013212 -          p450                 PF00067.28   8.8e-88  295.2   1.2     1e-87  295.0   1.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010000 stem=DROSOPHILA_KUNTZEI line_no=231838
+Dkuntzei_M00000015244 -          p450                 PF00067.28   2.4e-87  293.8   0.2     3e-87  293.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011565 stem=DROSOPHILA_KUNTZEI line_no=266340
+Dkuntzei_M00000004293 -          p450                 PF00067.28   1.6e-86  291.0   0.0   2.1e-86  290.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003212 stem=DROSOPHILA_KUNTZEI line_no=76362
+Dkuntzei_M00000015267 -          p450                 PF00067.28   2.8e-86  290.2   0.1   3.5e-86  289.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011584 stem=DROSOPHILA_KUNTZEI line_no=266692
+Dkuntzei_M00000018334 -          p450                 PF00067.28   5.8e-86  289.2   0.0   7.1e-86  288.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013840 stem=DROSOPHILA_KUNTZEI line_no=323522
+Dkuntzei_M00000018335 -          p450                 PF00067.28     2e-85  287.5   0.0   2.4e-85  287.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013841 stem=DROSOPHILA_KUNTZEI line_no=323532
+Dkuntzei_M00000004247 -          p450                 PF00067.28     4e-84  283.1   4.8     5e-84  282.8   4.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000003184 stem=DROSOPHILA_KUNTZEI line_no=74725
+Dkuntzei_M00000004246 -          p450                 PF00067.28   1.1e-83  281.6   5.2   1.4e-83  281.4   5.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003183 stem=DROSOPHILA_KUNTZEI line_no=74709
+Dkuntzei_M00000014369 -          p450                 PF00067.28   4.6e-83  279.6   0.1   5.2e-83  279.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010921 stem=DROSOPHILA_KUNTZEI line_no=251399
+Dkuntzei_M00000012189 -          p450                 PF00067.28   8.4e-83  278.8   0.0   9.6e-83  278.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009220 stem=DROSOPHILA_KUNTZEI line_no=214953
+Dkuntzei_M00000004248 -          p450                 PF00067.28   8.9e-81  272.1   5.6   1.1e-80  271.9   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000003185 stem=DROSOPHILA_KUNTZEI line_no=74740
+Dkuntzei_M00000001653 -          p450                 PF00067.28     1e-80  271.9   2.8   1.2e-80  271.6   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001249 stem=DROSOPHILA_KUNTZEI line_no=28655
+Dkuntzei_M00000013299 -          p450                 PF00067.28   1.5e-80  271.4   0.0     2e-80  270.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010078 stem=DROSOPHILA_KUNTZEI line_no=233204
+Dkuntzei_M00000015567 -          p450                 PF00067.28   2.5e-80  270.6   6.6   3.3e-80  270.2   6.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000011781 stem=DROSOPHILA_KUNTZEI line_no=272311
+Dkuntzei_M00000002293 -          p450                 PF00067.28   2.6e-80  270.6   0.7   3.2e-80  270.3   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001760 stem=DROSOPHILA_KUNTZEI line_no=40193
+Dkuntzei_M00000015863 -          p450                 PF00067.28   1.5e-79  268.1   2.3   1.8e-79  267.8   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011968 stem=DROSOPHILA_KUNTZEI line_no=278799
+Dkuntzei_M00000007064 -          p450                 PF00067.28     2e-79  267.6   0.1   2.5e-79  267.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005248 stem=DROSOPHILA_KUNTZEI line_no=127264
+Dkuntzei_M00000015865 -          p450                 PF00067.28   2.7e-79  267.2   2.3   3.3e-79  266.9   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011970 stem=DROSOPHILA_KUNTZEI line_no=278857
+Dkuntzei_M00000018337 -          p450                 PF00067.28   8.6e-79  265.6   0.1   9.9e-79  265.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013843 stem=DROSOPHILA_KUNTZEI line_no=323567
+Dkuntzei_M00000004784 -          p450                 PF00067.28   2.3e-78  264.2   5.1   2.8e-78  263.9   5.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003581 stem=DROSOPHILA_KUNTZEI line_no=85771
+Dkuntzei_M00000007964 -          p450                 PF00067.28   2.7e-78  263.9   0.1   3.2e-78  263.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005937 stem=DROSOPHILA_KUNTZEI line_no=144120
+Dkuntzei_M00000019857 -          p450                 PF00067.28   1.6e-77  261.4   3.7   1.8e-77  261.2   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015007 stem=DROSOPHILA_KUNTZEI line_no=351037
+Dkuntzei_M00000017722 -          p450                 PF00067.28   1.9e-77  261.1   0.0   2.6e-77  260.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013370 stem=DROSOPHILA_KUNTZEI line_no=312205
+Dkuntzei_M00000015864 -          p450                 PF00067.28   2.3e-77  260.9   3.1   2.8e-77  260.5   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011969 stem=DROSOPHILA_KUNTZEI line_no=278828
+Dkuntzei_M00000013412 -          p450                 PF00067.28   3.1e-77  260.4   0.3   3.6e-77  260.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010178 stem=DROSOPHILA_KUNTZEI line_no=235011
+Dkuntzei_M00000014646 -          p450                 PF00067.28   4.1e-77  260.0   0.0   7.5e-77  259.2   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000011104 stem=DROSOPHILA_KUNTZEI line_no=256669
+Dkuntzei_M00000015340 -          p450                 PF00067.28   4.9e-77  259.8   0.1   6.4e-77  259.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011639 stem=DROSOPHILA_KUNTZEI line_no=267846
+Dkuntzei_M00000015341 -          p450                 PF00067.28   4.9e-77  259.8   0.1   6.4e-77  259.4   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011639 stem=DROSOPHILA_KUNTZEI line_no=267865
+Dkuntzei_M00000015488 -          p450                 PF00067.28   5.7e-77  259.6   0.0   7.3e-77  259.2   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000011730 stem=DROSOPHILA_KUNTZEI line_no=270419
+Dkuntzei_M00000020600 -          p450                 PF00067.28   1.4e-76  258.2   0.5   1.9e-76  257.8   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000015577 stem=DROSOPHILA_KUNTZEI line_no=364379
+Dkuntzei_M00000013085 -          p450                 PF00067.28   2.4e-76  257.5   2.1   2.9e-76  257.2   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009908 stem=DROSOPHILA_KUNTZEI line_no=229378
+Dkuntzei_M00000001654 -          p450                 PF00067.28   2.8e-76  257.3   0.7   3.3e-76  257.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001250 stem=DROSOPHILA_KUNTZEI line_no=28674
+Dkuntzei_M00000003537 -          p450                 PF00067.28   1.2e-75  255.2   1.5   1.4e-75  254.9   1.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000002690 stem=DROSOPHILA_KUNTZEI line_no=61802
+Dkuntzei_M00000019858 -          p450                 PF00067.28   2.1e-75  254.4   6.2   2.4e-75  254.2   6.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015008 stem=DROSOPHILA_KUNTZEI line_no=351050
+Dkuntzei_M00000014605 -          p450                 PF00067.28   2.7e-75  254.0   0.0   3.3e-75  253.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011072 stem=DROSOPHILA_KUNTZEI line_no=255904
+Dkuntzei_M00000002292 -          p450                 PF00067.28   2.8e-75  254.0   0.5   6.5e-74  249.5   0.5   2.0   1   1   0   1   1   1   1 gene=gene-G00000001759 stem=DROSOPHILA_KUNTZEI line_no=40183
+Dkuntzei_M00000012576 -          p450                 PF00067.28   3.1e-75  253.8   0.0   4.1e-66  223.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000009492 stem=DROSOPHILA_KUNTZEI line_no=221647
+Dkuntzei_M00000003482 -          p450                 PF00067.28   4.2e-75  253.4   0.1   5.1e-75  253.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002644 stem=DROSOPHILA_KUNTZEI line_no=61025
+Dkuntzei_M00000004687 -          p450                 PF00067.28     2e-74  251.2   0.4   5.3e-74  249.7   0.4   1.6   1   1   0   1   1   1   1 gene=gene-G00000003509 stem=DROSOPHILA_KUNTZEI line_no=83673
+Dkuntzei_M00000014606 -          p450                 PF00067.28   2.6e-74  250.8   0.2   3.1e-74  250.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011073 stem=DROSOPHILA_KUNTZEI line_no=255933
+Dkuntzei_M00000015919 -          p450                 PF00067.28   1.8e-73  248.0   0.0     2e-73  247.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012012 stem=DROSOPHILA_KUNTZEI line_no=279806
+Dkuntzei_M00000002477 -          p450                 PF00067.28   6.8e-73  246.1   0.0   8.6e-73  245.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001886 stem=DROSOPHILA_KUNTZEI line_no=43535
+Dkuntzei_M00000007430 -          p450                 PF00067.28   7.1e-73  246.0   0.0   7.5e-73  246.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005527 stem=DROSOPHILA_KUNTZEI line_no=133456
+Dkuntzei_M00000002272 -          p450                 PF00067.28   1.4e-72  245.1   0.0   1.6e-72  244.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001743 stem=DROSOPHILA_KUNTZEI line_no=39832
+Dkuntzei_M00000011346 -          p450                 PF00067.28   1.4e-72  245.0   1.8   1.7e-72  244.8   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000008564 stem=DROSOPHILA_KUNTZEI line_no=202604
+Dkuntzei_M00000019169 -          p450                 PF00067.28   2.2e-72  244.4   0.0   2.6e-72  244.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014476 stem=DROSOPHILA_KUNTZEI line_no=338455
+Dkuntzei_M00000011345 -          p450                 PF00067.28   6.2e-72  242.9   1.5   7.3e-72  242.7   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008563 stem=DROSOPHILA_KUNTZEI line_no=202587
+Dkuntzei_M00000002273 -          p450                 PF00067.28   1.6e-71  241.6   0.0   1.8e-71  241.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001744 stem=DROSOPHILA_KUNTZEI line_no=39851
+Dkuntzei_M00000007429 -          p450                 PF00067.28   1.7e-71  241.5   0.0   1.9e-71  241.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005527 stem=DROSOPHILA_KUNTZEI line_no=133448
+Dkuntzei_M00000007435 -          p450                 PF00067.28   2.4e-71  241.0   1.4     3e-71  240.7   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005531 stem=DROSOPHILA_KUNTZEI line_no=133498
+Dkuntzei_M00000005799 -          p450                 PF00067.28   2.5e-70  237.6   0.3   3.1e-70  237.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004302 stem=DROSOPHILA_KUNTZEI line_no=104284
+Dkuntzei_M00000000992 -          p450                 PF00067.28   3.6e-69  233.8   0.0   4.5e-69  233.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000734 stem=DROSOPHILA_KUNTZEI line_no=17853
+Dkuntzei_M00000018000 -          p450                 PF00067.28   1.7e-66  225.0   0.4   2.7e-66  224.4   0.4   1.3   1   1   0   1   1   1   1 gene=gene-G00000013591 stem=DROSOPHILA_KUNTZEI line_no=316797
+Dkuntzei_M00000004794 -          p450                 PF00067.28   6.6e-66  223.1   0.0   1.1e-65  222.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000003591 stem=DROSOPHILA_KUNTZEI line_no=85932
+Dkuntzei_M00000000991 -          p450                 PF00067.28     2e-63  214.9   0.0   2.7e-63  214.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000733 stem=DROSOPHILA_KUNTZEI line_no=17830
+Dkuntzei_M00000003793 -          p450                 PF00067.28   3.3e-62  210.9   0.0   4.2e-62  210.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002863 stem=DROSOPHILA_KUNTZEI line_no=65946
+Dkuntzei_M00000003794 -          p450                 PF00067.28   3.3e-62  210.9   0.0   4.2e-62  210.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002863 stem=DROSOPHILA_KUNTZEI line_no=65968
+Dkuntzei_M00000019129 -          p450                 PF00067.28     5e-61  207.0   3.4   6.4e-61  206.6   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014444 stem=DROSOPHILA_KUNTZEI line_no=337798
+Dkuntzei_M00000018093 -          p450                 PF00067.28   5.2e-61  206.9   0.0   6.6e-61  206.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013657 stem=DROSOPHILA_KUNTZEI line_no=318661
+Dkuntzei_M00000002290 -          p450                 PF00067.28   1.8e-57  195.3   0.2     2e-57  195.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001757 stem=DROSOPHILA_KUNTZEI line_no=40162
+Dkuntzei_M00000005549 -          p450                 PF00067.28   2.4e-53  181.6   0.1     3e-53  181.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004117 stem=DROSOPHILA_KUNTZEI line_no=100073
+Dkuntzei_M00000017999 -          p450                 PF00067.28   9.8e-53  179.7   1.0   1.2e-52  179.4   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013591 stem=DROSOPHILA_KUNTZEI line_no=316786
+Dkuntzei_M00000005548 -          p450                 PF00067.28   1.5e-51  175.8   0.2     2e-51  175.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004117 stem=DROSOPHILA_KUNTZEI line_no=100059
+Dkuntzei_M00000019514 -          p450                 PF00067.28   1.4e-50  172.5   0.9   4.1e-50  171.0   0.9   1.7   1   1   0   1   1   1   1 gene=gene-G00000014762 stem=DROSOPHILA_KUNTZEI line_no=344097
+Dkuntzei_M00000013814 -          p450                 PF00067.28   2.2e-33  115.9   6.0   6.1e-27   94.6   0.3   2.0   1   1   1   2   2   2   2 gene=gene-G00000010498 stem=DROSOPHILA_KUNTZEI line_no=240800
+Dkuntzei_M00000013813 -          p450                 PF00067.28   3.2e-27   95.5   0.4   3.7e-27   95.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010498 stem=DROSOPHILA_KUNTZEI line_no=240792
+Dkuntzei_M00000003795 -          p450                 PF00067.28     3e-20   72.5   0.0   3.6e-20   72.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002863 stem=DROSOPHILA_KUNTZEI line_no=65993
+Dkuntzei_M00000002291 -          p450                 PF00067.28   5.9e-18   65.0   0.0   7.2e-18   64.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001758 stem=DROSOPHILA_KUNTZEI line_no=40171
+Dkuntzei_M00000018002 -          p450                 PF00067.28   1.1e-07   31.1   0.0   1.1e-07   31.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013591 stem=DROSOPHILA_KUNTZEI line_no=316831
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_KUNTZEI/proteome/DROSOPHILA_KUNTZEI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_KUNTZEI/cypome/hmmer/DROSOPHILA_KUNTZEI.tbl --domtblout /fly-data/DROSOPHILA_KUNTZEI/cypome/hmmer/DROSOPHILA_KUNTZEI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_KUNTZEI/proteome/DROSOPHILA_KUNTZEI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:32 2026
+# [ok]

@@ -979,12 +979,6 @@ contig_308	CAT	intron	760018	760070	.	-	.	ID=intron-I00000056426;Parent=Dbuzzati
 contig_308	CAT	start_codon	760553	760555	.	-	0	ID=start_codon-S00000010252;Parent=Dbuzzatii_M00000012184
 contig_308	CAT	stop_codon	758575	758577	.	-	0	ID=stop_codon-ST00000010099;Parent=Dbuzzatii_M00000012184
 contig_308	AGAT	three_prime_UTR	758438	758574	.	-	.	ID=three_prime_utr-T00000008667;Parent=Dbuzzatii_M00000012184
-contig_316	AUGUSTUS	gene	17238	17534	.	+	.	ID=gene-G00000007939
-contig_316	AUGUSTUS	mRNA	17238	17534	0.64	+	.	ID=Dbuzzatii_M00000012289;Parent=gene-G00000007939
-contig_316	AUGUSTUS	exon	17238	17534	.	+	.	ID=exon-E00000069070;Parent=Dbuzzatii_M00000012289
-contig_316	AUGUSTUS	CDS	17238	17534	0.64	+	0	ID=cds-C00000011484;Parent=Dbuzzatii_M00000012289
-contig_316	AUGUSTUS	start_codon	17238	17240	.	+	0	ID=start_codon-S00000010349;Parent=Dbuzzatii_M00000012289
-contig_316	AUGUSTUS	stop_codon	17532	17534	.	+	0	ID=stop_codon-ST00000010194;Parent=Dbuzzatii_M00000012289
 contig_319	AUGUSTUS	gene	115493	118370	.	+	.	ID=gene-G00000008516
 contig_319	AUGUSTUS	mRNA	115493	118370	1	+	.	ID=Dbuzzatii_M00000013174;Parent=gene-G00000008516;dmel_orthologs=rna-NM_001273014.1|rna-NM_134845.2;hog=N1.HOG0003831
 contig_319	AUGUSTUS	exon	115493	115794	.	+	.	ID=exon-E00000073412;Parent=Dbuzzatii_M00000013174

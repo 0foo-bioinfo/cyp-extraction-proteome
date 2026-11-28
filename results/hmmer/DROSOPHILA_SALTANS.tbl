@@ -1,0 +1,113 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dsaltans_M00000009312 -          p450                 PF00067.28  3.9e-203  675.5   2.9  8.5e-103  344.7   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000006930 stem=DROSOPHILA_SALTANS line_no=177362
+Dsaltans_M00000003893 -          p450                 PF00067.28  3.9e-200  665.6   0.2   2.1e-99  333.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002846 stem=DROSOPHILA_SALTANS line_no=75110
+Dsaltans_M00000009331 -          p450                 PF00067.28  1.4e-190  634.1   7.2   2.3e-95  320.2   0.9   2.0   2   0   0   2   2   2   2 gene=gene-G00000006946 stem=DROSOPHILA_SALTANS line_no=177708
+Dsaltans_M00000014515 -          p450                 PF00067.28  6.6e-166  552.8  17.4   5.4e-94  315.7   3.7   3.1   2   1   1   3   3   3   3 gene=gene-G00000010739 stem=DROSOPHILA_SALTANS line_no=279711
+Dsaltans_M00000014751 -          p450                 PF00067.28  2.8e-153  511.1   0.1   2.2e-81  274.1   0.0   3.1   2   1   1   3   3   3   3 gene=gene-G00000010908 stem=DROSOPHILA_SALTANS line_no=284763
+Dsaltans_M00000008482 -          p450                 PF00067.28  3.5e-142  474.5   0.0     2e-76  257.8   0.0   3.0   1   1   2   3   3   3   3 gene=gene-G00000006306 stem=DROSOPHILA_SALTANS line_no=161099
+Dsaltans_M00000005532 -          p450                 PF00067.28  1.9e-119  399.6   0.3  2.2e-119  399.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004075 stem=DROSOPHILA_SALTANS line_no=105779
+Dsaltans_M00000009309 -          p450                 PF00067.28  9.4e-114  380.8   0.7  1.1e-113  380.6   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000006928 stem=DROSOPHILA_SALTANS line_no=177334
+Dsaltans_M00000002606 -          p450                 PF00067.28  1.8e-113  379.9   0.3  2.6e-113  379.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001886 stem=DROSOPHILA_SALTANS line_no=50137
+Dsaltans_M00000012130 -          p450                 PF00067.28    2e-112  376.4   0.0  2.3e-112  376.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009023 stem=DROSOPHILA_SALTANS line_no=234036
+Dsaltans_M00000009310 -          p450                 PF00067.28    7e-112  374.6   1.0  9.3e-112  374.3   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006928 stem=DROSOPHILA_SALTANS line_no=177342
+Dsaltans_M00000006006 -          p450                 PF00067.28  4.4e-109  365.4   0.3  5.8e-109  365.0   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000004418 stem=DROSOPHILA_SALTANS line_no=115265
+Dsaltans_M00000011964 -          p450                 PF00067.28  7.1e-109  364.7   0.4  8.2e-109  364.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008908 stem=DROSOPHILA_SALTANS line_no=230233
+Dsaltans_M00000009313 -          p450                 PF00067.28  1.2e-107  360.7   1.4  1.4e-107  360.5   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006931 stem=DROSOPHILA_SALTANS line_no=177378
+Dsaltans_M00000007066 -          p450                 PF00067.28  2.1e-106  356.6   0.0  2.4e-106  356.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005262 stem=DROSOPHILA_SALTANS line_no=133421
+Dsaltans_M00000009311 -          p450                 PF00067.28  2.6e-106  356.3   0.6  3.1e-106  356.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006929 stem=DROSOPHILA_SALTANS line_no=177351
+Dsaltans_M00000012131 -          p450                 PF00067.28  3.9e-106  355.7   0.1  4.9e-106  355.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009024 stem=DROSOPHILA_SALTANS line_no=234055
+Dsaltans_M00000009317 -          p450                 PF00067.28  4.7e-106  355.5   0.6  5.2e-106  355.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000006935 stem=DROSOPHILA_SALTANS line_no=177415
+Dsaltans_M00000003891 -          p450                 PF00067.28    4e-105  352.4   0.1  4.8e-105  352.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002844 stem=DROSOPHILA_SALTANS line_no=75101
+Dsaltans_M00000009314 -          p450                 PF00067.28  9.5e-105  351.1   0.3  1.2e-104  350.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006932 stem=DROSOPHILA_SALTANS line_no=177388
+Dsaltans_M00000012125 -          p450                 PF00067.28  9.5e-104  347.8   0.0  1.2e-103  347.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009018 stem=DROSOPHILA_SALTANS line_no=233980
+Dsaltans_M00000009315 -          p450                 PF00067.28    4e-103  345.8   0.0  4.8e-103  345.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006933 stem=DROSOPHILA_SALTANS line_no=177399
+Dsaltans_M00000001843 -          p450                 PF00067.28  8.7e-103  344.7   0.0    1e-102  344.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001365 stem=DROSOPHILA_SALTANS line_no=33689
+Dsaltans_M00000003894 -          p450                 PF00067.28  1.8e-101  340.4   0.7  2.2e-101  340.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002847 stem=DROSOPHILA_SALTANS line_no=75127
+Dsaltans_M00000009316 -          p450                 PF00067.28   6.5e-99  331.9   0.5   7.7e-99  331.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006934 stem=DROSOPHILA_SALTANS line_no=177409
+Dsaltans_M00000005809 -          p450                 PF00067.28   5.4e-96  322.3   1.7   2.2e-64  218.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004263 stem=DROSOPHILA_SALTANS line_no=111692
+Dsaltans_M00000009330 -          p450                 PF00067.28   2.3e-95  320.2   1.0   2.7e-95  320.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006945 stem=DROSOPHILA_SALTANS line_no=177688
+Dsaltans_M00000011229 -          p450                 PF00067.28   9.4e-95  318.2   0.1   1.1e-94  318.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008303 stem=DROSOPHILA_SALTANS line_no=218049
+Dsaltans_M00000011834 -          p450                 PF00067.28   2.2e-94  317.0   0.0   2.5e-94  316.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008799 stem=DROSOPHILA_SALTANS line_no=228244
+Dsaltans_M00000001002 -          p450                 PF00067.28   3.7e-94  316.2   0.0   4.2e-94  316.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000747 stem=DROSOPHILA_SALTANS line_no=18153
+Dsaltans_M00000019350 -          p450                 PF00067.28   9.3e-94  314.9   0.2   1.1e-93  314.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014445 stem=DROSOPHILA_SALTANS line_no=361586
+Dsaltans_M00000019349 -          p450                 PF00067.28   2.1e-93  313.8   0.2   2.5e-93  313.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014445 stem=DROSOPHILA_SALTANS line_no=361568
+Dsaltans_M00000003491 -          p450                 PF00067.28   2.8e-93  313.3   0.7   3.5e-93  313.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002541 stem=DROSOPHILA_SALTANS line_no=67857
+Dsaltans_M00000012904 -          p450                 PF00067.28   3.4e-93  313.1   0.4   4.8e-93  312.6   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000009591 stem=DROSOPHILA_SALTANS line_no=249722
+Dsaltans_M00000016483 -          p450                 PF00067.28   3.7e-93  312.9   0.0     5e-93  312.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000012262 stem=DROSOPHILA_SALTANS line_no=311394
+Dsaltans_M00000000466 -          p450                 PF00067.28   1.2e-92  311.2   0.3   1.6e-92  310.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000348 stem=DROSOPHILA_SALTANS line_no=8213
+Dsaltans_M00000009047 -          p450                 PF00067.28   1.1e-91  308.1   0.0   1.3e-91  307.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006731 stem=DROSOPHILA_SALTANS line_no=172094
+Dsaltans_M00000009808 -          p450                 PF00067.28   1.7e-91  307.5   0.0   1.9e-91  307.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007304 stem=DROSOPHILA_SALTANS line_no=187411
+Dsaltans_M00000007037 -          p450                 PF00067.28     7e-91  305.4   0.7     9e-91  305.1   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000005239 stem=DROSOPHILA_SALTANS line_no=133055
+Dsaltans_M00000009810 -          p450                 PF00067.28   2.9e-90  303.4   0.0   3.6e-90  303.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007306 stem=DROSOPHILA_SALTANS line_no=187447
+Dsaltans_M00000006007 -          p450                 PF00067.28   5.7e-89  299.1   0.0   6.6e-89  298.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004419 stem=DROSOPHILA_SALTANS line_no=115285
+Dsaltans_M00000007036 -          p450                 PF00067.28   6.8e-88  295.6   0.5   8.8e-88  295.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005239 stem=DROSOPHILA_SALTANS line_no=133041
+Dsaltans_M00000014752 -          p450                 PF00067.28   5.2e-87  292.6   0.0   7.1e-87  292.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010909 stem=DROSOPHILA_SALTANS line_no=284791
+Dsaltans_M00000012693 -          p450                 PF00067.28   6.4e-87  292.4   3.0   8.1e-87  292.0   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009437 stem=DROSOPHILA_SALTANS line_no=245593
+Dsaltans_M00000004202 -          p450                 PF00067.28   6.5e-86  289.0   0.0   8.1e-86  288.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003075 stem=DROSOPHILA_SALTANS line_no=80810
+Dsaltans_M00000008484 -          p450                 PF00067.28   1.1e-85  288.3   1.1   1.3e-85  288.1   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006307 stem=DROSOPHILA_SALTANS line_no=161157
+Dsaltans_M00000009332 -          p450                 PF00067.28   1.5e-85  287.9   0.1   1.8e-85  287.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006947 stem=DROSOPHILA_SALTANS line_no=177752
+Dsaltans_M00000016108 -          p450                 PF00067.28   2.9e-85  286.9   2.5   3.3e-85  286.7   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011956 stem=DROSOPHILA_SALTANS line_no=307110
+Dsaltans_M00000002935 -          p450                 PF00067.28   8.5e-85  285.4   0.1     1e-84  285.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002138 stem=DROSOPHILA_SALTANS line_no=56281
+Dsaltans_M00000010083 -          p450                 PF00067.28   1.6e-84  284.5   2.6   1.8e-84  284.3   2.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000007490 stem=DROSOPHILA_SALTANS line_no=194095
+Dsaltans_M00000006873 -          p450                 PF00067.28   1.3e-82  278.1   0.0   1.5e-82  278.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005104 stem=DROSOPHILA_SALTANS line_no=130500
+Dsaltans_M00000014753 -          p450                 PF00067.28   1.3e-82  278.1   0.0   1.8e-82  277.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010910 stem=DROSOPHILA_SALTANS line_no=284807
+Dsaltans_M00000002936 -          p450                 PF00067.28   1.1e-81  275.1   0.0   1.5e-81  274.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002139 stem=DROSOPHILA_SALTANS line_no=56291
+Dsaltans_M00000008930 -          p450                 PF00067.28   1.5e-81  274.7   0.1   1.8e-81  274.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006642 stem=DROSOPHILA_SALTANS line_no=170027
+Dsaltans_M00000014750 -          p450                 PF00067.28   1.6e-81  274.6   0.0   2.2e-81  274.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010907 stem=DROSOPHILA_SALTANS line_no=284748
+Dsaltans_M00000008480 -          p450                 PF00067.28   4.6e-81  273.1   0.0   5.5e-81  272.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006304 stem=DROSOPHILA_SALTANS line_no=161055
+Dsaltans_M00000008984 -          p450                 PF00067.28   6.1e-79  266.0   1.2   7.3e-79  265.8   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006687 stem=DROSOPHILA_SALTANS line_no=170993
+Dsaltans_M00000011994 -          p450                 PF00067.28     1e-78  265.3   0.1   1.3e-78  265.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008934 stem=DROSOPHILA_SALTANS line_no=230817
+Dsaltans_M00000006872 -          p450                 PF00067.28   1.3e-78  265.0   0.0   1.5e-78  264.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005104 stem=DROSOPHILA_SALTANS line_no=130487
+Dsaltans_M00000007855 -          p450                 PF00067.28     1e-77  262.0   0.6   1.5e-77  261.4   0.6   1.2   1   0   0   1   1   1   1 gene=gene-G00000005836 stem=DROSOPHILA_SALTANS line_no=148442
+Dsaltans_M00000007856 -          p450                 PF00067.28     1e-77  262.0   0.5   1.3e-77  261.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005837 stem=DROSOPHILA_SALTANS line_no=148455
+Dsaltans_M00000002621 -          p450                 PF00067.28   1.1e-77  261.9   2.8   1.2e-77  261.8   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000001899 stem=DROSOPHILA_SALTANS line_no=50402
+Dsaltans_M00000014353 -          p450                 PF00067.28   1.4e-77  261.6   0.0   1.8e-77  261.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010606 stem=DROSOPHILA_SALTANS line_no=277393
+Dsaltans_M00000010265 -          p450                 PF00067.28   4.5e-77  259.9   0.0   6.4e-77  259.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007603 stem=DROSOPHILA_SALTANS line_no=199093
+Dsaltans_M00000001101 -          p450                 PF00067.28   7.9e-77  259.1   0.4   9.5e-77  258.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000821 stem=DROSOPHILA_SALTANS line_no=19927
+Dsaltans_M00000009251 -          p450                 PF00067.28   8.1e-77  259.0   2.5   9.3e-77  258.9   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006887 stem=DROSOPHILA_SALTANS line_no=176280
+Dsaltans_M00000009252 -          p450                 PF00067.28   1.7e-76  258.0   2.1   1.9e-76  257.8   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006888 stem=DROSOPHILA_SALTANS line_no=176297
+Dsaltans_M00000019848 -          p450                 PF00067.28   3.4e-76  257.0   0.0   3.8e-76  256.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014849 stem=DROSOPHILA_SALTANS line_no=368662
+Dsaltans_M00000012313 -          p450                 PF00067.28   1.1e-75  255.4   0.6   1.3e-75  255.1   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009160 stem=DROSOPHILA_SALTANS line_no=237665
+Dsaltans_M00000000554 -          p450                 PF00067.28   1.1e-75  255.3   0.0   1.5e-75  254.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000423 stem=DROSOPHILA_SALTANS line_no=9447
+Dsaltans_M00000005927 -          p450                 PF00067.28   3.9e-75  253.5   0.6   4.8e-75  253.2   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000004352 stem=DROSOPHILA_SALTANS line_no=113993
+Dsaltans_M00000007945 -          p450                 PF00067.28     5e-75  253.1   0.0   5.2e-66  223.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005901 stem=DROSOPHILA_SALTANS line_no=150321
+Dsaltans_M00000009206 -          p450                 PF00067.28   1.4e-74  251.6   0.1   1.8e-74  251.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006847 stem=DROSOPHILA_SALTANS line_no=175575
+Dsaltans_M00000005245 -          p450                 PF00067.28   3.5e-73  247.1   0.1   4.4e-73  246.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003842 stem=DROSOPHILA_SALTANS line_no=101176
+Dsaltans_M00000012376 -          p450                 PF00067.28   1.3e-72  245.2   0.1   1.4e-72  245.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009200 stem=DROSOPHILA_SALTANS line_no=238878
+Dsaltans_M00000008481 -          p450                 PF00067.28   1.3e-72  245.2   0.1   2.9e-71  240.7   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000006305 stem=DROSOPHILA_SALTANS line_no=161080
+Dsaltans_M00000017166 -          p450                 PF00067.28   5.2e-72  243.2   0.0   6.5e-72  242.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012795 stem=DROSOPHILA_SALTANS line_no=322854
+Dsaltans_M00000002934 -          p450                 PF00067.28   1.1e-71  242.2   0.0   1.4e-71  241.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002137 stem=DROSOPHILA_SALTANS line_no=56271
+Dsaltans_M00000008672 -          p450                 PF00067.28   2.5e-71  240.9   0.7   2.9e-71  240.7   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006451 stem=DROSOPHILA_SALTANS line_no=164187
+Dsaltans_M00000008483 -          p450                 PF00067.28   4.5e-71  240.1   0.0   8.5e-51  173.3   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000006306 stem=DROSOPHILA_SALTANS line_no=161135
+Dsaltans_M00000016362 -          p450                 PF00067.28   1.8e-70  238.1   0.0   2.2e-70  237.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012173 stem=DROSOPHILA_SALTANS line_no=309003
+Dsaltans_M00000012494 -          p450                 PF00067.28   2.3e-69  234.5   0.0   2.5e-69  234.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009302 stem=DROSOPHILA_SALTANS line_no=241091
+Dsaltans_M00000004141 -          p450                 PF00067.28   1.6e-68  231.7   0.1   5.1e-64  216.8   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000003027 stem=DROSOPHILA_SALTANS line_no=79882
+Dsaltans_M00000016363 -          p450                 PF00067.28   1.1e-67  229.0   0.0   1.3e-67  228.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012173 stem=DROSOPHILA_SALTANS line_no=309020
+Dsaltans_M00000015454 -          p450                 PF00067.28   1.6e-67  228.4   0.1   2.8e-67  227.6   0.1   1.4   1   0   0   1   1   1   1 gene=gene-G00000011434 stem=DROSOPHILA_SALTANS line_no=297401
+Dsaltans_M00000012124 -          p450                 PF00067.28   1.8e-67  228.2   0.0   2.3e-67  227.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009018 stem=DROSOPHILA_SALTANS line_no=233964
+Dsaltans_M00000009308 -          p450                 PF00067.28   2.9e-67  227.6   0.5   3.6e-67  227.3   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000006927 stem=DROSOPHILA_SALTANS line_no=177324
+Dsaltans_M00000014514 -          p450                 PF00067.28   2.6e-65  221.1   3.4   4.4e-48  164.3   0.8   2.5   1   1   1   2   2   2   2 gene=gene-G00000010739 stem=DROSOPHILA_SALTANS line_no=279675
+Dsaltans_M00000004842 -          p450                 PF00067.28   3.1e-64  217.6   0.0   3.9e-64  217.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003546 stem=DROSOPHILA_SALTANS line_no=93553
+Dsaltans_M00000021428 -          p450                 PF00067.28   5.5e-62  210.1   0.0   7.1e-62  209.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016174 stem=DROSOPHILA_SALTANS line_no=384763
+Dsaltans_M00000017927 -          p450                 PF00067.28   9.2e-62  209.4   0.0   1.1e-61  209.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013360 stem=DROSOPHILA_SALTANS line_no=335965
+Dsaltans_M00000004843 -          p450                 PF00067.28     1e-61  209.3   0.0   1.3e-61  208.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003547 stem=DROSOPHILA_SALTANS line_no=93576
+Dsaltans_M00000009253 -          p450                 PF00067.28   4.5e-59  200.5   0.0   5.4e-59  200.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006889 stem=DROSOPHILA_SALTANS line_no=176310
+Dsaltans_M00000006657 -          p450                 PF00067.28   1.1e-58  199.3   4.2   2.5e-58  198.1   4.2   1.4   1   1   0   1   1   1   1 gene=gene-G00000004939 stem=DROSOPHILA_SALTANS line_no=126422
+Dsaltans_M00000006656 -          p450                 PF00067.28   1.5e-55  188.9   7.2   3.7e-55  187.7   7.2   1.5   1   1   0   1   1   1   1 gene=gene-G00000004939 stem=DROSOPHILA_SALTANS line_no=126404
+Dsaltans_M00000017167 -          p450                 PF00067.28   7.3e-52  176.8   0.1   9.6e-52  176.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012795 stem=DROSOPHILA_SALTANS line_no=322879
+Dsaltans_M00000004752 -          p450                 PF00067.28   9.2e-47  160.0   1.1   1.4e-46  159.4   1.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000003477 stem=DROSOPHILA_SALTANS line_no=91703
+Dsaltans_M00000009809 -          p450                 PF00067.28   1.3e-46  159.5   0.6   9.9e-41  140.1   0.0   2.4   2   1   1   3   3   1   1 gene=gene-G00000007305 stem=DROSOPHILA_SALTANS line_no=187431
+Dsaltans_M00000011230 -          p450                 PF00067.28     5e-46  157.5   2.1   6.3e-46  157.2   2.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000008304 stem=DROSOPHILA_SALTANS line_no=218065
+Dsaltans_M00000015455 -          p450                 PF00067.28   1.9e-26   93.0   0.0   3.1e-26   92.3   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000011434 stem=DROSOPHILA_SALTANS line_no=297423
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_SALTANS/proteome/DROSOPHILA_SALTANS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_SALTANS/cypome/hmmer/DROSOPHILA_SALTANS.tbl --domtblout /fly-data/DROSOPHILA_SALTANS/cypome/hmmer/DROSOPHILA_SALTANS.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_SALTANS/proteome/DROSOPHILA_SALTANS.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:28:10 2026
+# [ok]

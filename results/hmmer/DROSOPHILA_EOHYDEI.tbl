@@ -1,0 +1,105 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Deohydei_M00000014057 -          p450                 PF00067.28  3.6e-295  979.0  11.7  3.5e-104  349.4   1.1   3.0   3   0   0   3   3   3   3 gene=gene-G00000008821 stem=DROSOPHILA_EOHYDEI line_no=302220
+Deohydei_M00000014055 -          p450                 PF00067.28  1.9e-209  696.4   6.4  3.8e-105  352.6   1.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000008819 stem=DROSOPHILA_EOHYDEI line_no=302193
+Deohydei_M00000012440 -          p450                 PF00067.28  7.8e-180  598.8   4.0   1.7e-90  304.3   0.3   2.0   2   0   0   2   2   2   2 gene=gene-G00000007817 stem=DROSOPHILA_EOHYDEI line_no=263648
+Deohydei_M00000013220 -          p450                 PF00067.28  5.5e-155  516.9   0.0   9.1e-85  285.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008288 stem=DROSOPHILA_EOHYDEI line_no=283367
+Deohydei_M00000012054 -          p450                 PF00067.28    1e-147  492.9  10.2   4.7e-77  260.0   2.2   3.0   2   1   1   3   3   2   2 gene=gene-G00000007572 stem=DROSOPHILA_EOHYDEI line_no=255489
+Deohydei_M00000017103 -          p450                 PF00067.28  2.9e-114  382.6   0.1  3.4e-114  382.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010887 stem=DROSOPHILA_EOHYDEI line_no=360033
+Deohydei_M00000017106 -          p450                 PF00067.28  4.7e-114  381.9   0.1  5.4e-114  381.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010890 stem=DROSOPHILA_EOHYDEI line_no=360062
+Deohydei_M00000012074 -          p450                 PF00067.28  4.2e-112  375.5   2.3    5e-112  375.2   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007586 stem=DROSOPHILA_EOHYDEI line_no=255920
+Deohydei_M00000012073 -          p450                 PF00067.28  4.9e-112  375.3   0.4  6.2e-112  374.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007585 stem=DROSOPHILA_EOHYDEI line_no=255909
+Deohydei_M00000012072 -          p450                 PF00067.28  9.8e-112  374.3   1.4  1.2e-111  374.0   1.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000007584 stem=DROSOPHILA_EOHYDEI line_no=255898
+Deohydei_M00000014127 -          p450                 PF00067.28  2.2e-110  369.8   0.5  2.5e-110  369.6   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008879 stem=DROSOPHILA_EOHYDEI line_no=303400
+Deohydei_M00000006200 -          p450                 PF00067.28    1e-109  367.6   0.2  1.2e-109  367.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000003834 stem=DROSOPHILA_EOHYDEI line_no=130564
+Deohydei_M00000005930 -          p450                 PF00067.28  1.3e-108  364.0   0.1  1.5e-108  363.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003656 stem=DROSOPHILA_EOHYDEI line_no=125270
+Deohydei_M00000021121 -          p450                 PF00067.28  4.4e-107  359.0   0.0    5e-107  358.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013573 stem=DROSOPHILA_EOHYDEI line_no=439855
+Deohydei_M00000021120 -          p450                 PF00067.28  5.2e-104  348.8   0.0  6.3e-104  348.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013573 stem=DROSOPHILA_EOHYDEI line_no=439827
+Deohydei_M00000021122 -          p450                 PF00067.28  5.2e-104  348.8   0.0  6.3e-104  348.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013573 stem=DROSOPHILA_EOHYDEI line_no=439883
+Deohydei_M00000014056 -          p450                 PF00067.28  1.2e-103  347.6   0.3  1.4e-103  347.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008820 stem=DROSOPHILA_EOHYDEI line_no=302209
+Deohydei_M00000008132 -          p450                 PF00067.28  2.2e-102  343.5   0.0  2.6e-102  343.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005058 stem=DROSOPHILA_EOHYDEI line_no=174725
+Deohydei_M00000013940 -          p450                 PF00067.28  1.4e-101  340.8   0.0  1.8e-101  340.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008739 stem=DROSOPHILA_EOHYDEI line_no=300309
+Deohydei_M00000004884 -          p450                 PF00067.28  1.9e-100  337.0   0.2  2.3e-100  336.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002989 stem=DROSOPHILA_EOHYDEI line_no=105168
+Deohydei_M00000010579 -          p450                 PF00067.28   1.1e-95  321.4   0.0   1.2e-95  321.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006652 stem=DROSOPHILA_EOHYDEI line_no=224558
+Deohydei_M00000008365 -          p450                 PF00067.28   2.3e-95  320.3   0.4   2.8e-95  320.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005197 stem=DROSOPHILA_EOHYDEI line_no=179829
+Deohydei_M00000014072 -          p450                 PF00067.28   4.7e-95  319.3   0.3   5.7e-95  319.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008835 stem=DROSOPHILA_EOHYDEI line_no=302554
+Deohydei_M00000010341 -          p450                 PF00067.28   6.6e-95  318.8   0.0   8.3e-95  318.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006492 stem=DROSOPHILA_EOHYDEI line_no=220630
+Deohydei_M00000021913 -          p450                 PF00067.28   7.6e-95  318.6   0.0   1.1e-94  318.1   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014080 stem=DROSOPHILA_EOHYDEI line_no=458618
+Deohydei_M00000002886 -          p450                 PF00067.28   1.2e-94  317.9   0.0   1.6e-94  317.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001710 stem=DROSOPHILA_EOHYDEI line_no=66842
+Deohydei_M00000001469 -          p450                 PF00067.28   1.9e-94  317.3   0.1   7.3e-63  213.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000898 stem=DROSOPHILA_EOHYDEI line_no=32179
+Deohydei_M00000014058 -          p450                 PF00067.28     4e-93  312.9   0.1   4.7e-93  312.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008822 stem=DROSOPHILA_EOHYDEI line_no=302243
+Deohydei_M00000006201 -          p450                 PF00067.28   1.6e-90  304.4   0.0   1.8e-90  304.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003835 stem=DROSOPHILA_EOHYDEI line_no=130584
+Deohydei_M00000014070 -          p450                 PF00067.28   3.3e-90  303.3   0.5     4e-90  303.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008833 stem=DROSOPHILA_EOHYDEI line_no=302499
+Deohydei_M00000012055 -          p450                 PF00067.28   6.2e-90  302.4   2.9   7.7e-90  302.1   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007572 stem=DROSOPHILA_EOHYDEI line_no=255514
+Deohydei_M00000012657 -          p450                 PF00067.28   7.2e-90  302.2   0.0   8.8e-90  301.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007932 stem=DROSOPHILA_EOHYDEI line_no=270680
+Deohydei_M00000012441 -          p450                 PF00067.28   2.9e-89  300.2   0.9   3.4e-89  300.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007818 stem=DROSOPHILA_EOHYDEI line_no=263700
+Deohydei_M00000003048 -          p450                 PF00067.28   8.7e-88  295.3   0.0   9.8e-88  295.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001818 stem=DROSOPHILA_EOHYDEI line_no=69614
+Deohydei_M00000021306 -          p450                 PF00067.28   1.8e-87  294.3   0.0   2.5e-87  293.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013690 stem=DROSOPHILA_EOHYDEI line_no=443877
+Deohydei_M00000017681 -          p450                 PF00067.28   5.5e-87  292.7   0.0   6.7e-87  292.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011245 stem=DROSOPHILA_EOHYDEI line_no=372100
+Deohydei_M00000014071 -          p450                 PF00067.28   1.6e-86  291.1   0.0     2e-86  290.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008834 stem=DROSOPHILA_EOHYDEI line_no=302522
+Deohydei_M00000020131 -          p450                 PF00067.28   6.1e-85  285.9   0.0   6.9e-85  285.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012936 stem=DROSOPHILA_EOHYDEI line_no=419142
+Deohydei_M00000012442 -          p450                 PF00067.28   9.4e-85  285.3   1.8   1.1e-84  285.1   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007819 stem=DROSOPHILA_EOHYDEI line_no=263729
+Deohydei_M00000020132 -          p450                 PF00067.28   1.1e-84  285.1   0.0   1.2e-84  285.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012937 stem=DROSOPHILA_EOHYDEI line_no=419158
+Deohydei_M00000001015 -          p450                 PF00067.28   1.2e-84  285.0   1.8   1.5e-84  284.7   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000000629 stem=DROSOPHILA_EOHYDEI line_no=23388
+Deohydei_M00000000980 -          p450                 PF00067.28   1.6e-84  284.6   0.0     2e-84  284.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000600 stem=DROSOPHILA_EOHYDEI line_no=22873
+Deohydei_M00000012299 -          p450                 PF00067.28   1.8e-84  284.4   0.0   2.3e-84  284.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007723 stem=DROSOPHILA_EOHYDEI line_no=260638
+Deohydei_M00000013221 -          p450                 PF00067.28   4.1e-84  283.2   0.0   5.3e-84  282.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008289 stem=DROSOPHILA_EOHYDEI line_no=283395
+Deohydei_M00000014176 -          p450                 PF00067.28   2.1e-83  280.9   0.4   2.4e-83  280.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008916 stem=DROSOPHILA_EOHYDEI line_no=304318
+Deohydei_M00000017682 -          p450                 PF00067.28   1.1e-82  278.6   0.0   1.3e-82  278.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011245 stem=DROSOPHILA_EOHYDEI line_no=372106
+Deohydei_M00000006952 -          p450                 PF00067.28   2.9e-79  267.2   0.1   3.5e-79  267.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004260 stem=DROSOPHILA_EOHYDEI line_no=151732
+Deohydei_M00000006954 -          p450                 PF00067.28   2.9e-79  267.2   0.1   3.5e-79  267.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004261 stem=DROSOPHILA_EOHYDEI line_no=151770
+Deohydei_M00000006955 -          p450                 PF00067.28   2.9e-79  267.2   0.1   3.5e-79  267.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004262 stem=DROSOPHILA_EOHYDEI line_no=151795
+Deohydei_M00000015653 -          p450                 PF00067.28     3e-78  263.9   0.0   3.5e-78  263.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009894 stem=DROSOPHILA_EOHYDEI line_no=333056
+Deohydei_M00000014177 -          p450                 PF00067.28   1.1e-77  262.0   0.1   1.4e-77  261.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008916 stem=DROSOPHILA_EOHYDEI line_no=304343
+Deohydei_M00000019500 -          p450                 PF00067.28   1.9e-77  261.2   0.3   2.3e-77  261.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012488 stem=DROSOPHILA_EOHYDEI line_no=407137
+Deohydei_M00000004893 -          p450                 PF00067.28   3.7e-77  260.3   1.0   4.4e-77  260.1   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002997 stem=DROSOPHILA_EOHYDEI line_no=105300
+Deohydei_M00000008728 -          p450                 PF00067.28   5.3e-77  259.8   1.1   6.6e-77  259.5   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005432 stem=DROSOPHILA_EOHYDEI line_no=187477
+Deohydei_M00000006950 -          p450                 PF00067.28   7.2e-77  259.3   1.2   9.6e-77  258.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004259 stem=DROSOPHILA_EOHYDEI line_no=151690
+Deohydei_M00000015016 -          p450                 PF00067.28   1.2e-76  258.6   0.0   1.5e-76  258.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009445 stem=DROSOPHILA_EOHYDEI line_no=321218
+Deohydei_M00000015017 -          p450                 PF00067.28   1.2e-76  258.6   0.0   1.5e-76  258.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009445 stem=DROSOPHILA_EOHYDEI line_no=321240
+Deohydei_M00000020708 -          p450                 PF00067.28   1.8e-76  258.0   0.0   2.3e-76  257.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013327 stem=DROSOPHILA_EOHYDEI line_no=430705
+Deohydei_M00000011334 -          p450                 PF00067.28   2.1e-76  257.8   2.9   3.5e-76  257.1   2.9   1.3   1   0   0   1   1   1   1 gene=gene-G00000007126 stem=DROSOPHILA_EOHYDEI line_no=240619
+Deohydei_M00000014054 -          p450                 PF00067.28   2.3e-76  257.7   0.6   2.9e-76  257.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008818 stem=DROSOPHILA_EOHYDEI line_no=302185
+Deohydei_M00000006579 -          p450                 PF00067.28   5.6e-76  256.4   0.3   6.6e-76  256.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004011 stem=DROSOPHILA_EOHYDEI line_no=144228
+Deohydei_M00000011932 -          p450                 PF00067.28   9.3e-76  255.7   0.0   1.2e-75  255.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007514 stem=DROSOPHILA_EOHYDEI line_no=251702
+Deohydei_M00000011933 -          p450                 PF00067.28   9.5e-76  255.6   0.0   1.2e-75  255.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007514 stem=DROSOPHILA_EOHYDEI line_no=251748
+Deohydei_M00000016680 -          p450                 PF00067.28   2.5e-75  254.2   0.0   2.2e-65  221.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010584 stem=DROSOPHILA_EOHYDEI line_no=353620
+Deohydei_M00000000210 -          p450                 PF00067.28   1.7e-73  248.2   0.2     2e-73  248.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000099 stem=DROSOPHILA_EOHYDEI line_no=7033
+Deohydei_M00000000211 -          p450                 PF00067.28   1.8e-73  248.1   0.2   2.2e-73  247.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000099 stem=DROSOPHILA_EOHYDEI line_no=7049
+Deohydei_M00000011505 -          p450                 PF00067.28   5.4e-73  246.5   5.4   6.3e-73  246.3   5.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007240 stem=DROSOPHILA_EOHYDEI line_no=243446
+Deohydei_M00000011506 -          p450                 PF00067.28   5.4e-73  246.5   5.4   6.3e-73  246.3   5.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007241 stem=DROSOPHILA_EOHYDEI line_no=243463
+Deohydei_M00000020661 -          p450                 PF00067.28   6.3e-73  246.3   0.0   1.3e-63  215.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013294 stem=DROSOPHILA_EOHYDEI line_no=429908
+Deohydei_M00000000188 -          p450                 PF00067.28   1.2e-72  245.4   0.0   1.4e-72  245.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000085 stem=DROSOPHILA_EOHYDEI line_no=6502
+Deohydei_M00000004892 -          p450                 PF00067.28   2.1e-72  244.6   1.4   2.5e-72  244.4   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002996 stem=DROSOPHILA_EOHYDEI line_no=105278
+Deohydei_M00000002342 -          p450                 PF00067.28   2.6e-72  244.3   0.0   3.4e-72  243.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001454 stem=DROSOPHILA_EOHYDEI line_no=50881
+Deohydei_M00000003956 -          p450                 PF00067.28   3.1e-72  244.1   0.3   4.3e-72  243.6   0.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000002422 stem=DROSOPHILA_EOHYDEI line_no=86762
+Deohydei_M00000007134 -          p450                 PF00067.28   3.4e-72  243.9   0.2   1.2e-71  242.1   0.2   1.7   1   1   0   1   1   1   1 gene=gene-G00000004386 stem=DROSOPHILA_EOHYDEI line_no=154835
+Deohydei_M00000004547 -          p450                 PF00067.28   2.5e-71  241.1   0.0   3.4e-71  240.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002771 stem=DROSOPHILA_EOHYDEI line_no=98784
+Deohydei_M00000004548 -          p450                 PF00067.28   2.9e-71  240.9   0.0     4e-71  240.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002771 stem=DROSOPHILA_EOHYDEI line_no=98801
+Deohydei_M00000012383 -          p450                 PF00067.28   4.5e-71  240.2   0.0   5.3e-71  240.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007776 stem=DROSOPHILA_EOHYDEI line_no=262537
+Deohydei_M00000000555 -          p450                 PF00067.28   2.9e-70  237.6   0.0   4.5e-70  236.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000324 stem=DROSOPHILA_EOHYDEI line_no=13323
+Deohydei_M00000010858 -          p450                 PF00067.28   3.1e-69  234.2   0.0   3.8e-69  233.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006806 stem=DROSOPHILA_EOHYDEI line_no=230314
+Deohydei_M00000017440 -          p450                 PF00067.28   2.5e-67  227.9   0.0   3.2e-67  227.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011090 stem=DROSOPHILA_EOHYDEI line_no=366691
+Deohydei_M00000017441 -          p450                 PF00067.28     1e-64  219.3   0.0   1.3e-64  218.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011091 stem=DROSOPHILA_EOHYDEI line_no=366714
+Deohydei_M00000002157 -          p450                 PF00067.28   4.8e-61  207.2   0.0   6.1e-61  206.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001328 stem=DROSOPHILA_EOHYDEI line_no=47216
+Deohydei_M00000002158 -          p450                 PF00067.28   4.8e-61  207.2   0.0   6.1e-61  206.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001328 stem=DROSOPHILA_EOHYDEI line_no=47238
+Deohydei_M00000012697 -          p450                 PF00067.28   7.8e-61  206.5   0.0     1e-60  206.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007955 stem=DROSOPHILA_EOHYDEI line_no=271600
+Deohydei_M00000006120 -          p450                 PF00067.28   5.4e-59  200.4   4.2     7e-59  200.0   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003774 stem=DROSOPHILA_EOHYDEI line_no=129170
+Deohydei_M00000006953 -          p450                 PF00067.28   8.6e-52  176.7   0.1     1e-51  176.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004260 stem=DROSOPHILA_EOHYDEI line_no=151757
+Deohydei_M00000008362 -          p450                 PF00067.28   6.2e-49  167.2   0.0   7.6e-49  166.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005194 stem=DROSOPHILA_EOHYDEI line_no=179793
+Deohydei_M00000008363 -          p450                 PF00067.28   6.2e-49  167.2   0.0   7.6e-49  166.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005195 stem=DROSOPHILA_EOHYDEI line_no=179809
+Deohydei_M00000018322 -          p450                 PF00067.28   1.8e-48  165.7   0.1   9.8e-48  163.3   0.1   1.9   1   1   0   1   1   1   1 gene=gene-G00000011695 stem=DROSOPHILA_EOHYDEI line_no=384377
+Deohydei_M00000006951 -          p450                 PF00067.28   1.2e-22   80.6   0.0   1.4e-22   80.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004260 stem=DROSOPHILA_EOHYDEI line_no=151712
+Deohydei_M00000002159 -          p450                 PF00067.28   5.1e-20   71.9   0.0     6e-20   71.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001328 stem=DROSOPHILA_EOHYDEI line_no=47263
+Deohydei_M00000017104 -          p450                 PF00067.28   1.7e-18   66.9   0.0   2.1e-18   66.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010888 stem=DROSOPHILA_EOHYDEI line_no=360045
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_EOHYDEI/proteome/DROSOPHILA_EOHYDEI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_EOHYDEI/cypome/hmmer/DROSOPHILA_EOHYDEI.tbl --domtblout /fly-data/DROSOPHILA_EOHYDEI/cypome/hmmer/DROSOPHILA_EOHYDEI.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_EOHYDEI/proteome/DROSOPHILA_EOHYDEI.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:12 2026
+# [ok]

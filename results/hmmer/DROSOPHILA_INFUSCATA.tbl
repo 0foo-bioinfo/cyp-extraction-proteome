@@ -1,0 +1,107 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dinfuscata_M00000020291 -          p450                 PF00067.28  3.3e-221  735.1   8.5  9.8e-113  377.5   1.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000015087 stem=DROSOPHILA_INFUSCATA line_no=348181
+Dinfuscata_M00000001718 -          p450                 PF00067.28  2.1e-207  689.6   0.5  6.8e-103  345.0   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000001362 stem=DROSOPHILA_INFUSCATA line_no=20089
+Dinfuscata_M00000020294 -          p450                 PF00067.28  8.3e-115  384.3   0.9  1.1e-114  383.9   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000015090 stem=DROSOPHILA_INFUSCATA line_no=348214
+Dinfuscata_M00000017240 -          p450                 PF00067.28  1.2e-114  383.8   0.2  1.3e-114  383.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012823 stem=DROSOPHILA_INFUSCATA line_no=292026
+Dinfuscata_M00000017239 -          p450                 PF00067.28  1.2e-114  383.8   0.2  1.3e-114  383.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012823 stem=DROSOPHILA_INFUSCATA line_no=292015
+Dinfuscata_M00000020292 -          p450                 PF00067.28  5.7e-114  381.5   0.5  8.2e-114  381.0   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000015088 stem=DROSOPHILA_INFUSCATA line_no=348198
+Dinfuscata_M00000017241 -          p450                 PF00067.28  1.5e-113  380.1   0.2  1.8e-113  379.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012824 stem=DROSOPHILA_INFUSCATA line_no=292038
+Dinfuscata_M00000020293 -          p450                 PF00067.28  1.3e-111  373.8   0.2  1.7e-111  373.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015089 stem=DROSOPHILA_INFUSCATA line_no=348207
+Dinfuscata_M00000015615 -          p450                 PF00067.28  1.7e-109  366.8   0.1  2.2e-109  366.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011636 stem=DROSOPHILA_INFUSCATA line_no=262038
+Dinfuscata_M00000016671 -          p450                 PF00067.28  8.7e-108  361.2   0.0  9.9e-108  361.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012383 stem=DROSOPHILA_INFUSCATA line_no=282657
+Dinfuscata_M00000001782 -          p450                 PF00067.28  2.7e-107  359.5   0.6  3.3e-107  359.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001415 stem=DROSOPHILA_INFUSCATA line_no=21159
+Dinfuscata_M00000001722 -          p450                 PF00067.28  5.9e-105  351.8   0.1    7e-105  351.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001366 stem=DROSOPHILA_INFUSCATA line_no=20135
+Dinfuscata_M00000017206 -          p450                 PF00067.28  8.5e-105  351.3   0.1    1e-104  351.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012796 stem=DROSOPHILA_INFUSCATA line_no=291485
+Dinfuscata_M00000001610 -          p450                 PF00067.28    2e-103  346.8   0.3  2.6e-103  346.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001281 stem=DROSOPHILA_INFUSCATA line_no=18401
+Dinfuscata_M00000001719 -          p450                 PF00067.28  1.2e-102  344.2   0.2  1.6e-102  343.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000001363 stem=DROSOPHILA_INFUSCATA line_no=20106
+Dinfuscata_M00000007748 -          p450                 PF00067.28  3.5e-100  336.1   0.0  4.2e-100  335.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005781 stem=DROSOPHILA_INFUSCATA line_no=126451
+Dinfuscata_M00000006372 -          p450                 PF00067.28   1.4e-99  334.1   0.0   1.6e-99  333.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004742 stem=DROSOPHILA_INFUSCATA line_no=103234
+Dinfuscata_M00000001721 -          p450                 PF00067.28   2.2e-98  330.2   0.4   2.6e-98  329.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001365 stem=DROSOPHILA_INFUSCATA line_no=20127
+Dinfuscata_M00000005011 -          p450                 PF00067.28   8.7e-97  324.9   2.2     1e-96  324.7   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003748 stem=DROSOPHILA_INFUSCATA line_no=78972
+Dinfuscata_M00000005012 -          p450                 PF00067.28   8.7e-97  324.9   2.2     1e-96  324.7   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003748 stem=DROSOPHILA_INFUSCATA line_no=78991
+Dinfuscata_M00000000210 -          p450                 PF00067.28   1.4e-95  320.9   0.2   4.1e-64  217.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000167 stem=DROSOPHILA_INFUSCATA line_no=2113
+Dinfuscata_M00000001738 -          p450                 PF00067.28   8.2e-95  318.4   0.2   3.9e-93  312.9   0.2   2.0   1   1   0   1   1   1   1 gene=gene-G00000001379 stem=DROSOPHILA_INFUSCATA line_no=20506
+Dinfuscata_M00000013595 -          p450                 PF00067.28     9e-94  315.0   0.1     1e-93  314.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010106 stem=DROSOPHILA_INFUSCATA line_no=228987
+Dinfuscata_M00000013596 -          p450                 PF00067.28     9e-94  315.0   0.1     1e-93  314.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010106 stem=DROSOPHILA_INFUSCATA line_no=228997
+Dinfuscata_M00000009548 -          p450                 PF00067.28   5.3e-93  312.4   0.0   6.4e-93  312.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007098 stem=DROSOPHILA_INFUSCATA line_no=160242
+Dinfuscata_M00000014910 -          p450                 PF00067.28   2.8e-92  310.0   0.2   3.6e-92  309.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011105 stem=DROSOPHILA_INFUSCATA line_no=250397
+Dinfuscata_M00000015463 -          p450                 PF00067.28   3.1e-92  309.9   0.3   3.5e-92  309.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011530 stem=DROSOPHILA_INFUSCATA line_no=259584
+Dinfuscata_M00000017107 -          p450                 PF00067.28   5.1e-92  309.2   0.0   3.1e-91  306.6   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000012720 stem=DROSOPHILA_INFUSCATA line_no=289886
+Dinfuscata_M00000021309 -          p450                 PF00067.28   4.5e-91  306.1   0.0     6e-91  305.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015788 stem=DROSOPHILA_INFUSCATA line_no=368125
+Dinfuscata_M00000001720 -          p450                 PF00067.28   2.5e-90  303.6   0.9   2.9e-90  303.4   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000001364 stem=DROSOPHILA_INFUSCATA line_no=20116
+Dinfuscata_M00000020222 -          p450                 PF00067.28   1.9e-89  300.7   0.6   2.6e-89  300.3   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000015053 stem=DROSOPHILA_INFUSCATA line_no=346005
+Dinfuscata_M00000002112 -          p450                 PF00067.28   2.8e-89  300.2   0.1   3.7e-89  299.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001669 stem=DROSOPHILA_INFUSCATA line_no=26365
+Dinfuscata_M00000001736 -          p450                 PF00067.28     4e-89  299.7   0.1   4.9e-89  299.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001377 stem=DROSOPHILA_INFUSCATA line_no=20452
+Dinfuscata_M00000015616 -          p450                 PF00067.28   5.3e-89  299.2   0.0     6e-89  299.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011637 stem=DROSOPHILA_INFUSCATA line_no=262058
+Dinfuscata_M00000012546 -          p450                 PF00067.28   8.8e-89  298.5   0.0   1.3e-88  298.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009291 stem=DROSOPHILA_INFUSCATA line_no=214458
+Dinfuscata_M00000010772 -          p450                 PF00067.28   2.8e-86  290.3   4.5   3.3e-86  290.0   4.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000007987 stem=DROSOPHILA_INFUSCATA line_no=184377
+Dinfuscata_M00000020512 -          p450                 PF00067.28   6.4e-86  289.1   0.7   8.6e-86  288.7   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015225 stem=DROSOPHILA_INFUSCATA line_no=353246
+Dinfuscata_M00000018276 -          p450                 PF00067.28   1.6e-85  287.7   0.0     2e-85  287.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013576 stem=DROSOPHILA_INFUSCATA line_no=311147
+Dinfuscata_M00000001737 -          p450                 PF00067.28   2.5e-85  287.1   0.0   3.1e-85  286.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001378 stem=DROSOPHILA_INFUSCATA line_no=20474
+Dinfuscata_M00000020513 -          p450                 PF00067.28   3.7e-85  286.6   1.4   4.6e-85  286.3   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015226 stem=DROSOPHILA_INFUSCATA line_no=353274
+Dinfuscata_M00000020514 -          p450                 PF00067.28   6.4e-85  285.8   2.3   8.5e-85  285.4   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015227 stem=DROSOPHILA_INFUSCATA line_no=353309
+Dinfuscata_M00000002429 -          p450                 PF00067.28   2.4e-84  283.9   0.0     3e-84  283.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001898 stem=DROSOPHILA_INFUSCATA line_no=32709
+Dinfuscata_M00000012646 -          p450                 PF00067.28   2.9e-84  283.6   0.0   3.5e-84  283.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009356 stem=DROSOPHILA_INFUSCATA line_no=216477
+Dinfuscata_M00000002427 -          p450                 PF00067.28   6.4e-84  282.5   0.0   7.9e-84  282.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001896 stem=DROSOPHILA_INFUSCATA line_no=32681
+Dinfuscata_M00000022218 -          p450                 PF00067.28     2e-83  280.9   0.0   2.6e-83  280.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016409 stem=DROSOPHILA_INFUSCATA line_no=388159
+Dinfuscata_M00000002426 -          p450                 PF00067.28   7.9e-83  278.9   0.0   9.9e-83  278.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001895 stem=DROSOPHILA_INFUSCATA line_no=32667
+Dinfuscata_M00000001823 -          p450                 PF00067.28     1e-82  278.5   4.5   1.2e-82  278.3   4.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000001450 stem=DROSOPHILA_INFUSCATA line_no=21776
+Dinfuscata_M00000012648 -          p450                 PF00067.28   1.3e-82  278.2   0.0   1.5e-82  278.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009358 stem=DROSOPHILA_INFUSCATA line_no=216492
+Dinfuscata_M00000009810 -          p450                 PF00067.28   6.6e-82  275.9   0.0     8e-82  275.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007287 stem=DROSOPHILA_INFUSCATA line_no=165454
+Dinfuscata_M00000002425 -          p450                 PF00067.28   1.2e-81  275.0   0.0   1.5e-81  274.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001894 stem=DROSOPHILA_INFUSCATA line_no=32656
+Dinfuscata_M00000014208 -          p450                 PF00067.28   2.8e-81  273.8   0.1   3.2e-81  273.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010572 stem=DROSOPHILA_INFUSCATA line_no=238273
+Dinfuscata_M00000022245 -          p450                 PF00067.28   4.1e-81  273.2   3.7   5.3e-81  272.9   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000016433 stem=DROSOPHILA_INFUSCATA line_no=388635
+Dinfuscata_M00000012013 -          p450                 PF00067.28     2e-78  264.4   0.1   2.4e-78  264.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008921 stem=DROSOPHILA_INFUSCATA line_no=203742
+Dinfuscata_M00000019987 -          p450                 PF00067.28   2.2e-78  264.2   0.2   2.5e-78  264.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014886 stem=DROSOPHILA_INFUSCATA line_no=341346
+Dinfuscata_M00000012004 -          p450                 PF00067.28     3e-77  260.5   0.1   3.6e-77  260.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008913 stem=DROSOPHILA_INFUSCATA line_no=203629
+Dinfuscata_M00000010773 -          p450                 PF00067.28   7.9e-77  259.1   3.7     1e-76  258.8   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000007988 stem=DROSOPHILA_INFUSCATA line_no=184391
+Dinfuscata_M00000022981 -          p450                 PF00067.28   1.7e-76  258.0   0.1   2.7e-67  227.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016944 stem=DROSOPHILA_INFUSCATA line_no=402462
+Dinfuscata_M00000012808 -          p450                 PF00067.28   7.8e-76  255.8   0.0   9.4e-76  255.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009503 stem=DROSOPHILA_INFUSCATA line_no=217079
+Dinfuscata_M00000011742 -          p450                 PF00067.28   1.7e-75  254.7   0.2   2.1e-75  254.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008730 stem=DROSOPHILA_INFUSCATA line_no=199248
+Dinfuscata_M00000014126 -          p450                 PF00067.28   2.3e-75  254.3   0.4     3e-75  253.9   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010509 stem=DROSOPHILA_INFUSCATA line_no=237042
+Dinfuscata_M00000020708 -          p450                 PF00067.28   2.8e-75  254.0   0.0   3.7e-75  253.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000015351 stem=DROSOPHILA_INFUSCATA line_no=357266
+Dinfuscata_M00000008602 -          p450                 PF00067.28   3.1e-75  253.9   0.2   3.7e-75  253.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006416 stem=DROSOPHILA_INFUSCATA line_no=141977
+Dinfuscata_M00000001715 -          p450                 PF00067.28   1.1e-74  252.0   1.2   1.5e-74  251.6   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001359 stem=DROSOPHILA_INFUSCATA line_no=20065
+Dinfuscata_M00000019844 -          p450                 PF00067.28   2.2e-74  251.1   3.2   2.7e-74  250.8   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014783 stem=DROSOPHILA_INFUSCATA line_no=338996
+Dinfuscata_M00000008642 -          p450                 PF00067.28   2.9e-74  250.7   0.1   5.2e-64  216.9   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000006443 stem=DROSOPHILA_INFUSCATA line_no=142802
+Dinfuscata_M00000011950 -          p450                 PF00067.28   4.1e-73  246.9   1.0   5.3e-45  154.2   0.6   2.0   2   0   0   2   2   2   2 gene=gene-G00000008872 stem=DROSOPHILA_INFUSCATA line_no=202822
+Dinfuscata_M00000013330 -          p450                 PF00067.28     1e-72  245.5   0.0   1.3e-72  245.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009910 stem=DROSOPHILA_INFUSCATA line_no=224183
+Dinfuscata_M00000002423 -          p450                 PF00067.28   2.1e-72  244.5   0.0   2.8e-72  244.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001893 stem=DROSOPHILA_INFUSCATA line_no=32629
+Dinfuscata_M00000002424 -          p450                 PF00067.28   2.1e-72  244.5   0.0   2.8e-72  244.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001893 stem=DROSOPHILA_INFUSCATA line_no=32642
+Dinfuscata_M00000022929 -          p450                 PF00067.28   3.6e-72  243.8   0.1   4.4e-72  243.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016906 stem=DROSOPHILA_INFUSCATA line_no=401637
+Dinfuscata_M00000009463 -          p450                 PF00067.28   7.4e-72  242.7   0.0   8.3e-72  242.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007040 stem=DROSOPHILA_INFUSCATA line_no=158150
+Dinfuscata_M00000006367 -          p450                 PF00067.28   1.4e-70  238.5   0.1   1.7e-70  238.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004737 stem=DROSOPHILA_INFUSCATA line_no=103147
+Dinfuscata_M00000002922 -          p450                 PF00067.28   3.4e-70  237.2   0.8     4e-70  237.0   0.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000002269 stem=DROSOPHILA_INFUSCATA line_no=39030
+Dinfuscata_M00000021169 -          p450                 PF00067.28   2.4e-69  234.4   0.0     3e-69  234.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015686 stem=DROSOPHILA_INFUSCATA line_no=365876
+Dinfuscata_M00000012357 -          p450                 PF00067.28   2.5e-69  234.4   0.0   2.8e-69  234.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009178 stem=DROSOPHILA_INFUSCATA line_no=209881
+Dinfuscata_M00000009629 -          p450                 PF00067.28   1.9e-68  231.5   0.0   2.3e-68  231.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007155 stem=DROSOPHILA_INFUSCATA line_no=161839
+Dinfuscata_M00000019515 -          p450                 PF00067.28   1.4e-67  228.6   0.1   1.8e-67  228.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014540 stem=DROSOPHILA_INFUSCATA line_no=333139
+Dinfuscata_M00000011079 -          p450                 PF00067.28   4.1e-66  223.8   0.0   5.4e-66  223.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008190 stem=DROSOPHILA_INFUSCATA line_no=192182
+Dinfuscata_M00000019516 -          p450                 PF00067.28   1.2e-63  215.7   0.0   1.4e-63  215.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014541 stem=DROSOPHILA_INFUSCATA line_no=333165
+Dinfuscata_M00000009587 -          p450                 PF00067.28   4.7e-62  210.4   0.0     6e-62  210.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007122 stem=DROSOPHILA_INFUSCATA line_no=161021
+Dinfuscata_M00000014501 -          p450                 PF00067.28   6.1e-61  206.7   0.0   7.8e-61  206.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010785 stem=DROSOPHILA_INFUSCATA line_no=243675
+Dinfuscata_M00000021210 -          p450                 PF00067.28     8e-57  193.2   5.1   1.9e-56  191.9   5.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000015716 stem=DROSOPHILA_INFUSCATA line_no=366506
+Dinfuscata_M00000015462 -          p450                 PF00067.28   6.4e-55  186.9   0.3   7.7e-55  186.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011529 stem=DROSOPHILA_INFUSCATA line_no=259568
+Dinfuscata_M00000001716 -          p450                 PF00067.28   1.3e-54  185.8   0.1   1.6e-54  185.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001360 stem=DROSOPHILA_INFUSCATA line_no=20073
+Dinfuscata_M00000022930 -          p450                 PF00067.28   7.5e-51  173.5   0.2   9.2e-51  173.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016906 stem=DROSOPHILA_INFUSCATA line_no=401662
+Dinfuscata_M00000019075 -          p450                 PF00067.28     1e-48  166.5   1.5   4.4e-48  164.3   1.5   2.0   1   1   0   1   1   1   1 gene=gene-G00000014201 stem=DROSOPHILA_INFUSCATA line_no=325672
+Dinfuscata_M00000001717 -          p450                 PF00067.28   9.4e-29  100.6   1.3   1.1e-28  100.4   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001361 stem=DROSOPHILA_INFUSCATA line_no=20080
+Dinfuscata_M00000021170 -          p450                 PF00067.28   2.2e-22   79.6   0.0   2.8e-22   79.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015686 stem=DROSOPHILA_INFUSCATA line_no=365894
+Dinfuscata_M00000011617 -          p450                 PF00067.28   5.9e-22   78.2   0.6   4.7e-20   71.9   0.1   2.0   2   0   0   2   2   1   1 gene=gene-G00000008637 stem=DROSOPHILA_INFUSCATA line_no=196895
+Dinfuscata_M00000000213 -          p450                 PF00067.28   1.9e-15   56.7   0.3     2e-15   56.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000170 stem=DROSOPHILA_INFUSCATA line_no=2136
+Dinfuscata_M00000008599 -          p450                 PF00067.28   6.2e-13   48.5   0.2   7.1e-13   48.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006413 stem=DROSOPHILA_INFUSCATA line_no=141944
+Dinfuscata_M00000000214 -          p450                 PF00067.28   8.7e-12   44.7   0.1   9.8e-12   44.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000170 stem=DROSOPHILA_INFUSCATA line_no=2144
+Dinfuscata_M00000008600 -          p450                 PF00067.28   1.2e-11   44.3   0.1   1.2e-11   44.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006414 stem=DROSOPHILA_INFUSCATA line_no=141950
+Dinfuscata_M00000011618 -          p450                 PF00067.28   7.9e-11   41.5   0.1   8.9e-11   41.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008638 stem=DROSOPHILA_INFUSCATA line_no=196910
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /fly-data/shared/PF00067.hmm
+# Target file:     /fly-data/DROSOPHILA_INFUSCATA/proteome/DROSOPHILA_INFUSCATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /fly-data/DROSOPHILA_INFUSCATA/cypome/hmmer/DROSOPHILA_INFUSCATA.tbl --domtblout /fly-data/DROSOPHILA_INFUSCATA/cypome/hmmer/DROSOPHILA_INFUSCATA.domtbl --noali --cut_ga --cpu 2 /fly-data/shared/PF00067.hmm /fly-data/DROSOPHILA_INFUSCATA/proteome/DROSOPHILA_INFUSCATA.faa 
+# Current dir:     /root/projects/cyp-extraction-proteome
+# Date:            Sat Nov 28 07:27:56 2026
+# [ok]
