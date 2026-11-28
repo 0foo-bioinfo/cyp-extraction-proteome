@@ -1,0 +1,119 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dsp14030_M00000011536 -          p450                 PF00067.28  1.9e-221  735.9   3.8  7.3e-113  377.9   0.3   2.1   2   0   0   2   2   2   2 gene=gene-G00000008867 stem=DROSOPHILA_SP_14030 line_no=201187
+Dsp14030_M00000011539 -          p450                 PF00067.28  3.9e-207  688.7   7.4  1.3e-104  350.7   1.8   2.0   2   0   0   2   2   2   2 gene=gene-G00000008869 stem=DROSOPHILA_SP_14030 line_no=201217
+Dsp14030_M00000013041 -          p450                 PF00067.28  1.7e-200  666.8   0.8   3.1e-99  333.0   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000010011 stem=DROSOPHILA_SP_14030 line_no=230858
+Dsp14030_M00000009519 -          p450                 PF00067.28  6.8e-138  460.4   3.2     4e-80  269.9   0.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000007320 stem=DROSOPHILA_SP_14030 line_no=166346
+Dsp14030_M00000005244 -          p450                 PF00067.28  1.5e-117  393.3   0.5  1.7e-117  393.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004038 stem=DROSOPHILA_SP_14030 line_no=87349
+Dsp14030_M00000011534 -          p450                 PF00067.28  1.5e-114  383.5   1.5  1.9e-114  383.1   1.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000008866 stem=DROSOPHILA_SP_14030 line_no=201170
+Dsp14030_M00000011535 -          p450                 PF00067.28    7e-114  381.2   0.3    9e-114  380.9   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000008867 stem=DROSOPHILA_SP_14030 line_no=201179
+Dsp14030_M00000011651 -          p450                 PF00067.28  1.1e-113  380.6   1.0  1.4e-113  380.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008954 stem=DROSOPHILA_SP_14030 line_no=203875
+Dsp14030_M00000005245 -          p450                 PF00067.28    4e-113  378.7   0.0  4.6e-113  378.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004038 stem=DROSOPHILA_SP_14030 line_no=87360
+Dsp14030_M00000011652 -          p450                 PF00067.28  8.5e-111  371.1   0.5  1.1e-110  370.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008955 stem=DROSOPHILA_SP_14030 line_no=203886
+Dsp14030_M00000011545 -          p450                 PF00067.28    6e-110  368.3   0.3   1.8e-95  320.6   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000008875 stem=DROSOPHILA_SP_14030 line_no=201283
+Dsp14030_M00000011653 -          p450                 PF00067.28  1.4e-109  367.1   2.4  1.8e-109  366.7   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008956 stem=DROSOPHILA_SP_14030 line_no=203897
+Dsp14030_M00000004750 -          p450                 PF00067.28  2.1e-109  366.5   0.1  2.5e-109  366.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003648 stem=DROSOPHILA_SP_14030 line_no=79692
+Dsp14030_M00000005978 -          p450                 PF00067.28  8.3e-109  364.5   0.2  1.1e-108  364.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000004608 stem=DROSOPHILA_SP_14030 line_no=99764
+Dsp14030_M00000007654 -          p450                 PF00067.28  2.1e-108  363.2   0.0  2.4e-108  363.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005845 stem=DROSOPHILA_SP_14030 line_no=132246
+Dsp14030_M00000011537 -          p450                 PF00067.28  3.1e-108  362.6   0.3    4e-108  362.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008867 stem=DROSOPHILA_SP_14030 line_no=201201
+Dsp14030_M00000004328 -          p450                 PF00067.28  4.3e-108  362.1   0.2    5e-108  361.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000003330 stem=DROSOPHILA_SP_14030 line_no=70653
+Dsp14030_M00000004751 -          p450                 PF00067.28  2.9e-107  359.4   0.1  3.5e-107  359.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003649 stem=DROSOPHILA_SP_14030 line_no=79710
+Dsp14030_M00000013042 -          p450                 PF00067.28  2.4e-105  353.1   0.1  3.1e-105  352.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010012 stem=DROSOPHILA_SP_14030 line_no=230875
+Dsp14030_M00000011542 -          p450                 PF00067.28  6.6e-105  351.7   0.1  7.5e-105  351.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008872 stem=DROSOPHILA_SP_14030 line_no=201254
+Dsp14030_M00000000776 -          p450                 PF00067.28  2.1e-104  350.0   1.0  2.3e-104  349.8   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000623 stem=DROSOPHILA_SP_14030 line_no=10488
+Dsp14030_M00000011541 -          p450                 PF00067.28  9.2e-104  347.9   0.8  1.1e-103  347.6   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000008871 stem=DROSOPHILA_SP_14030 line_no=201245
+Dsp14030_M00000003568 -          p450                 PF00067.28  1.9e-103  346.9   0.0  2.2e-103  346.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002719 stem=DROSOPHILA_SP_14030 line_no=59804
+Dsp14030_M00000013040 -          p450                 PF00067.28  2.4e-103  346.5   0.4    3e-103  346.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010010 stem=DROSOPHILA_SP_14030 line_no=230847
+Dsp14030_M00000004749 -          p450                 PF00067.28    8e-103  344.8   0.0  9.8e-103  344.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003647 stem=DROSOPHILA_SP_14030 line_no=79672
+Dsp14030_M00000022979 -          p450                 PF00067.28  3.6e-102  342.6   0.0  4.6e-102  342.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017840 stem=DROSOPHILA_SP_14030 line_no=376120
+Dsp14030_M00000011538 -          p450                 PF00067.28    7e-102  341.7   0.5  8.6e-102  341.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008868 stem=DROSOPHILA_SP_14030 line_no=201210
+Dsp14030_M00000011556 -          p450                 PF00067.28   3.6e-97  326.1   0.6   4.3e-97  325.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008885 stem=DROSOPHILA_SP_14030 line_no=201541
+Dsp14030_M00000005313 -          p450                 PF00067.28   6.3e-96  322.1   0.4   3.1e-64  217.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004095 stem=DROSOPHILA_SP_14030 line_no=88544
+Dsp14030_M00000011544 -          p450                 PF00067.28   6.6e-96  322.0   0.1     9e-96  321.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008874 stem=DROSOPHILA_SP_14030 line_no=201276
+Dsp14030_M00000013034 -          p450                 PF00067.28   1.5e-95  320.8   1.4   1.8e-95  320.6   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010004 stem=DROSOPHILA_SP_14030 line_no=230801
+Dsp14030_M00000002345 -          p450                 PF00067.28   2.3e-95  320.2   0.2   2.8e-95  319.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001821 stem=DROSOPHILA_SP_14030 line_no=37723
+Dsp14030_M00000011543 -          p450                 PF00067.28   1.2e-94  317.8   0.1   1.4e-94  317.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008873 stem=DROSOPHILA_SP_14030 line_no=201265
+Dsp14030_M00000023246 -          p450                 PF00067.28   1.4e-94  317.6   0.2     2e-94  317.1   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000018046 stem=DROSOPHILA_SP_14030 line_no=381449
+Dsp14030_M00000012250 -          p450                 PF00067.28   1.9e-94  317.1   0.0   2.4e-94  316.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009407 stem=DROSOPHILA_SP_14030 line_no=216163
+Dsp14030_M00000012606 -          p450                 PF00067.28   3.5e-94  316.3   0.2   4.8e-94  315.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000009679 stem=DROSOPHILA_SP_14030 line_no=223042
+Dsp14030_M00000023242 -          p450                 PF00067.28   4.1e-94  316.1   0.2   5.9e-94  315.6   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000018042 stem=DROSOPHILA_SP_14030 line_no=381405
+Dsp14030_M00000001724 -          p450                 PF00067.28   8.1e-94  315.1   0.1   1.1e-93  314.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001329 stem=DROSOPHILA_SP_14030 line_no=26895
+Dsp14030_M00000000999 -          p450                 PF00067.28   9.1e-94  314.9   0.0     1e-93  314.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000796 stem=DROSOPHILA_SP_14030 line_no=14177
+Dsp14030_M00000005784 -          p450                 PF00067.28   1.1e-93  314.7   0.0   1.5e-93  314.2   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000004452 stem=DROSOPHILA_SP_14030 line_no=96504
+Dsp14030_M00000023245 -          p450                 PF00067.28   3.5e-93  313.0   0.2   4.9e-93  312.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000018045 stem=DROSOPHILA_SP_14030 line_no=381439
+Dsp14030_M00000013471 -          p450                 PF00067.28   9.3e-93  311.6   0.1   1.1e-92  311.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010353 stem=DROSOPHILA_SP_14030 line_no=238273
+Dsp14030_M00000011558 -          p450                 PF00067.28   2.6e-92  310.1   1.8   3.6e-92  309.7   1.8   1.1   1   0   0   1   1   1   1 gene=gene-G00000008887 stem=DROSOPHILA_SP_14030 line_no=201591
+Dsp14030_M00000021304 -          p450                 PF00067.28   1.6e-91  307.6   1.5   2.1e-91  307.2   1.5   1.2   1   0   0   1   1   1   1 gene=gene-G00000016586 stem=DROSOPHILA_SP_14030 line_no=343636
+Dsp14030_M00000016753 -          p450                 PF00067.28   2.2e-91  307.1   1.9   2.8e-91  306.7   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000012963 stem=DROSOPHILA_SP_14030 line_no=281979
+Dsp14030_M00000016754 -          p450                 PF00067.28   4.1e-91  306.2   1.6   5.1e-91  305.9   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012963 stem=DROSOPHILA_SP_14030 line_no=281997
+Dsp14030_M00000005977 -          p450                 PF00067.28     6e-91  305.6   0.0   6.9e-91  305.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004607 stem=DROSOPHILA_SP_14030 line_no=99752
+Dsp14030_M00000013472 -          p450                 PF00067.28   8.5e-91  305.1   0.3   1.1e-90  304.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010354 stem=DROSOPHILA_SP_14030 line_no=238283
+Dsp14030_M00000007683 -          p450                 PF00067.28   1.6e-90  304.3   0.5   1.9e-90  304.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005870 stem=DROSOPHILA_SP_14030 line_no=132654
+Dsp14030_M00000013473 -          p450                 PF00067.28   9.3e-90  301.7   0.0   1.2e-89  301.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010355 stem=DROSOPHILA_SP_14030 line_no=238293
+Dsp14030_M00000009813 -          p450                 PF00067.28   2.8e-85  287.0   0.0   3.7e-85  286.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007544 stem=DROSOPHILA_SP_14030 line_no=172076
+Dsp14030_M00000009517 -          p450                 PF00067.28   2.8e-85  286.9   2.1   3.4e-85  286.7   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007318 stem=DROSOPHILA_SP_14030 line_no=166303
+Dsp14030_M00000004828 -          p450                 PF00067.28   6.6e-85  285.7   0.0   8.5e-85  285.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000003707 stem=DROSOPHILA_SP_14030 line_no=81140
+Dsp14030_M00000009811 -          p450                 PF00067.28   1.7e-84  284.3   0.0   2.3e-84  283.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007542 stem=DROSOPHILA_SP_14030 line_no=172040
+Dsp14030_M00000016689 -          p450                 PF00067.28   2.2e-84  284.0   0.0   2.6e-84  283.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012911 stem=DROSOPHILA_SP_14030 line_no=280876
+Dsp14030_M00000009812 -          p450                 PF00067.28   4.7e-84  282.9   0.0   6.3e-84  282.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007543 stem=DROSOPHILA_SP_14030 line_no=172056
+Dsp14030_M00000022021 -          p450                 PF00067.28   2.5e-83  280.5   0.0   2.8e-83  280.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017082 stem=DROSOPHILA_SP_14030 line_no=358939
+Dsp14030_M00000013963 -          p450                 PF00067.28   2.6e-83  280.4   0.0   3.2e-83  280.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010704 stem=DROSOPHILA_SP_14030 line_no=248549
+Dsp14030_M00000013838 -          p450                 PF00067.28   2.9e-83  280.3   1.5   3.9e-83  279.9   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010611 stem=DROSOPHILA_SP_14030 line_no=245758
+Dsp14030_M00000011557 -          p450                 PF00067.28   3.7e-83  279.9   0.0   4.5e-83  279.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008886 stem=DROSOPHILA_SP_14030 line_no=201559
+Dsp14030_M00000023287 -          p450                 PF00067.28   6.8e-83  279.1   2.8     8e-83  278.8   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000018071 stem=DROSOPHILA_SP_14030 line_no=382368
+Dsp14030_M00000022968 -          p450                 PF00067.28   6.9e-83  279.1   0.1   8.5e-83  278.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017830 stem=DROSOPHILA_SP_14030 line_no=375873
+Dsp14030_M00000009672 -          p450                 PF00067.28   2.4e-82  277.3   5.3   2.8e-82  277.0   5.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007439 stem=DROSOPHILA_SP_14030 line_no=169523
+Dsp14030_M00000012127 -          p450                 PF00067.28   5.9e-80  269.4   0.1   7.4e-80  269.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009317 stem=DROSOPHILA_SP_14030 line_no=213777
+Dsp14030_M00000013962 -          p450                 PF00067.28   6.9e-80  269.2   0.2   8.2e-80  268.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010703 stem=DROSOPHILA_SP_14030 line_no=248539
+Dsp14030_M00000010324 -          p450                 PF00067.28   1.2e-79  268.3   0.1   1.6e-79  267.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007947 stem=DROSOPHILA_SP_14030 line_no=180772
+Dsp14030_M00000009810 -          p450                 PF00067.28   9.6e-79  265.4   0.0   1.3e-78  265.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007541 stem=DROSOPHILA_SP_14030 line_no=172023
+Dsp14030_M00000012190 -          p450                 PF00067.28   1.1e-78  265.2   2.5   1.3e-78  264.9   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009362 stem=DROSOPHILA_SP_14030 line_no=215168
+Dsp14030_M00000003157 -          p450                 PF00067.28   5.9e-78  262.8   0.0   6.8e-78  262.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002399 stem=DROSOPHILA_SP_14030 line_no=53169
+Dsp14030_M00000000634 -          p450                 PF00067.28   9.1e-78  262.2   0.2   1.1e-77  261.9   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000519 stem=DROSOPHILA_SP_14030 line_no=7702
+Dsp14030_M00000011669 -          p450                 PF00067.28   3.7e-77  260.2   1.3   4.7e-77  259.8   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008969 stem=DROSOPHILA_SP_14030 line_no=204148
+Dsp14030_M00000009518 -          p450                 PF00067.28   8.4e-77  259.0   0.1     1e-76  258.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007319 stem=DROSOPHILA_SP_14030 line_no=166324
+Dsp14030_M00000006727 -          p450                 PF00067.28   2.8e-76  257.3   0.0   3.2e-76  257.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005171 stem=DROSOPHILA_SP_14030 line_no=113626
+Dsp14030_M00000010934 -          p450                 PF00067.28   5.6e-76  256.3   0.0   5.6e-76  256.3   0.0   1.5   2   0   0   2   2   1   1 gene=gene-G00000008415 stem=DROSOPHILA_SP_14030 line_no=188920
+Dsp14030_M00000010177 -          p450                 PF00067.28   6.3e-76  256.1   0.2   8.3e-76  255.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007838 stem=DROSOPHILA_SP_14030 line_no=178272
+Dsp14030_M00000017724 -          p450                 PF00067.28   2.6e-75  254.1   0.0   3.1e-75  253.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013706 stem=DROSOPHILA_SP_14030 line_no=298355
+Dsp14030_M00000011475 -          p450                 PF00067.28   5.5e-75  253.0   3.5   6.6e-75  252.7   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008825 stem=DROSOPHILA_SP_14030 line_no=200140
+Dsp14030_M00000005132 -          p450                 PF00067.28   8.7e-75  252.3   0.2   1.2e-74  251.9   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000003947 stem=DROSOPHILA_SP_14030 line_no=85508
+Dsp14030_M00000011476 -          p450                 PF00067.28   1.2e-74  251.9   0.7   1.3e-74  251.7   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000008826 stem=DROSOPHILA_SP_14030 line_no=200153
+Dsp14030_M00000016247 -          p450                 PF00067.28     4e-74  250.2   1.6   4.8e-74  249.9   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012562 stem=DROSOPHILA_SP_14030 line_no=273702
+Dsp14030_M00000016248 -          p450                 PF00067.28     4e-74  250.2   1.6   4.8e-74  249.9   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012563 stem=DROSOPHILA_SP_14030 line_no=273722
+Dsp14030_M00000010462 -          p450                 PF00067.28   4.1e-74  250.1   1.0   5.3e-74  249.8   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008052 stem=DROSOPHILA_SP_14030 line_no=183313
+Dsp14030_M00000004242 -          p450                 PF00067.28   5.7e-74  249.7   0.0     7e-74  249.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003251 stem=DROSOPHILA_SP_14030 line_no=69933
+Dsp14030_M00000023110 -          p450                 PF00067.28   6.8e-74  249.4   0.0   7.8e-65  219.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000017938 stem=DROSOPHILA_SP_14030 line_no=378776
+Dsp14030_M00000011426 -          p450                 PF00067.28     6e-73  246.3   0.0     7e-73  246.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008780 stem=DROSOPHILA_SP_14030 line_no=199399
+Dsp14030_M00000001647 -          p450                 PF00067.28   3.4e-72  243.8   0.0   4.1e-72  243.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001266 stem=DROSOPHILA_SP_14030 line_no=25780
+Dsp14030_M00000016188 -          p450                 PF00067.28   5.1e-72  243.2   0.1   5.8e-72  243.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012520 stem=DROSOPHILA_SP_14030 line_no=272588
+Dsp14030_M00000009490 -          p450                 PF00067.28   2.1e-71  241.2   0.0   2.4e-71  241.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007294 stem=DROSOPHILA_SP_14030 line_no=165819
+Dsp14030_M00000012813 -          p450                 PF00067.28   5.2e-71  239.9   2.8     6e-71  239.7   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000009824 stem=DROSOPHILA_SP_14030 line_no=227402
+Dsp14030_M00000011540 -          p450                 PF00067.28   1.3e-70  238.5   0.0   1.5e-70  238.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008870 stem=DROSOPHILA_SP_14030 line_no=201233
+Dsp14030_M00000022870 -          p450                 PF00067.28   1.5e-70  238.4   0.0   1.9e-70  238.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017751 stem=DROSOPHILA_SP_14030 line_no=374335
+Dsp14030_M00000013961 -          p450                 PF00067.28   1.7e-70  238.2   0.0   2.2e-70  237.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000010702 stem=DROSOPHILA_SP_14030 line_no=248529
+Dsp14030_M00000014127 -          p450                 PF00067.28   1.8e-69  234.9   0.0   2.1e-69  234.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010835 stem=DROSOPHILA_SP_14030 line_no=251301
+Dsp14030_M00000011533 -          p450                 PF00067.28   2.5e-69  234.4   0.4   3.1e-69  234.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008865 stem=DROSOPHILA_SP_14030 line_no=201162
+Dsp14030_M00000019179 -          p450                 PF00067.28   8.8e-69  232.6   0.0   1.3e-68  232.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000014805 stem=DROSOPHILA_SP_14030 line_no=322382
+Dsp14030_M00000016881 -          p450                 PF00067.28   3.2e-65  220.8   0.0   4.1e-65  220.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013064 stem=DROSOPHILA_SP_14030 line_no=284305
+Dsp14030_M00000016880 -          p450                 PF00067.28   3.9e-65  220.5   0.0     5e-65  220.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013064 stem=DROSOPHILA_SP_14030 line_no=284285
+Dsp14030_M00000022376 -          p450                 PF00067.28   5.6e-65  220.0   0.6   7.3e-65  219.6   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000017382 stem=DROSOPHILA_SP_14030 line_no=364334
+Dsp14030_M00000016882 -          p450                 PF00067.28   3.3e-64  217.5   0.0   4.2e-64  217.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013065 stem=DROSOPHILA_SP_14030 line_no=284326
+Dsp14030_M00000000167 -          p450                 PF00067.28   7.9e-63  212.9   0.0   9.8e-63  212.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000138 stem=DROSOPHILA_SP_14030 line_no=1541
+Dsp14030_M00000014395 -          p450                 PF00067.28   6.8e-61  206.5   0.0   8.7e-61  206.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011025 stem=DROSOPHILA_SP_14030 line_no=256521
+Dsp14030_M00000005096 -          p450                 PF00067.28   1.5e-59  202.1   0.7   2.4e-59  201.4   0.7   1.2   1   0   0   1   1   1   1 gene=gene-G00000003918 stem=DROSOPHILA_SP_14030 line_no=84902
+Dsp14030_M00000022869 -          p450                 PF00067.28     2e-50  172.0   0.1   2.5e-50  171.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017751 stem=DROSOPHILA_SP_14030 line_no=374322
+Dsp14030_M00000002346 -          p450                 PF00067.28   6.8e-45  153.8   0.6   8.3e-45  153.5   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000001822 stem=DROSOPHILA_SP_14030 line_no=37740
+Dsp14030_M00000019178 -          p450                 PF00067.28   1.9e-27   96.3   0.0   2.5e-27   95.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014805 stem=DROSOPHILA_SP_14030 line_no=322367
+Dsp14030_M00000008697 -          p450                 PF00067.28   1.5e-26   93.3   3.4   3.9e-18   65.6   1.6   3.0   1   1   1   2   2   2   2 gene=gene-G00000006654 stem=DROSOPHILA_SP_14030 line_no=151785
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_SP_14030.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SP_14030.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_SP_14030.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_SP_14030.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:00 2026
+# [ok]

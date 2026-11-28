@@ -1,0 +1,99 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dbasisetae_M00000007574 -          p450                 PF00067.28    4e-224  744.7   9.1    3e-114  382.4   0.9   2.0   1   1   1   2   2   2   2 gene=gene-G00000005251 stem=DROSOPHILA_BASISETAE line_no=156904
+Dbasisetae_M00000005739 -          p450                 PF00067.28  2.5e-204  679.4   2.1  1.6e-101  340.5   0.2   2.1   2   0   0   2   2   2   2 gene=gene-G00000004008 stem=DROSOPHILA_BASISETAE line_no=116112
+Dbasisetae_M00000003405 -          p450                 PF00067.28  2.6e-171  570.6   0.0   1.7e-85  287.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000002341 stem=DROSOPHILA_BASISETAE line_no=69057
+Dbasisetae_M00000007575 -          p450                 PF00067.28  4.1e-116  388.6   0.5  5.6e-116  388.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005252 stem=DROSOPHILA_BASISETAE line_no=156921
+Dbasisetae_M00000018244 -          p450                 PF00067.28  1.1e-114  383.8   0.1  1.3e-114  383.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012640 stem=DROSOPHILA_BASISETAE line_no=372931
+Dbasisetae_M00000018243 -          p450                 PF00067.28  1.7e-112  376.6   0.0    2e-112  376.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012640 stem=DROSOPHILA_BASISETAE line_no=372918
+Dbasisetae_M00000005679 -          p450                 PF00067.28  7.6e-111  371.2   0.4  9.4e-111  370.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003958 stem=DROSOPHILA_BASISETAE line_no=115103
+Dbasisetae_M00000018375 -          p450                 PF00067.28  3.2e-109  365.9   0.1    4e-109  365.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000012727 stem=DROSOPHILA_BASISETAE line_no=375892
+Dbasisetae_M00000000055 -          p450                 PF00067.28  1.8e-107  360.1   0.0  2.1e-107  359.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000040 stem=DROSOPHILA_BASISETAE line_no=820
+Dbasisetae_M00000005736 -          p450                 PF00067.28  8.2e-107  357.9   1.1  9.3e-107  357.7   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004005 stem=DROSOPHILA_BASISETAE line_no=116084
+Dbasisetae_M00000005741 -          p450                 PF00067.28    5e-106  355.3   0.4  5.8e-106  355.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004010 stem=DROSOPHILA_BASISETAE line_no=116140
+Dbasisetae_M00000018209 -          p450                 PF00067.28  1.1e-105  354.1   0.0  1.4e-105  353.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012613 stem=DROSOPHILA_BASISETAE line_no=372370
+Dbasisetae_M00000005740 -          p450                 PF00067.28  7.1e-105  351.5   0.2  8.7e-105  351.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004009 stem=DROSOPHILA_BASISETAE line_no=116129
+Dbasisetae_M00000005837 -          p450                 PF00067.28  2.7e-102  343.0   0.1  3.4e-102  342.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004083 stem=DROSOPHILA_BASISETAE line_no=117719
+Dbasisetae_M00000019027 -          p450                 PF00067.28  6.5e-101  338.5   0.1  7.5e-101  338.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013193 stem=DROSOPHILA_BASISETAE line_no=387972
+Dbasisetae_M00000016635 -          p450                 PF00067.28   1.4e-97  327.4   0.0   1.8e-97  327.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011559 stem=DROSOPHILA_BASISETAE line_no=337617
+Dbasisetae_M00000010083 -          p450                 PF00067.28   2.3e-97  326.8   0.1   2.6e-97  326.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007024 stem=DROSOPHILA_BASISETAE line_no=207096
+Dbasisetae_M00000010084 -          p450                 PF00067.28   2.3e-97  326.8   0.1   2.6e-97  326.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007024 stem=DROSOPHILA_BASISETAE line_no=207106
+Dbasisetae_M00000016637 -          p450                 PF00067.28   2.3e-97  326.7   0.0   2.9e-97  326.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011561 stem=DROSOPHILA_BASISETAE line_no=337644
+Dbasisetae_M00000005737 -          p450                 PF00067.28   2.8e-97  326.5   0.5   3.3e-97  326.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004006 stem=DROSOPHILA_BASISETAE line_no=116093
+Dbasisetae_M00000019846 -          p450                 PF00067.28   2.5e-96  323.3   1.9   2.9e-96  323.1   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000013783 stem=DROSOPHILA_BASISETAE line_no=402682
+Dbasisetae_M00000012283 -          p450                 PF00067.28   8.7e-96  321.6   1.2   1.1e-95  321.2   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008544 stem=DROSOPHILA_BASISETAE line_no=251393
+Dbasisetae_M00000015117 -          p450                 PF00067.28   1.7e-95  320.6   0.2     3e-64  217.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010551 stem=DROSOPHILA_BASISETAE line_no=306649
+Dbasisetae_M00000005738 -          p450                 PF00067.28   5.9e-95  318.8   0.2   6.8e-95  318.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004007 stem=DROSOPHILA_BASISETAE line_no=116101
+Dbasisetae_M00000014154 -          p450                 PF00067.28   3.4e-94  316.3   0.0   4.5e-94  315.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009848 stem=DROSOPHILA_BASISETAE line_no=289173
+Dbasisetae_M00000018132 -          p450                 PF00067.28   4.3e-92  309.4   0.0   8.4e-92  308.4   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000012556 stem=DROSOPHILA_BASISETAE line_no=370976
+Dbasisetae_M00000005354 -          p450                 PF00067.28   1.3e-91  307.8   0.1   1.7e-91  307.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003718 stem=DROSOPHILA_BASISETAE line_no=109822
+Dbasisetae_M00000008443 -          p450                 PF00067.28   1.5e-91  307.6   0.0   1.8e-91  307.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005810 stem=DROSOPHILA_BASISETAE line_no=177078
+Dbasisetae_M00000017152 -          p450                 PF00067.28     2e-91  307.2   0.1   2.6e-91  306.8   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011921 stem=DROSOPHILA_BASISETAE line_no=348351
+Dbasisetae_M00000007509 -          p450                 PF00067.28   1.7e-90  304.2   0.5   2.2e-90  303.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005218 stem=DROSOPHILA_BASISETAE line_no=154786
+Dbasisetae_M00000009521 -          p450                 PF00067.28   4.3e-90  302.8   0.0   5.3e-90  302.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006605 stem=DROSOPHILA_BASISETAE line_no=197285
+Dbasisetae_M00000005725 -          p450                 PF00067.28   7.6e-90  302.0   0.4   9.4e-90  301.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003994 stem=DROSOPHILA_BASISETAE line_no=115875
+Dbasisetae_M00000005724 -          p450                 PF00067.28     6e-89  299.0   0.1   7.5e-89  298.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003993 stem=DROSOPHILA_BASISETAE line_no=115843
+Dbasisetae_M00000018376 -          p450                 PF00067.28     4e-87  293.0   0.0   5.5e-87  292.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000012728 stem=DROSOPHILA_BASISETAE line_no=375912
+Dbasisetae_M00000007589 -          p450                 PF00067.28   2.5e-86  290.4   4.3   3.1e-86  290.1   4.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005265 stem=DROSOPHILA_BASISETAE line_no=157113
+Dbasisetae_M00000005062 -          p450                 PF00067.28   1.1e-85  288.2   0.0   1.4e-85  287.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003511 stem=DROSOPHILA_BASISETAE line_no=103631
+Dbasisetae_M00000002840 -          p450                 PF00067.28   1.9e-85  287.5   0.1   2.6e-85  287.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001944 stem=DROSOPHILA_BASISETAE line_no=57685
+Dbasisetae_M00000005634 -          p450                 PF00067.28   3.3e-85  286.7   3.7   3.9e-85  286.5   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003921 stem=DROSOPHILA_BASISETAE line_no=114395
+Dbasisetae_M00000005635 -          p450                 PF00067.28   3.3e-85  286.7   3.7   3.9e-85  286.5   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000003921 stem=DROSOPHILA_BASISETAE line_no=114423
+Dbasisetae_M00000005061 -          p450                 PF00067.28   3.6e-85  286.6   0.0   4.6e-85  286.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003510 stem=DROSOPHILA_BASISETAE line_no=103617
+Dbasisetae_M00000004237 -          p450                 PF00067.28   4.7e-85  286.2   0.0   5.5e-85  286.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002931 stem=DROSOPHILA_BASISETAE line_no=87386
+Dbasisetae_M00000003406 -          p450                 PF00067.28   1.6e-84  284.4   0.0   1.8e-84  284.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002341 stem=DROSOPHILA_BASISETAE line_no=69093
+Dbasisetae_M00000007904 -          p450                 PF00067.28   4.8e-84  282.8   1.0   5.9e-84  282.6   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005464 stem=DROSOPHILA_BASISETAE line_no=164903
+Dbasisetae_M00000007905 -          p450                 PF00067.28   5.4e-84  282.7   1.0   6.6e-84  282.4   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005464 stem=DROSOPHILA_BASISETAE line_no=164929
+Dbasisetae_M00000001846 -          p450                 PF00067.28   1.1e-83  281.7   0.2   1.3e-83  281.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001282 stem=DROSOPHILA_BASISETAE line_no=36825
+Dbasisetae_M00000007906 -          p450                 PF00067.28   2.9e-83  280.3   0.7   3.6e-83  280.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000005465 stem=DROSOPHILA_BASISETAE line_no=164959
+Dbasisetae_M00000002515 -          p450                 PF00067.28   3.3e-83  280.1   0.0   4.4e-83  279.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001734 stem=DROSOPHILA_BASISETAE line_no=50554
+Dbasisetae_M00000002545 -          p450                 PF00067.28     4e-83  279.8   3.3   5.5e-83  279.4   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000001756 stem=DROSOPHILA_BASISETAE line_no=51374
+Dbasisetae_M00000008611 -          p450                 PF00067.28   1.8e-82  277.7   0.0   2.4e-82  277.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005926 stem=DROSOPHILA_BASISETAE line_no=180820
+Dbasisetae_M00000005065 -          p450                 PF00067.28     3e-81  273.6   0.0   3.5e-81  273.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003513 stem=DROSOPHILA_BASISETAE line_no=103678
+Dbasisetae_M00000018025 -          p450                 PF00067.28   1.7e-80  271.1   0.0     2e-80  270.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012471 stem=DROSOPHILA_BASISETAE line_no=368924
+Dbasisetae_M00000001837 -          p450                 PF00067.28     3e-79  267.0   0.1   3.6e-79  266.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001275 stem=DROSOPHILA_BASISETAE line_no=36700
+Dbasisetae_M00000008957 -          p450                 PF00067.28   1.6e-77  261.4   0.3     2e-77  261.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006197 stem=DROSOPHILA_BASISETAE line_no=186852
+Dbasisetae_M00000017667 -          p450                 PF00067.28     2e-77  261.1   0.1   4.1e-68  230.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012229 stem=DROSOPHILA_BASISETAE line_no=361962
+Dbasisetae_M00000010814 -          p450                 PF00067.28   6.3e-77  259.4   0.0   7.5e-77  259.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007541 stem=DROSOPHILA_BASISETAE line_no=221151
+Dbasisetae_M00000001838 -          p450                 PF00067.28   1.6e-76  258.1   0.2   1.8e-76  257.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001275 stem=DROSOPHILA_BASISETAE line_no=36723
+Dbasisetae_M00000006168 -          p450                 PF00067.28   1.2e-75  255.2   0.6   1.6e-75  254.8   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000004328 stem=DROSOPHILA_BASISETAE line_no=124526
+Dbasisetae_M00000007070 -          p450                 PF00067.28   1.7e-75  254.7   0.3   2.1e-75  254.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004895 stem=DROSOPHILA_BASISETAE line_no=145693
+Dbasisetae_M00000007590 -          p450                 PF00067.28   2.1e-75  254.4   3.3   2.6e-75  254.0   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005266 stem=DROSOPHILA_BASISETAE line_no=157127
+Dbasisetae_M00000014522 -          p450                 PF00067.28   2.8e-75  253.9   0.4   4.1e-75  253.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010119 stem=DROSOPHILA_BASISETAE line_no=295646
+Dbasisetae_M00000006929 -          p450                 PF00067.28   8.9e-75  252.3   5.9     1e-74  252.1   5.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000004795 stem=DROSOPHILA_BASISETAE line_no=143264
+Dbasisetae_M00000019023 -          p450                 PF00067.28   1.4e-74  251.6   0.0   1.8e-74  251.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013189 stem=DROSOPHILA_BASISETAE line_no=387884
+Dbasisetae_M00000002059 -          p450                 PF00067.28   2.4e-74  250.9   2.3   3.8e-47  161.2   1.3   2.0   1   1   0   2   2   2   2 gene=gene-G00000001423 stem=DROSOPHILA_BASISETAE line_no=41176
+Dbasisetae_M00000008923 -          p450                 PF00067.28     1e-73  248.8   0.0   1.9e-64  218.2   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000006178 stem=DROSOPHILA_BASISETAE line_no=186010
+Dbasisetae_M00000015730 -          p450                 PF00067.28   2.2e-73  247.7   0.4   2.8e-73  247.4   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010962 stem=DROSOPHILA_BASISETAE line_no=319410
+Dbasisetae_M00000009832 -          p450                 PF00067.28   2.4e-72  244.3   0.0   3.2e-72  243.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006841 stem=DROSOPHILA_BASISETAE line_no=202366
+Dbasisetae_M00000005063 -          p450                 PF00067.28   2.4e-72  244.3   0.0   3.1e-72  243.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003512 stem=DROSOPHILA_BASISETAE line_no=103645
+Dbasisetae_M00000005064 -          p450                 PF00067.28   2.4e-72  244.3   0.0   3.1e-72  243.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003512 stem=DROSOPHILA_BASISETAE line_no=103661
+Dbasisetae_M00000002961 -          p450                 PF00067.28   2.6e-72  244.2   0.2   3.2e-72  243.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002033 stem=DROSOPHILA_BASISETAE line_no=60103
+Dbasisetae_M00000017622 -          p450                 PF00067.28   2.3e-71  241.1   0.2   2.8e-71  240.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012196 stem=DROSOPHILA_BASISETAE line_no=361163
+Dbasisetae_M00000013914 -          p450                 PF00067.28   1.3e-69  235.3   0.0   1.9e-69  234.7   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000009682 stem=DROSOPHILA_BASISETAE line_no=284690
+Dbasisetae_M00000003717 -          p450                 PF00067.28   1.4e-69  235.2   0.0   1.6e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002538 stem=DROSOPHILA_BASISETAE line_no=77563
+Dbasisetae_M00000003718 -          p450                 PF00067.28   1.4e-69  235.2   0.0   1.6e-69  235.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002539 stem=DROSOPHILA_BASISETAE line_no=77585
+Dbasisetae_M00000004376 -          p450                 PF00067.28   7.9e-67  226.1   0.0     1e-66  225.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003035 stem=DROSOPHILA_BASISETAE line_no=89740
+Dbasisetae_M00000002687 -          p450                 PF00067.28   3.7e-66  223.9   0.0   5.1e-66  223.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001839 stem=DROSOPHILA_BASISETAE line_no=54170
+Dbasisetae_M00000008363 -          p450                 PF00067.28     4e-66  223.8   0.0   4.7e-66  223.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005754 stem=DROSOPHILA_BASISETAE line_no=175416
+Dbasisetae_M00000004377 -          p450                 PF00067.28   5.5e-63  213.4   0.0     7e-63  213.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003036 stem=DROSOPHILA_BASISETAE line_no=89763
+Dbasisetae_M00000010264 -          p450                 PF00067.28   4.3e-61  207.2   0.0   5.4e-61  206.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007156 stem=DROSOPHILA_BASISETAE line_no=209896
+Dbasisetae_M00000008408 -          p450                 PF00067.28   1.4e-60  205.5   0.0   1.8e-60  205.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005788 stem=DROSOPHILA_BASISETAE line_no=176320
+Dbasisetae_M00000014060 -          p450                 PF00067.28   4.2e-57  194.0   2.5   7.8e-57  193.1   2.5   1.3   1   1   0   1   1   1   1 gene=gene-G00000009783 stem=DROSOPHILA_BASISETAE line_no=287541
+Dbasisetae_M00000012284 -          p450                 PF00067.28   5.6e-54  183.7   0.2   6.6e-54  183.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008545 stem=DROSOPHILA_BASISETAE line_no=251408
+Dbasisetae_M00000017623 -          p450                 PF00067.28   3.4e-49  168.0   0.4   4.1e-49  167.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000012196 stem=DROSOPHILA_BASISETAE line_no=361188
+Dbasisetae_M00000011068 -          p450                 PF00067.28   3.1e-48  164.8   1.0   8.7e-48  163.3   1.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000007720 stem=DROSOPHILA_BASISETAE line_no=225775
+Dbasisetae_M00000005742 -          p450                 PF00067.28   4.1e-32  111.6   2.5   5.5e-32  111.2   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004011 stem=DROSOPHILA_BASISETAE line_no=116151
+Dbasisetae_M00000005743 -          p450                 PF00067.28   2.4e-28   99.2   0.1   2.7e-28   99.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004012 stem=DROSOPHILA_BASISETAE line_no=116157
+Dbasisetae_M00000013915 -          p450                 PF00067.28   3.3e-22   79.0   0.0   5.2e-22   78.3   0.0   1.2   1   1   0   1   1   1   1 gene=gene-G00000009682 stem=DROSOPHILA_BASISETAE line_no=284709
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_BASISETAE.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_BASISETAE.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_BASISETAE.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_BASISETAE.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:30 2026
+# [ok]

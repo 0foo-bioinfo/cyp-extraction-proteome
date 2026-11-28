@@ -1,0 +1,115 @@
+#                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dbocqueti_M00000019463 -          p450                 PF00067.28  1.9e-216  719.6   0.0  2.8e-115  386.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014175 stem=DROSOPHILA_BOCQUETI line_no=342469
+Dbocqueti_M00000014113 -          p450                 PF00067.28  5.8e-210  698.2   0.2   6.1e-99  332.2   0.1   3.0   3   0   0   3   3   3   3 gene=gene-G00000010241 stem=DROSOPHILA_BOCQUETI line_no=261646
+Dbocqueti_M00000014106 -          p450                 PF00067.28  6.8e-207  688.1   3.1  4.4e-106  355.7   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000010234 stem=DROSOPHILA_BOCQUETI line_no=261571
+Dbocqueti_M00000012224 -          p450                 PF00067.28  1.9e-192  640.5   0.4   4.4e-95  319.4   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000008943 stem=DROSOPHILA_BOCQUETI line_no=221117
+Dbocqueti_M00000019434 -          p450                 PF00067.28  5.5e-119  398.2   0.0  6.3e-119  398.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014152 stem=DROSOPHILA_BOCQUETI line_no=342025
+Dbocqueti_M00000019435 -          p450                 PF00067.28  1.2e-116  390.6   0.0  1.3e-116  390.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014152 stem=DROSOPHILA_BOCQUETI line_no=342038
+Dbocqueti_M00000013307 -          p450                 PF00067.28  3.1e-116  389.2   0.4  3.7e-116  388.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009688 stem=DROSOPHILA_BOCQUETI line_no=244909
+Dbocqueti_M00000013287 -          p450                 PF00067.28  1.1e-115  387.4   0.4  1.3e-115  387.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009675 stem=DROSOPHILA_BOCQUETI line_no=244423
+Dbocqueti_M00000014109 -          p450                 PF00067.28  1.6e-112  376.9   0.3    2e-112  376.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010237 stem=DROSOPHILA_BOCQUETI line_no=261608
+Dbocqueti_M00000028159 -          p450                 PF00067.28    4e-108  362.4   0.1    5e-108  362.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000020843 stem=DROSOPHILA_BOCQUETI line_no=448757
+Dbocqueti_M00000018872 -          p450                 PF00067.28  4.4e-108  362.3   0.1  5.1e-108  362.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013759 stem=DROSOPHILA_BOCQUETI line_no=331116
+Dbocqueti_M00000012237 -          p450                 PF00067.28  3.1e-107  359.5   0.1  3.8e-107  359.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008956 stem=DROSOPHILA_BOCQUETI line_no=221371
+Dbocqueti_M00000002890 -          p450                 PF00067.28  3.6e-106  356.0   0.0  4.2e-106  355.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002010 stem=DROSOPHILA_BOCQUETI line_no=61728
+Dbocqueti_M00000014107 -          p450                 PF00067.28  4.8e-106  355.6   0.1  5.4e-106  355.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010235 stem=DROSOPHILA_BOCQUETI line_no=261588
+Dbocqueti_M00000014108 -          p450                 PF00067.28  1.5e-105  353.9   0.0  1.9e-105  353.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010236 stem=DROSOPHILA_BOCQUETI line_no=261597
+Dbocqueti_M00000007207 -          p450                 PF00067.28  1.4e-103  347.5   3.5  1.6e-103  347.3   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005179 stem=DROSOPHILA_BOCQUETI line_no=145657
+Dbocqueti_M00000014110 -          p450                 PF00067.28  1.7e-103  347.1   0.6    2e-103  347.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010238 stem=DROSOPHILA_BOCQUETI line_no=261617
+Dbocqueti_M00000014111 -          p450                 PF00067.28  7.8e-103  345.0   0.3  8.9e-103  344.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010239 stem=DROSOPHILA_BOCQUETI line_no=261626
+Dbocqueti_M00000012239 -          p450                 PF00067.28  1.1e-102  344.6   0.1  1.2e-102  344.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008958 stem=DROSOPHILA_BOCQUETI line_no=221394
+Dbocqueti_M00000019464 -          p450                 PF00067.28  1.3e-102  344.2   0.1  1.6e-102  343.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014176 stem=DROSOPHILA_BOCQUETI line_no=342501
+Dbocqueti_M00000012236 -          p450                 PF00067.28  1.1e-101  341.2   0.2  1.3e-101  340.9   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000008955 stem=DROSOPHILA_BOCQUETI line_no=221361
+Dbocqueti_M00000004900 -          p450                 PF00067.28  1.4e-101  340.9   0.0  1.6e-101  340.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003439 stem=DROSOPHILA_BOCQUETI line_no=102446
+Dbocqueti_M00000024477 -          p450                 PF00067.28  2.1e-101  340.3   0.0  2.5e-101  340.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017897 stem=DROSOPHILA_BOCQUETI line_no=419895
+Dbocqueti_M00000014112 -          p450                 PF00067.28  1.9e-100  337.1   0.2  2.3e-100  336.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010240 stem=DROSOPHILA_BOCQUETI line_no=261635
+Dbocqueti_M00000008273 -          p450                 PF00067.28  9.9e-100  334.8   0.1   4.4e-66  223.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005931 stem=DROSOPHILA_BOCQUETI line_no=166986
+Dbocqueti_M00000024476 -          p450                 PF00067.28   1.5e-99  334.2   0.0   1.8e-99  333.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017896 stem=DROSOPHILA_BOCQUETI line_no=419879
+Dbocqueti_M00000022232 -          p450                 PF00067.28   1.1e-97  328.0   0.0   1.4e-97  327.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016299 stem=DROSOPHILA_BOCQUETI line_no=376660
+Dbocqueti_M00000024474 -          p450                 PF00067.28   5.7e-97  325.7   0.0   7.6e-97  325.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017894 stem=DROSOPHILA_BOCQUETI line_no=419859
+Dbocqueti_M00000012240 -          p450                 PF00067.28   6.3e-96  322.2   0.1   7.6e-96  321.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008959 stem=DROSOPHILA_BOCQUETI line_no=221405
+Dbocqueti_M00000020548 -          p450                 PF00067.28   7.5e-95  318.7   0.1   8.9e-95  318.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015052 stem=DROSOPHILA_BOCQUETI line_no=351579
+Dbocqueti_M00000012238 -          p450                 PF00067.28   1.6e-94  317.6   0.7   7.6e-81  272.5   0.5   2.0   1   1   1   2   2   2   2 gene=gene-G00000008957 stem=DROSOPHILA_BOCQUETI line_no=221382
+Dbocqueti_M00000011906 -          p450                 PF00067.28   1.2e-93  314.7   0.1   1.5e-93  314.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008727 stem=DROSOPHILA_BOCQUETI line_no=212657
+Dbocqueti_M00000010041 -          p450                 PF00067.28   4.5e-92  309.5   0.0   5.9e-92  309.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007347 stem=DROSOPHILA_BOCQUETI line_no=189488
+Dbocqueti_M00000010127 -          p450                 PF00067.28   5.1e-92  309.3   0.0   5.8e-92  309.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007412 stem=DROSOPHILA_BOCQUETI line_no=190891
+Dbocqueti_M00000028068 -          p450                 PF00067.28   7.7e-92  308.7   0.0   9.5e-92  308.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000020786 stem=DROSOPHILA_BOCQUETI line_no=446798
+Dbocqueti_M00000025390 -          p450                 PF00067.28   1.3e-89  301.4   0.0   1.6e-89  301.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018637 stem=DROSOPHILA_BOCQUETI line_no=429197
+Dbocqueti_M00000000062 -          p450                 PF00067.28     2e-89  300.8   0.0   2.8e-89  300.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000047 stem=DROSOPHILA_BOCQUETI line_no=1159
+Dbocqueti_M00000000063 -          p450                 PF00067.28   4.1e-89  299.8   0.0   6.2e-89  299.2   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000048 stem=DROSOPHILA_BOCQUETI line_no=1179
+Dbocqueti_M00000007206 -          p450                 PF00067.28   4.5e-89  299.6   2.9   1.1e-86  291.7   2.7   2.0   1   1   1   2   2   1   1 gene=gene-G00000005178 stem=DROSOPHILA_BOCQUETI line_no=145641
+Dbocqueti_M00000013985 -          p450                 PF00067.28   4.8e-89  299.5   0.8   5.9e-89  299.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010151 stem=DROSOPHILA_BOCQUETI line_no=258654
+Dbocqueti_M00000010040 -          p450                 PF00067.28     6e-89  299.2   0.1     8e-89  298.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007346 stem=DROSOPHILA_BOCQUETI line_no=189476
+Dbocqueti_M00000006671 -          p450                 PF00067.28   3.6e-88  296.7   0.0   4.8e-88  296.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004792 stem=DROSOPHILA_BOCQUETI line_no=135056
+Dbocqueti_M00000004481 -          p450                 PF00067.28   4.4e-88  296.4   0.0   5.8e-88  296.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003141 stem=DROSOPHILA_BOCQUETI line_no=94495
+Dbocqueti_M00000027716 -          p450                 PF00067.28   1.2e-87  294.9   0.0   1.3e-87  294.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020531 stem=DROSOPHILA_BOCQUETI line_no=440123
+Dbocqueti_M00000012223 -          p450                 PF00067.28   2.8e-85  287.1   0.0   3.4e-85  286.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008942 stem=DROSOPHILA_BOCQUETI line_no=221085
+Dbocqueti_M00000013356 -          p450                 PF00067.28   3.5e-85  286.8   0.3   4.7e-85  286.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009725 stem=DROSOPHILA_BOCQUETI line_no=245768
+Dbocqueti_M00000000864 -          p450                 PF00067.28   5.2e-85  286.2   0.0   6.8e-85  285.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000593 stem=DROSOPHILA_BOCQUETI line_no=17737
+Dbocqueti_M00000015118 -          p450                 PF00067.28   1.6e-83  281.3   0.8   2.2e-83  280.9   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010917 stem=DROSOPHILA_BOCQUETI line_no=283920
+Dbocqueti_M00000001505 -          p450                 PF00067.28   4.4e-83  279.9   0.0   5.1e-83  279.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001048 stem=DROSOPHILA_BOCQUETI line_no=31343
+Dbocqueti_M00000002216 -          p450                 PF00067.28   2.4e-82  277.5   4.7   2.8e-82  277.2   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000001520 stem=DROSOPHILA_BOCQUETI line_no=47283
+Dbocqueti_M00000001504 -          p450                 PF00067.28   4.7e-82  276.5   0.1   5.7e-82  276.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001047 stem=DROSOPHILA_BOCQUETI line_no=31317
+Dbocqueti_M00000012779 -          p450                 PF00067.28   4.1e-81  273.4   1.4   4.8e-81  273.2   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000009353 stem=DROSOPHILA_BOCQUETI line_no=231332
+Dbocqueti_M00000015699 -          p450                 PF00067.28   1.9e-80  271.2   0.6   2.4e-80  270.9   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011320 stem=DROSOPHILA_BOCQUETI line_no=295858
+Dbocqueti_M00000024269 -          p450                 PF00067.28   1.2e-79  268.5   0.6   1.4e-79  268.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000017763 stem=DROSOPHILA_BOCQUETI line_no=415328
+Dbocqueti_M00000015433 -          p450                 PF00067.28   4.6e-79  266.6   0.1   5.8e-79  266.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011148 stem=DROSOPHILA_BOCQUETI line_no=289787
+Dbocqueti_M00000013200 -          p450                 PF00067.28   3.3e-78  263.8   4.1   4.3e-78  263.4   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009613 stem=DROSOPHILA_BOCQUETI line_no=242231
+Dbocqueti_M00000007212 -          p450                 PF00067.28   6.8e-78  262.8   0.4     9e-78  262.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005184 stem=DROSOPHILA_BOCQUETI line_no=145758
+Dbocqueti_M00000025389 -          p450                 PF00067.28   7.1e-78  262.7   0.1   8.9e-78  262.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000018636 stem=DROSOPHILA_BOCQUETI line_no=429185
+Dbocqueti_M00000002756 -          p450                 PF00067.28   1.3e-77  261.9   0.0   1.4e-77  261.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001908 stem=DROSOPHILA_BOCQUETI line_no=58821
+Dbocqueti_M00000004935 -          p450                 PF00067.28   1.7e-77  261.4   0.0   2.2e-77  261.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003468 stem=DROSOPHILA_BOCQUETI line_no=103003
+Dbocqueti_M00000004072 -          p450                 PF00067.28   2.2e-77  261.1   0.0   2.6e-77  260.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002859 stem=DROSOPHILA_BOCQUETI line_no=84959
+Dbocqueti_M00000013201 -          p450                 PF00067.28     3e-77  260.6   1.8   3.8e-77  260.3   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000009614 stem=DROSOPHILA_BOCQUETI line_no=242248
+Dbocqueti_M00000012960 -          p450                 PF00067.28   4.8e-77  260.0   0.0     6e-77  259.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009466 stem=DROSOPHILA_BOCQUETI line_no=235335
+Dbocqueti_M00000013642 -          p450                 PF00067.28   6.7e-77  259.5   2.5   8.1e-77  259.2   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009930 stem=DROSOPHILA_BOCQUETI line_no=251123
+Dbocqueti_M00000022046 -          p450                 PF00067.28   9.7e-77  259.0   0.0   1.3e-76  258.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016178 stem=DROSOPHILA_BOCQUETI line_no=372326
+Dbocqueti_M00000007211 -          p450                 PF00067.28   1.5e-76  258.4   0.4   1.8e-76  258.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005183 stem=DROSOPHILA_BOCQUETI line_no=145735
+Dbocqueti_M00000002557 -          p450                 PF00067.28   1.7e-76  258.1   0.1   2.2e-76  257.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001772 stem=DROSOPHILA_BOCQUETI line_no=53691
+Dbocqueti_M00000018871 -          p450                 PF00067.28   4.6e-76  256.7   0.0   3.6e-55  187.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013758 stem=DROSOPHILA_BOCQUETI line_no=331103
+Dbocqueti_M00000013988 -          p450                 PF00067.28   5.8e-76  256.4   1.0   6.6e-76  256.2   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010154 stem=DROSOPHILA_BOCQUETI line_no=258743
+Dbocqueti_M00000011792 -          p450                 PF00067.28   6.5e-74  249.7   0.0   8.9e-74  249.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008651 stem=DROSOPHILA_BOCQUETI line_no=210002
+Dbocqueti_M00000004071 -          p450                 PF00067.28   6.8e-74  249.6   0.5   8.9e-74  249.2   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000002858 stem=DROSOPHILA_BOCQUETI line_no=84939
+Dbocqueti_M00000018450 -          p450                 PF00067.28   1.1e-73  248.9   0.1   1.5e-73  248.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013460 stem=DROSOPHILA_BOCQUETI line_no=322903
+Dbocqueti_M00000018451 -          p450                 PF00067.28   1.1e-73  248.9   0.1   1.5e-73  248.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013460 stem=DROSOPHILA_BOCQUETI line_no=322919
+Dbocqueti_M00000018452 -          p450                 PF00067.28   1.1e-73  248.9   0.1   1.5e-73  248.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013460 stem=DROSOPHILA_BOCQUETI line_no=322935
+Dbocqueti_M00000018453 -          p450                 PF00067.28   1.1e-73  248.9   0.1   1.5e-73  248.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013460 stem=DROSOPHILA_BOCQUETI line_no=322948
+Dbocqueti_M00000001428 -          p450                 PF00067.28   4.4e-73  246.9   0.0   5.3e-73  246.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000994 stem=DROSOPHILA_BOCQUETI line_no=29843
+Dbocqueti_M00000000833 -          p450                 PF00067.28   1.6e-72  245.0   0.0   1.8e-72  244.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000577 stem=DROSOPHILA_BOCQUETI line_no=16981
+Dbocqueti_M00000013242 -          p450                 PF00067.28   2.1e-72  244.6   0.0   2.6e-72  244.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009650 stem=DROSOPHILA_BOCQUETI line_no=242935
+Dbocqueti_M00000019181 -          p450                 PF00067.28   9.7e-72  242.5   0.0   1.3e-71  242.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013966 stem=DROSOPHILA_BOCQUETI line_no=337354
+Dbocqueti_M00000024472 -          p450                 PF00067.28   1.3e-71  242.0   0.0   2.4e-50  171.9   0.0   2.1   1   1   1   2   2   2   2 gene=gene-G00000017892 stem=DROSOPHILA_BOCQUETI line_no=419831
+Dbocqueti_M00000025388 -          p450                 PF00067.28   1.9e-71  241.5   0.0   2.4e-71  241.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018635 stem=DROSOPHILA_BOCQUETI line_no=429176
+Dbocqueti_M00000022720 -          p450                 PF00067.28   5.9e-71  239.9   0.0   7.5e-71  239.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016667 stem=DROSOPHILA_BOCQUETI line_no=385306
+Dbocqueti_M00000014105 -          p450                 PF00067.28   6.4e-71  239.8   0.3   1.2e-70  238.9   0.2   1.4   1   1   1   2   2   1   1 gene=gene-G00000010233 stem=DROSOPHILA_BOCQUETI line_no=261563
+Dbocqueti_M00000027277 -          p450                 PF00067.28   1.1e-67  229.1   0.0   1.3e-67  228.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020173 stem=DROSOPHILA_BOCQUETI line_no=436378
+Dbocqueti_M00000006950 -          p450                 PF00067.28   1.5e-65  222.1   0.0   1.9e-65  221.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004990 stem=DROSOPHILA_BOCQUETI line_no=140630
+Dbocqueti_M00000006504 -          p450                 PF00067.28   2.3e-64  218.1   0.0   3.5e-34  118.6   0.6   2.0   1   1   1   2   2   2   2 gene=gene-G00000004677 stem=DROSOPHILA_BOCQUETI line_no=131742
+Dbocqueti_M00000013987 -          p450                 PF00067.28   4.7e-64  217.1   0.3   1.7e-53  182.3   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000010153 stem=DROSOPHILA_BOCQUETI line_no=258713
+Dbocqueti_M00000013986 -          p450                 PF00067.28   6.7e-64  216.6   1.0   7.9e-54  183.4   0.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000010152 stem=DROSOPHILA_BOCQUETI line_no=258683
+Dbocqueti_M00000003914 -          p450                 PF00067.28     3e-63  214.5   0.0   7.2e-63  213.2   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000002740 stem=DROSOPHILA_BOCQUETI line_no=82129
+Dbocqueti_M00000027715 -          p450                 PF00067.28   6.7e-63  213.3   0.5   9.4e-63  212.9   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000020530 stem=DROSOPHILA_BOCQUETI line_no=440097
+Dbocqueti_M00000014960 -          p450                 PF00067.28   1.3e-60  205.8   0.0   1.6e-60  205.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010808 stem=DROSOPHILA_BOCQUETI line_no=280169
+Dbocqueti_M00000024195 -          p450                 PF00067.28   4.3e-60  204.1   0.0   5.7e-60  203.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017709 stem=DROSOPHILA_BOCQUETI line_no=414095
+Dbocqueti_M00000006949 -          p450                 PF00067.28   5.8e-60  203.6   0.0   7.7e-60  203.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004989 stem=DROSOPHILA_BOCQUETI line_no=140607
+Dbocqueti_M00000018874 -          p450                 PF00067.28   9.7e-59  199.6   0.0   4.9e-58  197.3   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000013761 stem=DROSOPHILA_BOCQUETI line_no=331161
+Dbocqueti_M00000003913 -          p450                 PF00067.28   1.4e-52  179.4   0.0   3.3e-52  178.1   0.0   1.6   1   1   0   1   1   1   1 gene=gene-G00000002740 stem=DROSOPHILA_BOCQUETI line_no=82101
+Dbocqueti_M00000001426 -          p450                 PF00067.28   1.6e-52  179.1   0.2   1.8e-52  179.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000992 stem=DROSOPHILA_BOCQUETI line_no=29816
+Dbocqueti_M00000007046 -          p450                 PF00067.28   1.5e-50  172.6   1.2     7e-50  170.4   1.2   1.8   1   1   0   1   1   1   1 gene=gene-G00000005059 stem=DROSOPHILA_BOCQUETI line_no=142634
+Dbocqueti_M00000022233 -          p450                 PF00067.28   5.7e-48  164.1   0.0   6.9e-48  163.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016300 stem=DROSOPHILA_BOCQUETI line_no=376676
+Dbocqueti_M00000024194 -          p450                 PF00067.28   5.1e-25   88.4   0.0   6.7e-25   88.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017709 stem=DROSOPHILA_BOCQUETI line_no=414076
+Dbocqueti_M00000024193 -          p450                 PF00067.28   7.7e-20   71.4   0.0   9.5e-20   71.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017709 stem=DROSOPHILA_BOCQUETI line_no=414063
+Dbocqueti_M00000013641 -          p450                 PF00067.28   6.1e-18   65.1   0.1   1.2e-17   64.1   0.1   1.4   1   1   1   2   2   1   1 gene=gene-G00000009929 stem=DROSOPHILA_BOCQUETI line_no=251105
+Dbocqueti_M00000001427 -          p450                 PF00067.28     2e-08   33.8   0.0   2.4e-08   33.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000993 stem=DROSOPHILA_BOCQUETI line_no=29831
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_BOCQUETI.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_BOCQUETI.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_BOCQUETI.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_BOCQUETI.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:59 2026
+# [ok]

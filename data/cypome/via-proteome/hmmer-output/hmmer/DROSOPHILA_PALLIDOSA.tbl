@@ -1,0 +1,137 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dpallidosa_M00000024335 -          p450                 PF00067.28  9.6e-193  641.5   0.2   4.9e-96  322.7   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000016038 stem=DROSOPHILA_PALLIDOSA line_no=441805
+Dpallidosa_M00000009060 -          p450                 PF00067.28    3e-146  488.2   5.7     3e-76  257.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000006015 stem=DROSOPHILA_PALLIDOSA line_no=164973
+Dpallidosa_M00000019393 -          p450                 PF00067.28  1.5e-120  403.5   0.0  1.7e-120  403.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012877 stem=DROSOPHILA_PALLIDOSA line_no=347252
+Dpallidosa_M00000019394 -          p450                 PF00067.28  8.6e-120  401.0   0.0  9.8e-120  400.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012877 stem=DROSOPHILA_PALLIDOSA line_no=347265
+Dpallidosa_M00000012219 -          p450                 PF00067.28    1e-115  387.6   0.1  1.2e-115  387.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008188 stem=DROSOPHILA_PALLIDOSA line_no=217246
+Dpallidosa_M00000022712 -          p450                 PF00067.28  5.6e-114  381.8   0.6  7.3e-114  381.5   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000014963 stem=DROSOPHILA_PALLIDOSA line_no=409114
+Dpallidosa_M00000015756 -          p450                 PF00067.28  1.8e-111  373.6   0.1  2.2e-111  373.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010476 stem=DROSOPHILA_PALLIDOSA line_no=283865
+Dpallidosa_M00000023635 -          p450                 PF00067.28  4.8e-111  372.2   0.1  5.6e-111  372.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015552 stem=DROSOPHILA_PALLIDOSA line_no=429035
+Dpallidosa_M00000023636 -          p450                 PF00067.28  1.1e-109  367.6   0.2  1.3e-109  367.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015553 stem=DROSOPHILA_PALLIDOSA line_no=429044
+Dpallidosa_M00000023634 -          p450                 PF00067.28  4.7e-108  362.3   0.7  5.8e-108  362.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015551 stem=DROSOPHILA_PALLIDOSA line_no=429024
+Dpallidosa_M00000027827 -          p450                 PF00067.28  1.5e-107  360.6   0.2  1.8e-107  360.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000018326 stem=DROSOPHILA_PALLIDOSA line_no=504491
+Dpallidosa_M00000018155 -          p450                 PF00067.28  2.2e-106  356.8   0.1  2.7e-106  356.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012080 stem=DROSOPHILA_PALLIDOSA line_no=324112
+Dpallidosa_M00000018700 -          p450                 PF00067.28  2.4e-106  356.7   0.0  2.7e-106  356.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012451 stem=DROSOPHILA_PALLIDOSA line_no=333895
+Dpallidosa_M00000015763 -          p450                 PF00067.28  6.5e-105  352.0   0.1  7.4e-105  351.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010481 stem=DROSOPHILA_PALLIDOSA line_no=283929
+Dpallidosa_M00000015406 -          p450                 PF00067.28  3.2e-104  349.7   0.0  3.9e-104  349.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010261 stem=DROSOPHILA_PALLIDOSA line_no=277406
+Dpallidosa_M00000015759 -          p450                 PF00067.28  3.5e-104  349.5   0.1    4e-104  349.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010479 stem=DROSOPHILA_PALLIDOSA line_no=283898
+Dpallidosa_M00000015757 -          p450                 PF00067.28  4.8e-104  349.1   0.3  5.5e-104  348.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010477 stem=DROSOPHILA_PALLIDOSA line_no=283876
+Dpallidosa_M00000015761 -          p450                 PF00067.28  7.6e-104  348.4   1.5   3.3e-75  254.0   0.3   2.1   1   1   1   2   2   2   2 gene=gene-G00000010480 stem=DROSOPHILA_PALLIDOSA line_no=283913
+Dpallidosa_M00000015758 -          p450                 PF00067.28  3.2e-102  343.1   0.4  4.3e-102  342.7   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000010478 stem=DROSOPHILA_PALLIDOSA line_no=283887
+Dpallidosa_M00000015762 -          p450                 PF00067.28  7.5e-102  341.9   0.5  8.5e-102  341.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010480 stem=DROSOPHILA_PALLIDOSA line_no=283922
+Dpallidosa_M00000015764 -          p450                 PF00067.28  1.9e-101  340.5   0.0  2.1e-101  340.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010482 stem=DROSOPHILA_PALLIDOSA line_no=283940
+Dpallidosa_M00000012220 -          p450                 PF00067.28  1.3e-100  337.8   0.0  1.6e-100  337.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008189 stem=DROSOPHILA_PALLIDOSA line_no=217266
+Dpallidosa_M00000012218 -          p450                 PF00067.28  2.4e-100  336.9   0.2  2.9e-100  336.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008187 stem=DROSOPHILA_PALLIDOSA line_no=217229
+Dpallidosa_M00000009312 -          p450                 PF00067.28     7e-99  332.1   0.2   9.2e-99  331.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006167 stem=DROSOPHILA_PALLIDOSA line_no=170963
+Dpallidosa_M00000000127 -          p450                 PF00067.28   7.2e-99  332.0   2.4   8.8e-99  331.8   2.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000083 stem=DROSOPHILA_PALLIDOSA line_no=2333
+Dpallidosa_M00000014979 -          p450                 PF00067.28   4.5e-98  329.4   0.1   5.7e-98  329.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009978 stem=DROSOPHILA_PALLIDOSA line_no=270099
+Dpallidosa_M00000015765 -          p450                 PF00067.28   4.8e-96  322.7   0.0   5.7e-96  322.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010483 stem=DROSOPHILA_PALLIDOSA line_no=283951
+Dpallidosa_M00000024333 -          p450                 PF00067.28   2.4e-94  317.1   0.1     3e-94  316.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016036 stem=DROSOPHILA_PALLIDOSA line_no=441750
+Dpallidosa_M00000000804 -          p450                 PF00067.28   1.4e-93  314.6   0.0   1.5e-93  314.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000588 stem=DROSOPHILA_PALLIDOSA line_no=13167
+Dpallidosa_M00000023147 -          p450                 PF00067.28     2e-93  314.1   0.1   2.3e-93  313.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015250 stem=DROSOPHILA_PALLIDOSA line_no=417578
+Dpallidosa_M00000013364 -          p450                 PF00067.28   2.7e-93  313.6   0.0   3.3e-93  313.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008912 stem=DROSOPHILA_PALLIDOSA line_no=240211
+Dpallidosa_M00000016836 -          p450                 PF00067.28   6.7e-92  309.1   0.0   8.2e-92  308.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011217 stem=DROSOPHILA_PALLIDOSA line_no=300283
+Dpallidosa_M00000000126 -          p450                 PF00067.28   9.5e-92  308.6   2.5   1.2e-91  308.2   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000000082 stem=DROSOPHILA_PALLIDOSA line_no=2313
+Dpallidosa_M00000013342 -          p450                 PF00067.28   2.2e-90  304.1   0.1   2.7e-90  303.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008895 stem=DROSOPHILA_PALLIDOSA line_no=239908
+Dpallidosa_M00000020828 -          p450                 PF00067.28   4.5e-90  303.0   0.3     6e-90  302.6   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000013804 stem=DROSOPHILA_PALLIDOSA line_no=373336
+Dpallidosa_M00000023969 -          p450                 PF00067.28   6.3e-90  302.6   0.0   8.6e-90  302.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015788 stem=DROSOPHILA_PALLIDOSA line_no=434876
+Dpallidosa_M00000011832 -          p450                 PF00067.28   3.6e-88  296.8   0.1   4.8e-88  296.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007938 stem=DROSOPHILA_PALLIDOSA line_no=211260
+Dpallidosa_M00000009058 -          p450                 PF00067.28   1.2e-87  295.0   0.4   1.4e-87  294.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000006013 stem=DROSOPHILA_PALLIDOSA line_no=164915
+Dpallidosa_M00000020830 -          p450                 PF00067.28   5.5e-87  292.9   0.1   7.9e-87  292.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013805 stem=DROSOPHILA_PALLIDOSA line_no=373352
+Dpallidosa_M00000017971 -          p450                 PF00067.28   3.5e-86  290.2   0.0   4.3e-86  289.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011945 stem=DROSOPHILA_PALLIDOSA line_no=321274
+Dpallidosa_M00000007368 -          p450                 PF00067.28   4.4e-85  286.6   0.0   5.7e-85  286.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004888 stem=DROSOPHILA_PALLIDOSA line_no=130874
+Dpallidosa_M00000022777 -          p450                 PF00067.28   5.8e-85  286.2   3.6   7.1e-85  285.9   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000015012 stem=DROSOPHILA_PALLIDOSA line_no=409816
+Dpallidosa_M00000009057 -          p450                 PF00067.28   4.9e-84  283.1   0.2     6e-84  282.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000006012 stem=DROSOPHILA_PALLIDOSA line_no=164886
+Dpallidosa_M00000023970 -          p450                 PF00067.28   8.8e-83  279.0   0.0   1.1e-82  278.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015789 stem=DROSOPHILA_PALLIDOSA line_no=434896
+Dpallidosa_M00000019269 -          p450                 PF00067.28   2.6e-82  277.4   1.0   3.5e-82  277.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012819 stem=DROSOPHILA_PALLIDOSA line_no=344540
+Dpallidosa_M00000024334 -          p450                 PF00067.28   2.8e-82  277.3   0.0   3.4e-82  277.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016037 stem=DROSOPHILA_PALLIDOSA line_no=441773
+Dpallidosa_M00000027828 -          p450                 PF00067.28   3.7e-82  276.9   0.0     8e-59  200.0   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000018327 stem=DROSOPHILA_PALLIDOSA line_no=504511
+Dpallidosa_M00000017718 -          p450                 PF00067.28   9.7e-82  275.6   0.0   1.1e-81  275.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011774 stem=DROSOPHILA_PALLIDOSA line_no=316667
+Dpallidosa_M00000000134 -          p450                 PF00067.28   7.6e-81  272.6   0.1   9.2e-81  272.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000088 stem=DROSOPHILA_PALLIDOSA line_no=2454
+Dpallidosa_M00000004343 -          p450                 PF00067.28   9.9e-81  272.2   5.4   1.2e-80  272.0   5.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002907 stem=DROSOPHILA_PALLIDOSA line_no=76328
+Dpallidosa_M00000004342 -          p450                 PF00067.28   7.6e-80  269.3   5.4   9.1e-80  269.1   5.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002906 stem=DROSOPHILA_PALLIDOSA line_no=76311
+Dpallidosa_M00000017310 -          p450                 PF00067.28   1.1e-79  268.8   0.1   1.3e-79  268.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011555 stem=DROSOPHILA_PALLIDOSA line_no=307657
+Dpallidosa_M00000024824 -          p450                 PF00067.28   2.3e-79  267.8   0.0   2.5e-79  267.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016331 stem=DROSOPHILA_PALLIDOSA line_no=452319
+Dpallidosa_M00000002802 -          p450                 PF00067.28   1.9e-78  264.7   0.0   2.7e-78  264.2   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001881 stem=DROSOPHILA_PALLIDOSA line_no=49783
+Dpallidosa_M00000000135 -          p450                 PF00067.28   4.8e-78  263.4   0.3   5.8e-78  263.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000089 stem=DROSOPHILA_PALLIDOSA line_no=2477
+Dpallidosa_M00000021050 -          p450                 PF00067.28   6.1e-78  263.0   0.0   1.2e-70  239.0   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000013937 stem=DROSOPHILA_PALLIDOSA line_no=377610
+Dpallidosa_M00000009059 -          p450                 PF00067.28   1.8e-77  261.5   0.8   2.2e-77  261.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000006014 stem=DROSOPHILA_PALLIDOSA line_no=164944
+Dpallidosa_M00000000976 -          p450                 PF00067.28   1.9e-77  261.4   1.3     2e-77  261.3   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000712 stem=DROSOPHILA_PALLIDOSA line_no=16386
+Dpallidosa_M00000000803 -          p450                 PF00067.28   7.6e-77  259.4   0.0   8.5e-77  259.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000588 stem=DROSOPHILA_PALLIDOSA line_no=13151
+Dpallidosa_M00000016115 -          p450                 PF00067.28   2.9e-76  257.5   0.0   3.6e-76  257.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010710 stem=DROSOPHILA_PALLIDOSA line_no=289422
+Dpallidosa_M00000005005 -          p450                 PF00067.28   1.2e-75  255.5   0.0   1.5e-75  255.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003291 stem=DROSOPHILA_PALLIDOSA line_no=89852
+Dpallidosa_M00000013034 -          p450                 PF00067.28     2e-75  254.8   0.0   2.9e-75  254.2   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000008723 stem=DROSOPHILA_PALLIDOSA line_no=229653
+Dpallidosa_M00000013035 -          p450                 PF00067.28     2e-75  254.8   0.0   2.9e-75  254.2   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000008723 stem=DROSOPHILA_PALLIDOSA line_no=229699
+Dpallidosa_M00000013036 -          p450                 PF00067.28     2e-75  254.8   0.0   2.9e-75  254.2   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000008723 stem=DROSOPHILA_PALLIDOSA line_no=229745
+Dpallidosa_M00000024825 -          p450                 PF00067.28   2.1e-75  254.7   0.0   2.4e-75  254.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016331 stem=DROSOPHILA_PALLIDOSA line_no=452335
+Dpallidosa_M00000026780 -          p450                 PF00067.28   5.1e-75  253.4   0.1   5.7e-75  253.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017607 stem=DROSOPHILA_PALLIDOSA line_no=486682
+Dpallidosa_M00000001039 -          p450                 PF00067.28   5.6e-75  253.3   0.0   7.1e-75  252.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000753 stem=DROSOPHILA_PALLIDOSA line_no=17457
+Dpallidosa_M00000004344 -          p450                 PF00067.28   6.3e-75  253.1   3.4   7.7e-75  252.8   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002908 stem=DROSOPHILA_PALLIDOSA line_no=76345
+Dpallidosa_M00000020831 -          p450                 PF00067.28   6.9e-75  253.0   1.5   8.1e-46  157.1   0.2   2.1   1   1   1   2   2   2   2 gene=gene-G00000013806 stem=DROSOPHILA_PALLIDOSA line_no=373362
+Dpallidosa_M00000020459 -          p450                 PF00067.28   9.2e-75  252.6   0.0   1.3e-74  252.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000013568 stem=DROSOPHILA_PALLIDOSA line_no=366291
+Dpallidosa_M00000020460 -          p450                 PF00067.28   9.2e-75  252.6   0.0   1.3e-74  252.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000013568 stem=DROSOPHILA_PALLIDOSA line_no=366304
+Dpallidosa_M00000020461 -          p450                 PF00067.28   9.2e-75  252.6   0.0   1.3e-74  252.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000013568 stem=DROSOPHILA_PALLIDOSA line_no=366320
+Dpallidosa_M00000024884 -          p450                 PF00067.28   5.2e-74  250.1   0.1   6.7e-74  249.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016363 stem=DROSOPHILA_PALLIDOSA line_no=453637
+Dpallidosa_M00000015134 -          p450                 PF00067.28   5.6e-74  250.0   0.0   6.2e-74  249.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010088 stem=DROSOPHILA_PALLIDOSA line_no=272424
+Dpallidosa_M00000015133 -          p450                 PF00067.28     7e-74  249.7   0.0   7.9e-74  249.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010088 stem=DROSOPHILA_PALLIDOSA line_no=272396
+Dpallidosa_M00000024883 -          p450                 PF00067.28   8.7e-74  249.4   0.2   1.2e-73  248.9   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000016362 stem=DROSOPHILA_PALLIDOSA line_no=453620
+Dpallidosa_M00000005830 -          p450                 PF00067.28   1.6e-73  248.5   0.1   1.9e-73  248.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003848 stem=DROSOPHILA_PALLIDOSA line_no=104653
+Dpallidosa_M00000005829 -          p450                 PF00067.28   2.4e-73  247.9   0.1   2.9e-73  247.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000003847 stem=DROSOPHILA_PALLIDOSA line_no=104636
+Dpallidosa_M00000024456 -          p450                 PF00067.28   6.9e-73  246.4   0.0   8.3e-73  246.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016125 stem=DROSOPHILA_PALLIDOSA line_no=444211
+Dpallidosa_M00000024457 -          p450                 PF00067.28   6.9e-73  246.4   0.0   8.3e-73  246.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016125 stem=DROSOPHILA_PALLIDOSA line_no=444233
+Dpallidosa_M00000009494 -          p450                 PF00067.28   1.3e-72  245.4   0.0   1.7e-72  245.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006305 stem=DROSOPHILA_PALLIDOSA line_no=173238
+Dpallidosa_M00000017011 -          p450                 PF00067.28     1e-71  242.5   0.2   4.8e-67  227.1   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000011343 stem=DROSOPHILA_PALLIDOSA line_no=302775
+Dpallidosa_M00000013853 -          p450                 PF00067.28   4.3e-71  240.5   0.0   5.2e-71  240.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009272 stem=DROSOPHILA_PALLIDOSA line_no=247690
+Dpallidosa_M00000015755 -          p450                 PF00067.28   3.8e-70  237.4   0.3   4.9e-70  237.0   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000010475 stem=DROSOPHILA_PALLIDOSA line_no=283857
+Dpallidosa_M00000015151 -          p450                 PF00067.28   6.8e-70  236.5   0.2   8.6e-70  236.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010100 stem=DROSOPHILA_PALLIDOSA line_no=272706
+Dpallidosa_M00000007365 -          p450                 PF00067.28   3.2e-69  234.3   0.0   4.1e-69  233.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004885 stem=DROSOPHILA_PALLIDOSA line_no=130845
+Dpallidosa_M00000015135 -          p450                 PF00067.28   3.9e-68  230.7   0.0   4.6e-68  230.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010088 stem=DROSOPHILA_PALLIDOSA line_no=272449
+Dpallidosa_M00000015128 -          p450                 PF00067.28   1.8e-66  225.2   0.0   8.5e-66  223.0   0.0   1.7   1   1   0   1   1   1   1 gene=gene-G00000010086 stem=DROSOPHILA_PALLIDOSA line_no=272277
+Dpallidosa_M00000015150 -          p450                 PF00067.28   2.7e-66  224.7   0.2   3.7e-66  224.2   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000010099 stem=DROSOPHILA_PALLIDOSA line_no=272671
+Dpallidosa_M00000015140 -          p450                 PF00067.28   2.9e-64  218.0   0.1   1.7e-52  179.2   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000010091 stem=DROSOPHILA_PALLIDOSA line_no=272549
+Dpallidosa_M00000015139 -          p450                 PF00067.28   8.7e-64  216.4   1.0     1e-63  216.2   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010091 stem=DROSOPHILA_PALLIDOSA line_no=272527
+Dpallidosa_M00000011833 -          p450                 PF00067.28   1.8e-63  215.4   0.0   5.5e-40  137.9   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000007939 stem=DROSOPHILA_PALLIDOSA line_no=211271
+Dpallidosa_M00000006976 -          p450                 PF00067.28   2.3e-62  211.7   0.1   4.5e-61  207.4   0.1   2.1   1   1   0   1   1   1   1 gene=gene-G00000004581 stem=DROSOPHILA_PALLIDOSA line_no=125876
+Dpallidosa_M00000015129 -          p450                 PF00067.28   8.4e-61  206.5   0.6   9.9e-61  206.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010087 stem=DROSOPHILA_PALLIDOSA line_no=272304
+Dpallidosa_M00000012158 -          p450                 PF00067.28   1.3e-60  205.9   0.0   1.6e-60  205.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008154 stem=DROSOPHILA_PALLIDOSA line_no=216183
+Dpallidosa_M00000012159 -          p450                 PF00067.28   1.3e-60  205.9   0.0   1.6e-60  205.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008154 stem=DROSOPHILA_PALLIDOSA line_no=216208
+Dpallidosa_M00000000553 -          p450                 PF00067.28   1.7e-60  205.5   0.1   2.2e-60  205.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000385 stem=DROSOPHILA_PALLIDOSA line_no=10239
+Dpallidosa_M00000017496 -          p450                 PF00067.28   1.3e-58  199.3   0.0   1.7e-58  198.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011677 stem=DROSOPHILA_PALLIDOSA line_no=311624
+Dpallidosa_M00000021821 -          p450                 PF00067.28   4.6e-58  197.5   0.4   5.7e-58  197.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014396 stem=DROSOPHILA_PALLIDOSA line_no=392700
+Dpallidosa_M00000015131 -          p450                 PF00067.28   1.6e-57  195.7   0.0   1.7e-57  195.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010088 stem=DROSOPHILA_PALLIDOSA line_no=272346
+Dpallidosa_M00000015132 -          p450                 PF00067.28   1.6e-57  195.7   0.0   1.7e-57  195.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010088 stem=DROSOPHILA_PALLIDOSA line_no=272371
+Dpallidosa_M00000016114 -          p450                 PF00067.28   2.9e-53  181.7   0.3   3.6e-53  181.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010710 stem=DROSOPHILA_PALLIDOSA line_no=289409
+Dpallidosa_M00000011129 -          p450                 PF00067.28   1.5e-52  179.3   0.1   2.3e-52  178.7   0.1   1.4   1   1   0   1   1   1   1 gene=gene-G00000007455 stem=DROSOPHILA_PALLIDOSA line_no=200321
+Dpallidosa_M00000009313 -          p450                 PF00067.28   2.5e-52  178.6   0.3   2.9e-52  178.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006168 stem=DROSOPHILA_PALLIDOSA line_no=170983
+Dpallidosa_M00000011128 -          p450                 PF00067.28   6.7e-52  177.2   0.2   1.2e-51  176.4   0.2   1.5   1   1   0   1   1   1   1 gene=gene-G00000007455 stem=DROSOPHILA_PALLIDOSA line_no=200299
+Dpallidosa_M00000015130 -          p450                 PF00067.28   6.7e-52  177.2   0.0   8.4e-52  176.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010087 stem=DROSOPHILA_PALLIDOSA line_no=272326
+Dpallidosa_M00000009761 -          p450                 PF00067.28   1.1e-50  173.1   0.0   1.1e-49  169.9   0.0   1.9   1   1   0   1   1   1   1 gene=gene-G00000006484 stem=DROSOPHILA_PALLIDOSA line_no=177939
+Dpallidosa_M00000009631 -          p450                 PF00067.28   1.2e-49  169.8   1.2   1.5e-49  169.4   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006404 stem=DROSOPHILA_PALLIDOSA line_no=175786
+Dpallidosa_M00000015137 -          p450                 PF00067.28   4.7e-49  167.8   0.0   5.5e-49  167.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010089 stem=DROSOPHILA_PALLIDOSA line_no=272500
+Dpallidosa_M00000005001 -          p450                 PF00067.28   1.8e-46  159.3   0.0   2.2e-46  159.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003288 stem=DROSOPHILA_PALLIDOSA line_no=89791
+Dpallidosa_M00000005002 -          p450                 PF00067.28   7.6e-46  157.2   0.0   9.5e-46  156.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003288 stem=DROSOPHILA_PALLIDOSA line_no=89808
+Dpallidosa_M00000015136 -          p450                 PF00067.28   3.5e-41  141.9   0.0   3.9e-41  141.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010088 stem=DROSOPHILA_PALLIDOSA line_no=272474
+Dpallidosa_M00000024882 -          p450                 PF00067.28   2.9e-40  138.8   0.0     4e-40  138.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000016361 stem=DROSOPHILA_PALLIDOSA line_no=453599
+Dpallidosa_M00000007367 -          p450                 PF00067.28   8.6e-35  120.8   0.9     1e-34  120.6   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000004887 stem=DROSOPHILA_PALLIDOSA line_no=130865
+Dpallidosa_M00000007366 -          p450                 PF00067.28   8.7e-32  110.9   0.0   1.1e-31  110.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004886 stem=DROSOPHILA_PALLIDOSA line_no=130859
+Dpallidosa_M00000014879 -          p450                 PF00067.28   4.7e-30  105.2   0.0   5.8e-30  104.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009919 stem=DROSOPHILA_PALLIDOSA line_no=268191
+Dpallidosa_M00000014878 -          p450                 PF00067.28   4.8e-30  105.1   0.0   5.8e-30  104.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009919 stem=DROSOPHILA_PALLIDOSA line_no=268176
+Dpallidosa_M00000017428 -          p450                 PF00067.28   7.8e-20   71.5   0.2   7.8e-20   71.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011624 stem=DROSOPHILA_PALLIDOSA line_no=310257
+Dpallidosa_M00000012160 -          p450                 PF00067.28   1.6e-19   70.4   0.0     2e-19   70.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008154 stem=DROSOPHILA_PALLIDOSA line_no=216233
+Dpallidosa_M00000018588 -          p450                 PF00067.28   1.7e-17   63.7   0.1     2e-17   63.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012350 stem=DROSOPHILA_PALLIDOSA line_no=332834
+Dpallidosa_M00000023637 -          p450                 PF00067.28   5.6e-17   62.1   0.0   6.1e-17   61.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015554 stem=DROSOPHILA_PALLIDOSA line_no=429055
+Dpallidosa_M00000005003 -          p450                 PF00067.28   2.3e-14   53.5   0.0   2.4e-14   53.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003289 stem=DROSOPHILA_PALLIDOSA line_no=89826
+Dpallidosa_M00000015138 -          p450                 PF00067.28   4.2e-12   46.0   0.0   4.8e-12   45.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010090 stem=DROSOPHILA_PALLIDOSA line_no=272512
+Dpallidosa_M00000027835 -          p450                 PF00067.28   1.9e-05   24.1   0.0   2.3e-05   23.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018334 stem=DROSOPHILA_PALLIDOSA line_no=504556
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_PALLIDOSA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PALLIDOSA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PALLIDOSA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_PALLIDOSA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:33 2026
+# [ok]

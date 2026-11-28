@@ -1,0 +1,9 @@
+# Sequence data and archives go through git-LFS: large, never edited, and
+# meaningless to diff line by line.
+# *.tar.gz rather than data/*.tar.gz: the orthogroup source archives moved to
+# prior-work/data/ when that route was dropped, and a path-literal rule silently
+# stops matching when a file moves.
+*.tar.gz             filter=lfs diff=lfs merge=lfs -text
+*.faa                filter=lfs diff=lfs merge=lfs -text
+*.fa                 filter=lfs diff=lfs merge=lfs -text
+*.gz                 filter=lfs diff=lfs merge=lfs -text

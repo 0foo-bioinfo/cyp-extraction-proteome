@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# data/inputs/ is a copy of the proteome build's inputs (36 GB): unmasked assemblies, GFFs,
+# PF00067.hmm. The originals are on the T7 drive under /bioinformatics and backed up to Box.
+data/inputs/
+
+# scratch space for running steps by hand
+work/

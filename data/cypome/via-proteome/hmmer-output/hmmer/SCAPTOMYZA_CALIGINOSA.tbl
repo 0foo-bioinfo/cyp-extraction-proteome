@@ -1,0 +1,89 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Scaliginosa_M00000006817 -          p450                 PF00067.28  5.1e-203  675.0   1.6  2.3e-102  343.2   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000005099 stem=SCAPTOMYZA_CALIGINOSA line_no=126347
+Scaliginosa_M00000017102 -          p450                 PF00067.28    2e-114  383.0   0.0  2.2e-114  382.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012886 stem=SCAPTOMYZA_CALIGINOSA line_no=318862
+Scaliginosa_M00000011529 -          p450                 PF00067.28  8.9e-114  380.8   1.2  8.9e-114  380.8   1.2   1.5   2   0   0   2   2   1   1 gene=gene-G00000008693 stem=SCAPTOMYZA_CALIGINOSA line_no=212908
+Scaliginosa_M00000017101 -          p450                 PF00067.28  1.9e-113  379.7   0.0  2.2e-113  379.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012886 stem=SCAPTOMYZA_CALIGINOSA line_no=318851
+Scaliginosa_M00000001383 -          p450                 PF00067.28  5.9e-110  368.2   0.1  7.5e-110  367.9   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000001000 stem=SCAPTOMYZA_CALIGINOSA line_no=28108
+Scaliginosa_M00000005479 -          p450                 PF00067.28  1.6e-108  363.5   0.4  1.9e-108  363.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000004084 stem=SCAPTOMYZA_CALIGINOSA line_no=102729
+Scaliginosa_M00000008808 -          p450                 PF00067.28  8.8e-107  357.8   0.0    1e-106  357.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006642 stem=SCAPTOMYZA_CALIGINOSA line_no=161896
+Scaliginosa_M00000017139 -          p450                 PF00067.28  1.2e-104  350.7   0.1  1.4e-104  350.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012915 stem=SCAPTOMYZA_CALIGINOSA line_no=319440
+Scaliginosa_M00000017137 -          p450                 PF00067.28    3e-104  349.4   0.1  3.5e-104  349.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012913 stem=SCAPTOMYZA_CALIGINOSA line_no=319417
+Scaliginosa_M00000006815 -          p450                 PF00067.28    1e-103  347.6   0.5  1.2e-103  347.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005097 stem=SCAPTOMYZA_CALIGINOSA line_no=126325
+Scaliginosa_M00000006816 -          p450                 PF00067.28  1.8e-102  343.5   0.3  2.1e-102  343.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005098 stem=SCAPTOMYZA_CALIGINOSA line_no=126336
+Scaliginosa_M00000008173 -          p450                 PF00067.28  3.1e-101  339.5   0.0  3.9e-101  339.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006132 stem=SCAPTOMYZA_CALIGINOSA line_no=150885
+Scaliginosa_M00000006818 -          p450                 PF00067.28   2.5e-98  329.9   0.1   2.9e-98  329.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005100 stem=SCAPTOMYZA_CALIGINOSA line_no=126364
+Scaliginosa_M00000014154 -          p450                 PF00067.28   3.9e-98  329.2   0.0   4.5e-98  329.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010674 stem=SCAPTOMYZA_CALIGINOSA line_no=261470
+Scaliginosa_M00000017180 -          p450                 PF00067.28     8e-98  328.2   1.6   2.4e-97  326.7   1.6   1.6   1   1   0   1   1   1   1 gene=gene-G00000012945 stem=SCAPTOMYZA_CALIGINOSA line_no=320418
+Scaliginosa_M00000001068 -          p450                 PF00067.28   3.2e-96  322.9   0.1   1.3e-64  218.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000000755 stem=SCAPTOMYZA_CALIGINOSA line_no=22522
+Scaliginosa_M00000006820 -          p450                 PF00067.28   4.8e-95  319.1   1.5     6e-95  318.8   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005101 stem=SCAPTOMYZA_CALIGINOSA line_no=126378
+Scaliginosa_M00000003779 -          p450                 PF00067.28   1.9e-94  317.1   0.1   2.3e-94  316.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002815 stem=SCAPTOMYZA_CALIGINOSA line_no=71431
+Scaliginosa_M00000012586 -          p450                 PF00067.28   2.8e-93  313.3   4.5   3.6e-93  312.9   4.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009502 stem=SCAPTOMYZA_CALIGINOSA line_no=233023
+Scaliginosa_M00000012587 -          p450                 PF00067.28   2.8e-93  313.3   4.5   3.6e-93  312.9   4.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009502 stem=SCAPTOMYZA_CALIGINOSA line_no=233041
+Scaliginosa_M00000013361 -          p450                 PF00067.28     4e-93  312.7   0.1   9.7e-93  311.5   0.1   1.5   1   1   0   1   1   1   1 gene=gene-G00000010092 stem=SCAPTOMYZA_CALIGINOSA line_no=246243
+Scaliginosa_M00000005389 -          p450                 PF00067.28     6e-93  312.2   0.3     7e-93  311.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000004016 stem=SCAPTOMYZA_CALIGINOSA line_no=100944
+Scaliginosa_M00000019154 -          p450                 PF00067.28   1.2e-92  311.2   0.1   1.5e-92  310.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014401 stem=SCAPTOMYZA_CALIGINOSA line_no=358678
+Scaliginosa_M00000006851 -          p450                 PF00067.28   1.7e-92  310.7   0.6   2.2e-92  310.3   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005128 stem=SCAPTOMYZA_CALIGINOSA line_no=126706
+Scaliginosa_M00000006819 -          p450                 PF00067.28   5.1e-92  309.1   0.8   5.7e-92  308.9   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000005101 stem=SCAPTOMYZA_CALIGINOSA line_no=126373
+Scaliginosa_M00000010914 -          p450                 PF00067.28   5.3e-92  309.0   0.0     7e-92  308.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008255 stem=SCAPTOMYZA_CALIGINOSA line_no=200689
+Scaliginosa_M00000015005 -          p450                 PF00067.28   2.5e-91  306.8   0.7   3.3e-91  306.4   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000011273 stem=SCAPTOMYZA_CALIGINOSA line_no=281722
+Scaliginosa_M00000006853 -          p450                 PF00067.28   4.3e-90  302.7   0.4   5.2e-90  302.5   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005130 stem=SCAPTOMYZA_CALIGINOSA line_no=126761
+Scaliginosa_M00000005885 -          p450                 PF00067.28   3.6e-89  299.7   0.0   4.5e-89  299.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004423 stem=SCAPTOMYZA_CALIGINOSA line_no=109133
+Scaliginosa_M00000002606 -          p450                 PF00067.28   4.1e-88  296.2   0.0   4.8e-88  296.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001948 stem=SCAPTOMYZA_CALIGINOSA line_no=50197
+Scaliginosa_M00000010895 -          p450                 PF00067.28   9.4e-88  295.0   0.1   1.1e-87  294.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008240 stem=SCAPTOMYZA_CALIGINOSA line_no=200333
+Scaliginosa_M00000006852 -          p450                 PF00067.28   5.5e-86  289.2   0.0   6.7e-86  288.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005129 stem=SCAPTOMYZA_CALIGINOSA line_no=126731
+Scaliginosa_M00000016563 -          p450                 PF00067.28     6e-86  289.1   0.0   7.2e-86  288.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012485 stem=SCAPTOMYZA_CALIGINOSA line_no=309162
+Scaliginosa_M00000000511 -          p450                 PF00067.28   1.4e-85  287.8   2.3   1.8e-85  287.5   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000366 stem=SCAPTOMYZA_CALIGINOSA line_no=9982
+Scaliginosa_M00000017260 -          p450                 PF00067.28   1.5e-84  284.4   0.0   1.8e-84  284.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013000 stem=SCAPTOMYZA_CALIGINOSA line_no=322041
+Scaliginosa_M00000016564 -          p450                 PF00067.28   1.2e-83  281.5   0.0   1.6e-83  281.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012486 stem=SCAPTOMYZA_CALIGINOSA line_no=309174
+Scaliginosa_M00000001384 -          p450                 PF00067.28   1.4e-83  281.2   0.0   1.7e-83  281.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001001 stem=SCAPTOMYZA_CALIGINOSA line_no=28128
+Scaliginosa_M00000018999 -          p450                 PF00067.28   4.6e-82  276.3   0.0   5.7e-82  276.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014298 stem=SCAPTOMYZA_CALIGINOSA line_no=355126
+Scaliginosa_M00000017606 -          p450                 PF00067.28   6.5e-82  275.8   0.0   8.4e-82  275.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013261 stem=SCAPTOMYZA_CALIGINOSA line_no=328740
+Scaliginosa_M00000017639 -          p450                 PF00067.28   1.3e-81  274.7   4.2   1.7e-81  274.4   4.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013284 stem=SCAPTOMYZA_CALIGINOSA line_no=329699
+Scaliginosa_M00000016566 -          p450                 PF00067.28   2.8e-80  270.4   0.0   3.2e-80  270.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012488 stem=SCAPTOMYZA_CALIGINOSA line_no=309199
+Scaliginosa_M00000017185 -          p450                 PF00067.28   1.3e-78  264.9   0.1   1.5e-78  264.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012950 stem=SCAPTOMYZA_CALIGINOSA line_no=320488
+Scaliginosa_M00000003390 -          p450                 PF00067.28   8.8e-78  262.2   0.0   1.1e-77  261.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002541 stem=SCAPTOMYZA_CALIGINOSA line_no=64197
+Scaliginosa_M00000018633 -          p450                 PF00067.28   1.4e-77  261.5   0.7   1.7e-77  261.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000014007 stem=SCAPTOMYZA_CALIGINOSA line_no=348586
+Scaliginosa_M00000003369 -          p450                 PF00067.28   1.1e-76  258.5   0.0   1.4e-76  258.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002525 stem=SCAPTOMYZA_CALIGINOSA line_no=63818
+Scaliginosa_M00000000194 -          p450                 PF00067.28   2.2e-76  257.6   0.1   2.5e-76  257.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000155 stem=SCAPTOMYZA_CALIGINOSA line_no=3380
+Scaliginosa_M00000001610 -          p450                 PF00067.28   2.3e-76  257.5   0.4   2.8e-76  257.2   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001180 stem=SCAPTOMYZA_CALIGINOSA line_no=32133
+Scaliginosa_M00000000195 -          p450                 PF00067.28   2.3e-76  257.5   0.1   2.7e-76  257.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000155 stem=SCAPTOMYZA_CALIGINOSA line_no=3403
+Scaliginosa_M00000001162 -          p450                 PF00067.28   2.4e-76  257.4   0.2   3.2e-76  257.0   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000831 stem=SCAPTOMYZA_CALIGINOSA line_no=24216
+Scaliginosa_M00000004032 -          p450                 PF00067.28   1.7e-74  251.3   0.0   2.1e-74  251.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002998 stem=SCAPTOMYZA_CALIGINOSA line_no=75788
+Scaliginosa_M00000011376 -          p450                 PF00067.28   1.9e-74  251.1   0.6   3.6e-74  250.2   0.6   1.4   1   1   0   1   1   1   1 gene=gene-G00000008586 stem=SCAPTOMYZA_CALIGINOSA line_no=209770
+Scaliginosa_M00000010642 -          p450                 PF00067.28     2e-74  251.1   7.3   2.4e-74  250.9   7.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008060 stem=SCAPTOMYZA_CALIGINOSA line_no=195173
+Scaliginosa_M00000006299 -          p450                 PF00067.28   3.7e-74  250.2   0.0   4.5e-74  249.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004744 stem=SCAPTOMYZA_CALIGINOSA line_no=116364
+Scaliginosa_M00000015758 -          p450                 PF00067.28   3.8e-74  250.2   1.0   4.7e-74  249.9   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011883 stem=SCAPTOMYZA_CALIGINOSA line_no=293868
+Scaliginosa_M00000006301 -          p450                 PF00067.28   4.3e-74  250.0   0.0   5.2e-74  249.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004746 stem=SCAPTOMYZA_CALIGINOSA line_no=116397
+Scaliginosa_M00000006303 -          p450                 PF00067.28   7.4e-74  249.2   0.0   9.1e-74  248.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004748 stem=SCAPTOMYZA_CALIGINOSA line_no=116427
+Scaliginosa_M00000006253 -          p450                 PF00067.28   1.2e-73  248.5   0.0   3.3e-65  220.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004710 stem=SCAPTOMYZA_CALIGINOSA line_no=115556
+Scaliginosa_M00000006814 -          p450                 PF00067.28   1.7e-73  248.0   1.5   2.1e-73  247.7   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005096 stem=SCAPTOMYZA_CALIGINOSA line_no=126317
+Scaliginosa_M00000017097 -          p450                 PF00067.28   2.3e-72  244.3   0.1   2.5e-72  244.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012882 stem=SCAPTOMYZA_CALIGINOSA line_no=318827
+Scaliginosa_M00000012196 -          p450                 PF00067.28     4e-72  243.5   0.0   5.4e-72  243.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009205 stem=SCAPTOMYZA_CALIGINOSA line_no=226043
+Scaliginosa_M00000006297 -          p450                 PF00067.28   5.9e-72  243.0   0.0   7.2e-72  242.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004742 stem=SCAPTOMYZA_CALIGINOSA line_no=116333
+Scaliginosa_M00000016565 -          p450                 PF00067.28   8.9e-72  242.4   0.1     1e-71  242.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012487 stem=SCAPTOMYZA_CALIGINOSA line_no=309186
+Scaliginosa_M00000019228 -          p450                 PF00067.28   4.2e-71  240.1   0.0     5e-71  239.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014455 stem=SCAPTOMYZA_CALIGINOSA line_no=360143
+Scaliginosa_M00000019076 -          p450                 PF00067.28   1.8e-69  234.7   0.0   2.1e-69  234.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014349 stem=SCAPTOMYZA_CALIGINOSA line_no=356733
+Scaliginosa_M00000017099 -          p450                 PF00067.28   9.9e-69  232.3   0.0   8.3e-36  123.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012884 stem=SCAPTOMYZA_CALIGINOSA line_no=318840
+Scaliginosa_M00000015776 -          p450                 PF00067.28   6.1e-68  229.7   0.0   7.3e-68  229.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011895 stem=SCAPTOMYZA_CALIGINOSA line_no=294286
+Scaliginosa_M00000008745 -          p450                 PF00067.28     3e-67  227.4   0.0   4.3e-67  226.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006592 stem=SCAPTOMYZA_CALIGINOSA line_no=160854
+Scaliginosa_M00000005773 -          p450                 PF00067.28   2.6e-65  221.0   0.0   3.3e-65  220.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004329 stem=SCAPTOMYZA_CALIGINOSA line_no=107189
+Scaliginosa_M00000010149 -          p450                 PF00067.28     4e-63  213.8   0.0   5.2e-63  213.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007679 stem=SCAPTOMYZA_CALIGINOSA line_no=186984
+Scaliginosa_M00000005774 -          p450                 PF00067.28   1.3e-62  212.1   0.0   1.7e-62  211.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004330 stem=SCAPTOMYZA_CALIGINOSA line_no=107212
+Scaliginosa_M00000019190 -          p450                 PF00067.28   4.5e-62  210.4   0.0   5.8e-62  210.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014424 stem=SCAPTOMYZA_CALIGINOSA line_no=359414
+Scaliginosa_M00000016323 -          p450                 PF00067.28   6.5e-58  196.7   2.9   8.9e-58  196.2   2.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000012294 stem=SCAPTOMYZA_CALIGINOSA line_no=304744
+Scaliginosa_M00000002334 -          p450                 PF00067.28   8.1e-52  176.5   0.4   2.8e-51  174.8   0.4   1.7   1   1   0   1   1   1   1 gene=gene-G00000001742 stem=SCAPTOMYZA_CALIGINOSA line_no=44470
+Scaliginosa_M00000005390 -          p450                 PF00067.28   2.5e-47  161.8   0.7   3.1e-47  161.4   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000004017 stem=SCAPTOMYZA_CALIGINOSA line_no=100960
+Scaliginosa_M00000004419 -          p450                 PF00067.28   1.3e-22   80.3   0.4   3.4e-19   69.0   0.0   2.1   1   1   1   2   2   1   1 gene=gene-G00000003293 stem=SCAPTOMYZA_CALIGINOSA line_no=83529
+Scaliginosa_M00000004418 -          p450                 PF00067.28   8.1e-17   61.2   0.1     9e-17   61.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003292 stem=SCAPTOMYZA_CALIGINOSA line_no=83523
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/SCAPTOMYZA_CALIGINOSA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/SCAPTOMYZA_CALIGINOSA.tbl --domtblout /data/cypome/via-proteome/hmmer/SCAPTOMYZA_CALIGINOSA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/SCAPTOMYZA_CALIGINOSA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:08 2026
+# [ok]

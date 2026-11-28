@@ -1,0 +1,127 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dconformis_M00000015881 -          p450                 PF00067.28  1.7e-148  495.4   0.6   1.3e-93  314.5   0.1   2.3   3   0   0   3   3   2   2 gene=gene-G00000011570 stem=DROSOPHILA_CONFORMIS line_no=302670
+Dconformis_M00000020713 -          p450                 PF00067.28  1.5e-114  383.5   0.7    2e-114  383.0   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015021 stem=DROSOPHILA_CONFORMIS line_no=402358
+Dconformis_M00000020718 -          p450                 PF00067.28  1.9e-114  383.2   0.5  2.3e-114  382.8   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000015025 stem=DROSOPHILA_CONFORMIS line_no=402411
+Dconformis_M00000020721 -          p450                 PF00067.28  6.4e-114  381.4   0.4  8.8e-114  380.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015027 stem=DROSOPHILA_CONFORMIS line_no=402437
+Dconformis_M00000003413 -          p450                 PF00067.28  8.6e-113  377.7   0.5  9.8e-113  377.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002551 stem=DROSOPHILA_CONFORMIS line_no=60689
+Dconformis_M00000020720 -          p450                 PF00067.28  3.1e-112  375.8   1.7  4.3e-112  375.4   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000015026 stem=DROSOPHILA_CONFORMIS line_no=402428
+Dconformis_M00000015824 -          p450                 PF00067.28  9.1e-111  371.0   0.1  1.1e-110  370.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011523 stem=DROSOPHILA_CONFORMIS line_no=301726
+Dconformis_M00000013707 -          p450                 PF00067.28  1.2e-109  367.3   0.1  1.5e-109  367.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000010001 stem=DROSOPHILA_CONFORMIS line_no=259972
+Dconformis_M00000020717 -          p450                 PF00067.28  2.1e-109  366.5   0.4  2.9e-109  366.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000015024 stem=DROSOPHILA_CONFORMIS line_no=402402
+Dconformis_M00000020722 -          p450                 PF00067.28  2.5e-109  366.3   0.4  3.4e-109  365.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015028 stem=DROSOPHILA_CONFORMIS line_no=402446
+Dconformis_M00000020719 -          p450                 PF00067.28  9.5e-109  364.3   2.2  1.1e-108  364.1   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015026 stem=DROSOPHILA_CONFORMIS line_no=402420
+Dconformis_M00000009962 -          p450                 PF00067.28  2.3e-107  359.8   0.0  2.6e-107  359.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007389 stem=DROSOPHILA_CONFORMIS line_no=186719
+Dconformis_M00000015892 -          p450                 PF00067.28    3e-105  352.8   0.9  3.6e-105  352.5   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000011581 stem=DROSOPHILA_CONFORMIS line_no=302762
+Dconformis_M00000015882 -          p450                 PF00067.28  9.4e-105  351.2   0.0  1.1e-104  351.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011571 stem=DROSOPHILA_CONFORMIS line_no=302683
+Dconformis_M00000015883 -          p450                 PF00067.28  9.9e-105  351.1   0.2  1.2e-104  350.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011572 stem=DROSOPHILA_CONFORMIS line_no=302690
+Dconformis_M00000015894 -          p450                 PF00067.28    1e-104  351.0   1.2  1.2e-104  350.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011583 stem=DROSOPHILA_CONFORMIS line_no=302779
+Dconformis_M00000015885 -          p450                 PF00067.28  3.1e-104  349.5   0.0  3.5e-104  349.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011574 stem=DROSOPHILA_CONFORMIS line_no=302704
+Dconformis_M00000003446 -          p450                 PF00067.28  1.1e-103  347.7   0.1  1.3e-103  347.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002577 stem=DROSOPHILA_CONFORMIS line_no=61229
+Dconformis_M00000015886 -          p450                 PF00067.28  1.7e-103  347.0   0.1  2.2e-103  346.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011575 stem=DROSOPHILA_CONFORMIS line_no=302711
+Dconformis_M00000015994 -          p450                 PF00067.28  4.7e-103  345.6   0.2  5.7e-103  345.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011658 stem=DROSOPHILA_CONFORMIS line_no=304443
+Dconformis_M00000015890 -          p450                 PF00067.28  1.5e-102  343.9   0.1  2.3e-102  343.3   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000011579 stem=DROSOPHILA_CONFORMIS line_no=302746
+Dconformis_M00000015884 -          p450                 PF00067.28  1.6e-102  343.8   0.1  2.4e-102  343.2   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000011573 stem=DROSOPHILA_CONFORMIS line_no=302697
+Dconformis_M00000015887 -          p450                 PF00067.28  7.6e-102  341.6   0.1  8.9e-102  341.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011576 stem=DROSOPHILA_CONFORMIS line_no=302721
+Dconformis_M00000015888 -          p450                 PF00067.28  1.5e-101  340.6   0.3    2e-101  340.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011577 stem=DROSOPHILA_CONFORMIS line_no=302733
+Dconformis_M00000014288 -          p450                 PF00067.28   5.2e-98  328.9   1.7   6.2e-98  328.7   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010420 stem=DROSOPHILA_CONFORMIS line_no=271331
+Dconformis_M00000004381 -          p450                 PF00067.28   1.3e-97  327.7   0.5   1.5e-97  327.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000003298 stem=DROSOPHILA_CONFORMIS line_no=78165
+Dconformis_M00000014289 -          p450                 PF00067.28   1.2e-96  324.5   1.0   1.4e-96  324.2   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010420 stem=DROSOPHILA_CONFORMIS line_no=271350
+Dconformis_M00000006012 -          p450                 PF00067.28   4.4e-96  322.6   0.2   1.6e-64  218.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004538 stem=DROSOPHILA_CONFORMIS line_no=108417
+Dconformis_M00000007016 -          p450                 PF00067.28   1.7e-95  320.6   0.0   2.1e-95  320.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005273 stem=DROSOPHILA_CONFORMIS line_no=126755
+Dconformis_M00000015865 -          p450                 PF00067.28   3.4e-95  319.7   0.1   4.2e-95  319.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011555 stem=DROSOPHILA_CONFORMIS line_no=302380
+Dconformis_M00000020714 -          p450                 PF00067.28   3.4e-94  316.3   1.2   2.6e-49  168.4   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000015022 stem=DROSOPHILA_CONFORMIS line_no=402367
+Dconformis_M00000015880 -          p450                 PF00067.28   3.9e-94  316.2   0.0   4.5e-94  316.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011569 stem=DROSOPHILA_CONFORMIS line_no=302659
+Dconformis_M00000008711 -          p450                 PF00067.28   6.8e-94  315.4   0.1     8e-94  315.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006495 stem=DROSOPHILA_CONFORMIS line_no=161646
+Dconformis_M00000018574 -          p450                 PF00067.28   2.1e-93  313.7   0.0   2.4e-93  313.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013479 stem=DROSOPHILA_CONFORMIS line_no=358845
+Dconformis_M00000018575 -          p450                 PF00067.28   2.1e-93  313.7   0.0   2.4e-93  313.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013479 stem=DROSOPHILA_CONFORMIS line_no=358855
+Dconformis_M00000015867 -          p450                 PF00067.28   3.1e-93  313.2   0.2   3.8e-93  312.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011557 stem=DROSOPHILA_CONFORMIS line_no=302437
+Dconformis_M00000015401 -          p450                 PF00067.28   4.5e-92  309.4   0.0   5.5e-92  309.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011212 stem=DROSOPHILA_CONFORMIS line_no=294159
+Dconformis_M00000013085 -          p450                 PF00067.28   1.5e-91  307.7   0.1   1.9e-91  307.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009549 stem=DROSOPHILA_CONFORMIS line_no=249492
+Dconformis_M00000003525 -          p450                 PF00067.28   1.7e-91  307.5   0.0   3.2e-91  306.6   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000002635 stem=DROSOPHILA_CONFORMIS line_no=62705
+Dconformis_M00000008712 -          p450                 PF00067.28   6.3e-91  305.6   0.2   7.5e-91  305.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006496 stem=DROSOPHILA_CONFORMIS line_no=161656
+Dconformis_M00000008714 -          p450                 PF00067.28   1.1e-90  304.7   0.0   1.6e-90  304.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006498 stem=DROSOPHILA_CONFORMIS line_no=161669
+Dconformis_M00000008715 -          p450                 PF00067.28   1.5e-90  304.3   0.2   1.9e-90  304.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006499 stem=DROSOPHILA_CONFORMIS line_no=161679
+Dconformis_M00000009796 -          p450                 PF00067.28   1.8e-90  304.1   0.1   2.5e-90  303.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007281 stem=DROSOPHILA_CONFORMIS line_no=183002
+Dconformis_M00000009798 -          p450                 PF00067.28   7.1e-90  302.1   0.0     1e-89  301.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007283 stem=DROSOPHILA_CONFORMIS line_no=183041
+Dconformis_M00000003087 -          p450                 PF00067.28   8.1e-90  301.9   0.0   1.1e-89  301.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002321 stem=DROSOPHILA_CONFORMIS line_no=54686
+Dconformis_M00000009035 -          p450                 PF00067.28   1.7e-89  300.9   0.0   2.5e-89  300.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006726 stem=DROSOPHILA_CONFORMIS line_no=168448
+Dconformis_M00000020723 -          p450                 PF00067.28   1.9e-88  297.4   0.4   4.1e-88  296.3   0.4   1.5   1   1   0   1   1   1   1 gene=gene-G00000015029 stem=DROSOPHILA_CONFORMIS line_no=402455
+Dconformis_M00000020646 -          p450                 PF00067.28   2.9e-88  296.8   0.3   3.7e-88  296.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014987 stem=DROSOPHILA_CONFORMIS line_no=400168
+Dconformis_M00000014694 -          p450                 PF00067.28     1e-87  295.0   0.3   1.2e-87  294.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010698 stem=DROSOPHILA_CONFORMIS line_no=280075
+Dconformis_M00000013706 -          p450                 PF00067.28   6.1e-87  292.4   0.0   8.3e-87  292.0   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010000 stem=DROSOPHILA_CONFORMIS line_no=259958
+Dconformis_M00000020736 -          p450                 PF00067.28     7e-87  292.2   6.3   8.3e-87  292.0   6.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000015041 stem=DROSOPHILA_CONFORMIS line_no=402647
+Dconformis_M00000015782 -          p450                 PF00067.28   1.6e-86  291.0   4.9   1.9e-86  290.8   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000011489 stem=DROSOPHILA_CONFORMIS line_no=301065
+Dconformis_M00000008892 -          p450                 PF00067.28   5.2e-86  289.4   0.0   6.5e-86  289.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006616 stem=DROSOPHILA_CONFORMIS line_no=166009
+Dconformis_M00000008895 -          p450                 PF00067.28   7.4e-86  288.9   0.0     9e-86  288.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006619 stem=DROSOPHILA_CONFORMIS line_no=166043
+Dconformis_M00000004553 -          p450                 PF00067.28   1.2e-85  288.2   0.0   1.4e-85  287.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003440 stem=DROSOPHILA_CONFORMIS line_no=81123
+Dconformis_M00000008893 -          p450                 PF00067.28   1.3e-85  288.0   0.0   1.6e-85  287.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006617 stem=DROSOPHILA_CONFORMIS line_no=166026
+Dconformis_M00000015866 -          p450                 PF00067.28   1.6e-85  287.7   0.0     2e-85  287.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011556 stem=DROSOPHILA_CONFORMIS line_no=302405
+Dconformis_M00000012196 -          p450                 PF00067.28   3.5e-83  280.0   2.8   4.2e-83  279.8   2.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000008946 stem=DROSOPHILA_CONFORMIS line_no=231244
+Dconformis_M00000013973 -          p450                 PF00067.28   3.9e-83  279.9   0.0   4.5e-83  279.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010196 stem=DROSOPHILA_CONFORMIS line_no=264749
+Dconformis_M00000013974 -          p450                 PF00067.28   3.9e-83  279.9   0.0   4.5e-83  279.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010196 stem=DROSOPHILA_CONFORMIS line_no=264763
+Dconformis_M00000013972 -          p450                 PF00067.28   8.3e-83  278.8   0.0   9.5e-83  278.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010196 stem=DROSOPHILA_CONFORMIS line_no=264735
+Dconformis_M00000012160 -          p450                 PF00067.28   2.4e-82  277.3   0.0   3.3e-82  276.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008922 stem=DROSOPHILA_CONFORMIS line_no=230154
+Dconformis_M00000008891 -          p450                 PF00067.28   4.9e-82  276.3   0.0   6.2e-82  275.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006615 stem=DROSOPHILA_CONFORMIS line_no=165998
+Dconformis_M00000003040 -          p450                 PF00067.28   1.4e-81  274.7   0.0   1.7e-81  274.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002287 stem=DROSOPHILA_CONFORMIS line_no=54042
+Dconformis_M00000017963 -          p450                 PF00067.28   1.9e-81  274.3   0.5   2.4e-81  274.0   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000013064 stem=DROSOPHILA_CONFORMIS line_no=345144
+Dconformis_M00000017406 -          p450                 PF00067.28   5.8e-81  272.7   0.0   7.2e-81  272.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012713 stem=DROSOPHILA_CONFORMIS line_no=331465
+Dconformis_M00000012957 -          p450                 PF00067.28   4.5e-80  269.8   0.1   5.2e-80  269.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009448 stem=DROSOPHILA_CONFORMIS line_no=247392
+Dconformis_M00000017965 -          p450                 PF00067.28   2.4e-79  267.4   1.6     3e-79  267.1   1.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000013066 stem=DROSOPHILA_CONFORMIS line_no=345192
+Dconformis_M00000017964 -          p450                 PF00067.28   4.3e-78  263.3   0.3   5.3e-78  263.0   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000013065 stem=DROSOPHILA_CONFORMIS line_no=345168
+Dconformis_M00000012949 -          p450                 PF00067.28   5.7e-78  262.9   0.1   6.8e-78  262.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009441 stem=DROSOPHILA_CONFORMIS line_no=247285
+Dconformis_M00000008710 -          p450                 PF00067.28   1.4e-77  261.6   0.2   1.5e-77  261.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000006494 stem=DROSOPHILA_CONFORMIS line_no=161636
+Dconformis_M00000016995 -          p450                 PF00067.28   2.4e-77  260.8   0.2   2.9e-77  260.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012382 stem=DROSOPHILA_CONFORMIS line_no=324321
+Dconformis_M00000009338 -          p450                 PF00067.28   3.6e-77  260.2   0.0   4.3e-77  260.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006949 stem=DROSOPHILA_CONFORMIS line_no=174002
+Dconformis_M00000004385 -          p450                 PF00067.28   1.6e-76  258.1   0.4   1.9e-76  257.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000003302 stem=DROSOPHILA_CONFORMIS line_no=78234
+Dconformis_M00000020737 -          p450                 PF00067.28   5.3e-76  256.4   2.2   6.7e-76  256.0   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015042 stem=DROSOPHILA_CONFORMIS line_no=402661
+Dconformis_M00000011049 -          p450                 PF00067.28   1.1e-75  255.4   0.0   1.4e-66  225.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000008150 stem=DROSOPHILA_CONFORMIS line_no=207641
+Dconformis_M00000009291 -          p450                 PF00067.28   1.5e-75  254.9   0.1   1.7e-75  254.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006923 stem=DROSOPHILA_CONFORMIS line_no=172741
+Dconformis_M00000015895 -          p450                 PF00067.28   3.7e-75  253.6   0.5   4.8e-75  253.2   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011584 stem=DROSOPHILA_CONFORMIS line_no=302789
+Dconformis_M00000016861 -          p450                 PF00067.28   4.1e-75  253.5   6.2   4.7e-75  253.3   6.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012288 stem=DROSOPHILA_CONFORMIS line_no=321979
+Dconformis_M00000003410 -          p450                 PF00067.28   1.9e-74  251.3   0.0   2.9e-74  250.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000002549 stem=DROSOPHILA_CONFORMIS line_no=60650
+Dconformis_M00000002576 -          p450                 PF00067.28   2.5e-74  250.9   0.3   3.6e-74  250.3   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000001944 stem=DROSOPHILA_CONFORMIS line_no=46104
+Dconformis_M00000004386 -          p450                 PF00067.28   1.4e-73  248.4   0.4   1.9e-73  248.0   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000003303 stem=DROSOPHILA_CONFORMIS line_no=78257
+Dconformis_M00000002154 -          p450                 PF00067.28   1.5e-73  248.3   0.0     2e-73  247.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001620 stem=DROSOPHILA_CONFORMIS line_no=38601
+Dconformis_M00000016331 -          p450                 PF00067.28   2.4e-73  247.6   0.0   3.1e-73  247.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011912 stem=DROSOPHILA_CONFORMIS line_no=311291
+Dconformis_M00000020715 -          p450                 PF00067.28   3.8e-72  243.7   0.8     9e-42  143.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015023 stem=DROSOPHILA_CONFORMIS line_no=402379
+Dconformis_M00000005561 -          p450                 PF00067.28   4.6e-72  243.4   0.0   6.6e-63  213.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004185 stem=DROSOPHILA_CONFORMIS line_no=100654
+Dconformis_M00000012896 -          p450                 PF00067.28   3.7e-71  240.4   2.9   1.3e-44  152.9   1.0   2.0   1   1   0   2   2   2   2 gene=gene-G00000009406 stem=DROSOPHILA_CONFORMIS line_no=246385
+Dconformis_M00000007306 -          p450                 PF00067.28   5.4e-71  239.9   0.0   6.1e-71  239.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005456 stem=DROSOPHILA_CONFORMIS line_no=134982
+Dconformis_M00000010999 -          p450                 PF00067.28   1.2e-70  238.7   0.4   1.5e-70  238.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008113 stem=DROSOPHILA_CONFORMIS line_no=206758
+Dconformis_M00000005602 -          p450                 PF00067.28   2.5e-70  237.7   0.0   3.5e-70  237.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004212 stem=DROSOPHILA_CONFORMIS line_no=101504
+Dconformis_M00000008889 -          p450                 PF00067.28   4.2e-70  236.9   0.1   5.3e-70  236.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006614 stem=DROSOPHILA_CONFORMIS line_no=165965
+Dconformis_M00000008890 -          p450                 PF00067.28   4.2e-70  236.9   0.1   5.3e-70  236.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006614 stem=DROSOPHILA_CONFORMIS line_no=165981
+Dconformis_M00000009799 -          p450                 PF00067.28     5e-70  236.7   0.1   3.5e-67  227.3   0.1   2.0   1   1   1   2   2   1   1 gene=gene-G00000007284 stem=DROSOPHILA_CONFORMIS line_no=183051
+Dconformis_M00000001933 -          p450                 PF00067.28   2.7e-69  234.3   0.0   4.2e-69  233.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000001449 stem=DROSOPHILA_CONFORMIS line_no=35029
+Dconformis_M00000015495 -          p450                 PF00067.28   1.1e-68  232.3   0.0   1.3e-68  232.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011281 stem=DROSOPHILA_CONFORMIS line_no=296304
+Dconformis_M00000020339 -          p450                 PF00067.28     1e-66  225.7   0.0   1.3e-66  225.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014762 stem=DROSOPHILA_CONFORMIS line_no=393901
+Dconformis_M00000012340 -          p450                 PF00067.28   2.7e-66  224.4   0.0   3.7e-66  223.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009033 stem=DROSOPHILA_CONFORMIS line_no=234022
+Dconformis_M00000015325 -          p450                 PF00067.28   1.7e-65  221.7   0.0     2e-65  221.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011158 stem=DROSOPHILA_CONFORMIS line_no=292562
+Dconformis_M00000020338 -          p450                 PF00067.28   5.7e-62  210.1   0.0   7.6e-62  209.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014761 stem=DROSOPHILA_CONFORMIS line_no=393880
+Dconformis_M00000015367 -          p450                 PF00067.28   1.5e-61  208.7   0.0   1.9e-61  208.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011190 stem=DROSOPHILA_CONFORMIS line_no=293446
+Dconformis_M00000019560 -          p450                 PF00067.28   3.1e-61  207.7   0.0     4e-61  207.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014159 stem=DROSOPHILA_CONFORMIS line_no=379120
+Dconformis_M00000003683 -          p450                 PF00067.28   2.2e-57  195.0   4.8   3.4e-57  194.4   4.8   1.2   1   0   0   1   1   1   1 gene=gene-G00000002758 stem=DROSOPHILA_CONFORMIS line_no=65639
+Dconformis_M00000017967 -          p450                 PF00067.28   1.4e-51  175.8   0.1   1.6e-51  175.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013067 stem=DROSOPHILA_CONFORMIS line_no=345222
+Dconformis_M00000009788 -          p450                 PF00067.28   2.6e-50  171.7   0.1   8.1e-28   97.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007275 stem=DROSOPHILA_CONFORMIS line_no=182819
+Dconformis_M00000011000 -          p450                 PF00067.28   8.4e-49  166.7   0.5     1e-48  166.4   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008113 stem=DROSOPHILA_CONFORMIS line_no=206783
+Dconformis_M00000015893 -          p450                 PF00067.28   5.3e-48  164.1   0.2     5e-39  134.5   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000011582 stem=DROSOPHILA_CONFORMIS line_no=302769
+Dconformis_M00000008022 -          p450                 PF00067.28     1e-46  159.8   0.9   6.9e-46  157.1   0.9   2.2   1   1   0   1   1   1   1 gene=gene-G00000005954 stem=DROSOPHILA_CONFORMIS line_no=150449
+Dconformis_M00000017966 -          p450                 PF00067.28   1.6e-44  152.6   0.1   1.7e-44  152.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013067 stem=DROSOPHILA_CONFORMIS line_no=345214
+Dconformis_M00000014693 -          p450                 PF00067.28   1.5e-43  149.4   0.6   1.8e-43  149.2   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010697 stem=DROSOPHILA_CONFORMIS line_no=280059
+Dconformis_M00000020716 -          p450                 PF00067.28   6.5e-28   97.8   1.1   8.3e-28   97.5   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015023 stem=DROSOPHILA_CONFORMIS line_no=402390
+Dconformis_M00000017968 -          p450                 PF00067.28   8.1e-21   74.4   1.1   1.1e-20   74.0   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013068 stem=DROSOPHILA_CONFORMIS line_no=345231
+Dconformis_M00000015891 -          p450                 PF00067.28     7e-18   64.8   0.1   7.3e-18   64.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011580 stem=DROSOPHILA_CONFORMIS line_no=302753
+Dconformis_M00000008894 -          p450                 PF00067.28   2.3e-13   49.9   0.0   2.6e-13   49.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006618 stem=DROSOPHILA_CONFORMIS line_no=166036
+Dconformis_M00000015879 -          p450                 PF00067.28     1e-09   37.9   0.0   1.4e-09   37.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000011568 stem=DROSOPHILA_CONFORMIS line_no=302654
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_CONFORMIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_CONFORMIS.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_CONFORMIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_CONFORMIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:49 2026
+# [ok]

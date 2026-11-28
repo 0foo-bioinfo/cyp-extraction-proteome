@@ -1,0 +1,101 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dhawaiiensi_M00000014664 -          p450                 PF00067.28  7.2e-224  743.8   9.3  1.1e-114  383.9   1.2   2.0   1   1   1   2   2   2   2 gene=gene-G00000010689 stem=DROSOPHILA_HAWAIIENSIS line_no=286845
+Dhawaiiensi_M00000016167 -          p450                 PF00067.28  2.7e-206  685.9   3.1  5.5e-103  345.3   0.4   2.2   2   0   0   2   2   2   2 gene=gene-G00000011805 stem=DROSOPHILA_HAWAIIENSIS line_no=314463
+Dhawaiiensi_M00000011257 -          p450                 PF00067.28  3.9e-169  563.4   9.8   4.7e-85  286.2   1.4   2.0   2   0   0   2   2   2   2 gene=gene-G00000008220 stem=DROSOPHILA_HAWAIIENSIS line_no=220617
+Dhawaiiensi_M00000008888 -          p450                 PF00067.28  3.2e-166  553.8   0.0   2.1e-82  277.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000006498 stem=DROSOPHILA_HAWAIIENSIS line_no=174988
+Dhawaiiensi_M00000014662 -          p450                 PF00067.28  5.8e-115  384.8   1.0    8e-115  384.3   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010688 stem=DROSOPHILA_HAWAIIENSIS line_no=286828
+Dhawaiiensi_M00000014663 -          p450                 PF00067.28  1.6e-111  373.4   1.4    2e-111  373.1   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000010688 stem=DROSOPHILA_HAWAIIENSIS line_no=286836
+Dhawaiiensi_M00000017043 -          p450                 PF00067.28  1.3e-109  367.1   0.0  1.5e-109  366.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012479 stem=DROSOPHILA_HAWAIIENSIS line_no=330950
+Dhawaiiensi_M00000019658 -          p450                 PF00067.28  1.9e-109  366.6   0.1  2.3e-109  366.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014447 stem=DROSOPHILA_HAWAIIENSIS line_no=378412
+Dhawaiiensi_M00000016108 -          p450                 PF00067.28  1.7e-108  363.4   0.4  2.1e-108  363.1   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011756 stem=DROSOPHILA_HAWAIIENSIS line_no=313442
+Dhawaiiensi_M00000009846 -          p450                 PF00067.28  9.2e-107  357.7   0.1  1.2e-106  357.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007186 stem=DROSOPHILA_HAWAIIENSIS line_no=193481
+Dhawaiiensi_M00000015501 -          p450                 PF00067.28  1.7e-104  350.2   0.0   6.9e-87  292.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011305 stem=DROSOPHILA_HAWAIIENSIS line_no=302678
+Dhawaiiensi_M00000016168 -          p450                 PF00067.28  3.3e-104  349.3   0.2  4.3e-104  348.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011806 stem=DROSOPHILA_HAWAIIENSIS line_no=314480
+Dhawaiiensi_M00000010287 -          p450                 PF00067.28  3.2e-103  346.0   0.1  3.7e-103  345.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007522 stem=DROSOPHILA_HAWAIIENSIS line_no=201228
+Dhawaiiensi_M00000016169 -          p450                 PF00067.28  2.2e-101  340.0   0.2  2.7e-101  339.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000011807 stem=DROSOPHILA_HAWAIIENSIS line_no=314491
+Dhawaiiensi_M00000019826 -          p450                 PF00067.28    2e-100  336.8   0.1   5.3e-83  279.4   0.1   2.0   1   1   1   2   2   2   2 gene=gene-G00000014562 stem=DROSOPHILA_HAWAIIENSIS line_no=382010
+Dhawaiiensi_M00000016265 -          p450                 PF00067.28   1.9e-98  330.3   0.0   2.4e-98  330.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011885 stem=DROSOPHILA_HAWAIIENSIS line_no=315960
+Dhawaiiensi_M00000011472 -          p450                 PF00067.28   1.1e-97  327.8   0.0   1.3e-97  327.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008375 stem=DROSOPHILA_HAWAIIENSIS line_no=224972
+Dhawaiiensi_M00000016165 -          p450                 PF00067.28   3.2e-96  323.0   0.4   3.9e-96  322.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000011803 stem=DROSOPHILA_HAWAIIENSIS line_no=314444
+Dhawaiiensi_M00000018253 -          p450                 PF00067.28     5e-96  322.3   0.6   6.2e-96  322.0   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013406 stem=DROSOPHILA_HAWAIIENSIS line_no=352451
+Dhawaiiensi_M00000001602 -          p450                 PF00067.28   2.4e-95  320.1   0.2   3.9e-64  217.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001195 stem=DROSOPHILA_HAWAIIENSIS line_no=29670
+Dhawaiiensi_M00000017568 -          p450                 PF00067.28   2.2e-94  316.9   0.6   2.5e-94  316.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012876 stem=DROSOPHILA_HAWAIIENSIS line_no=341013
+Dhawaiiensi_M00000016166 -          p450                 PF00067.28   5.6e-94  315.6   0.1   6.5e-94  315.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011804 stem=DROSOPHILA_HAWAIIENSIS line_no=314452
+Dhawaiiensi_M00000013813 -          p450                 PF00067.28   1.3e-93  314.3   1.9   1.7e-93  314.0   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000010047 stem=DROSOPHILA_HAWAIIENSIS line_no=271759
+Dhawaiiensi_M00000013814 -          p450                 PF00067.28   1.6e-93  314.1   1.9     2e-93  313.8   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000010047 stem=DROSOPHILA_HAWAIIENSIS line_no=271778
+Dhawaiiensi_M00000008229 -          p450                 PF00067.28   3.7e-93  312.9   0.0   4.8e-93  312.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006007 stem=DROSOPHILA_HAWAIIENSIS line_no=162157
+Dhawaiiensi_M00000010730 -          p450                 PF00067.28   5.9e-92  308.9   0.0   7.1e-92  308.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007865 stem=DROSOPHILA_HAWAIIENSIS line_no=209047
+Dhawaiiensi_M00000015781 -          p450                 PF00067.28   9.3e-92  308.3   0.0   1.1e-91  308.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011516 stem=DROSOPHILA_HAWAIIENSIS line_no=307887
+Dhawaiiensi_M00000009771 -          p450                 PF00067.28   1.2e-91  307.9   0.0   2.6e-91  306.8   0.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000007131 stem=DROSOPHILA_HAWAIIENSIS line_no=192051
+Dhawaiiensi_M00000001897 -          p450                 PF00067.28   1.3e-91  307.7   0.1   1.8e-91  307.3   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000001378 stem=DROSOPHILA_HAWAIIENSIS line_no=38280
+Dhawaiiensi_M00000016154 -          p450                 PF00067.28   1.8e-90  304.0   0.3   2.2e-90  303.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011792 stem=DROSOPHILA_HAWAIIENSIS line_no=314212
+Dhawaiiensi_M00000014723 -          p450                 PF00067.28   3.8e-88  296.4   0.2   4.9e-88  296.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010726 stem=DROSOPHILA_HAWAIIENSIS line_no=288101
+Dhawaiiensi_M00000015502 -          p450                 PF00067.28     2e-87  294.0   0.0   2.6e-87  293.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011306 stem=DROSOPHILA_HAWAIIENSIS line_no=302703
+Dhawaiiensi_M00000015499 -          p450                 PF00067.28     3e-87  293.4   0.0   5.9e-87  292.4   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000011303 stem=DROSOPHILA_HAWAIIENSIS line_no=302649
+Dhawaiiensi_M00000019657 -          p450                 PF00067.28   1.2e-86  291.5   0.0   1.5e-86  291.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014446 stem=DROSOPHILA_HAWAIIENSIS line_no=378398
+Dhawaiiensi_M00000016164 -          p450                 PF00067.28   4.4e-86  289.5   0.0   5.6e-61  206.8   0.0   2.1   2   0   0   2   2   2   2 gene=gene-G00000011802 stem=DROSOPHILA_HAWAIIENSIS line_no=314425
+Dhawaiiensi_M00000011258 -          p450                 PF00067.28   4.6e-86  289.5   1.4   6.2e-86  289.1   1.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000008221 stem=DROSOPHILA_HAWAIIENSIS line_no=220672
+Dhawaiiensi_M00000001009 -          p450                 PF00067.28   5.1e-86  289.3   3.4   6.3e-86  289.0   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000731 stem=DROSOPHILA_HAWAIIENSIS line_no=20341
+Dhawaiiensi_M00000010055 -          p450                 PF00067.28   1.3e-85  288.0   0.0   1.5e-85  287.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007349 stem=DROSOPHILA_HAWAIIENSIS line_no=196897
+Dhawaiiensi_M00000016153 -          p450                 PF00067.28   1.3e-84  284.7   0.1   1.5e-84  284.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011791 stem=DROSOPHILA_HAWAIIENSIS line_no=314182
+Dhawaiiensi_M00000009673 -          p450                 PF00067.28   3.7e-84  283.2   0.0   4.2e-84  283.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007053 stem=DROSOPHILA_HAWAIIENSIS line_no=190397
+Dhawaiiensi_M00000003394 -          p450                 PF00067.28   1.1e-82  278.4   3.5   1.5e-82  277.9   3.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002457 stem=DROSOPHILA_HAWAIIENSIS line_no=67922
+Dhawaiiensi_M00000016715 -          p450                 PF00067.28   1.4e-82  278.0   0.0   1.7e-82  277.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012242 stem=DROSOPHILA_HAWAIIENSIS line_no=324516
+Dhawaiiensi_M00000003362 -          p450                 PF00067.28     1e-81  275.1   0.0   1.4e-81  274.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002434 stem=DROSOPHILA_HAWAIIENSIS line_no=66975
+Dhawaiiensi_M00000015505 -          p450                 PF00067.28   3.2e-81  273.5   0.0   3.7e-81  273.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011308 stem=DROSOPHILA_HAWAIIENSIS line_no=302744
+Dhawaiiensi_M00000003677 -          p450                 PF00067.28   1.3e-77  261.6   0.6   4.7e-76  256.5   0.6   2.0   1   1   0   1   1   1   1 gene=gene-G00000002656 stem=DROSOPHILA_HAWAIIENSIS line_no=73804
+Dhawaiiensi_M00000007861 -          p450                 PF00067.28   3.4e-77  260.2   0.1   4.1e-77  260.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005742 stem=DROSOPHILA_HAWAIIENSIS line_no=155542
+Dhawaiiensi_M00000018830 -          p450                 PF00067.28   5.9e-77  259.5   0.0   1.5e-61  208.6   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000013838 stem=DROSOPHILA_HAWAIIENSIS line_no=362351
+Dhawaiiensi_M00000005191 -          p450                 PF00067.28   8.7e-77  258.9   0.1   1.8e-67  228.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003762 stem=DROSOPHILA_HAWAIIENSIS line_no=103032
+Dhawaiiensi_M00000001008 -          p450                 PF00067.28   1.7e-76  258.0   2.3   2.1e-76  257.6   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000730 stem=DROSOPHILA_HAWAIIENSIS line_no=20328
+Dhawaiiensi_M00000000822 -          p450                 PF00067.28   6.5e-76  256.0   0.0   8.7e-76  255.6   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000000613 stem=DROSOPHILA_HAWAIIENSIS line_no=15164
+Dhawaiiensi_M00000001319 -          p450                 PF00067.28   3.4e-75  253.7   0.4   4.9e-75  253.1   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000000964 stem=DROSOPHILA_HAWAIIENSIS line_no=25502
+Dhawaiiensi_M00000016065 -          p450                 PF00067.28   1.3e-74  251.8   6.1   2.4e-72  244.2   5.3   2.0   1   1   1   2   2   1   1 gene=gene-G00000011721 stem=DROSOPHILA_HAWAIIENSIS line_no=312759
+Dhawaiiensi_M00000007853 -          p450                 PF00067.28   8.2e-74  249.1   1.2   9.6e-74  248.9   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005735 stem=DROSOPHILA_HAWAIIENSIS line_no=155440
+Dhawaiiensi_M00000018504 -          p450                 PF00067.28   1.3e-73  248.5   0.0   1.7e-73  248.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013591 stem=DROSOPHILA_HAWAIIENSIS line_no=357117
+Dhawaiiensi_M00000000720 -          p450                 PF00067.28   1.6e-73  248.2   0.5   1.8e-73  248.0   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000000532 stem=DROSOPHILA_HAWAIIENSIS line_no=13509
+Dhawaiiensi_M00000004075 -          p450                 PF00067.28   3.3e-73  247.1   1.9     1e-45  156.5   1.1   2.0   1   1   0   2   2   2   2 gene=gene-G00000002914 stem=DROSOPHILA_HAWAIIENSIS line_no=82720
+Dhawaiiensi_M00000015503 -          p450                 PF00067.28   4.9e-73  246.5   0.0   6.5e-73  246.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011307 stem=DROSOPHILA_HAWAIIENSIS line_no=302717
+Dhawaiiensi_M00000015504 -          p450                 PF00067.28   4.9e-73  246.5   0.0   6.5e-73  246.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011307 stem=DROSOPHILA_HAWAIIENSIS line_no=302730
+Dhawaiiensi_M00000005145 -          p450                 PF00067.28   6.3e-73  246.2   0.1   7.6e-73  245.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003729 stem=DROSOPHILA_HAWAIIENSIS line_no=102180
+Dhawaiiensi_M00000008462 -          p450                 PF00067.28   8.9e-73  245.7   4.7   1.1e-72  245.4   4.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000006183 stem=DROSOPHILA_HAWAIIENSIS line_no=166472
+Dhawaiiensi_M00000010292 -          p450                 PF00067.28   9.6e-73  245.6   0.1   1.2e-72  245.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007527 stem=DROSOPHILA_HAWAIIENSIS line_no=201328
+Dhawaiiensi_M00000010291 -          p450                 PF00067.28   9.3e-72  242.3   0.2   1.1e-71  242.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007526 stem=DROSOPHILA_HAWAIIENSIS line_no=201305
+Dhawaiiensi_M00000001809 -          p450                 PF00067.28   4.1e-71  240.2   0.0   4.6e-71  240.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001317 stem=DROSOPHILA_HAWAIIENSIS line_no=36450
+Dhawaiiensi_M00000001810 -          p450                 PF00067.28   4.1e-71  240.2   0.0   4.6e-71  240.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001318 stem=DROSOPHILA_HAWAIIENSIS line_no=36472
+Dhawaiiensi_M00000016794 -          p450                 PF00067.28   8.5e-70  235.9   0.0   1.1e-69  235.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012299 stem=DROSOPHILA_HAWAIIENSIS line_no=326198
+Dhawaiiensi_M00000019561 -          p450                 PF00067.28   3.1e-68  230.7   0.2   3.9e-68  230.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014380 stem=DROSOPHILA_HAWAIIENSIS line_no=376615
+Dhawaiiensi_M00000003525 -          p450                 PF00067.28   1.3e-67  228.6   0.0   1.8e-67  228.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002545 stem=DROSOPHILA_HAWAIIENSIS line_no=70360
+Dhawaiiensi_M00000010807 -          p450                 PF00067.28   1.5e-66  225.2   0.0   1.7e-66  224.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007926 stem=DROSOPHILA_HAWAIIENSIS line_no=210581
+Dhawaiiensi_M00000010163 -          p450                 PF00067.28   2.9e-66  224.2   0.0   5.3e-64  216.8   0.0   2.0   1   1   0   1   1   1   1 gene=gene-G00000007432 stem=DROSOPHILA_HAWAIIENSIS line_no=198750
+Dhawaiiensi_M00000002432 -          p450                 PF00067.28   3.4e-64  217.4   0.0   4.5e-64  217.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001754 stem=DROSOPHILA_HAWAIIENSIS line_no=49107
+Dhawaiiensi_M00000002456 -          p450                 PF00067.28   2.3e-63  214.7   0.5   1.2e-34  120.0   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000001773 stem=DROSOPHILA_HAWAIIENSIS line_no=49763
+Dhawaiiensi_M00000019560 -          p450                 PF00067.28   5.3e-62  210.2   0.0   6.9e-62  209.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014379 stem=DROSOPHILA_HAWAIIENSIS line_no=376592
+Dhawaiiensi_M00000018010 -          p450                 PF00067.28   8.3e-62  209.5   0.0   1.1e-61  209.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013219 stem=DROSOPHILA_HAWAIIENSIS line_no=347846
+Dhawaiiensi_M00000010764 -          p450                 PF00067.28   9.9e-61  206.0   0.0   1.3e-60  205.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007891 stem=DROSOPHILA_HAWAIIENSIS line_no=209731
+Dhawaiiensi_M00000001505 -          p450                 PF00067.28   8.4e-60  202.9   0.0   1.2e-59  202.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001119 stem=DROSOPHILA_HAWAIIENSIS line_no=28199
+Dhawaiiensi_M00000008130 -          p450                 PF00067.28   8.3e-57  193.0   4.0   2.3e-56  191.6   4.0   1.5   1   1   0   1   1   1   1 gene=gene-G00000005936 stem=DROSOPHILA_HAWAIIENSIS line_no=160426
+Dhawaiiensi_M00000005674 -          p450                 PF00067.28   9.3e-57  192.9   0.0   1.2e-56  192.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004118 stem=DROSOPHILA_HAWAIIENSIS line_no=112715
+Dhawaiiensi_M00000005673 -          p450                 PF00067.28   3.3e-56  191.0   0.0   3.8e-56  190.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000004118 stem=DROSOPHILA_HAWAIIENSIS line_no=112701
+Dhawaiiensi_M00000003798 -          p450                 PF00067.28   3.2e-54  184.5   0.0   4.3e-54  184.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002745 stem=DROSOPHILA_HAWAIIENSIS line_no=76291
+Dhawaiiensi_M00000017569 -          p450                 PF00067.28   4.7e-53  180.7   0.2   5.8e-53  180.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012877 stem=DROSOPHILA_HAWAIIENSIS line_no=341028
+Dhawaiiensi_M00000014661 -          p450                 PF00067.28   1.1e-52  179.5   2.7   3.2e-32  112.0   0.7   2.0   2   0   0   2   2   2   2 gene=gene-G00000010687 stem=DROSOPHILA_HAWAIIENSIS line_no=286819
+Dhawaiiensi_M00000016170 -          p450                 PF00067.28   4.8e-52  177.3   4.3   3.1e-27   95.5   1.5   2.0   1   1   1   2   2   2   2 gene=gene-G00000011808 stem=DROSOPHILA_HAWAIIENSIS line_no=314502
+Dhawaiiensi_M00000005146 -          p450                 PF00067.28   1.7e-50  172.2   0.3   2.2e-50  171.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003729 stem=DROSOPHILA_HAWAIIENSIS line_no=102205
+Dhawaiiensi_M00000006510 -          p450                 PF00067.28     6e-47  160.5   0.8   1.3e-46  159.5   0.8   1.6   1   1   0   1   1   1   1 gene=gene-G00000004736 stem=DROSOPHILA_HAWAIIENSIS line_no=127904
+Dhawaiiensi_M00000015500 -          p450                 PF00067.28   2.4e-46  158.5   0.3   1.1e-28  100.4   0.2   3.0   1   1   1   2   2   2   2 gene=gene-G00000011304 stem=DROSOPHILA_HAWAIIENSIS line_no=302662
+Dhawaiiensi_M00000009877 -          p450                 PF00067.28   7.2e-18   64.7   0.0   8.6e-18   64.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007211 stem=DROSOPHILA_HAWAIIENSIS line_no=194004
+Dhawaiiensi_M00000014660 -          p450                 PF00067.28   1.5e-09   37.3   0.1   2.2e-09   36.7   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000010686 stem=DROSOPHILA_HAWAIIENSIS line_no=286813
+Dhawaiiensi_M00000005675 -          p450                 PF00067.28   1.2e-06   27.7   0.0   1.3e-06   27.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004119 stem=DROSOPHILA_HAWAIIENSIS line_no=112730
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_HAWAIIENSIS.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_HAWAIIENSIS.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_HAWAIIENSIS.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_HAWAIIENSIS.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:15 2026
+# [ok]

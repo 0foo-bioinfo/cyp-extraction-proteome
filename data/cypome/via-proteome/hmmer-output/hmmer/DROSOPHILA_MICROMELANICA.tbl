@@ -1,0 +1,107 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dmicromelan_M00000020234 -          p450                 PF00067.28  1.3e-113  380.4   0.3  1.6e-113  380.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014900 stem=DROSOPHILA_MICROMELANICA line_no=377828
+Dmicromelan_M00000019084 -          p450                 PF00067.28  2.1e-109  366.5   0.1  2.6e-109  366.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000013938 stem=DROSOPHILA_MICROMELANICA line_no=362791
+Dmicromelan_M00000007508 -          p450                 PF00067.28  4.9e-109  365.3   0.5  5.9e-109  365.1   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000005266 stem=DROSOPHILA_MICROMELANICA line_no=151311
+Dmicromelan_M00000018775 -          p450                 PF00067.28  6.3e-108  361.6   0.1  7.4e-108  361.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013691 stem=DROSOPHILA_MICROMELANICA line_no=358310
+Dmicromelan_M00000010282 -          p450                 PF00067.28  4.8e-107  358.7   0.0  5.5e-107  358.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007274 stem=DROSOPHILA_MICROMELANICA line_no=206386
+Dmicromelan_M00000019163 -          p450                 PF00067.28  1.6e-103  347.1   0.0    2e-103  346.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014004 stem=DROSOPHILA_MICROMELANICA line_no=363938
+Dmicromelan_M00000009519 -          p450                 PF00067.28  2.5e-103  346.5   2.2   1.9e-73  248.0   0.1   2.5   3   0   0   3   3   2   2 gene=gene-G00000006675 stem=DROSOPHILA_MICROMELANICA line_no=192334
+Dmicromelan_M00000017428 -          p450                 PF00067.28  2.8e-103  346.3   0.0  3.4e-103  346.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012660 stem=DROSOPHILA_MICROMELANICA line_no=334857
+Dmicromelan_M00000017427 -          p450                 PF00067.28  1.2e-102  344.2   0.0  1.5e-102  343.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012660 stem=DROSOPHILA_MICROMELANICA line_no=334839
+Dmicromelan_M00000019166 -          p450                 PF00067.28  5.1e-102  342.2   0.5  6.1e-102  341.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000014007 stem=DROSOPHILA_MICROMELANICA line_no=363961
+Dmicromelan_M00000013304 -          p450                 PF00067.28  7.1e-102  341.7   0.3  9.6e-102  341.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009449 stem=DROSOPHILA_MICROMELANICA line_no=265716
+Dmicromelan_M00000003518 -          p450                 PF00067.28   7.4e-99  331.8   0.1   9.1e-99  331.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002418 stem=DROSOPHILA_MICROMELANICA line_no=75756
+Dmicromelan_M00000019167 -          p450                 PF00067.28   1.3e-97  327.7   2.6   4.8e-53  180.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014008 stem=DROSOPHILA_MICROMELANICA line_no=363970
+Dmicromelan_M00000007792 -          p450                 PF00067.28   2.3e-97  326.8   0.0     3e-97  326.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005475 stem=DROSOPHILA_MICROMELANICA line_no=156270
+Dmicromelan_M00000018416 -          p450                 PF00067.28   4.3e-96  322.6   0.1   1.5e-64  218.7   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000013415 stem=DROSOPHILA_MICROMELANICA line_no=352964
+Dmicromelan_M00000019369 -          p450                 PF00067.28   5.4e-95  319.0   0.0   7.2e-95  318.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014177 stem=DROSOPHILA_MICROMELANICA line_no=366940
+Dmicromelan_M00000019165 -          p450                 PF00067.28   5.8e-95  318.9   0.1   6.7e-95  318.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014006 stem=DROSOPHILA_MICROMELANICA line_no=363952
+Dmicromelan_M00000010632 -          p450                 PF00067.28   1.1e-94  317.9   0.0   1.3e-94  317.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007480 stem=DROSOPHILA_MICROMELANICA line_no=214656
+Dmicromelan_M00000019164 -          p450                 PF00067.28   3.8e-94  316.2   0.3   4.2e-94  316.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000014005 stem=DROSOPHILA_MICROMELANICA line_no=363948
+Dmicromelan_M00000015018 -          p450                 PF00067.28   9.5e-94  314.9   0.0   1.7e-93  314.1   0.0   1.4   1   1   0   1   1   1   1 gene=gene-G00000010780 stem=DROSOPHILA_MICROMELANICA line_no=294356
+Dmicromelan_M00000019367 -          p450                 PF00067.28   5.2e-93  312.5   0.2   6.5e-93  312.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014175 stem=DROSOPHILA_MICROMELANICA line_no=366887
+Dmicromelan_M00000008046 -          p450                 PF00067.28   7.1e-93  312.0   0.2     8e-93  311.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005665 stem=DROSOPHILA_MICROMELANICA line_no=160813
+Dmicromelan_M00000011144 -          p450                 PF00067.28   7.8e-93  311.9   4.1   9.4e-93  311.6   4.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007865 stem=DROSOPHILA_MICROMELANICA line_no=224653
+Dmicromelan_M00000019168 -          p450                 PF00067.28   8.8e-93  311.7   0.3   2.4e-90  303.7   0.3   2.0   1   1   0   1   1   1   1 gene=gene-G00000014009 stem=DROSOPHILA_MICROMELANICA line_no=363978
+Dmicromelan_M00000008091 -          p450                 PF00067.28     7e-90  302.2   0.1   9.5e-90  301.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005698 stem=DROSOPHILA_MICROMELANICA line_no=161588
+Dmicromelan_M00000015158 -          p450                 PF00067.28   3.5e-89  299.9   0.0   4.2e-89  299.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010885 stem=DROSOPHILA_MICROMELANICA line_no=296671
+Dmicromelan_M00000020418 -          p450                 PF00067.28     6e-89  299.1   0.0   6.7e-89  298.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015067 stem=DROSOPHILA_MICROMELANICA line_no=379750
+Dmicromelan_M00000012986 -          p450                 PF00067.28   4.3e-88  296.3   0.0   5.8e-88  295.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009212 stem=DROSOPHILA_MICROMELANICA line_no=260385
+Dmicromelan_M00000009756 -          p450                 PF00067.28   3.2e-87  293.4   3.3   3.7e-87  293.2   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006868 stem=DROSOPHILA_MICROMELANICA line_no=196194
+Dmicromelan_M00000019083 -          p450                 PF00067.28   7.5e-87  292.2   0.0   8.8e-87  291.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013937 stem=DROSOPHILA_MICROMELANICA line_no=362779
+Dmicromelan_M00000002032 -          p450                 PF00067.28   3.5e-86  290.0   0.0   4.1e-86  289.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001403 stem=DROSOPHILA_MICROMELANICA line_no=45838
+Dmicromelan_M00000002185 -          p450                 PF00067.28   4.3e-86  289.7   0.0   5.7e-86  289.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001518 stem=DROSOPHILA_MICROMELANICA line_no=48732
+Dmicromelan_M00000019368 -          p450                 PF00067.28   5.6e-85  286.0   0.0   6.8e-85  285.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014176 stem=DROSOPHILA_MICROMELANICA line_no=366908
+Dmicromelan_M00000019153 -          p450                 PF00067.28   5.6e-85  286.0   0.0   6.9e-85  285.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013994 stem=DROSOPHILA_MICROMELANICA line_no=363810
+Dmicromelan_M00000018436 -          p450                 PF00067.28   1.2e-84  284.9   0.0   1.4e-84  284.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013433 stem=DROSOPHILA_MICROMELANICA line_no=353208
+Dmicromelan_M00000018067 -          p450                 PF00067.28   1.3e-83  281.5   0.8   1.5e-83  281.2   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013142 stem=DROSOPHILA_MICROMELANICA line_no=346640
+Dmicromelan_M00000018334 -          p450                 PF00067.28     1e-82  278.5   0.0   1.2e-82  278.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013346 stem=DROSOPHILA_MICROMELANICA line_no=351377
+Dmicromelan_M00000011182 -          p450                 PF00067.28     1e-82  278.5   0.0   1.3e-82  278.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007895 stem=DROSOPHILA_MICROMELANICA line_no=225297
+Dmicromelan_M00000004045 -          p450                 PF00067.28   1.2e-82  278.3   2.5   1.6e-82  277.9   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002823 stem=DROSOPHILA_MICROMELANICA line_no=85769
+Dmicromelan_M00000007993 -          p450                 PF00067.28   8.7e-82  275.5   0.6   1.3e-81  274.9   0.6   1.2   1   0   0   1   1   1   1 gene=gene-G00000005623 stem=DROSOPHILA_MICROMELANICA line_no=159839
+Dmicromelan_M00000006134 -          p450                 PF00067.28   4.9e-81  273.0   0.0   6.4e-81  272.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004252 stem=DROSOPHILA_MICROMELANICA line_no=127562
+Dmicromelan_M00000003688 -          p450                 PF00067.28   1.6e-77  261.4   0.1   2.1e-77  261.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002539 stem=DROSOPHILA_MICROMELANICA line_no=79551
+Dmicromelan_M00000010963 -          p450                 PF00067.28   1.5e-76  258.2   0.4   1.8e-76  257.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000007729 stem=DROSOPHILA_MICROMELANICA line_no=221312
+Dmicromelan_M00000020492 -          p450                 PF00067.28   5.4e-76  256.4   4.8   6.2e-76  256.2   4.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000015134 stem=DROSOPHILA_MICROMELANICA line_no=380621
+Dmicromelan_M00000011159 -          p450                 PF00067.28   8.1e-76  255.8   0.0   8.1e-76  255.8   0.0   1.4   2   0   0   2   2   1   1 gene=gene-G00000007877 stem=DROSOPHILA_MICROMELANICA line_no=224908
+Dmicromelan_M00000009755 -          p450                 PF00067.28   9.6e-76  255.6   7.1   1.3e-75  255.1   7.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000006867 stem=DROSOPHILA_MICROMELANICA line_no=196182
+Dmicromelan_M00000008455 -          p450                 PF00067.28   3.9e-75  253.6   0.0   5.1e-75  253.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005945 stem=DROSOPHILA_MICROMELANICA line_no=168954
+Dmicromelan_M00000014338 -          p450                 PF00067.28   5.9e-75  253.0   0.2   7.4e-75  252.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010264 stem=DROSOPHILA_MICROMELANICA line_no=282501
+Dmicromelan_M00000015487 -          p450                 PF00067.28   1.1e-74  252.0   0.5   1.4e-74  251.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011145 stem=DROSOPHILA_MICROMELANICA line_no=302508
+Dmicromelan_M00000007272 -          p450                 PF00067.28   5.2e-74  249.8   0.0   6.3e-74  249.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005092 stem=DROSOPHILA_MICROMELANICA line_no=146905
+Dmicromelan_M00000008456 -          p450                 PF00067.28   5.2e-74  249.8   0.0   7.8e-74  249.3   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005946 stem=DROSOPHILA_MICROMELANICA line_no=168971
+Dmicromelan_M00000013013 -          p450                 PF00067.28   2.1e-73  247.8   0.7   2.6e-73  247.5   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000009230 stem=DROSOPHILA_MICROMELANICA line_no=260837
+Dmicromelan_M00000015988 -          p450                 PF00067.28   2.2e-73  247.8   0.0   2.6e-73  247.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011544 stem=DROSOPHILA_MICROMELANICA line_no=310892
+Dmicromelan_M00000007994 -          p450                 PF00067.28     4e-73  246.9   0.2   6.2e-73  246.3   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000005623 stem=DROSOPHILA_MICROMELANICA line_no=159864
+Dmicromelan_M00000011158 -          p450                 PF00067.28   9.6e-73  245.7   0.0   1.2e-72  245.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007877 stem=DROSOPHILA_MICROMELANICA line_no=224872
+Dmicromelan_M00000019744 -          p450                 PF00067.28   2.3e-72  244.4   0.1     3e-72  244.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014492 stem=DROSOPHILA_MICROMELANICA line_no=371844
+Dmicromelan_M00000017910 -          p450                 PF00067.28   2.7e-72  244.2   0.0   3.2e-72  243.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013038 stem=DROSOPHILA_MICROMELANICA line_no=342942
+Dmicromelan_M00000020752 -          p450                 PF00067.28   1.9e-71  241.4   1.2   2.3e-71  241.1   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015361 stem=DROSOPHILA_MICROMELANICA line_no=383123
+Dmicromelan_M00000009282 -          p450                 PF00067.28   7.9e-71  239.3   0.0     1e-70  239.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006542 stem=DROSOPHILA_MICROMELANICA line_no=185394
+Dmicromelan_M00000014151 -          p450                 PF00067.28   2.4e-70  237.7   0.0   1.2e-61  209.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000010103 stem=DROSOPHILA_MICROMELANICA line_no=279766
+Dmicromelan_M00000018434 -          p450                 PF00067.28   6.3e-67  226.5   0.0   7.3e-67  226.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013432 stem=DROSOPHILA_MICROMELANICA line_no=353184
+Dmicromelan_M00000018435 -          p450                 PF00067.28   6.3e-67  226.5   0.0   7.3e-67  226.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013432 stem=DROSOPHILA_MICROMELANICA line_no=353197
+Dmicromelan_M00000003851 -          p450                 PF00067.28   8.4e-67  226.1   0.0   9.4e-67  225.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002671 stem=DROSOPHILA_MICROMELANICA line_no=82619
+Dmicromelan_M00000011690 -          p450                 PF00067.28   4.9e-66  223.5   0.0   6.2e-66  223.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008259 stem=DROSOPHILA_MICROMELANICA line_no=235880
+Dmicromelan_M00000002082 -          p450                 PF00067.28   1.6e-65  221.8   0.0   2.1e-65  221.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001440 stem=DROSOPHILA_MICROMELANICA line_no=47003
+Dmicromelan_M00000015198 -          p450                 PF00067.28   2.1e-65  221.5   0.3   2.6e-65  221.1   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010918 stem=DROSOPHILA_MICROMELANICA line_no=297401
+Dmicromelan_M00000012253 -          p450                 PF00067.28   8.7e-65  219.4   0.0   1.5e-64  218.6   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000008669 stem=DROSOPHILA_MICROMELANICA line_no=245884
+Dmicromelan_M00000019169 -          p450                 PF00067.28   9.3e-64  216.0   0.0   1.1e-63  215.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014010 stem=DROSOPHILA_MICROMELANICA line_no=363988
+Dmicromelan_M00000004301 -          p450                 PF00067.28     1e-61  209.3   0.0   1.3e-61  209.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003018 stem=DROSOPHILA_MICROMELANICA line_no=90395
+Dmicromelan_M00000004302 -          p450                 PF00067.28     1e-61  209.3   0.0   1.3e-61  209.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003018 stem=DROSOPHILA_MICROMELANICA line_no=90417
+Dmicromelan_M00000011295 -          p450                 PF00067.28   1.1e-61  209.2   0.0   1.5e-61  208.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007976 stem=DROSOPHILA_MICROMELANICA line_no=227323
+Dmicromelan_M00000020808 -          p450                 PF00067.28     6e-59  200.2   0.6   2.3e-49  168.6   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000015407 stem=DROSOPHILA_MICROMELANICA line_no=383508
+Dmicromelan_M00000019028 -          p450                 PF00067.28   4.8e-57  193.9   3.0   6.5e-57  193.5   3.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013891 stem=DROSOPHILA_MICROMELANICA line_no=362083
+Dmicromelan_M00000002080 -          p450                 PF00067.28   3.3e-54  184.6   0.1   3.8e-54  184.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001439 stem=DROSOPHILA_MICROMELANICA line_no=46973
+Dmicromelan_M00000002081 -          p450                 PF00067.28   1.8e-52  178.8   0.1   2.1e-52  178.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000001439 stem=DROSOPHILA_MICROMELANICA line_no=46988
+Dmicromelan_M00000007271 -          p450                 PF00067.28   2.5e-52  178.4   0.1   2.9e-52  178.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005092 stem=DROSOPHILA_MICROMELANICA line_no=146889
+Dmicromelan_M00000008047 -          p450                 PF00067.28   4.7e-52  177.4   0.0   5.9e-52  177.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005666 stem=DROSOPHILA_MICROMELANICA line_no=160828
+Dmicromelan_M00000020809 -          p450                 PF00067.28   8.4e-50  170.0   0.2   1.1e-49  169.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000015407 stem=DROSOPHILA_MICROMELANICA line_no=383513
+Dmicromelan_M00000018861 -          p450                 PF00067.28   3.3e-49  168.1   0.1   1.1e-48  166.4   0.1   1.8   1   1   0   1   1   1   1 gene=gene-G00000013759 stem=DROSOPHILA_MICROMELANICA line_no=359578
+Dmicromelan_M00000007269 -          p450                 PF00067.28   7.8e-42  143.8   0.0   7.8e-42  143.8   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000005090 stem=DROSOPHILA_MICROMELANICA line_no=146862
+Dmicromelan_M00000020264 -          p450                 PF00067.28   6.9e-39  134.0   0.0   7.3e-39  134.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014928 stem=DROSOPHILA_MICROMELANICA line_no=378151
+Dmicromelan_M00000021995 -          p450                 PF00067.28   9.7e-32  110.5   0.1   1.1e-31  110.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016508 stem=DROSOPHILA_MICROMELANICA line_no=388466
+Dmicromelan_M00000021996 -          p450                 PF00067.28   1.6e-30  106.4   0.2   1.8e-30  106.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016509 stem=DROSOPHILA_MICROMELANICA line_no=388473
+Dmicromelan_M00000018335 -          p450                 PF00067.28   7.1e-30  104.3   0.0   9.2e-30  104.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013347 stem=DROSOPHILA_MICROMELANICA line_no=351393
+Dmicromelan_M00000022442 -          p450                 PF00067.28   3.8e-27   95.3   0.0   4.4e-27   95.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016946 stem=DROSOPHILA_MICROMELANICA line_no=390127
+Dmicromelan_M00000007995 -          p450                 PF00067.28   6.1e-26   91.4   0.1   7.3e-26   91.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005623 stem=DROSOPHILA_MICROMELANICA line_no=159889
+Dmicromelan_M00000003812 -          p450                 PF00067.28   3.7e-25   88.8   0.1   4.6e-25   88.5   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000002637 stem=DROSOPHILA_MICROMELANICA line_no=82018
+Dmicromelan_M00000018433 -          p450                 PF00067.28     7e-22   78.0   0.2   7.8e-22   77.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013431 stem=DROSOPHILA_MICROMELANICA line_no=353177
+Dmicromelan_M00000021413 -          p450                 PF00067.28   8.9e-22   77.6   0.1   9.3e-22   77.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015951 stem=DROSOPHILA_MICROMELANICA line_no=386655
+Dmicromelan_M00000004303 -          p450                 PF00067.28   1.9e-20   73.2   0.0   2.3e-20   73.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003018 stem=DROSOPHILA_MICROMELANICA line_no=90442
+Dmicromelan_M00000009099 -          p450                 PF00067.28   3.2e-19   69.2   0.0   3.6e-19   69.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006409 stem=DROSOPHILA_MICROMELANICA line_no=181863
+Dmicromelan_M00000022386 -          p450                 PF00067.28     1e-10   41.1   0.0   1.2e-10   41.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016891 stem=DROSOPHILA_MICROMELANICA line_no=389889
+Dmicromelan_M00000008143 -          p450                 PF00067.28   1.6e-05   24.1   0.0     2e-05   23.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005733 stem=DROSOPHILA_MICROMELANICA line_no=162395
+Dmicromelan_M00000008142 -          p450                 PF00067.28   1.9e-05   23.8   0.0   2.4e-05   23.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005733 stem=DROSOPHILA_MICROMELANICA line_no=162386
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_MICROMELANICA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_MICROMELANICA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_MICROMELANICA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_MICROMELANICA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:46 2026
+# [ok]

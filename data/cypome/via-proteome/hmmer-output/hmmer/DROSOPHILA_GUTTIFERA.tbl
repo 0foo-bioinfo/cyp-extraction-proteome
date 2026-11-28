@@ -1,0 +1,112 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dguttifera_M00000019924 -          p450                 PF00067.28  4.7e-203  675.5  10.0  1.6e-113  380.3   0.2   2.1   2   0   0   2   2   2   2 gene=gene-G00000016673 stem=DROSOPHILA_GUTTIFERA line_no=290586
+Dguttifera_M00000021348 -          p450                 PF00067.28  7.4e-189  628.7   6.2   2.7e-99  333.4   2.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000017866 stem=DROSOPHILA_GUTTIFERA line_no=310308
+Dguttifera_M00000024272 -          p450                 PF00067.28  7.8e-138  460.5   6.3   6.8e-70  236.5   0.3   3.1   3   0   0   3   3   3   3 gene=gene-G00000020344 stem=DROSOPHILA_GUTTIFERA line_no=352430
+Dguttifera_M00000024273 -          p450                 PF00067.28  7.8e-138  460.5   6.3   6.8e-70  236.5   0.3   3.1   3   0   0   3   3   3   3 gene=gene-G00000020345 stem=DROSOPHILA_GUTTIFERA line_no=352485
+Dguttifera_M00000018847 -          p450                 PF00067.28  2.3e-135  452.3   0.2  1.9e-114  383.4   0.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000015756 stem=DROSOPHILA_GUTTIFERA line_no=275353
+Dguttifera_M00000011526 -          p450                 PF00067.28  2.4e-115  386.4   1.0  2.8e-115  386.1   1.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009744 stem=DROSOPHILA_GUTTIFERA line_no=163475
+Dguttifera_M00000018849 -          p450                 PF00067.28  3.7e-115  385.7   0.5  4.2e-115  385.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000015756 stem=DROSOPHILA_GUTTIFERA line_no=275384
+Dguttifera_M00000011527 -          p450                 PF00067.28  5.5e-115  385.2   0.9  6.5e-115  384.9   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009745 stem=DROSOPHILA_GUTTIFERA line_no=163486
+Dguttifera_M00000018848 -          p450                 PF00067.28  5.8e-115  385.1   0.5  6.6e-115  384.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000015756 stem=DROSOPHILA_GUTTIFERA line_no=275370
+Dguttifera_M00000011528 -          p450                 PF00067.28  4.2e-112  375.7   0.6  6.4e-112  375.0   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000009746 stem=DROSOPHILA_GUTTIFERA line_no=163497
+Dguttifera_M00000000967 -          p450                 PF00067.28  1.4e-110  370.7   0.2  1.6e-110  370.4   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000000886 stem=DROSOPHILA_GUTTIFERA line_no=9265
+Dguttifera_M00000023448 -          p450                 PF00067.28  3.5e-109  366.0   0.6  4.3e-109  365.7   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000019680 stem=DROSOPHILA_GUTTIFERA line_no=338634
+Dguttifera_M00000014908 -          p450                 PF00067.28  1.8e-107  360.4   0.0  2.1e-107  360.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012441 stem=DROSOPHILA_GUTTIFERA line_no=218967
+Dguttifera_M00000010768 -          p450                 PF00067.28  4.2e-105  352.6   0.2    5e-105  352.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009077 stem=DROSOPHILA_GUTTIFERA line_no=154080
+Dguttifera_M00000013175 -          p450                 PF00067.28  3.4e-104  349.6   0.0    4e-104  349.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011066 stem=DROSOPHILA_GUTTIFERA line_no=191528
+Dguttifera_M00000010772 -          p450                 PF00067.28  4.3e-104  349.2   0.5  5.2e-104  349.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000009081 stem=DROSOPHILA_GUTTIFERA line_no=154116
+Dguttifera_M00000019516 -          p450                 PF00067.28  1.4e-102  344.3   0.0  1.7e-102  344.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016326 stem=DROSOPHILA_GUTTIFERA line_no=284820
+Dguttifera_M00000010767 -          p450                 PF00067.28  2.2e-101  340.3   0.1  2.5e-101  340.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009076 stem=DROSOPHILA_GUTTIFERA line_no=154070
+Dguttifera_M00000010769 -          p450                 PF00067.28  2.6e-100  336.8   0.3  3.2e-100  336.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009078 stem=DROSOPHILA_GUTTIFERA line_no=154090
+Dguttifera_M00000024613 -          p450                 PF00067.28   2.7e-98  330.1   0.0   3.3e-98  329.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020590 stem=DROSOPHILA_GUTTIFERA line_no=359003
+Dguttifera_M00000010771 -          p450                 PF00067.28   1.2e-97  328.0   0.6   1.3e-97  327.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000009080 stem=DROSOPHILA_GUTTIFERA line_no=154110
+Dguttifera_M00000010770 -          p450                 PF00067.28   1.3e-97  327.9   0.1   1.5e-97  327.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009079 stem=DROSOPHILA_GUTTIFERA line_no=154101
+Dguttifera_M00000002161 -          p450                 PF00067.28   1.3e-96  324.6   0.4   1.4e-96  324.4   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000001815 stem=DROSOPHILA_GUTTIFERA line_no=30105
+Dguttifera_M00000022251 -          p450                 PF00067.28   2.9e-96  323.4   0.3   3.5e-96  323.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000018658 stem=DROSOPHILA_GUTTIFERA line_no=322045
+Dguttifera_M00000024286 -          p450                 PF00067.28   8.5e-93  312.0   0.0   1.3e-92  311.4   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000020356 stem=DROSOPHILA_GUTTIFERA line_no=352729
+Dguttifera_M00000007071 -          p450                 PF00067.28   1.5e-92  311.2   0.0     2e-92  310.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005905 stem=DROSOPHILA_GUTTIFERA line_no=104057
+Dguttifera_M00000005109 -          p450                 PF00067.28   2.2e-91  307.4   0.0   2.5e-91  307.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004281 stem=DROSOPHILA_GUTTIFERA line_no=75958
+Dguttifera_M00000022000 -          p450                 PF00067.28   2.4e-90  303.9   0.0   2.9e-90  303.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000018445 stem=DROSOPHILA_GUTTIFERA line_no=318527
+Dguttifera_M00000009904 -          p450                 PF00067.28   2.7e-90  303.8   1.0   3.3e-90  303.5   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008371 stem=DROSOPHILA_GUTTIFERA line_no=139880
+Dguttifera_M00000023912 -          p450                 PF00067.28   1.1e-89  301.8   0.0   1.3e-89  301.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020047 stem=DROSOPHILA_GUTTIFERA line_no=346001
+Dguttifera_M00000014346 -          p450                 PF00067.28   1.1e-89  301.7   0.6   1.4e-89  301.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000011993 stem=DROSOPHILA_GUTTIFERA line_no=210419
+Dguttifera_M00000017245 -          p450                 PF00067.28   1.6e-88  297.9   0.0   1.9e-88  297.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014405 stem=DROSOPHILA_GUTTIFERA line_no=253621
+Dguttifera_M00000024563 -          p450                 PF00067.28     8e-88  295.6   0.1     1e-87  295.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000020544 stem=DROSOPHILA_GUTTIFERA line_no=358241
+Dguttifera_M00000001454 -          p450                 PF00067.28     2e-87  294.3   0.0   2.7e-87  293.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001271 stem=DROSOPHILA_GUTTIFERA line_no=17278
+Dguttifera_M00000013189 -          p450                 PF00067.28   4.6e-87  293.1   0.0   5.1e-87  293.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011080 stem=DROSOPHILA_GUTTIFERA line_no=191728
+Dguttifera_M00000020337 -          p450                 PF00067.28     1e-86  291.9   0.4   1.3e-86  291.6   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000017072 stem=DROSOPHILA_GUTTIFERA line_no=294205
+Dguttifera_M00000021352 -          p450                 PF00067.28   1.1e-86  291.9   0.0   1.3e-86  291.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017870 stem=DROSOPHILA_GUTTIFERA line_no=310383
+Dguttifera_M00000007070 -          p450                 PF00067.28   3.7e-86  290.1   0.0   4.5e-86  289.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005905 stem=DROSOPHILA_GUTTIFERA line_no=104041
+Dguttifera_M00000024564 -          p450                 PF00067.28   3.9e-86  290.0   0.1   5.4e-86  289.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000020545 stem=DROSOPHILA_GUTTIFERA line_no=358251
+Dguttifera_M00000003193 -          p450                 PF00067.28   7.1e-86  289.2   0.2     9e-86  288.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002668 stem=DROSOPHILA_GUTTIFERA line_no=46613
+Dguttifera_M00000000858 -          p450                 PF00067.28   1.1e-84  285.2   0.0   1.2e-84  285.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000801 stem=DROSOPHILA_GUTTIFERA line_no=7428
+Dguttifera_M00000005805 -          p450                 PF00067.28   1.8e-83  281.3   0.0   2.4e-83  280.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004844 stem=DROSOPHILA_GUTTIFERA line_no=86235
+Dguttifera_M00000009161 -          p450                 PF00067.28   8.2e-82  275.8   0.2   9.9e-82  275.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007738 stem=DROSOPHILA_GUTTIFERA line_no=129236
+Dguttifera_M00000001109 -          p450                 PF00067.28   1.4e-81  275.0   0.0   1.7e-81  274.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000996 stem=DROSOPHILA_GUTTIFERA line_no=11673
+Dguttifera_M00000007045 -          p450                 PF00067.28   1.4e-81  275.0   0.0   1.6e-81  274.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005882 stem=DROSOPHILA_GUTTIFERA line_no=103693
+Dguttifera_M00000019923 -          p450                 PF00067.28   1.3e-80  271.8   6.4   1.8e-80  271.3   6.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000016672 stem=DROSOPHILA_GUTTIFERA line_no=290572
+Dguttifera_M00000024324 -          p450                 PF00067.28   2.3e-79  267.7   0.0   2.8e-79  267.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020381 stem=DROSOPHILA_GUTTIFERA line_no=353557
+Dguttifera_M00000023731 -          p450                 PF00067.28   1.9e-78  264.7   2.2   2.3e-78  264.4   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000019910 stem=DROSOPHILA_GUTTIFERA line_no=342783
+Dguttifera_M00000024874 -          p450                 PF00067.28   1.1e-77  262.2   1.9   1.3e-77  261.9   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000020759 stem=DROSOPHILA_GUTTIFERA line_no=363729
+Dguttifera_M00000000561 -          p450                 PF00067.28   1.9e-77  261.4   0.0   2.4e-77  261.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000537 stem=DROSOPHILA_GUTTIFERA line_no=4099
+Dguttifera_M00000018373 -          p450                 PF00067.28   5.2e-77  260.0   0.0   6.5e-77  259.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015377 stem=DROSOPHILA_GUTTIFERA line_no=268123
+Dguttifera_M00000018374 -          p450                 PF00067.28   5.2e-77  260.0   0.0   6.5e-77  259.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015377 stem=DROSOPHILA_GUTTIFERA line_no=268142
+Dguttifera_M00000024546 -          p450                 PF00067.28   1.9e-76  258.1   0.0   2.3e-76  257.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020528 stem=DROSOPHILA_GUTTIFERA line_no=357913
+Dguttifera_M00000013571 -          p450                 PF00067.28   4.6e-76  256.8   0.3   5.3e-76  256.6   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011361 stem=DROSOPHILA_GUTTIFERA line_no=198446
+Dguttifera_M00000005834 -          p450                 PF00067.28   7.1e-76  256.2   0.0     8e-76  256.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004867 stem=DROSOPHILA_GUTTIFERA line_no=86702
+Dguttifera_M00000010360 -          p450                 PF00067.28   8.3e-76  256.0   0.6   1.1e-75  255.6   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000008747 stem=DROSOPHILA_GUTTIFERA line_no=147501
+Dguttifera_M00000019084 -          p450                 PF00067.28   1.5e-75  255.2   4.9   1.7e-75  254.9   4.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000015957 stem=DROSOPHILA_GUTTIFERA line_no=278662
+Dguttifera_M00000024548 -          p450                 PF00067.28   2.2e-75  254.6   0.0   2.2e-75  254.6   0.0   1.8   2   0   0   2   2   1   1 gene=gene-G00000020530 stem=DROSOPHILA_GUTTIFERA line_no=357972
+Dguttifera_M00000024547 -          p450                 PF00067.28   2.2e-75  254.6   0.0   2.2e-75  254.6   0.0   1.8   2   0   0   2   2   1   1 gene=gene-G00000020529 stem=DROSOPHILA_GUTTIFERA line_no=357940
+Dguttifera_M00000015353 -          p450                 PF00067.28     1e-74  252.4   0.0   2.2e-65  221.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012808 stem=DROSOPHILA_GUTTIFERA line_no=226177
+Dguttifera_M00000010267 -          p450                 PF00067.28   1.3e-72  245.5   0.0   1.5e-72  245.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008669 stem=DROSOPHILA_GUTTIFERA line_no=146335
+Dguttifera_M00000007150 -          p450                 PF00067.28   8.2e-72  242.8   1.2     1e-71  242.5   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005968 stem=DROSOPHILA_GUTTIFERA line_no=105538
+Dguttifera_M00000012037 -          p450                 PF00067.28   2.1e-71  241.4   1.3   2.5e-71  241.2   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000010167 stem=DROSOPHILA_GUTTIFERA line_no=171651
+Dguttifera_M00000003760 -          p450                 PF00067.28   7.2e-71  239.7   0.0   9.3e-71  239.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003124 stem=DROSOPHILA_GUTTIFERA line_no=55679
+Dguttifera_M00000010766 -          p450                 PF00067.28     1e-70  239.2   0.9   1.3e-70  238.9   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000009075 stem=DROSOPHILA_GUTTIFERA line_no=154062
+Dguttifera_M00000013319 -          p450                 PF00067.28   1.2e-70  239.0   0.0   1.5e-70  238.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011183 stem=DROSOPHILA_GUTTIFERA line_no=193701
+Dguttifera_M00000013599 -          p450                 PF00067.28   6.8e-70  236.5   0.0   8.1e-70  236.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011385 stem=DROSOPHILA_GUTTIFERA line_no=198810
+Dguttifera_M00000011853 -          p450                 PF00067.28   1.8e-68  231.8   1.0   3.7e-65  220.9   0.0   2.0   2   0   0   2   2   1   1 gene=gene-G00000010021 stem=DROSOPHILA_GUTTIFERA line_no=168698
+Dguttifera_M00000013215 -          p450                 PF00067.28   4.3e-68  230.6   0.0   4.9e-68  230.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011104 stem=DROSOPHILA_GUTTIFERA line_no=192022
+Dguttifera_M00000008091 -          p450                 PF00067.28   2.7e-65  221.3   0.0   3.5e-65  220.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006767 stem=DROSOPHILA_GUTTIFERA line_no=118259
+Dguttifera_M00000012525 -          p450                 PF00067.28     1e-64  219.4   0.5   1.4e-64  219.0   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000010558 stem=DROSOPHILA_GUTTIFERA line_no=179626
+Dguttifera_M00000016267 -          p450                 PF00067.28   3.9e-64  217.5   0.0   4.2e-64  217.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013577 stem=DROSOPHILA_GUTTIFERA line_no=238928
+Dguttifera_M00000016266 -          p450                 PF00067.28   1.9e-63  215.2   0.0   2.2e-63  215.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013577 stem=DROSOPHILA_GUTTIFERA line_no=238920
+Dguttifera_M00000003755 -          p450                 PF00067.28   2.9e-62  211.4   0.3   3.6e-62  211.0   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000003119 stem=DROSOPHILA_GUTTIFERA line_no=55623
+Dguttifera_M00000003284 -          p450                 PF00067.28   6.5e-62  210.2   0.0   1.6e-44  152.9   0.0   2.2   2   0   0   2   2   2   2 gene=gene-G00000002739 stem=DROSOPHILA_GUTTIFERA line_no=48252
+Dguttifera_M00000009632 -          p450                 PF00067.28   1.7e-61  208.8   0.0   2.1e-61  208.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008145 stem=DROSOPHILA_GUTTIFERA line_no=135830
+Dguttifera_M00000009633 -          p450                 PF00067.28   1.7e-61  208.8   0.0   2.1e-61  208.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008145 stem=DROSOPHILA_GUTTIFERA line_no=135855
+Dguttifera_M00000013983 -          p450                 PF00067.28   1.1e-59  202.8   0.0   7.9e-46  157.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000011700 stem=DROSOPHILA_GUTTIFERA line_no=204987
+Dguttifera_M00000003730 -          p450                 PF00067.28   1.4e-59  202.5   3.3   1.8e-59  202.1   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003097 stem=DROSOPHILA_GUTTIFERA line_no=55332
+Dguttifera_M00000000666 -          p450                 PF00067.28     3e-59  201.4   0.0   3.6e-59  201.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000626 stem=DROSOPHILA_GUTTIFERA line_no=5314
+Dguttifera_M00000017688 -          p450                 PF00067.28   2.3e-58  198.5   0.0     3e-58  198.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014781 stem=DROSOPHILA_GUTTIFERA line_no=260053
+Dguttifera_M00000009090 -          p450                 PF00067.28     2e-56  192.1   0.0   2.5e-56  191.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007673 stem=DROSOPHILA_GUTTIFERA line_no=128503
+Dguttifera_M00000009905 -          p450                 PF00067.28   7.5e-53  180.3   0.0   9.2e-53  180.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008372 stem=DROSOPHILA_GUTTIFERA line_no=139895
+Dguttifera_M00000014958 -          p450                 PF00067.28   1.5e-52  179.3   2.2   4.2e-52  177.8   2.2   1.7   1   1   0   1   1   1   1 gene=gene-G00000012482 stem=DROSOPHILA_GUTTIFERA line_no=219714
+Dguttifera_M00000017445 -          p450                 PF00067.28   7.3e-48  163.9   0.1   7.9e-48  163.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014583 stem=DROSOPHILA_GUTTIFERA line_no=256184
+Dguttifera_M00000000845 -          p450                 PF00067.28   2.6e-42  145.6   0.0   3.1e-42  145.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000788 stem=DROSOPHILA_GUTTIFERA line_no=7267
+Dguttifera_M00000009091 -          p450                 PF00067.28   3.8e-41  141.7   0.0   4.6e-41  141.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007674 stem=DROSOPHILA_GUTTIFERA line_no=128518
+Dguttifera_M00000004253 -          p450                 PF00067.28   2.8e-29  102.6   0.1   9.4e-22   77.8   0.0   3.0   3   0   0   3   3   1   1 gene=gene-G00000003561 stem=DROSOPHILA_GUTTIFERA line_no=63161
+Dguttifera_M00000000105 -          p450                 PF00067.28   1.5e-26   93.6   0.0   1.6e-26   93.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000094 stem=DROSOPHILA_GUTTIFERA line_no=923
+Dguttifera_M00000024590 -          p450                 PF00067.28     5e-21   75.4   0.1   5.4e-21   75.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000020569 stem=DROSOPHILA_GUTTIFERA line_no=358673
+Dguttifera_M00000005230 -          p450                 PF00067.28   3.4e-20   72.6   0.0   3.9e-20   72.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004380 stem=DROSOPHILA_GUTTIFERA line_no=77715
+Dguttifera_M00000009631 -          p450                 PF00067.28   1.3e-19   70.8   0.0   1.5e-19   70.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008145 stem=DROSOPHILA_GUTTIFERA line_no=135817
+Dguttifera_M00000009160 -          p450                 PF00067.28   3.1e-19   69.5   0.0   3.5e-19   69.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007737 stem=DROSOPHILA_GUTTIFERA line_no=129231
+Dguttifera_M00000008092 -          p450                 PF00067.28   3.1e-19   69.5   0.0   3.5e-19   69.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006768 stem=DROSOPHILA_GUTTIFERA line_no=118268
+Dguttifera_M00000015304 -          p450                 PF00067.28   2.6e-08   33.5   0.0   2.9e-08   33.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012766 stem=DROSOPHILA_GUTTIFERA line_no=225313
+Dguttifera_M00000008512 -          p450                 PF00067.28   6.4e-07   28.9   0.0   7.1e-07   28.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007135 stem=DROSOPHILA_GUTTIFERA line_no=123323
+Dguttifera_M00000000094 -          p450                 PF00067.28     1e-06   28.2   0.0   1.1e-06   28.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000083 stem=DROSOPHILA_GUTTIFERA line_no=865
+Dguttifera_M00000000006 -          p450                 PF00067.28   6.9e-06   25.5   0.3     7e-06   25.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000006 stem=DROSOPHILA_GUTTIFERA line_no=27
+Dguttifera_M00000000659 -          p450                 PF00067.28   3.3e-05   23.2   1.3   3.3e-05   23.2   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000621 stem=DROSOPHILA_GUTTIFERA line_no=5224
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_GUTTIFERA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_GUTTIFERA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_GUTTIFERA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_GUTTIFERA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:36:41 2026
+# [ok]

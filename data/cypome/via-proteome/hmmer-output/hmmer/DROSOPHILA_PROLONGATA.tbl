@@ -1,0 +1,135 @@
+#                                                                   --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name            accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#    ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dprolongata_M00000008143 -          p450                 PF00067.28  5.9e-218  724.7   0.0  6.1e-116  388.4   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000005393 stem=DROSOPHILA_PROLONGATA line_no=180725
+Dprolongata_M00000009972 -          p450                 PF00067.28  2.2e-191  637.1   1.6   1.1e-94  318.3   0.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000006817 stem=DROSOPHILA_PROLONGATA line_no=206260
+Dprolongata_M00000003898 -          p450                 PF00067.28  2.8e-166  554.3  10.1   3.6e-84  283.6   2.2   2.0   2   0   0   2   2   2   2 gene=gene-G00000002670 stem=DROSOPHILA_PROLONGATA line_no=89386
+Dprolongata_M00000023980 -          p450                 PF00067.28  2.9e-152  508.1   2.0     4e-77  260.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000016578 stem=DROSOPHILA_PROLONGATA line_no=472258
+Dprolongata_M00000008149 -          p450                 PF00067.28    6e-120  401.6   0.0  6.8e-120  401.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005397 stem=DROSOPHILA_PROLONGATA line_no=180825
+Dprolongata_M00000008148 -          p450                 PF00067.28  9.7e-120  400.9   0.0  1.1e-119  400.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005397 stem=DROSOPHILA_PROLONGATA line_no=180812
+Dprolongata_M00000003159 -          p450                 PF00067.28  1.2e-116  390.7   0.6  1.5e-116  390.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002174 stem=DROSOPHILA_PROLONGATA line_no=71713
+Dprolongata_M00000003302 -          p450                 PF00067.28  1.8e-116  390.1   0.4  2.3e-116  389.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000002285 stem=DROSOPHILA_PROLONGATA line_no=73718
+Dprolongata_M00000001171 -          p450                 PF00067.28  1.1e-113  381.0   0.3  1.2e-113  380.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000796 stem=DROSOPHILA_PROLONGATA line_no=25476
+Dprolongata_M00000001143 -          p450                 PF00067.28  1.5e-112  377.2   0.4  1.8e-112  377.0   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000773 stem=DROSOPHILA_PROLONGATA line_no=25037
+Dprolongata_M00000005853 -          p450                 PF00067.28  3.2e-109  366.2   0.3  3.8e-109  366.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003952 stem=DROSOPHILA_PROLONGATA line_no=127760
+Dprolongata_M00000006557 -          p450                 PF00067.28  1.3e-107  361.0   0.0  1.6e-107  360.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004364 stem=DROSOPHILA_PROLONGATA line_no=146915
+Dprolongata_M00000009985 -          p450                 PF00067.28  3.1e-107  359.7   0.3  3.9e-107  359.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000006829 stem=DROSOPHILA_PROLONGATA line_no=206533
+Dprolongata_M00000017226 -          p450                 PF00067.28  6.4e-107  358.6   0.0  7.4e-107  358.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011931 stem=DROSOPHILA_PROLONGATA line_no=336666
+Dprolongata_M00000001142 -          p450                 PF00067.28  4.9e-106  355.7   0.9  5.5e-106  355.5   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000000772 stem=DROSOPHILA_PROLONGATA line_no=25028
+Dprolongata_M00000022428 -          p450                 PF00067.28  8.2e-106  355.0   0.0    1e-105  354.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015519 stem=DROSOPHILA_PROLONGATA line_no=440241
+Dprolongata_M00000001170 -          p450                 PF00067.28  1.6e-105  354.1   1.1  1.8e-105  353.9   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000795 stem=DROSOPHILA_PROLONGATA line_no=25467
+Dprolongata_M00000008144 -          p450                 PF00067.28  3.7e-105  352.8   0.1  4.4e-105  352.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005394 stem=DROSOPHILA_PROLONGATA line_no=180757
+Dprolongata_M00000001134 -          p450                 PF00067.28  2.3e-104  350.2   0.2  2.9e-104  349.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000764 stem=DROSOPHILA_PROLONGATA line_no=24888
+Dprolongata_M00000009984 -          p450                 PF00067.28  2.6e-104  350.1   0.1  2.9e-104  349.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006828 stem=DROSOPHILA_PROLONGATA line_no=206519
+Dprolongata_M00000001139 -          p450                 PF00067.28  3.2e-103  346.4   3.0  3.9e-103  346.2   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000769 stem=DROSOPHILA_PROLONGATA line_no=24975
+Dprolongata_M00000001167 -          p450                 PF00067.28  5.5e-103  345.7   3.0  6.6e-103  345.4   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000792 stem=DROSOPHILA_PROLONGATA line_no=25443
+Dprolongata_M00000001168 -          p450                 PF00067.28    9e-103  345.0   0.3  1.1e-102  344.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000793 stem=DROSOPHILA_PROLONGATA line_no=25452
+Dprolongata_M00000001138 -          p450                 PF00067.28  8.4e-102  341.8   0.3    1e-101  341.5   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000000768 stem=DROSOPHILA_PROLONGATA line_no=24925
+Dprolongata_M00000025484 -          p450                 PF00067.28  2.2e-100  337.1   0.0  2.7e-100  336.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017610 stem=DROSOPHILA_PROLONGATA line_no=502563
+Dprolongata_M00000022347 -          p450                 PF00067.28  2.9e-100  336.7   0.1  3.7e-100  336.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000015489 stem=DROSOPHILA_PROLONGATA line_no=437624
+Dprolongata_M00000001133 -          p450                 PF00067.28   1.1e-99  334.8   0.0   1.3e-99  334.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000763 stem=DROSOPHILA_PROLONGATA line_no=24877
+Dprolongata_M00000023973 -          p450                 PF00067.28   7.3e-99  332.1   3.6   8.5e-99  331.8   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000016572 stem=DROSOPHILA_PROLONGATA line_no=472131
+Dprolongata_M00000007315 -          p450                 PF00067.28   1.6e-98  330.9   0.1   3.4e-66  224.4   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000004816 stem=DROSOPHILA_PROLONGATA line_no=163571
+Dprolongata_M00000009986 -          p450                 PF00067.28   1.7e-97  327.6   0.0   1.9e-97  327.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006830 stem=DROSOPHILA_PROLONGATA line_no=206550
+Dprolongata_M00000026521 -          p450                 PF00067.28   2.7e-97  326.9   0.2   3.2e-97  326.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000018312 stem=DROSOPHILA_PROLONGATA line_no=524935
+Dprolongata_M00000020858 -          p450                 PF00067.28     6e-97  325.8   0.1   7.1e-97  325.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014467 stem=DROSOPHILA_PROLONGATA line_no=408337
+Dprolongata_M00000020927 -          p450                 PF00067.28   6.8e-97  325.6   0.0   8.1e-97  325.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014515 stem=DROSOPHILA_PROLONGATA line_no=409815
+Dprolongata_M00000001169 -          p450                 PF00067.28   1.1e-96  324.9   0.7     2e-54  185.5   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000000794 stem=DROSOPHILA_PROLONGATA line_no=25461
+Dprolongata_M00000019788 -          p450                 PF00067.28   1.5e-95  321.2   0.0   1.7e-95  321.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013658 stem=DROSOPHILA_PROLONGATA line_no=390857
+Dprolongata_M00000008392 -          p450                 PF00067.28   2.8e-94  316.9   5.6   3.5e-94  316.7   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005571 stem=DROSOPHILA_PROLONGATA line_no=184464
+Dprolongata_M00000008393 -          p450                 PF00067.28   2.8e-94  316.9   5.6   3.5e-94  316.7   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000005572 stem=DROSOPHILA_PROLONGATA line_no=184484
+Dprolongata_M00000023972 -          p450                 PF00067.28   2.8e-94  316.9   5.6   3.5e-94  316.7   5.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000016571 stem=DROSOPHILA_PROLONGATA line_no=472115
+Dprolongata_M00000021050 -          p450                 PF00067.28   3.1e-94  316.8   0.1   3.9e-94  316.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014622 stem=DROSOPHILA_PROLONGATA line_no=411706
+Dprolongata_M00000025461 -          p450                 PF00067.28   6.1e-94  315.8   0.0   7.2e-94  315.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017601 stem=DROSOPHILA_PROLONGATA line_no=501959
+Dprolongata_M00000007970 -          p450                 PF00067.28   1.6e-92  311.2   0.0   2.1e-92  310.8   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005288 stem=DROSOPHILA_PROLONGATA line_no=175259
+Dprolongata_M00000016838 -          p450                 PF00067.28   1.5e-91  308.0   0.1   2.3e-91  307.4   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000011639 stem=DROSOPHILA_PROLONGATA line_no=329971
+Dprolongata_M00000000774 -          p450                 PF00067.28   2.3e-91  307.4   0.0   2.8e-91  307.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000519 stem=DROSOPHILA_PROLONGATA line_no=17167
+Dprolongata_M00000016839 -          p450                 PF00067.28   7.7e-91  305.6   0.1   1.1e-90  305.1   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000011640 stem=DROSOPHILA_PROLONGATA line_no=329985
+Dprolongata_M00000016840 -          p450                 PF00067.28   7.7e-91  305.6   0.1   1.1e-90  305.1   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000011640 stem=DROSOPHILA_PROLONGATA line_no=329998
+Dprolongata_M00000006083 -          p450                 PF00067.28   6.8e-89  299.2   0.0   7.7e-89  299.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004079 stem=DROSOPHILA_PROLONGATA line_no=135693
+Dprolongata_M00000002012 -          p450                 PF00067.28   2.8e-87  293.9   0.0   3.4e-87  293.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001346 stem=DROSOPHILA_PROLONGATA line_no=44552
+Dprolongata_M00000017751 -          p450                 PF00067.28   1.4e-86  291.6   0.0   1.7e-86  291.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012321 stem=DROSOPHILA_PROLONGATA line_no=346285
+Dprolongata_M00000017752 -          p450                 PF00067.28   2.2e-86  290.9   0.0   2.7e-86  290.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012322 stem=DROSOPHILA_PROLONGATA line_no=346305
+Dprolongata_M00000002014 -          p450                 PF00067.28   6.4e-86  289.4   0.2   7.7e-86  289.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001348 stem=DROSOPHILA_PROLONGATA line_no=44583
+Dprolongata_M00000013830 -          p450                 PF00067.28   3.1e-85  287.1   5.0   3.9e-85  286.8   5.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009732 stem=DROSOPHILA_PROLONGATA line_no=264233
+Dprolongata_M00000025708 -          p450                 PF00067.28   3.8e-84  283.5   0.0   4.5e-84  283.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017769 stem=DROSOPHILA_PROLONGATA line_no=507431
+Dprolongata_M00000024802 -          p450                 PF00067.28   5.6e-84  283.0   0.1   6.6e-84  282.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017160 stem=DROSOPHILA_PROLONGATA line_no=488003
+Dprolongata_M00000018823 -          p450                 PF00067.28   7.8e-84  282.5   0.0     9e-84  282.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013030 stem=DROSOPHILA_PROLONGATA line_no=370247
+Dprolongata_M00000023520 -          p450                 PF00067.28   1.5e-83  281.6   0.0   1.8e-83  281.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016282 stem=DROSOPHILA_PROLONGATA line_no=462735
+Dprolongata_M00000001135 -          p450                 PF00067.28   4.6e-83  280.0   0.0     5e-83  279.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000765 stem=DROSOPHILA_PROLONGATA line_no=24899
+Dprolongata_M00000013829 -          p450                 PF00067.28   6.4e-83  279.5   4.9   1.1e-82  278.7   4.9   1.4   1   0   0   1   1   1   1 gene=gene-G00000009731 stem=DROSOPHILA_PROLONGATA line_no=264189
+Dprolongata_M00000009971 -          p450                 PF00067.28   2.9e-81  274.0   0.0   3.6e-81  273.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006816 stem=DROSOPHILA_PROLONGATA line_no=206228
+Dprolongata_M00000024801 -          p450                 PF00067.28   4.1e-81  273.5   0.0   5.1e-81  273.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017159 stem=DROSOPHILA_PROLONGATA line_no=487993
+Dprolongata_M00000015738 -          p450                 PF00067.28   2.7e-80  270.8   0.0   3.4e-80  270.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010956 stem=DROSOPHILA_PROLONGATA line_no=304578
+Dprolongata_M00000009133 -          p450                 PF00067.28   1.4e-79  268.5   0.0   1.8e-79  268.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006233 stem=DROSOPHILA_PROLONGATA line_no=190015
+Dprolongata_M00000005852 -          p450                 PF00067.28   3.7e-79  267.1   0.0   1.1e-58  199.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000003951 stem=DROSOPHILA_PROLONGATA line_no=127746
+Dprolongata_M00000003401 -          p450                 PF00067.28   4.2e-79  266.9   2.0   5.4e-79  266.6   2.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002372 stem=DROSOPHILA_PROLONGATA line_no=75387
+Dprolongata_M00000002581 -          p450                 PF00067.28   6.8e-79  266.2   0.0   8.3e-79  266.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000001784 stem=DROSOPHILA_PROLONGATA line_no=53998
+Dprolongata_M00000010511 -          p450                 PF00067.28   1.4e-78  265.2   0.1   1.7e-78  264.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007170 stem=DROSOPHILA_PROLONGATA line_no=220614
+Dprolongata_M00000010522 -          p450                 PF00067.28   1.4e-78  265.2   0.1   1.7e-78  264.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000007180 stem=DROSOPHILA_PROLONGATA line_no=220794
+Dprolongata_M00000013764 -          p450                 PF00067.28   2.8e-78  264.2   0.0   3.4e-78  263.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009688 stem=DROSOPHILA_PROLONGATA line_no=262980
+Dprolongata_M00000013765 -          p450                 PF00067.28   3.5e-78  263.9   0.0   4.4e-78  263.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009688 stem=DROSOPHILA_PROLONGATA line_no=263008
+Dprolongata_M00000010465 -          p450                 PF00067.28   4.3e-78  263.6   0.2   5.3e-78  263.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000007140 stem=DROSOPHILA_PROLONGATA line_no=219754
+Dprolongata_M00000013678 -          p450                 PF00067.28   2.1e-77  261.3   0.1   2.7e-77  260.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009630 stem=DROSOPHILA_PROLONGATA line_no=261443
+Dprolongata_M00000001342 -          p450                 PF00067.28   2.3e-77  261.2   2.1   2.8e-77  260.9   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000892 stem=DROSOPHILA_PROLONGATA line_no=29717
+Dprolongata_M00000017655 -          p450                 PF00067.28   1.2e-76  258.8   0.0   1.5e-76  258.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012255 stem=DROSOPHILA_PROLONGATA line_no=344629
+Dprolongata_M00000013677 -          p450                 PF00067.28   1.3e-76  258.8   0.2   1.6e-76  258.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009630 stem=DROSOPHILA_PROLONGATA line_no=261431
+Dprolongata_M00000001098 -          p450                 PF00067.28   1.4e-76  258.6   5.2   6.3e-75  253.2   5.2   2.0   1   1   0   1   1   1   1 gene=gene-G00000000732 stem=DROSOPHILA_PROLONGATA line_no=24241
+Dprolongata_M00000013676 -          p450                 PF00067.28   1.8e-76  258.3   0.2   2.3e-76  257.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009630 stem=DROSOPHILA_PROLONGATA line_no=261415
+Dprolongata_M00000013868 -          p450                 PF00067.28   3.3e-76  257.4   0.0   4.1e-76  257.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009762 stem=DROSOPHILA_PROLONGATA line_no=264687
+Dprolongata_M00000013867 -          p450                 PF00067.28   3.4e-76  257.3   0.0   4.2e-76  257.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009762 stem=DROSOPHILA_PROLONGATA line_no=264663
+Dprolongata_M00000020176 -          p450                 PF00067.28   1.5e-75  255.2   0.0   1.9e-75  254.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013896 stem=DROSOPHILA_PROLONGATA line_no=399436
+Dprolongata_M00000009748 -          p450                 PF00067.28   1.9e-75  254.8   0.0   2.3e-75  254.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000006671 stem=DROSOPHILA_PROLONGATA line_no=201489
+Dprolongata_M00000025174 -          p450                 PF00067.28   2.8e-75  254.3   0.1   3.4e-75  254.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017402 stem=DROSOPHILA_PROLONGATA line_no=496718
+Dprolongata_M00000000900 -          p450                 PF00067.28   1.4e-74  252.0   0.2   1.8e-74  251.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000587 stem=DROSOPHILA_PROLONGATA line_no=20561
+Dprolongata_M00000000901 -          p450                 PF00067.28   1.4e-74  252.0   0.2   1.8e-74  251.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000000588 stem=DROSOPHILA_PROLONGATA line_no=20577
+Dprolongata_M00000016087 -          p450                 PF00067.28   3.7e-74  250.6   0.0   4.6e-74  250.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011184 stem=DROSOPHILA_PROLONGATA line_no=312429
+Dprolongata_M00000013675 -          p450                 PF00067.28   3.8e-74  250.6   0.4   5.2e-74  250.1   0.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000009629 stem=DROSOPHILA_PROLONGATA line_no=261398
+Dprolongata_M00000025175 -          p450                 PF00067.28   4.2e-74  250.5   0.1   5.4e-74  250.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000017403 stem=DROSOPHILA_PROLONGATA line_no=496741
+Dprolongata_M00000003056 -          p450                 PF00067.28   5.2e-74  250.1   0.0   6.7e-74  249.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002115 stem=DROSOPHILA_PROLONGATA line_no=69195
+Dprolongata_M00000001144 -          p450                 PF00067.28     1e-73  249.2   0.1   1.2e-73  248.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000774 stem=DROSOPHILA_PROLONGATA line_no=25044
+Dprolongata_M00000023979 -          p450                 PF00067.28   1.1e-73  249.0   0.0   1.4e-73  248.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016577 stem=DROSOPHILA_PROLONGATA line_no=472235
+Dprolongata_M00000006332 -          p450                 PF00067.28   1.8e-73  248.4   0.1   2.3e-73  248.0   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000004233 stem=DROSOPHILA_PROLONGATA line_no=141461
+Dprolongata_M00000001172 -          p450                 PF00067.28   2.7e-73  247.8   0.1   3.4e-73  247.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000797 stem=DROSOPHILA_PROLONGATA line_no=25487
+Dprolongata_M00000006472 -          p450                 PF00067.28   4.4e-73  247.1   0.0   5.7e-73  246.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004315 stem=DROSOPHILA_PROLONGATA line_no=144959
+Dprolongata_M00000003897 -          p450                 PF00067.28   8.1e-73  246.2   2.5   9.9e-73  245.9   2.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000002669 stem=DROSOPHILA_PROLONGATA line_no=89357
+Dprolongata_M00000003361 -          p450                 PF00067.28   2.6e-71  241.2   0.0   3.2e-71  240.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002336 stem=DROSOPHILA_PROLONGATA line_no=74722
+Dprolongata_M00000000904 -          p450                 PF00067.28   9.4e-71  239.4   0.0   1.1e-70  239.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000591 stem=DROSOPHILA_PROLONGATA line_no=20614
+Dprolongata_M00000002013 -          p450                 PF00067.28   1.3e-70  238.9   0.0   1.6e-70  238.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001347 stem=DROSOPHILA_PROLONGATA line_no=44569
+Dprolongata_M00000022776 -          p450                 PF00067.28   2.6e-70  238.0   0.0   3.2e-70  237.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015759 stem=DROSOPHILA_PROLONGATA line_no=447624
+Dprolongata_M00000003250 -          p450                 PF00067.28   3.3e-70  237.6   0.0   4.1e-70  237.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000002260 stem=DROSOPHILA_PROLONGATA line_no=72034
+Dprolongata_M00000017131 -          p450                 PF00067.28   5.6e-70  236.8   0.1   6.9e-70  236.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011854 stem=DROSOPHILA_PROLONGATA line_no=335208
+Dprolongata_M00000013869 -          p450                 PF00067.28   1.1e-67  229.3   0.1   1.3e-67  229.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009763 stem=DROSOPHILA_PROLONGATA line_no=264712
+Dprolongata_M00000016530 -          p450                 PF00067.28   3.5e-67  227.6   0.0   5.7e-67  226.9   0.0   1.3   1   0   0   1   1   1   1 gene=gene-G00000011434 stem=DROSOPHILA_PROLONGATA line_no=323372
+Dprolongata_M00000024127 -          p450                 PF00067.28     3e-66  224.5   0.0   3.9e-66  224.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016684 stem=DROSOPHILA_PROLONGATA line_no=474932
+Dprolongata_M00000006082 -          p450                 PF00067.28     4e-65  220.9   0.0   5.2e-65  220.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004078 stem=DROSOPHILA_PROLONGATA line_no=135667
+Dprolongata_M00000021993 -          p450                 PF00067.28   1.3e-62  212.5   0.0   1.7e-62  212.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015232 stem=DROSOPHILA_PROLONGATA line_no=431389
+Dprolongata_M00000021994 -          p450                 PF00067.28   1.3e-62  212.5   0.0   1.7e-62  212.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015232 stem=DROSOPHILA_PROLONGATA line_no=431414
+Dprolongata_M00000024128 -          p450                 PF00067.28   1.4e-61  209.2   0.0   1.8e-61  208.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016685 stem=DROSOPHILA_PROLONGATA line_no=474955
+Dprolongata_M00000009630 -          p450                 PF00067.28   3.2e-58  198.1   0.0     4e-58  197.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000006618 stem=DROSOPHILA_PROLONGATA line_no=198955
+Dprolongata_M00000021992 -          p450                 PF00067.28   3.5e-57  194.7   0.0   3.9e-57  194.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015232 stem=DROSOPHILA_PROLONGATA line_no=431367
+Dprolongata_M00000012129 -          p450                 PF00067.28   7.2e-57  193.6   1.0   3.8e-46  158.3   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000008483 stem=DROSOPHILA_PROLONGATA line_no=239051
+Dprolongata_M00000000902 -          p450                 PF00067.28   7.5e-56  190.3   0.1   8.1e-56  190.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000000589 stem=DROSOPHILA_PROLONGATA line_no=20593
+Dprolongata_M00000013766 -          p450                 PF00067.28   6.2e-54  183.9   0.1   7.8e-54  183.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009688 stem=DROSOPHILA_PROLONGATA line_no=263033
+Dprolongata_M00000005855 -          p450                 PF00067.28   1.8e-52  179.1   0.0   9.5e-52  176.8   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000003954 stem=DROSOPHILA_PROLONGATA line_no=127799
+Dprolongata_M00000020928 -          p450                 PF00067.28   7.8e-52  177.0   0.0   9.7e-52  176.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014516 stem=DROSOPHILA_PROLONGATA line_no=409831
+Dprolongata_M00000020857 -          p450                 PF00067.28   4.6e-51  174.5   0.0   5.7e-51  174.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014466 stem=DROSOPHILA_PROLONGATA line_no=408320
+Dprolongata_M00000026077 -          p450                 PF00067.28     3e-50  171.8   0.5   7.7e-50  170.5   0.5   1.7   1   1   0   1   1   1   1 gene=gene-G00000017994 stem=DROSOPHILA_PROLONGATA line_no=516532
+Dprolongata_M00000008395 -          p450                 PF00067.28     1e-41  143.7   0.9   1.1e-41  143.6   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000005574 stem=DROSOPHILA_PROLONGATA line_no=184523
+Dprolongata_M00000001140 -          p450                 PF00067.28   1.6e-41  143.1   0.0   1.7e-41  142.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000770 stem=DROSOPHILA_PROLONGATA line_no=25013
+Dprolongata_M00000001137 -          p450                 PF00067.28   5.1e-41  141.4   0.4   5.3e-41  141.3   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000000767 stem=DROSOPHILA_PROLONGATA line_no=24916
+Dprolongata_M00000003598 -          p450                 PF00067.28   4.5e-33  115.2   2.5     9e-15   54.8   0.1   3.0   2   1   1   3   3   2   2 gene=gene-G00000002493 stem=DROSOPHILA_PROLONGATA line_no=82996
+Dprolongata_M00000008394 -          p450                 PF00067.28   1.7e-28  100.1   0.6   2.1e-28   99.8   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000005573 stem=DROSOPHILA_PROLONGATA line_no=184504
+Dprolongata_M00000001136 -          p450                 PF00067.28   2.1e-20   73.4   0.0   2.5e-20   73.1   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000766 stem=DROSOPHILA_PROLONGATA line_no=24910
+Dprolongata_M00000001141 -          p450                 PF00067.28   2.4e-14   53.5   0.0   2.9e-14   53.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000771 stem=DROSOPHILA_PROLONGATA line_no=25022
+Dprolongata_M00000000903 -          p450                 PF00067.28     1e-09   38.2   0.0   1.2e-09   37.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000000590 stem=DROSOPHILA_PROLONGATA line_no=20599
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_PROLONGATA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PROLONGATA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_PROLONGATA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_PROLONGATA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:25 2026
+# [ok]

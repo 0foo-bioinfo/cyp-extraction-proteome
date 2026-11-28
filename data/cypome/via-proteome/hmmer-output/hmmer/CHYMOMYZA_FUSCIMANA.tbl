@@ -1,0 +1,114 @@
+#                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name           accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#   ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Cfuscimana_M00000016573 -          p450                 PF00067.28  4.9e-130  434.4  13.5   3.6e-83  279.9   0.8   3.0   1   1   2   3   3   2   2 gene=gene-G00000013751 stem=CHYMOMYZA_FUSCIMANA line_no=224016
+Cfuscimana_M00000024497 -          p450                 PF00067.28  6.8e-112  374.6   0.2  8.3e-112  374.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000020368 stem=CHYMOMYZA_FUSCIMANA line_no=341330
+Cfuscimana_M00000005915 -          p450                 PF00067.28  9.3e-111  370.9   3.4  1.1e-110  370.6   3.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005063 stem=CHYMOMYZA_FUSCIMANA line_no=66471
+Cfuscimana_M00000016578 -          p450                 PF00067.28  1.7e-110  370.1   1.3  2.1e-110  369.7   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000013756 stem=CHYMOMYZA_FUSCIMANA line_no=224070
+Cfuscimana_M00000023762 -          p450                 PF00067.28  2.3e-110  369.6   0.2  2.9e-110  369.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000019725 stem=CHYMOMYZA_FUSCIMANA line_no=331659
+Cfuscimana_M00000016283 -          p450                 PF00067.28    3e-110  369.2   0.6    3e-110  369.2   0.6   1.8   2   0   0   2   2   1   1 gene=gene-G00000013506 stem=CHYMOMYZA_FUSCIMANA line_no=220322
+Cfuscimana_M00000016577 -          p450                 PF00067.28  8.6e-110  367.7   0.6  1.1e-109  367.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000013755 stem=CHYMOMYZA_FUSCIMANA line_no=224061
+Cfuscimana_M00000009984 -          p450                 PF00067.28  6.9e-107  358.1   0.0  7.9e-107  357.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008377 stem=CHYMOMYZA_FUSCIMANA line_no=131631
+Cfuscimana_M00000021785 -          p450                 PF00067.28  1.9e-106  356.7   0.6  2.3e-106  356.4   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000018021 stem=CHYMOMYZA_FUSCIMANA line_no=305097
+Cfuscimana_M00000023579 -          p450                 PF00067.28  2.7e-106  356.2   0.1    4e-106  355.6   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000019567 stem=CHYMOMYZA_FUSCIMANA line_no=328989
+Cfuscimana_M00000003758 -          p450                 PF00067.28    3e-106  356.0   1.0  3.3e-106  355.9   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003212 stem=CHYMOMYZA_FUSCIMANA line_no=50096
+Cfuscimana_M00000019867 -          p450                 PF00067.28  4.7e-105  352.1   0.0  5.4e-105  351.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016333 stem=CHYMOMYZA_FUSCIMANA line_no=285071
+Cfuscimana_M00000016575 -          p450                 PF00067.28    4e-104  349.0   0.1  4.8e-104  348.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013753 stem=CHYMOMYZA_FUSCIMANA line_no=224043
+Cfuscimana_M00000016576 -          p450                 PF00067.28  5.6e-104  348.5   0.1    7e-104  348.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013754 stem=CHYMOMYZA_FUSCIMANA line_no=224052
+Cfuscimana_M00000012829 -          p450                 PF00067.28  4.4e-103  345.6   0.0  5.2e-103  345.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010677 stem=CHYMOMYZA_FUSCIMANA line_no=177886
+Cfuscimana_M00000016570 -          p450                 PF00067.28  5.1e-102  342.1   0.4  6.3e-102  341.8   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000013748 stem=CHYMOMYZA_FUSCIMANA line_no=223995
+Cfuscimana_M00000011178 -          p450                 PF00067.28  8.1e-102  341.4   0.8  9.9e-102  341.1   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000009330 stem=CHYMOMYZA_FUSCIMANA line_no=152191
+Cfuscimana_M00000002642 -          p450                 PF00067.28  1.3e-101  340.7   1.9  1.5e-101  340.6   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000002234 stem=CHYMOMYZA_FUSCIMANA line_no=40794
+Cfuscimana_M00000016574 -          p450                 PF00067.28  8.4e-101  338.1   0.8  9.4e-101  337.9   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000013752 stem=CHYMOMYZA_FUSCIMANA line_no=224034
+Cfuscimana_M00000002640 -          p450                 PF00067.28  4.4e-100  335.7   3.6  5.1e-100  335.5   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000002232 stem=CHYMOMYZA_FUSCIMANA line_no=40773
+Cfuscimana_M00000002643 -          p450                 PF00067.28   4.4e-98  329.1   1.7   5.3e-98  328.8   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000002235 stem=CHYMOMYZA_FUSCIMANA line_no=40803
+Cfuscimana_M00000011179 -          p450                 PF00067.28   9.2e-98  328.0   0.3   1.1e-97  327.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000009331 stem=CHYMOMYZA_FUSCIMANA line_no=152206
+Cfuscimana_M00000012702 -          p450                 PF00067.28   1.5e-97  327.3   0.2     2e-97  326.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000010565 stem=CHYMOMYZA_FUSCIMANA line_no=176127
+Cfuscimana_M00000021026 -          p450                 PF00067.28   1.6e-97  327.2   0.1   2.7e-65  221.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000017358 stem=CHYMOMYZA_FUSCIMANA line_no=295623
+Cfuscimana_M00000002644 -          p450                 PF00067.28   2.1e-97  326.9   0.2   2.5e-97  326.6   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002236 stem=CHYMOMYZA_FUSCIMANA line_no=40812
+Cfuscimana_M00000011177 -          p450                 PF00067.28   5.7e-97  325.4   0.2     7e-97  325.1   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009329 stem=CHYMOMYZA_FUSCIMANA line_no=152176
+Cfuscimana_M00000012650 -          p450                 PF00067.28   1.5e-96  324.1   0.0   1.7e-96  323.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010519 stem=CHYMOMYZA_FUSCIMANA line_no=175574
+Cfuscimana_M00000024510 -          p450                 PF00067.28   7.1e-95  318.5   0.1     1e-94  318.0   0.1   1.2   1   0   0   1   1   1   1 gene=gene-G00000020380 stem=CHYMOMYZA_FUSCIMANA line_no=341566
+Cfuscimana_M00000024498 -          p450                 PF00067.28   1.3e-93  314.4   0.0   1.6e-93  314.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020369 stem=CHYMOMYZA_FUSCIMANA line_no=341346
+Cfuscimana_M00000016579 -          p450                 PF00067.28   3.4e-93  313.0   4.6   4.1e-49  167.7   1.5   2.0   1   1   1   2   2   2   2 gene=gene-G00000013757 stem=CHYMOMYZA_FUSCIMANA line_no=224079
+Cfuscimana_M00000019774 -          p450                 PF00067.28   5.7e-93  312.2   0.2   7.7e-93  311.8   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000016253 stem=CHYMOMYZA_FUSCIMANA line_no=283627
+Cfuscimana_M00000019773 -          p450                 PF00067.28   1.1e-92  311.3   0.1   1.4e-92  311.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016252 stem=CHYMOMYZA_FUSCIMANA line_no=283615
+Cfuscimana_M00000002205 -          p450                 PF00067.28   1.4e-92  310.9   3.4   1.8e-92  310.6   3.4   1.1   1   0   0   1   1   1   1 gene=gene-G00000001854 stem=CHYMOMYZA_FUSCIMANA line_no=34088
+Cfuscimana_M00000016548 -          p450                 PF00067.28   4.3e-92  309.3   0.1   5.4e-92  309.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000013727 stem=CHYMOMYZA_FUSCIMANA line_no=223804
+Cfuscimana_M00000024649 -          p450                 PF00067.28     2e-91  307.2   0.1   2.2e-91  307.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000020504 stem=CHYMOMYZA_FUSCIMANA line_no=343486
+Cfuscimana_M00000001993 -          p450                 PF00067.28   3.6e-91  306.3   0.0   4.3e-91  306.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001669 stem=CHYMOMYZA_FUSCIMANA line_no=31166
+Cfuscimana_M00000017731 -          p450                 PF00067.28   4.3e-91  306.1   6.2   5.1e-91  305.8   6.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014640 stem=CHYMOMYZA_FUSCIMANA line_no=246977
+Cfuscimana_M00000024496 -          p450                 PF00067.28   2.2e-90  303.7   0.2   2.7e-90  303.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000020367 stem=CHYMOMYZA_FUSCIMANA line_no=341318
+Cfuscimana_M00000017732 -          p450                 PF00067.28   3.6e-90  303.0   6.4   4.2e-90  302.8   6.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000014641 stem=CHYMOMYZA_FUSCIMANA line_no=246989
+Cfuscimana_M00000012704 -          p450                 PF00067.28   6.3e-90  302.2   0.9   7.5e-90  302.0   0.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000010567 stem=CHYMOMYZA_FUSCIMANA line_no=176170
+Cfuscimana_M00000023763 -          p450                 PF00067.28   1.1e-89  301.4   0.0   1.3e-89  301.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019726 stem=CHYMOMYZA_FUSCIMANA line_no=331682
+Cfuscimana_M00000016571 -          p450                 PF00067.28   2.4e-89  300.3   0.2     3e-89  300.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013749 stem=CHYMOMYZA_FUSCIMANA line_no=224004
+Cfuscimana_M00000018184 -          p450                 PF00067.28   1.6e-88  297.6   0.0   1.9e-88  297.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014986 stem=CHYMOMYZA_FUSCIMANA line_no=255805
+Cfuscimana_M00000019772 -          p450                 PF00067.28   4.5e-88  296.1   0.1   5.6e-88  295.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016251 stem=CHYMOMYZA_FUSCIMANA line_no=283603
+Cfuscimana_M00000010636 -          p450                 PF00067.28   1.6e-87  294.3   0.1     2e-87  294.0   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008909 stem=CHYMOMYZA_FUSCIMANA line_no=142479
+Cfuscimana_M00000010641 -          p450                 PF00067.28   3.1e-87  293.3   0.2   3.8e-87  293.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008914 stem=CHYMOMYZA_FUSCIMANA line_no=142553
+Cfuscimana_M00000019460 -          p450                 PF00067.28   6.3e-86  289.0   0.0   7.8e-86  288.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015987 stem=CHYMOMYZA_FUSCIMANA line_no=279018
+Cfuscimana_M00000010084 -          p450                 PF00067.28   2.9e-85  286.8   0.0   3.3e-85  286.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008469 stem=CHYMOMYZA_FUSCIMANA line_no=132802
+Cfuscimana_M00000007629 -          p450                 PF00067.28   4.5e-85  286.2   5.1   5.6e-85  285.9   5.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006411 stem=CHYMOMYZA_FUSCIMANA line_no=94935
+Cfuscimana_M00000019459 -          p450                 PF00067.28   4.7e-85  286.2   0.4   5.4e-85  285.9   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000015986 stem=CHYMOMYZA_FUSCIMANA line_no=279012
+Cfuscimana_M00000016546 -          p450                 PF00067.28   7.4e-85  285.5   0.0     9e-85  285.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013725 stem=CHYMOMYZA_FUSCIMANA line_no=223773
+Cfuscimana_M00000002944 -          p450                 PF00067.28   9.9e-84  281.8   0.2   1.2e-83  281.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002492 stem=CHYMOMYZA_FUSCIMANA line_no=45280
+Cfuscimana_M00000008973 -          p450                 PF00067.28   3.4e-83  280.0   0.0   4.5e-83  279.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007536 stem=CHYMOMYZA_FUSCIMANA line_no=116017
+Cfuscimana_M00000002941 -          p450                 PF00067.28   4.7e-83  279.5   0.0     6e-83  279.2   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002489 stem=CHYMOMYZA_FUSCIMANA line_no=45235
+Cfuscimana_M00000007630 -          p450                 PF00067.28     1e-82  278.5   3.1   1.2e-82  278.2   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006412 stem=CHYMOMYZA_FUSCIMANA line_no=94951
+Cfuscimana_M00000016474 -          p450                 PF00067.28     2e-82  277.5   3.3   2.4e-82  277.2   3.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000013663 stem=CHYMOMYZA_FUSCIMANA line_no=222835
+Cfuscimana_M00000008972 -          p450                 PF00067.28   3.2e-82  276.8   0.0   4.3e-82  276.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000007535 stem=CHYMOMYZA_FUSCIMANA line_no=115999
+Cfuscimana_M00000008906 -          p450                 PF00067.28   1.4e-81  274.7   1.4   2.9e-76  257.2   0.3   2.1   1   1   0   2   2   1   1 gene=gene-G00000007483 stem=CHYMOMYZA_FUSCIMANA line_no=114919
+Cfuscimana_M00000002942 -          p450                 PF00067.28   1.4e-81  274.7   0.3   1.7e-81  274.4   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000002490 stem=CHYMOMYZA_FUSCIMANA line_no=45250
+Cfuscimana_M00000003976 -          p450                 PF00067.28   2.2e-79  267.5   0.0   2.8e-79  267.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003400 stem=CHYMOMYZA_FUSCIMANA line_no=52766
+Cfuscimana_M00000017997 -          p450                 PF00067.28   3.1e-79  267.0   0.0   3.6e-79  266.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000014853 stem=CHYMOMYZA_FUSCIMANA line_no=251983
+Cfuscimana_M00000008905 -          p450                 PF00067.28   1.4e-78  264.8   0.3   1.8e-78  264.4   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000007482 stem=CHYMOMYZA_FUSCIMANA line_no=114904
+Cfuscimana_M00000020438 -          p450                 PF00067.28   2.3e-78  264.1   2.3   3.1e-78  263.7   2.3   1.2   1   0   0   1   1   1   1 gene=gene-G00000016862 stem=CHYMOMYZA_FUSCIMANA line_no=290152
+Cfuscimana_M00000008907 -          p450                 PF00067.28   2.7e-78  263.9   0.6     4e-78  263.3   0.6   1.2   1   0   0   1   1   1   1 gene=gene-G00000007484 stem=CHYMOMYZA_FUSCIMANA line_no=114939
+Cfuscimana_M00000008909 -          p450                 PF00067.28   4.7e-78  263.1   0.0   5.7e-78  262.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007486 stem=CHYMOMYZA_FUSCIMANA line_no=114969
+Cfuscimana_M00000008908 -          p450                 PF00067.28   6.9e-78  262.5   1.9   9.1e-78  262.1   1.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000007485 stem=CHYMOMYZA_FUSCIMANA line_no=114954
+Cfuscimana_M00000021660 -          p450                 PF00067.28   8.8e-78  262.2   0.3   9.8e-78  262.0   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000017916 stem=CHYMOMYZA_FUSCIMANA line_no=303094
+Cfuscimana_M00000002940 -          p450                 PF00067.28   1.1e-77  261.8   0.0   1.4e-77  261.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002488 stem=CHYMOMYZA_FUSCIMANA line_no=45220
+Cfuscimana_M00000006354 -          p450                 PF00067.28   1.6e-77  261.3   0.1   1.9e-77  261.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005413 stem=CHYMOMYZA_FUSCIMANA line_no=73800
+Cfuscimana_M00000013175 -          p450                 PF00067.28   2.3e-77  260.8   1.8   2.7e-77  260.5   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000010966 stem=CHYMOMYZA_FUSCIMANA line_no=182757
+Cfuscimana_M00000008904 -          p450                 PF00067.28   8.3e-77  259.0   0.1     1e-76  258.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000007481 stem=CHYMOMYZA_FUSCIMANA line_no=114889
+Cfuscimana_M00000002943 -          p450                 PF00067.28   8.8e-77  258.9   0.1   1.1e-76  258.6   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000002491 stem=CHYMOMYZA_FUSCIMANA line_no=45265
+Cfuscimana_M00000006261 -          p450                 PF00067.28   1.3e-76  258.3   0.1   6.4e-66  223.1   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000005336 stem=CHYMOMYZA_FUSCIMANA line_no=72240
+Cfuscimana_M00000013174 -          p450                 PF00067.28   2.2e-75  254.3   1.1   2.6e-75  254.0   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010965 stem=CHYMOMYZA_FUSCIMANA line_no=182742
+Cfuscimana_M00000024598 -          p450                 PF00067.28   7.9e-75  252.4   0.0   9.3e-75  252.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020461 stem=CHYMOMYZA_FUSCIMANA line_no=342797
+Cfuscimana_M00000024597 -          p450                 PF00067.28   8.8e-75  252.3   0.0     1e-74  252.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020461 stem=CHYMOMYZA_FUSCIMANA line_no=342780
+Cfuscimana_M00000013830 -          p450                 PF00067.28     9e-75  252.2   0.0   1.1e-74  251.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011496 stem=CHYMOMYZA_FUSCIMANA line_no=191793
+Cfuscimana_M00000014256 -          p450                 PF00067.28   8.6e-74  249.0   0.0     1e-73  248.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011837 stem=CHYMOMYZA_FUSCIMANA line_no=198289
+Cfuscimana_M00000013176 -          p450                 PF00067.28   9.5e-73  245.6   1.6   1.1e-72  245.3   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000010967 stem=CHYMOMYZA_FUSCIMANA line_no=182772
+Cfuscimana_M00000011175 -          p450                 PF00067.28   1.9e-72  244.6   0.2   2.2e-72  244.4   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000009327 stem=CHYMOMYZA_FUSCIMANA line_no=152155
+Cfuscimana_M00000014234 -          p450                 PF00067.28   2.5e-72  244.2   0.3   3.1e-72  243.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011823 stem=CHYMOMYZA_FUSCIMANA line_no=197713
+Cfuscimana_M00000017892 -          p450                 PF00067.28   2.1e-71  241.2   0.0   2.4e-71  240.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014777 stem=CHYMOMYZA_FUSCIMANA line_no=249894
+Cfuscimana_M00000017893 -          p450                 PF00067.28   2.1e-71  241.1   0.0   2.5e-71  240.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014777 stem=CHYMOMYZA_FUSCIMANA line_no=249914
+Cfuscimana_M00000018343 -          p450                 PF00067.28   1.9e-70  238.0   0.0   2.3e-70  237.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015116 stem=CHYMOMYZA_FUSCIMANA line_no=258671
+Cfuscimana_M00000007802 -          p450                 PF00067.28   4.3e-70  236.8   0.1   7.7e-70  236.0   0.1   1.4   1   1   0   1   1   1   1 gene=gene-G00000006556 stem=CHYMOMYZA_FUSCIMANA line_no=97809
+Cfuscimana_M00000012703 -          p450                 PF00067.28   7.9e-69  232.6   1.2   1.1e-68  232.2   1.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000010566 stem=CHYMOMYZA_FUSCIMANA line_no=176143
+Cfuscimana_M00000008886 -          p450                 PF00067.28   2.5e-68  231.0   0.0   2.8e-68  230.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007464 stem=CHYMOMYZA_FUSCIMANA line_no=114652
+Cfuscimana_M00000016580 -          p450                 PF00067.28   4.7e-67  226.8   0.2   5.9e-67  226.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000013758 stem=CHYMOMYZA_FUSCIMANA line_no=224091
+Cfuscimana_M00000000661 -          p450                 PF00067.28   1.8e-64  218.3   0.0   2.2e-64  218.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000528 stem=CHYMOMYZA_FUSCIMANA line_no=12409
+Cfuscimana_M00000000662 -          p450                 PF00067.28     4e-64  217.1   0.0   5.1e-64  216.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000529 stem=CHYMOMYZA_FUSCIMANA line_no=12430
+Cfuscimana_M00000011786 -          p450                 PF00067.28   1.7e-63  215.1   0.0   2.1e-63  214.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009812 stem=CHYMOMYZA_FUSCIMANA line_no=162377
+Cfuscimana_M00000006897 -          p450                 PF00067.28   4.1e-62  210.5   0.0   5.9e-62  210.0   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000005815 stem=CHYMOMYZA_FUSCIMANA line_no=83412
+Cfuscimana_M00000018631 -          p450                 PF00067.28   2.2e-61  208.1   0.0   2.8e-61  207.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015317 stem=CHYMOMYZA_FUSCIMANA line_no=264597
+Cfuscimana_M00000019458 -          p450                 PF00067.28     3e-59  201.1   0.1   1.2e-35  123.2   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015985 stem=CHYMOMYZA_FUSCIMANA line_no=279006
+Cfuscimana_M00000023452 -          p450                 PF00067.28   3.4e-59  200.9   2.3   4.4e-59  200.5   2.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000019455 stem=CHYMOMYZA_FUSCIMANA line_no=327444
+Cfuscimana_M00000016572 -          p450                 PF00067.28   1.9e-51  175.3   0.0   2.4e-51  175.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013750 stem=CHYMOMYZA_FUSCIMANA line_no=224010
+Cfuscimana_M00000011174 -          p450                 PF00067.28   1.1e-49  169.5   0.1   1.4e-49  169.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009326 stem=CHYMOMYZA_FUSCIMANA line_no=152140
+Cfuscimana_M00000006263 -          p450                 PF00067.28   5.6e-48  163.9   0.0   7.9e-48  163.4   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000005338 stem=CHYMOMYZA_FUSCIMANA line_no=72288
+Cfuscimana_M00000002939 -          p450                 PF00067.28   6.8e-43  147.2   0.7   1.6e-42  146.0   0.7   1.5   1   1   0   1   1   1   1 gene=gene-G00000002487 stem=CHYMOMYZA_FUSCIMANA line_no=45199
+Cfuscimana_M00000019894 -          p450                 PF00067.28   1.3e-18   67.1   0.0   4.6e-17   62.0   0.0   2.0   1   1   1   2   2   1   1 gene=gene-G00000016358 stem=CHYMOMYZA_FUSCIMANA line_no=285338
+Cfuscimana_M00000017737 -          p450                 PF00067.28     8e-07   28.2   0.2   8.2e-07   28.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014645 stem=CHYMOMYZA_FUSCIMANA line_no=247010
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/CHYMOMYZA_FUSCIMANA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_FUSCIMANA.tbl --domtblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_FUSCIMANA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/CHYMOMYZA_FUSCIMANA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:17 2026
+# [ok]

@@ -1,0 +1,125 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Camoena_M00000028749 -          p450                 PF00067.28    6e-162  539.9   0.2   1.6e-85  287.9   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000024967 stem=CHYMOMYZA_AMOENA line_no=294626
+Camoena_M00000016463 -          p450                 PF00067.28  4.3e-152  507.4   7.8   1.1e-94  318.2   1.6   2.4   2   1   1   3   3   2   2 gene=gene-G00000014310 stem=CHYMOMYZA_AMOENA line_no=157458
+Camoena_M00000020897 -          p450                 PF00067.28  2.9e-145  484.9   0.3   5.1e-87  292.9   0.0   2.0   1   1   1   2   2   2   2 gene=gene-G00000018093 stem=CHYMOMYZA_AMOENA line_no=210521
+Camoena_M00000009370 -          p450                 PF00067.28    2e-132  442.5   5.9   2.9e-97  326.6   0.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000008118 stem=CHYMOMYZA_AMOENA line_no=87023
+Camoena_M00000003726 -          p450                 PF00067.28  1.3e-121  406.9   2.2   4.1e-77  260.2   0.1   2.3   2   0   0   2   2   2   2 gene=gene-G00000003190 stem=CHYMOMYZA_AMOENA line_no=35102
+Camoena_M00000035194 -          p450                 PF00067.28  2.9e-113  379.4   0.1  3.4e-113  379.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000030605 stem=CHYMOMYZA_AMOENA line_no=364980
+Camoena_M00000034947 -          p450                 PF00067.28  5.2e-111  371.9   0.1    7e-111  371.5   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000030380 stem=CHYMOMYZA_AMOENA line_no=362535
+Camoena_M00000002611 -          p450                 PF00067.28    2e-110  370.0   2.8  2.3e-110  369.8   0.6   1.8   2   0   0   2   2   1   1 gene=gene-G00000002262 stem=CHYMOMYZA_AMOENA line_no=22733
+Camoena_M00000009366 -          p450                 PF00067.28  2.9e-110  369.5   1.5  3.5e-110  369.2   1.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000008114 stem=CHYMOMYZA_AMOENA line_no=86987
+Camoena_M00000013748 -          p450                 PF00067.28  4.1e-110  369.0   0.1    5e-110  368.7   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000011955 stem=CHYMOMYZA_AMOENA line_no=129424
+Camoena_M00000009365 -          p450                 PF00067.28  1.9e-108  363.5   1.7  2.3e-108  363.2   1.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000008113 stem=CHYMOMYZA_AMOENA line_no=86978
+Camoena_M00000010959 -          p450                 PF00067.28  4.6e-107  358.9   0.0  5.5e-107  358.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009517 stem=CHYMOMYZA_AMOENA line_no=100485
+Camoena_M00000029929 -          p450                 PF00067.28  4.6e-107  358.9   0.0  5.3e-107  358.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000025984 stem=CHYMOMYZA_AMOENA line_no=306872
+Camoena_M00000029934 -          p450                 PF00067.28  4.6e-107  358.9   0.0  5.3e-107  358.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000025989 stem=CHYMOMYZA_AMOENA line_no=306962
+Camoena_M00000035195 -          p450                 PF00067.28  1.5e-105  354.0   0.3  1.7e-105  353.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000030606 stem=CHYMOMYZA_AMOENA line_no=364996
+Camoena_M00000000125 -          p450                 PF00067.28  2.3e-105  353.3   1.0  2.9e-105  353.0   1.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000107 stem=CHYMOMYZA_AMOENA line_no=1285
+Camoena_M00000014951 -          p450                 PF00067.28  2.4e-105  353.3   0.0    3e-105  352.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013004 stem=CHYMOMYZA_AMOENA line_no=140936
+Camoena_M00000009369 -          p450                 PF00067.28  3.6e-105  352.7   1.6    4e-105  352.5   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000008117 stem=CHYMOMYZA_AMOENA line_no=87014
+Camoena_M00000029928 -          p450                 PF00067.28  2.7e-104  349.8   0.0  3.3e-104  349.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000025984 stem=CHYMOMYZA_AMOENA line_no=306852
+Camoena_M00000009368 -          p450                 PF00067.28  5.6e-104  348.8   0.0  6.6e-104  348.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008116 stem=CHYMOMYZA_AMOENA line_no=87005
+Camoena_M00000016462 -          p450                 PF00067.28  1.4e-103  347.4   1.6  1.7e-103  347.1   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000014309 stem=CHYMOMYZA_AMOENA line_no=157449
+Camoena_M00000013969 -          p450                 PF00067.28  1.6e-103  347.3   0.3  2.1e-103  346.9   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012156 stem=CHYMOMYZA_AMOENA line_no=131168
+Camoena_M00000009367 -          p450                 PF00067.28  2.6e-103  346.6   0.1    3e-103  346.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008115 stem=CHYMOMYZA_AMOENA line_no=86996
+Camoena_M00000032106 -          p450                 PF00067.28  1.3e-102  344.2   0.3  1.8e-102  343.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000027875 stem=CHYMOMYZA_AMOENA line_no=331931
+Camoena_M00000020734 -          p450                 PF00067.28  5.7e-102  342.1   0.8  6.4e-102  342.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000017953 stem=CHYMOMYZA_AMOENA line_no=208258
+Camoena_M00000025560 -          p450                 PF00067.28  1.9e-100  337.1   2.2  2.2e-100  336.9   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000022146 stem=CHYMOMYZA_AMOENA line_no=261199
+Camoena_M00000009374 -          p450                 PF00067.28  5.5e-100  335.6   0.3  6.8e-100  335.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000008122 stem=CHYMOMYZA_AMOENA line_no=87059
+Camoena_M00000025561 -          p450                 PF00067.28  9.1e-100  334.9   0.3     1e-99  334.7   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000022147 stem=CHYMOMYZA_AMOENA line_no=261214
+Camoena_M00000009371 -          p450                 PF00067.28  9.4e-100  334.8   0.1   1.1e-99  334.6   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008119 stem=CHYMOMYZA_AMOENA line_no=87035
+Camoena_M00000016460 -          p450                 PF00067.28   1.1e-99  334.6   0.2   1.4e-99  334.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014307 stem=CHYMOMYZA_AMOENA line_no=157440
+Camoena_M00000009372 -          p450                 PF00067.28   6.4e-99  332.1   0.2   7.5e-99  331.9   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008120 stem=CHYMOMYZA_AMOENA line_no=87044
+Camoena_M00000002232 -          p450                 PF00067.28   8.7e-98  328.3   0.1   1.8e-65  221.8   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000001949 stem=CHYMOMYZA_AMOENA line_no=18217
+Camoena_M00000022830 -          p450                 PF00067.28   2.4e-97  326.9   8.9   2.6e-77  260.9   3.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000019799 stem=CHYMOMYZA_AMOENA line_no=229649
+Camoena_M00000009887 -          p450                 PF00067.28   2.4e-95  320.3   0.0   2.7e-95  320.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008576 stem=CHYMOMYZA_AMOENA line_no=91022
+Camoena_M00000030791 -          p450                 PF00067.28   4.3e-95  319.5   2.9   5.2e-95  319.2   2.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000026733 stem=CHYMOMYZA_AMOENA line_no=316300
+Camoena_M00000035193 -          p450                 PF00067.28   1.5e-94  317.7   0.0   1.8e-94  317.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000030604 stem=CHYMOMYZA_AMOENA line_no=364965
+Camoena_M00000035183 -          p450                 PF00067.28   5.3e-94  315.9   0.0     7e-94  315.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000030595 stem=CHYMOMYZA_AMOENA line_no=364763
+Camoena_M00000009373 -          p450                 PF00067.28     8e-93  312.0   1.1   9.4e-93  311.7   1.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008121 stem=CHYMOMYZA_AMOENA line_no=87053
+Camoena_M00000016464 -          p450                 PF00067.28   4.9e-90  302.8   4.0   2.5e-89  300.5   4.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000014311 stem=CHYMOMYZA_AMOENA line_no=157483
+Camoena_M00000002875 -          p450                 PF00067.28   5.7e-90  302.6   0.2     7e-90  302.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000002486 stem=CHYMOMYZA_AMOENA line_no=25171
+Camoena_M00000013971 -          p450                 PF00067.28   6.3e-90  302.4   0.3   7.6e-90  302.2   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000012158 stem=CHYMOMYZA_AMOENA line_no=131208
+Camoena_M00000002876 -          p450                 PF00067.28   9.6e-90  301.8   0.1   1.2e-89  301.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002487 stem=CHYMOMYZA_AMOENA line_no=25183
+Camoena_M00000012751 -          p450                 PF00067.28   9.9e-90  301.8   0.0   1.2e-89  301.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011089 stem=CHYMOMYZA_AMOENA line_no=118485
+Camoena_M00000012993 -          p450                 PF00067.28   1.7e-89  301.0   0.5   2.2e-89  300.7   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000011309 stem=CHYMOMYZA_AMOENA line_no=120615
+Camoena_M00000033121 -          p450                 PF00067.28     3e-89  300.2   0.0   3.4e-89  300.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000028762 stem=CHYMOMYZA_AMOENA line_no=343273
+Camoena_M00000019417 -          p450                 PF00067.28     5e-89  299.5   0.0   6.2e-89  299.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016824 stem=CHYMOMYZA_AMOENA line_no=192613
+Camoena_M00000013749 -          p450                 PF00067.28   1.1e-88  298.3   0.0   1.3e-88  298.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011956 stem=CHYMOMYZA_AMOENA line_no=129444
+Camoena_M00000016074 -          p450                 PF00067.28   3.1e-88  296.9   3.7   3.6e-88  296.7   3.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000013961 stem=CHYMOMYZA_AMOENA line_no=153426
+Camoena_M00000035113 -          p450                 PF00067.28   2.1e-87  294.1   0.0   2.5e-87  293.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000030536 stem=CHYMOMYZA_AMOENA line_no=363912
+Camoena_M00000012990 -          p450                 PF00067.28   7.1e-85  285.8   0.1   8.7e-85  285.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011307 stem=CHYMOMYZA_AMOENA line_no=120537
+Camoena_M00000012991 -          p450                 PF00067.28   1.9e-84  284.3   0.1   2.3e-84  284.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011307 stem=CHYMOMYZA_AMOENA line_no=120560
+Camoena_M00000012992 -          p450                 PF00067.28   4.5e-84  283.1   0.1   5.5e-84  282.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000011308 stem=CHYMOMYZA_AMOENA line_no=120584
+Camoena_M00000035112 -          p450                 PF00067.28     9e-84  282.1   0.5   1.1e-83  281.9   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000030535 stem=CHYMOMYZA_AMOENA line_no=363906
+Camoena_M00000003725 -          p450                 PF00067.28   1.9e-83  281.0   0.2   2.4e-83  280.7   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000003189 stem=CHYMOMYZA_AMOENA line_no=35087
+Camoena_M00000019675 -          p450                 PF00067.28   2.5e-83  280.7   0.0   2.9e-83  280.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017054 stem=CHYMOMYZA_AMOENA line_no=195742
+Camoena_M00000032599 -          p450                 PF00067.28   3.5e-83  280.2   3.6   3.9e-83  280.0   3.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000028310 stem=CHYMOMYZA_AMOENA line_no=336312
+Camoena_M00000020156 -          p450                 PF00067.28   3.5e-83  280.2   0.0   4.2e-83  280.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000017480 stem=CHYMOMYZA_AMOENA line_no=201337
+Camoena_M00000022832 -          p450                 PF00067.28   3.6e-83  280.1   2.6   7.5e-79  265.9   0.6   2.1   2   0   0   2   2   1   1 gene=gene-G00000019801 stem=CHYMOMYZA_AMOENA line_no=229670
+Camoena_M00000020152 -          p450                 PF00067.28     5e-83  279.7   0.3   6.4e-83  279.3   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000017476 stem=CHYMOMYZA_AMOENA line_no=201277
+Camoena_M00000003723 -          p450                 PF00067.28   6.7e-82  276.0   0.3     8e-82  275.7   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000003187 stem=CHYMOMYZA_AMOENA line_no=35072
+Camoena_M00000025559 -          p450                 PF00067.28   7.1e-82  275.9   5.4   5.8e-28   98.1   2.0   3.0   1   1   2   3   3   3   3 gene=gene-G00000022145 stem=CHYMOMYZA_AMOENA line_no=261178
+Camoena_M00000020153 -          p450                 PF00067.28   7.6e-82  275.8   0.2     9e-82  275.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000017477 stem=CHYMOMYZA_AMOENA line_no=201292
+Camoena_M00000025088 -          p450                 PF00067.28   2.2e-79  267.7   0.0   2.7e-79  267.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000021732 stem=CHYMOMYZA_AMOENA line_no=256401
+Camoena_M00000020155 -          p450                 PF00067.28   2.4e-79  267.5   0.3     3e-79  267.2   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000017479 stem=CHYMOMYZA_AMOENA line_no=201322
+Camoena_M00000018519 -          p450                 PF00067.28   3.1e-79  267.2   1.3   3.7e-79  266.9   1.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016065 stem=CHYMOMYZA_AMOENA line_no=181899
+Camoena_M00000025087 -          p450                 PF00067.28   3.3e-79  267.1   0.0   4.1e-79  266.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000021732 stem=CHYMOMYZA_AMOENA line_no=256390
+Camoena_M00000020151 -          p450                 PF00067.28   8.1e-78  262.5   0.1     1e-77  262.2   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000017475 stem=CHYMOMYZA_AMOENA line_no=201262
+Camoena_M00000022834 -          p450                 PF00067.28     9e-78  262.4   0.2   1.2e-77  261.9   0.2   1.2   1   0   0   1   1   1   1 gene=gene-G00000019803 stem=CHYMOMYZA_AMOENA line_no=229705
+Camoena_M00000013925 -          p450                 PF00067.28   1.2e-77  261.9   2.8   1.7e-77  261.5   2.8   1.2   1   0   0   1   1   1   1 gene=gene-G00000012118 stem=CHYMOMYZA_AMOENA line_no=130796
+Camoena_M00000023671 -          p450                 PF00067.28   2.2e-77  261.1   0.0   2.7e-77  260.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000020490 stem=CHYMOMYZA_AMOENA line_no=240869
+Camoena_M00000022046 -          p450                 PF00067.28   3.2e-77  260.5   3.1     4e-77  260.2   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000019111 stem=CHYMOMYZA_AMOENA line_no=221621
+Camoena_M00000020154 -          p450                 PF00067.28   4.3e-77  260.1   0.2   5.4e-77  259.8   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000017478 stem=CHYMOMYZA_AMOENA line_no=201307
+Camoena_M00000032672 -          p450                 PF00067.28   7.8e-76  256.0   0.1     9e-76  255.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000028361 stem=CHYMOMYZA_AMOENA line_no=337904
+Camoena_M00000032284 -          p450                 PF00067.28   8.1e-76  255.9   0.0   9.5e-76  255.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000028027 stem=CHYMOMYZA_AMOENA line_no=333763
+Camoena_M00000028464 -          p450                 PF00067.28     9e-76  255.8   0.1   4.2e-65  220.6   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000024713 stem=CHYMOMYZA_AMOENA line_no=291824
+Camoena_M00000015363 -          p450                 PF00067.28   1.1e-75  255.4  23.1   6.7e-44  150.7   8.7   2.1   1   1   1   2   2   2   2 gene=gene-G00000013331 stem=CHYMOMYZA_AMOENA line_no=146743
+Camoena_M00000032648 -          p450                 PF00067.28   3.2e-75  254.0   0.3   3.6e-75  253.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000028345 stem=CHYMOMYZA_AMOENA line_no=337318
+Camoena_M00000013804 -          p450                 PF00067.28   4.4e-75  253.5   0.1   5.3e-75  253.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000012006 stem=CHYMOMYZA_AMOENA line_no=129803
+Camoena_M00000022833 -          p450                 PF00067.28     7e-75  252.8   0.2   8.3e-75  252.6   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000019802 stem=CHYMOMYZA_AMOENA line_no=229690
+Camoena_M00000013457 -          p450                 PF00067.28     6e-73  246.5   0.0   7.5e-73  246.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011718 stem=CHYMOMYZA_AMOENA line_no=125186
+Camoena_M00000011334 -          p450                 PF00067.28     8e-73  246.0   0.0     1e-72  245.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009860 stem=CHYMOMYZA_AMOENA line_no=103298
+Camoena_M00000013459 -          p450                 PF00067.28     8e-73  246.0   0.0     1e-72  245.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011720 stem=CHYMOMYZA_AMOENA line_no=125218
+Camoena_M00000013803 -          p450                 PF00067.28   1.2e-72  245.5   0.2   1.4e-72  245.2   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012005 stem=CHYMOMYZA_AMOENA line_no=129779
+Camoena_M00000018521 -          p450                 PF00067.28   1.2e-72  245.5   1.8   1.4e-72  245.2   1.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000016067 stem=CHYMOMYZA_AMOENA line_no=181929
+Camoena_M00000018520 -          p450                 PF00067.28   1.3e-72  245.4   4.0   1.7e-72  245.0   4.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016066 stem=CHYMOMYZA_AMOENA line_no=181914
+Camoena_M00000018438 -          p450                 PF00067.28   8.2e-72  242.7   0.0   9.4e-72  242.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015995 stem=CHYMOMYZA_AMOENA line_no=180589
+Camoena_M00000019153 -          p450                 PF00067.28   2.8e-71  240.9   0.2   3.7e-71  240.6   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000016624 stem=CHYMOMYZA_AMOENA line_no=188253
+Camoena_M00000026772 -          p450                 PF00067.28   2.1e-70  238.1   0.2   4.2e-70  237.1   0.2   1.4   1   1   0   1   1   1   1 gene=gene-G00000023186 stem=CHYMOMYZA_AMOENA line_no=275161
+Camoena_M00000022828 -          p450                 PF00067.28   5.4e-70  236.7   0.0   7.3e-70  236.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019797 stem=CHYMOMYZA_AMOENA line_no=229616
+Camoena_M00000022827 -          p450                 PF00067.28   5.9e-70  236.6   0.1   5.9e-70  236.6   0.1   1.5   2   0   0   2   2   1   1 gene=gene-G00000019796 stem=CHYMOMYZA_AMOENA line_no=229592
+Camoena_M00000013970 -          p450                 PF00067.28   1.5e-69  235.3   0.6     2e-69  234.8   0.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000012157 stem=CHYMOMYZA_AMOENA line_no=131181
+Camoena_M00000032108 -          p450                 PF00067.28   2.3e-68  231.3   0.7   3.2e-68  230.9   0.7   1.1   1   0   0   1   1   1   1 gene=gene-G00000027877 stem=CHYMOMYZA_AMOENA line_no=331943
+Camoena_M00000009364 -          p450                 PF00067.28     3e-67  227.7   0.2   3.5e-67  227.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000008112 stem=CHYMOMYZA_AMOENA line_no=86972
+Camoena_M00000034442 -          p450                 PF00067.28   1.5e-66  225.4   0.0   1.9e-66  225.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000029932 stem=CHYMOMYZA_AMOENA line_no=357166
+Camoena_M00000023917 -          p450                 PF00067.28   1.7e-66  225.2   0.0   2.1e-66  224.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000020711 stem=CHYMOMYZA_AMOENA line_no=243445
+Camoena_M00000035111 -          p450                 PF00067.28   1.2e-64  219.1   0.0   1.5e-64  218.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000030534 stem=CHYMOMYZA_AMOENA line_no=363897
+Camoena_M00000004808 -          p450                 PF00067.28   2.3e-64  218.2   0.0   2.8e-64  217.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004152 stem=CHYMOMYZA_AMOENA line_no=43606
+Camoena_M00000030726 -          p450                 PF00067.28   4.1e-64  217.3   0.0   5.7e-64  216.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000026679 stem=CHYMOMYZA_AMOENA line_no=315197
+Camoena_M00000034441 -          p450                 PF00067.28   4.9e-64  217.1   0.0   6.3e-64  216.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000029931 stem=CHYMOMYZA_AMOENA line_no=357145
+Camoena_M00000008602 -          p450                 PF00067.28   2.5e-62  211.5   0.3   2.7e-62  211.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000007443 stem=CHYMOMYZA_AMOENA line_no=79938
+Camoena_M00000034431 -          p450                 PF00067.28   1.7e-60  205.4   0.0   2.2e-60  205.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000029923 stem=CHYMOMYZA_AMOENA line_no=356907
+Camoena_M00000030622 -          p450                 PF00067.28   2.8e-58  198.1   3.0   3.7e-58  197.7   3.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000026589 stem=CHYMOMYZA_AMOENA line_no=313993
+Camoena_M00000025562 -          p450                 PF00067.28   2.3e-50  172.0   0.4   2.8e-50  171.7   0.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000022148 stem=CHYMOMYZA_AMOENA line_no=261229
+Camoena_M00000028466 -          p450                 PF00067.28   5.4e-45  154.3   0.0   7.8e-45  153.8   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000024715 stem=CHYMOMYZA_AMOENA line_no=291872
+Camoena_M00000020150 -          p450                 PF00067.28   1.7e-43  149.4   0.8   3.6e-43  148.3   0.8   1.5   1   1   0   1   1   1   1 gene=gene-G00000017474 stem=CHYMOMYZA_AMOENA line_no=201241
+Camoena_M00000030623 -          p450                 PF00067.28   9.6e-43  146.9   0.5   1.2e-42  146.6   0.5   1.1   1   0   0   1   1   1   1 gene=gene-G00000026589 stem=CHYMOMYZA_AMOENA line_no=314019
+Camoena_M00000018732 -          p450                 PF00067.28     1e-33  117.1   0.0   1.1e-33  117.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016244 stem=CHYMOMYZA_AMOENA line_no=184933
+Camoena_M00000022829 -          p450                 PF00067.28   3.4e-14   52.8   0.0   4.1e-14   52.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000019798 stem=CHYMOMYZA_AMOENA line_no=229634
+Camoena_M00000030281 -          p450                 PF00067.28   1.9e-08   33.8   0.0   2.4e-08   33.5   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000026286 stem=CHYMOMYZA_AMOENA line_no=310742
+Camoena_M00000010131 -          p450                 PF00067.28   2.1e-08   33.6   0.0   2.6e-08   33.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000008781 stem=CHYMOMYZA_AMOENA line_no=93340
+Camoena_M00000030621 -          p450                 PF00067.28   3.5e-08   32.9   0.0   4.6e-08   32.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000026589 stem=CHYMOMYZA_AMOENA line_no=313982
+Camoena_M00000008605 -          p450                 PF00067.28   8.6e-06   25.1   0.0   9.4e-06   24.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000007446 stem=CHYMOMYZA_AMOENA line_no=79956
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/CHYMOMYZA_AMOENA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_AMOENA.tbl --domtblout /data/cypome/via-proteome/hmmer/CHYMOMYZA_AMOENA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/CHYMOMYZA_AMOENA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:37:02 2026
+# [ok]

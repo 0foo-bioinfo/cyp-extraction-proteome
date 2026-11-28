@@ -1,0 +1,116 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Dorena_M00000017857  -          p450                 PF00067.28  3.2e-219  728.8   0.3  1.7e-116  390.1   0.5   2.0   2   0   0   2   2   2   2 gene=gene-G00000011914 stem=DROSOPHILA_ORENA line_no=340867
+Dorena_M00000021701  -          p450                 PF00067.28  4.9e-157  523.7   0.0   3.4e-87  293.5   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000014317 stem=DROSOPHILA_ORENA line_no=420711
+Dorena_M00000017852  -          p450                 PF00067.28  1.9e-122  409.8   0.0  2.1e-122  409.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011910 stem=DROSOPHILA_ORENA line_no=340798
+Dorena_M00000017853  -          p450                 PF00067.28  2.8e-119  399.3   0.0  3.2e-119  399.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011910 stem=DROSOPHILA_ORENA line_no=340811
+Dorena_M00000007186  -          p450                 PF00067.28  1.6e-118  396.7   0.5    2e-118  396.5   0.5   1.0   1   0   0   1   1   1   1 gene=gene-G00000004734 stem=DROSOPHILA_ORENA line_no=140051
+Dorena_M00000012899  -          p450                 PF00067.28  1.7e-109  367.0   0.1  2.1e-109  366.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000008724 stem=DROSOPHILA_ORENA line_no=238266
+Dorena_M00000019523  -          p450                 PF00067.28    1e-108  364.5   0.2  1.2e-108  364.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000012912 stem=DROSOPHILA_ORENA line_no=375115
+Dorena_M00000024943  -          p450                 PF00067.28    1e-108  364.4   0.6  1.4e-108  364.0   0.6   1.1   1   0   0   1   1   1   1 gene=gene-G00000016601 stem=DROSOPHILA_ORENA line_no=481827
+Dorena_M00000024944  -          p450                 PF00067.28  2.3e-106  356.7   0.3  2.8e-106  356.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000016602 stem=DROSOPHILA_ORENA line_no=481836
+Dorena_M00000024945  -          p450                 PF00067.28  3.5e-106  356.1   1.6  4.1e-106  355.9   1.6   1.0   1   0   0   1   1   1   1 gene=gene-G00000016603 stem=DROSOPHILA_ORENA line_no=481847
+Dorena_M00000012286  -          p450                 PF00067.28  5.3e-106  355.5   0.0  6.1e-106  355.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000008310 stem=DROSOPHILA_ORENA line_no=225527
+Dorena_M00000017856  -          p450                 PF00067.28  2.9e-105  353.1   0.0  3.4e-105  352.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000011913 stem=DROSOPHILA_ORENA line_no=340853
+Dorena_M00000007630  -          p450                 PF00067.28  7.3e-104  348.4   0.1    9e-104  348.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005013 stem=DROSOPHILA_ORENA line_no=150851
+Dorena_M00000024947  -          p450                 PF00067.28  3.3e-101  339.7   0.2  3.9e-101  339.5   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000016605 stem=DROSOPHILA_ORENA line_no=481872
+Dorena_M00000007632  -          p450                 PF00067.28  3.4e-101  339.7   0.2  3.8e-101  339.5   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005015 stem=DROSOPHILA_ORENA line_no=150877
+Dorena_M00000002428  -          p450                 PF00067.28  5.2e-101  339.0   0.0  6.5e-101  338.7   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001535 stem=DROSOPHILA_ORENA line_no=48932
+Dorena_M00000024946  -          p450                 PF00067.28  1.7e-100  337.3   0.0    2e-100  337.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016604 stem=DROSOPHILA_ORENA line_no=481858
+Dorena_M00000024948  -          p450                 PF00067.28     5e-99  332.5   0.1   6.2e-99  332.2   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000016606 stem=DROSOPHILA_ORENA line_no=481879
+Dorena_M00000018551  -          p450                 PF00067.28   2.8e-98  330.0   0.0   1.7e-66  225.3   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000012339 stem=DROSOPHILA_ORENA line_no=354707
+Dorena_M00000008679  -          p450                 PF00067.28   3.3e-98  329.8   3.3   3.8e-98  329.6   3.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000005681 stem=DROSOPHILA_ORENA line_no=174008
+Dorena_M00000008090  -          p450                 PF00067.28   1.8e-96  324.1   0.0   2.1e-96  323.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005303 stem=DROSOPHILA_ORENA line_no=161686
+Dorena_M00000005680  -          p450                 PF00067.28   5.4e-96  322.5   0.0   6.2e-96  322.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003736 stem=DROSOPHILA_ORENA line_no=113087
+Dorena_M00000024950  -          p450                 PF00067.28   5.8e-96  322.4   0.0   6.8e-96  322.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016608 stem=DROSOPHILA_ORENA line_no=481896
+Dorena_M00000002134  -          p450                 PF00067.28   8.2e-96  321.9   0.2   9.2e-96  321.7   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000001388 stem=DROSOPHILA_ORENA line_no=41556
+Dorena_M00000008681  -          p450                 PF00067.28   1.4e-95  321.1   2.2   1.6e-95  320.9   2.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005683 stem=DROSOPHILA_ORENA line_no=174048
+Dorena_M00000008754  -          p450                 PF00067.28   1.3e-94  318.0   0.0   1.5e-94  317.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005733 stem=DROSOPHILA_ORENA line_no=175386
+Dorena_M00000005449  -          p450                 PF00067.28   2.7e-93  313.6   0.3   3.3e-93  313.3   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000003586 stem=DROSOPHILA_ORENA line_no=108440
+Dorena_M00000007617  -          p450                 PF00067.28   1.6e-92  311.0   0.1     2e-92  310.7   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005000 stem=DROSOPHILA_ORENA line_no=150603
+Dorena_M00000010520  -          p450                 PF00067.28   2.6e-92  310.4   0.0   3.5e-92  309.9   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000007124 stem=DROSOPHILA_ORENA line_no=200836
+Dorena_M00000008680  -          p450                 PF00067.28   2.9e-92  310.2   4.4   3.6e-92  309.9   4.4   1.0   1   0   0   1   1   1   1 gene=gene-G00000005682 stem=DROSOPHILA_ORENA line_no=174028
+Dorena_M00000020445  -          p450                 PF00067.28   1.7e-91  307.7   0.0   1.9e-91  307.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013472 stem=DROSOPHILA_ORENA line_no=396108
+Dorena_M00000024744  -          p450                 PF00067.28   4.7e-91  306.2   0.0   5.7e-91  305.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016482 stem=DROSOPHILA_ORENA line_no=477201
+Dorena_M00000007826  -          p450                 PF00067.28   5.6e-91  306.0   1.9     7e-91  305.7   1.9   1.1   1   0   0   1   1   1   1 gene=gene-G00000005136 stem=DROSOPHILA_ORENA line_no=155475
+Dorena_M00000013969  -          p450                 PF00067.28   1.6e-89  301.2   0.0   2.2e-89  300.7   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000009430 stem=DROSOPHILA_ORENA line_no=261491
+Dorena_M00000011774  -          p450                 PF00067.28   9.2e-88  295.4   5.5   4.6e-31  108.4   0.3   3.0   1   1   2   3   3   3   3 gene=gene-G00000007914 stem=DROSOPHILA_ORENA line_no=220237
+Dorena_M00000025803  -          p450                 PF00067.28   1.3e-87  294.8   3.3   1.2e-30  107.1   0.1   3.0   1   1   2   3   3   3   3 gene=gene-G00000017332 stem=DROSOPHILA_ORENA line_no=487481
+Dorena_M00000015090  -          p450                 PF00067.28   2.5e-86  290.7   5.9     3e-86  290.4   5.9   1.0   1   0   0   1   1   1   1 gene=gene-G00000010180 stem=DROSOPHILA_ORENA line_no=283232
+Dorena_M00000007825  -          p450                 PF00067.28   8.1e-85  285.7   1.2   9.3e-85  285.5   1.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000005135 stem=DROSOPHILA_ORENA line_no=155447
+Dorena_M00000015951  -          p450                 PF00067.28   3.6e-84  283.5   0.0   4.7e-84  283.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010700 stem=DROSOPHILA_ORENA line_no=301240
+Dorena_M00000015952  -          p450                 PF00067.28   3.6e-84  283.5   0.0   4.7e-84  283.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010700 stem=DROSOPHILA_ORENA line_no=301258
+Dorena_M00000007616  -          p450                 PF00067.28   7.4e-83  279.2   0.0   9.1e-83  278.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004999 stem=DROSOPHILA_ORENA line_no=150571
+Dorena_M00000005393  -          p450                 PF00067.28   1.1e-81  275.3   0.1   1.3e-81  275.1   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000003542 stem=DROSOPHILA_ORENA line_no=107520
+Dorena_M00000020953  -          p450                 PF00067.28   1.7e-81  274.7   0.0     2e-81  274.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013834 stem=DROSOPHILA_ORENA line_no=404731
+Dorena_M00000022728  -          p450                 PF00067.28   3.9e-81  273.5   0.0   4.9e-81  273.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015029 stem=DROSOPHILA_ORENA line_no=440018
+Dorena_M00000021702  -          p450                 PF00067.28   1.8e-80  271.3   0.2   2.3e-80  271.0   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014318 stem=DROSOPHILA_ORENA line_no=420737
+Dorena_M00000003113  -          p450                 PF00067.28   3.1e-80  270.5   0.0   3.7e-80  270.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001993 stem=DROSOPHILA_ORENA line_no=62732
+Dorena_M00000016393  -          p450                 PF00067.28   3.9e-80  270.2   0.3   5.1e-80  269.8   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011015 stem=DROSOPHILA_ORENA line_no=309375
+Dorena_M00000008672  -          p450                 PF00067.28   1.3e-79  268.5   0.0   1.6e-79  268.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000005676 stem=DROSOPHILA_ORENA line_no=173873
+Dorena_M00000007631  -          p450                 PF00067.28   1.8e-79  268.1   0.3   2.4e-79  267.6   0.3   1.1   1   0   0   1   1   1   1 gene=gene-G00000005014 stem=DROSOPHILA_ORENA line_no=150862
+Dorena_M00000008671  -          p450                 PF00067.28   4.3e-79  266.8   0.1   5.5e-79  266.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005675 stem=DROSOPHILA_ORENA line_no=173850
+Dorena_M00000010643  -          p450                 PF00067.28   6.5e-79  266.2   0.1   2.7e-67  227.9   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000007207 stem=DROSOPHILA_ORENA line_no=202067
+Dorena_M00000023840  -          p450                 PF00067.28   1.2e-78  265.3   0.0   1.6e-78  264.9   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015834 stem=DROSOPHILA_ORENA line_no=460028
+Dorena_M00000007824  -          p450                 PF00067.28   1.1e-77  262.1   2.1   1.3e-77  262.0   2.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000005134 stem=DROSOPHILA_ORENA line_no=155420
+Dorena_M00000021523  -          p450                 PF00067.28   3.3e-77  260.6   0.1     4e-77  260.3   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000014202 stem=DROSOPHILA_ORENA line_no=416965
+Dorena_M00000007280  -          p450                 PF00067.28   5.1e-77  259.9   3.1   6.6e-77  259.6   3.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000004792 stem=DROSOPHILA_ORENA line_no=142287
+Dorena_M00000015145  -          p450                 PF00067.28   6.6e-77  259.6   0.0   8.2e-77  259.3   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010226 stem=DROSOPHILA_ORENA line_no=284080
+Dorena_M00000009106  -          p450                 PF00067.28   1.1e-76  258.8   0.1   1.5e-76  258.4   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000006003 stem=DROSOPHILA_ORENA line_no=180807
+Dorena_M00000015183  -          p450                 PF00067.28   3.6e-76  257.1   0.0   4.1e-76  257.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010250 stem=DROSOPHILA_ORENA line_no=284684
+Dorena_M00000003136  -          p450                 PF00067.28   4.6e-76  256.8   0.0   5.3e-76  256.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002008 stem=DROSOPHILA_ORENA line_no=63154
+Dorena_M00000003137  -          p450                 PF00067.28   4.6e-76  256.8   0.0   5.3e-76  256.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002008 stem=DROSOPHILA_ORENA line_no=63200
+Dorena_M00000003138  -          p450                 PF00067.28   4.6e-76  256.8   0.0   5.3e-76  256.6   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000002008 stem=DROSOPHILA_ORENA line_no=63246
+Dorena_M00000007618  -          p450                 PF00067.28   5.1e-76  256.7   1.1   2.1e-71  241.4   0.1   2.0   1   1   1   2   2   1   1 gene=gene-G00000005001 stem=DROSOPHILA_ORENA line_no=150626
+Dorena_M00000019522  -          p450                 PF00067.28   8.1e-76  256.0   0.0   1.3e-73  248.7   0.0   2.1   1   1   0   1   1   1   1 gene=gene-G00000012911 stem=DROSOPHILA_ORENA line_no=375101
+Dorena_M00000011274  -          p450                 PF00067.28   1.3e-75  255.3   0.8   1.7e-75  255.0   0.8   1.0   1   0   0   1   1   1   1 gene=gene-G00000007499 stem=DROSOPHILA_ORENA line_no=215760
+Dorena_M00000022729  -          p450                 PF00067.28   6.3e-75  253.0   0.1     2e-56  192.0   0.0   2.0   2   0   0   2   2   2   2 gene=gene-G00000015029 stem=DROSOPHILA_ORENA line_no=440028
+Dorena_M00000003915  -          p450                 PF00067.28   6.4e-75  253.0   0.1   7.7e-75  252.8   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000002501 stem=DROSOPHILA_ORENA line_no=80054
+Dorena_M00000015055  -          p450                 PF00067.28   2.9e-74  250.8   0.0   3.8e-74  250.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010150 stem=DROSOPHILA_ORENA line_no=282799
+Dorena_M00000015854  -          p450                 PF00067.28     3e-74  250.8   0.1   3.7e-74  250.5   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000010642 stem=DROSOPHILA_ORENA line_no=299432
+Dorena_M00000020814  -          p450                 PF00067.28   5.8e-74  249.9   0.0   7.8e-74  249.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013730 stem=DROSOPHILA_ORENA line_no=402745
+Dorena_M00000020815  -          p450                 PF00067.28   5.8e-74  249.9   0.0   7.8e-74  249.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013730 stem=DROSOPHILA_ORENA line_no=402761
+Dorena_M00000020816  -          p450                 PF00067.28   5.8e-74  249.9   0.0   7.8e-74  249.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013730 stem=DROSOPHILA_ORENA line_no=402777
+Dorena_M00000020817  -          p450                 PF00067.28   5.8e-74  249.9   0.0   7.8e-74  249.4   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000013730 stem=DROSOPHILA_ORENA line_no=402793
+Dorena_M00000016394  -          p450                 PF00067.28   6.1e-74  249.8   0.3   7.9e-74  249.4   0.3   1.0   1   0   0   1   1   1   1 gene=gene-G00000011016 stem=DROSOPHILA_ORENA line_no=309392
+Dorena_M00000001238  -          p450                 PF00067.28   9.3e-74  249.2   0.0   1.2e-73  248.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000000841 stem=DROSOPHILA_ORENA line_no=22238
+Dorena_M00000023841  -          p450                 PF00067.28   2.7e-73  247.7   0.0   3.6e-73  247.3   0.0   1.1   1   0   0   1   1   1   1 gene=gene-G00000015834 stem=DROSOPHILA_ORENA line_no=460044
+Dorena_M00000007279  -          p450                 PF00067.28   3.6e-73  247.3   3.2   4.4e-73  247.0   3.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000004791 stem=DROSOPHILA_ORENA line_no=142270
+Dorena_M00000021935  -          p450                 PF00067.28   5.1e-73  246.7   0.2   6.9e-73  246.3   0.2   1.0   1   0   0   1   1   1   1 gene=gene-G00000014494 stem=DROSOPHILA_ORENA line_no=425005
+Dorena_M00000024942  -          p450                 PF00067.28   1.1e-72  245.6   0.2   1.4e-72  245.3   0.2   1.1   1   0   0   1   1   1   1 gene=gene-G00000016600 stem=DROSOPHILA_ORENA line_no=481819
+Dorena_M00000014264  -          p450                 PF00067.28   2.9e-72  244.3   0.1   3.7e-72  243.9   0.1   1.0   1   0   0   1   1   1   1 gene=gene-G00000009635 stem=DROSOPHILA_ORENA line_no=267094
+Dorena_M00000024182  -          p450                 PF00067.28   6.1e-72  243.2   0.0   8.3e-72  242.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000016096 stem=DROSOPHILA_ORENA line_no=466105
+Dorena_M00000001506  -          p450                 PF00067.28   7.5e-72  242.9   0.0   9.4e-72  242.6   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001000 stem=DROSOPHILA_ORENA line_no=28361
+Dorena_M00000015054  -          p450                 PF00067.28   1.1e-71  242.3   0.7   1.3e-71  242.2   0.7   1.0   1   0   0   1   1   1   1 gene=gene-G00000010149 stem=DROSOPHILA_ORENA line_no=282773
+Dorena_M00000015053  -          p450                 PF00067.28   4.8e-71  240.3   0.0   5.8e-71  240.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000010148 stem=DROSOPHILA_ORENA line_no=282747
+Dorena_M00000021934  -          p450                 PF00067.28   9.2e-71  239.3   0.1   1.1e-70  239.1   0.1   1.1   1   0   0   1   1   1   1 gene=gene-G00000014493 stem=DROSOPHILA_ORENA line_no=424982
+Dorena_M00000014707  -          p450                 PF00067.28   9.8e-71  239.2   0.0   1.2e-70  238.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000009918 stem=DROSOPHILA_ORENA line_no=276241
+Dorena_M00000018463  -          p450                 PF00067.28   1.3e-70  238.8   0.0   1.6e-70  238.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012290 stem=DROSOPHILA_ORENA line_no=353031
+Dorena_M00000014970  -          p450                 PF00067.28   2.8e-68  231.1   0.0   4.2e-68  230.5   0.0   1.2   1   0   0   1   1   1   1 gene=gene-G00000010095 stem=DROSOPHILA_ORENA line_no=280996
+Dorena_M00000007239  -          p450                 PF00067.28   2.6e-66  224.6   0.0   3.2e-66  224.4   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000004759 stem=DROSOPHILA_ORENA line_no=141586
+Dorena_M00000004760  -          p450                 PF00067.28   2.9e-65  221.2   0.0   3.8e-65  220.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003116 stem=DROSOPHILA_ORENA line_no=95156
+Dorena_M00000004761  -          p450                 PF00067.28   3.9e-63  214.2   0.0     5e-63  213.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003117 stem=DROSOPHILA_ORENA line_no=95179
+Dorena_M00000005257  -          p450                 PF00067.28   2.2e-61  208.4   0.0   2.6e-61  208.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003459 stem=DROSOPHILA_ORENA line_no=104982
+Dorena_M00000005255  -          p450                 PF00067.28   2.2e-61  208.4   0.0   2.6e-61  208.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003459 stem=DROSOPHILA_ORENA line_no=104929
+Dorena_M00000005256  -          p450                 PF00067.28   2.5e-61  208.2   0.0   3.1e-61  207.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000003459 stem=DROSOPHILA_ORENA line_no=104954
+Dorena_M00000020444  -          p450                 PF00067.28   1.1e-58  199.5   0.0   1.4e-58  199.1   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000013471 stem=DROSOPHILA_ORENA line_no=396082
+Dorena_M00000022730  -          p450                 PF00067.28   2.4e-57  195.1   0.0     3e-57  194.8   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015029 stem=DROSOPHILA_ORENA line_no=440041
+Dorena_M00000021615  -          p450                 PF00067.28   2.9e-55  188.2   0.0   3.6e-55  187.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000014242 stem=DROSOPHILA_ORENA line_no=419148
+Dorena_M00000002133  -          p450                 PF00067.28   5.7e-50  170.8   0.0     7e-50  170.5   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000001387 stem=DROSOPHILA_ORENA line_no=41540
+Dorena_M00000023221  -          p450                 PF00067.28   1.2e-49  169.7   0.0   4.4e-49  167.9   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000015377 stem=DROSOPHILA_ORENA line_no=448678
+Dorena_M00000023222  -          p450                 PF00067.28   1.2e-49  169.7   0.0   4.4e-49  167.9   0.0   1.8   1   1   0   1   1   1   1 gene=gene-G00000015377 stem=DROSOPHILA_ORENA line_no=448703
+Dorena_M00000022727  -          p450                 PF00067.28   2.6e-48  165.3   0.0   3.5e-48  164.9   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015029 stem=DROSOPHILA_ORENA line_no=440008
+Dorena_M00000022726  -          p450                 PF00067.28   7.7e-47  160.4   0.0     1e-46  160.0   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000015029 stem=DROSOPHILA_ORENA line_no=439998
+Dorena_M00000019526  -          p450                 PF00067.28   1.8e-20   73.5   0.0   2.2e-20   73.2   0.0   1.0   1   0   0   1   1   1   1 gene=gene-G00000012915 stem=DROSOPHILA_ORENA line_no=375156
+Dorena_M00000019525  -          p450                 PF00067.28   1.2e-15   57.6   0.0   2.3e-07   30.3   0.1   2.0   2   0   0   2   2   2   2 gene=gene-G00000012914 stem=DROSOPHILA_ORENA line_no=375144
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /data/famdb/PF00067.hmm
+# Target file:     /data/proteome/DROSOPHILA_ORENA.faa
+# Option settings: hmmsearch -o /dev/null --tblout /data/cypome/via-proteome/hmmer/DROSOPHILA_ORENA.tbl --domtblout /data/cypome/via-proteome/hmmer/DROSOPHILA_ORENA.domtbl --noali --cut_ga --cpu 2 /data/famdb/PF00067.hmm /data/proteome/DROSOPHILA_ORENA.faa 
+# Current dir:     /root/projects/cyp-extraction/proteome-build
+# Date:            Sun Nov 15 20:35:45 2026
+# [ok]
