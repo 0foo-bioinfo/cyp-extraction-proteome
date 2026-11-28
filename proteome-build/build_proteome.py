@@ -2,15 +2,15 @@
 """Build the proteome: one protein per mRNA (all isoforms), one FASTA per genome.
 
 Files only -- no database:
-  GFFs        /bioinformatics/annotations/gffs/<STEM>_final.gff
-  assemblies  /bioinformatics/genomes/2_unmasked_datasets/<...>.fna.gz   (unmasked: all uppercase)
-  map         /bioinformatics/proteome/assembly_map.tsv  (stem -> gff, assembly; every mRNA
+  GFFs        /fly-data/<STEM>/genome/<STEM>_final.gff
+  assemblies  /fly-data/<STEM>/genome/<...>.fna.gz   (unmasked: all uppercase)
+  map         /fly-data/shared/assembly_map.tsv  (stem -> gff, assembly; every mRNA
               seqid of each GFF was checked to exist in its assembly)
 Output:
-  /bioinformatics/proteome/<STEM>.faa
+  /fly-data/<STEM>/proteome/<STEM>.faa
       >rna-XM_034632315.1 gene=gene-LOC117... stem=AMIOTA_COMMUNIS line_no=345
       first word = the mRNA's ID; gene = its Parent; line_no = its line in the GFF
-  /bioinformatics/proteome/summary.tsv   per genome: mRNAs, with CDS, proteins written, flags
+  /fly-data/shared/proteome-summary.tsv   per genome: mRNAs, with CDS, proteins written, flags
 
 Translation by gffread 0.12.7 (biocontainers image), `-y -S`: each mRNA's CDS
 pieces joined in order, reverse-complemented on the minus strand, translated
@@ -33,9 +33,8 @@ import tempfile
 import time
 from multiprocessing import Pool
 
-GFF_DIR = "/bioinformatics/annotations/gffs"
-ASM_DIR = "/bioinformatics/genomes/2_unmasked_datasets"
-OUT_DIR = "/bioinformatics/proteome"
+FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
+SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
 IMAGE = "quay.io/biocontainers/gffread:0.12.7--hdcf5f25_4"
 WRAP = 60
 
@@ -83,20 +82,22 @@ def read_fasta(path):
 def build(job):
     stem, gff, asm = job
     t0 = time.time()
-    out_path = f"{OUT_DIR}/{stem}.faa"
-    tmp = tempfile.mkdtemp(prefix=f"prot_{stem}_", dir=OUT_DIR)
+    gdir, pdir = f"{FLY}/{stem}/genome", f"{FLY}/{stem}/proteome"
+    os.makedirs(pdir, exist_ok=True)
+    out_path = f"{pdir}/{stem}.faa"
+    tmp = tempfile.mkdtemp(prefix=f"prot_{stem}_", dir=pdir)
     try:
         genome = f"{tmp}/genome.fa"
-        with gzip.open(f"{ASM_DIR}/{asm}", "rb") as src, open(genome, "wb") as dst:
+        with gzip.open(f"{gdir}/{asm}", "rb") as src, open(genome, "wb") as dst:
             shutil.copyfileobj(src, dst, 16 << 20)
         raw = f"{tmp}/raw.faa"
         r = subprocess.run(
-            ["docker", "run", "--rm", "-v", f"{tmp}:/w", "-v", f"{GFF_DIR}:/gff:ro", IMAGE,
+            ["docker", "run", "--rm", "-v", f"{tmp}:/w", "-v", f"{gdir}:/gff:ro", IMAGE,
              "gffread", "-y", "/w/raw.faa", "-S", "-g", "/w/genome.fa", f"/gff/{gff}"],
             capture_output=True, text=True)
         if r.returncode:
             raise RuntimeError(f"gffread rc={r.returncode}: {r.stderr[-2000:]}")
-        mrna, with_cds = scan_gff(f"{GFF_DIR}/{gff}")
+        mrna, with_cds = scan_gff(f"{gdir}/{gff}")
         n = {"proteins": 0, "internal_stop": 0, "no_start_m": 0, "has_x": 0,
              "not_an_mrna": 0, "aa": 0}
         seen = set()
@@ -130,11 +131,11 @@ def main():
     ap.add_argument("--only", nargs="*")
     a = ap.parse_args()
     jobs = [(r["stem"], r["gff"], r["assembly"])
-            for r in csv.DictReader(open(f"{OUT_DIR}/assembly_map.tsv"), delimiter="\t")]
+            for r in csv.DictReader(open(f"{SHARED}/assembly_map.tsv"), delimiter="\t")]
     if a.only:
         jobs = [j for j in jobs if j[0] in a.only]
     # biggest assemblies first, so the pool does not end on one long job
-    jobs.sort(key=lambda j: -os.path.getsize(f"{ASM_DIR}/{j[2]}"))
+    jobs.sort(key=lambda j: -os.path.getsize(f"{FLY}/{j[0]}/genome/{j[2]}"))
     results, t0 = [], time.time()
     with Pool(a.jobs) as pool:
         for i, res in enumerate(pool.imap_unordered(build, jobs), 1):
@@ -144,7 +145,7 @@ def main():
                   f"istop {res['internal_stop']}  {res['seconds']}s", flush=True)
     cols = ["stem", "assembly", "n_mrna", "n_mrna_with_cds", "proteins", "missing",
             "internal_stop", "no_start_m", "has_x", "not_an_mrna", "aa", "seconds"]
-    summary = f"{OUT_DIR}/summary.tsv" if not a.only else f"{OUT_DIR}/summary.only.tsv"
+    summary = f"{SHARED}/proteome-summary.tsv" if not a.only else f"{SHARED}/proteome-summary.only.tsv"
     with open(summary, "w") as f:
         f.write("\t".join(cols) + "\n")
         for r in sorted(results, key=lambda r: r["stem"]):

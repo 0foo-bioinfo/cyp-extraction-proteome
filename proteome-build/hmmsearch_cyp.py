@@ -2,16 +2,17 @@
 """CYPs from the proteome: hmmsearch PF00067 (Cytochrome P450) over every genome.
 
 Files only -- no database:
-  model      /bioinformatics/famdb/PF00067.hmm   (Pfam PF00067.28, 462 positions)
-  proteome   /bioinformatics/proteome/<STEM>.faa  (one protein per mRNA, all isoforms;
+  model      /fly-data/shared/PF00067.hmm   (Pfam PF00067.28, 462 positions)
+  proteome   /fly-data/<STEM>/proteome/<STEM>.faa  (one protein per mRNA, all isoforms;
              header: >mRNA-ID gene=... stem=... line_no=...)
-Output, /bioinformatics/cypome/via-proteome/hmmer-output/:
+Output, per genome in /fly-data/<STEM>/cypome/:
   hmmer/<STEM>.domtbl, <STEM>.tbl   raw HMMER tables (--domtblout, --tblout)
-  proteins/<STEM>.tsv               one row per protein (mRNA) that passed
-  proteins/<STEM>.faa               those proteins' sequences
-  genes/<STEM>.tsv                  one row per gene: its best-scoring isoform
-  summary.tsv                       per genome: proteins searched, hits, CYP genes
-  all_proteins.tsv, all_genes.tsv   every genome together
+  proteins.tsv                      one row per protein (mRNA) that passed
+  <STEM>.faa                        those proteins' sequences
+  genes.tsv                         one row per gene: its best-scoring isoform
+and for all genomes in /fly-data/shared/:
+  cypome-summary.tsv                per genome: proteins searched, hits, CYP genes
+  cypome-all_proteins.tsv, cypome-all_genes.tsv   every genome together
 
 Threshold: --cut_ga, Pfam's curated gathering threshold (22.8 bits, sequence
 and domain). A protein is a hit if it passes; nothing else is filtered.
@@ -33,10 +34,10 @@ import subprocess
 import time
 from multiprocessing import Pool
 
-HMM = "/bioinformatics/famdb/PF00067.hmm"
+FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
+SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
+HMM = f"{SHARED}/PF00067.hmm"
 HMM_LEN = 462
-PROT_DIR = "/bioinformatics/proteome"
-OUT = "/bioinformatics/cypome/via-proteome/hmmer-output"
 
 PROT_COLS = ["stem", "mrna_id", "gene_id", "line_no", "protein_length", "score", "evalue",
              "n_domains", "best_domain_score", "hmm_coverage", "hmm_from", "hmm_to"]
@@ -71,8 +72,10 @@ def read_fasta(path):
 def search(job):
     stem, cpu = job
     t0 = time.time()
-    faa = f"{PROT_DIR}/{stem}.faa"
-    dom, tbl = f"{OUT}/hmmer/{stem}.domtbl", f"{OUT}/hmmer/{stem}.tbl"
+    cdir = f"{FLY}/{stem}/cypome"
+    os.makedirs(f"{cdir}/hmmer", exist_ok=True)
+    faa = f"{FLY}/{stem}/proteome/{stem}.faa"
+    dom, tbl = f"{cdir}/hmmer/{stem}.domtbl", f"{cdir}/hmmer/{stem}.tbl"
     r = subprocess.run(["hmmsearch", "--cut_ga", "--cpu", str(cpu), "--noali",
                         "--domtblout", dom, "--tblout", tbl, "-o", os.devnull, HMM, faa],
                        capture_output=True, text=True)
@@ -109,11 +112,11 @@ def search(job):
             "hmm_to": max((x["hto"] for x in d), default=None)})
     prot_rows.sort(key=lambda r: int(r["line_no"] or 0))
 
-    with open(f"{OUT}/proteins/{stem}.tsv", "w") as f:
+    with open(f"{cdir}/proteins.tsv", "w") as f:
         w = csv.DictWriter(f, PROT_COLS, delimiter="\t")
         w.writeheader()
         w.writerows(prot_rows)
-    with open(f"{OUT}/proteins/{stem}.faa", "w") as f:
+    with open(f"{cdir}/{stem}.faa", "w") as f:
         for name, hdr, seq in read_fasta(faa):
             if name in hits:
                 f.write(f">{hdr}\n")
@@ -133,7 +136,7 @@ def search(job):
                           "evalue": best["evalue"], "best_domain_score": best["best_domain_score"],
                           "hmm_coverage": best["hmm_coverage"]})
     gene_rows.sort(key=lambda r: int(r["line_no"] or 0))
-    with open(f"{OUT}/genes/{stem}.tsv", "w") as f:
+    with open(f"{cdir}/genes.tsv", "w") as f:
         w = csv.DictWriter(f, GENE_COLS, delimiter="\t")
         w.writeheader()
         w.writerows(gene_rows)
@@ -151,12 +154,10 @@ def main():
     ap.add_argument("--cpu", type=int, default=2)
     ap.add_argument("--only", nargs="*")
     a = ap.parse_args()
-    for d in ("hmmer", "proteins", "genes"):
-        os.makedirs(f"{OUT}/{d}", exist_ok=True)
-    stems = sorted(f[:-4] for f in os.listdir(PROT_DIR) if f.endswith(".faa"))
+    stems = sorted(s for s in os.listdir(FLY) if os.path.isfile(f"{FLY}/{s}/proteome/{s}.faa"))
     if a.only:
         stems = [s for s in stems if s in a.only]
-    stems.sort(key=lambda s: -os.path.getsize(f"{PROT_DIR}/{s}.faa"))
+    stems.sort(key=lambda s: -os.path.getsize(f"{FLY}/{s}/proteome/{s}.faa"))
     summ, allp, allg, t0 = [], [], [], time.time()
     with Pool(a.jobs) as pool:
         for i, (s, p, g) in enumerate(pool.imap_unordered(search, [(s, a.cpu) for s in stems]), 1):
@@ -165,12 +166,12 @@ def main():
                   f"{s['cyp_genes']:>4} genes  {s['seconds']}s", flush=True)
     suffix = "" if not a.only else ".only"
     cols = ["stem", "proteins_searched", "protein_hits", "cyp_genes", "genes_cov_ge_0.8", "seconds"]
-    with open(f"{OUT}/summary{suffix}.tsv", "w") as f:
+    with open(f"{SHARED}/cypome-summary{suffix}.tsv", "w") as f:
         f.write("\t".join(cols) + "\n")
         for s in sorted(summ, key=lambda s: s["stem"]):
             f.write("\t".join(str(s[c]) for c in cols) + "\n")
     for name, rows, cols_ in (("all_proteins", allp, PROT_COLS), ("all_genes", allg, GENE_COLS)):
-        with open(f"{OUT}/{name}{suffix}.tsv", "w") as f:
+        with open(f"{SHARED}/cypome-{name}{suffix}.tsv", "w") as f:
             w = csv.DictWriter(f, cols_, delimiter="\t")
             w.writeheader()
             w.writerows(sorted(rows, key=lambda r: (r["stem"], int(r["line_no"] or 0))))

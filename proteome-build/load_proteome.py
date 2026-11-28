@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Load the proteome and the PF00067 hits into Postgres.
 
-  proteome           one row per protein (mRNA), from /bioinformatics/proteome/<STEM>.faa
+  proteome           one row per protein (mRNA), from /fly-data/<STEM>/proteome/<STEM>.faa
   proteome_cyp       one row per protein that passed hmmsearch PF00067 --cut_ga,
-                     from /bioinformatics/cypome/via-proteome/hmmer-output/all_proteins.tsv
+                     from /fly-data/shared/cypome-all_proteins.tsv
   proteome_cyp_gene  view: one row per gene, its best-scoring isoform
 
 References, as in hog_cyp: (file_id, mrna_line_no) and (file_id, gene_line_no)
@@ -20,8 +20,9 @@ import subprocess
 import sys
 
 ENV = "/opt/stacks/cyp-postgres/.env"
-PROT_DIR = "/bioinformatics/proteome"
-HITS = "/bioinformatics/cypome/via-proteome/hmmer-output/all_proteins.tsv"
+FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
+SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
+HITS = f"{SHARED}/cypome-all_proteins.tsv"
 
 
 def env():
@@ -48,7 +49,7 @@ def esc(s):          # COPY text format
 
 
 def proteins():
-    for path in sorted(glob.glob(f"{PROT_DIR}/*.faa")):
+    for path in sorted(glob.glob(f"{FLY}/*/proteome/*.faa")):
         name, hdr, seq = None, None, []
         with open(path) as f:
             for line in f:

@@ -2,23 +2,22 @@
 """One GFF per genome of the CYP genes found by hmmsearch (the proteome route).
 
 Files only -- no database:
-  genes   /bioinformatics/cypome/via-proteome/hmmer-output/genes/<STEM>.tsv  (one row per CYP gene)
-  GFFs    /bioinformatics/annotations/gffs/<STEM>_final.gff  (name from /bioinformatics/proteome/assembly_map.tsv)
+  genes   /fly-data/<STEM>/cypome/genes.tsv  (one row per CYP gene)
+  GFFs    /fly-data/<STEM>/genome/<STEM>_final.gff  (name from /fly-data/shared/assembly_map.tsv)
 Output:
-  /bioinformatics/cypome/via-proteome/gff/<STEM>.gff
+  /fly-data/<STEM>/cypome/<STEM>.gff
 
 For each CYP gene: its gene line and every feature below it (all its mRNAs,
 exons, CDS, UTRs ...), copied verbatim, in the source file's order.
 
-Usage:  python3 make_cyp_gff.py
+Usage:  python3 make_cyp_gff.py [--only STEM ...]
 """
+import argparse
 import csv
 import os
 
-BASE = "/bioinformatics/cypome/via-proteome"
-GENES = f"{BASE}/hmmer-output/genes"
-GFF_DIR = "/bioinformatics/annotations/gffs"
-OUT = f"{BASE}/gff"
+FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
+SHARED = f"{FLY}/shared"     # assembly_map.tsv, PF00067.hmm, all-genome summaries
 
 
 def attrs(col9):
@@ -31,13 +30,17 @@ def attrs(col9):
 
 
 def main():
-    os.makedirs(OUT, exist_ok=True)
-    gffs = {r["stem"]: r["gff"] for r in csv.DictReader(open("/bioinformatics/proteome/assembly_map.tsv"), delimiter="\t")}
-    tot_genes = tot_lines = 0
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", nargs="*")
+    a_only = ap.parse_args().only
+    gffs = {r["stem"]: r["gff"] for r in csv.DictReader(open(f"{SHARED}/assembly_map.tsv"), delimiter="\t")}
+    tot_genes = tot_lines = n_gffs = 0
     problems = []
-    for stem in sorted(f[:-4] for f in os.listdir(GENES) if f.endswith(".tsv")):
-        want = {r["gene_id"] for r in csv.DictReader(open(f"{GENES}/{stem}.tsv"), delimiter="\t")}
-        path = f"{GFF_DIR}/{gffs[stem]}"
+    for stem in sorted(s for s in os.listdir(FLY) if os.path.isfile(f"{FLY}/{s}/cypome/genes.tsv")
+                       and (not a_only or s in a_only)):
+        cdir = f"{FLY}/{stem}/cypome"
+        want = {r["gene_id"] for r in csv.DictReader(open(f"{cdir}/genes.tsv"), delimiter="\t")}
+        path = f"{FLY}/{stem}/genome/{gffs[stem]}"
         # pass 1: every feature ID's parents, so descendants are found whatever the line order
         kids = {}
         with open(path) as f:
@@ -69,14 +72,15 @@ def main():
                         not any(p in keep for p in a.get("Parent", "").split(",")):
                     continue
                 out.append(line)
-        with open(f"{OUT}/{stem}.gff", "w") as f:
+        with open(f"{cdir}/{stem}.gff", "w") as f:
             f.write("##gff-version 3\n")
             f.writelines(out)
         if want - found:
             problems.append(f"{stem}: {len(want - found)} genes without a gene line")
         tot_genes += len(found)
         tot_lines += len(out)
-    print(f"{len(os.listdir(OUT))} GFFs, {tot_genes:,} genes, {tot_lines:,} lines -> {OUT}")
+        n_gffs += 1
+    print(f"{n_gffs} GFFs, {tot_genes:,} genes, {tot_lines:,} lines -> {FLY}/<STEM>/cypome/")
     print("\n".join(problems) or "every CYP gene found as a gene line")
 
 

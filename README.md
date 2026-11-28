@@ -14,53 +14,43 @@ scores 265.5 bits against PF00067.
 - Python 3 (standard library only)
 - Docker, for gffread 0.12.7: `quay.io/biocontainers/gffread:0.12.7--hdcf5f25_4`
 - HMMER 3.4 (`hmmsearch`, and `phmmer` for the optional clan step)
-- About 70 GB free disk (36 GB inputs, 4.5 GB proteome, plus temp space)
+- About 45 GB free disk for `/fly-data`, plus temp space
 
-## Inputs
+## The data: `/fly-data`
 
-A git-ignored copy is in `data/inputs/` (36 GB). The originals are on the T7 drive
-at `/bioinformatics/{genomes,annotations,famdb}`.
+The scripts read and write `/fly-data` on mother's internal SSD, one folder per genome.
+It was copied from the T7 drive (`/mnt/t7/bioinformatics`, the reference copy, backed up to Box).
+The repo holds only scripts and docs.
 
-| what | where |
-|---|---|
-| 319 unmasked assemblies | `data/inputs/genomes/2_unmasked_datasets/*.fna.gz` |
-| 301 annotations | `data/inputs/annotations/gffs/<STEM>_final.gff` |
-| Pfam P450 model, 462 positions | `data/inputs/famdb/PF00067.hmm` |
-| GFF to assembly match | `data/proteome/assembly_map.tsv` (stem, gff, assembly) |
+```
+/fly-data/
+├── shared/
+│   ├── assembly_map.tsv          which assembly goes with which GFF (stem, gff, assembly)
+│   ├── PF00067.hmm               Pfam P450 model, 462 positions
+│   ├── proteome-summary.tsv      step 1, per genome
+│   ├── cypome-summary.tsv        step 2, per genome; cypome-all_*.tsv.zst every genome together
+│   └── unannotated-genomes/      18 assemblies with no GFF
+└── <STEM>/                       e.g. DROSOPHILA_MELANOGASTER, 301 of them
+    ├── genome/    <assembly>.fna.gz, <STEM>_final.gff
+    ├── proteome/  <STEM>.faa                                      step 1
+    └── cypome/    genes.tsv, proteins.tsv, <STEM>.faa, hmmer/     step 2
+                   <STEM>.gff                                      step 3
+```
 
 No script makes `assembly_map.tsv`. It was built once by matching species names
-in the file names (see `docs/proteome-cypome.md`). It is committed.
-
-## Paths: change these first
-
-The scripts do not point at `data/`. Their constants point at `/bioinformatics/...`.
-To run from this repo, edit the constants at the top of each script:
-
-| script | constant | set to |
-|---|---|---|
-| `proteome-build/build_proteome.py` | `GFF_DIR` | `data/inputs/annotations/gffs` |
-| | `ASM_DIR` | `data/inputs/genomes/2_unmasked_datasets` |
-| | `OUT_DIR` | your proteome folder (it must contain `assembly_map.tsv`) |
-| `proteome-build/hmmsearch_cyp.py` | `HMM` | `data/inputs/famdb/PF00067.hmm` |
-| | `PROT_DIR` | the same proteome folder |
-| | `OUT` | your output folder |
-| `proteome-build/make_cyp_gff.py` | `BASE`, `GFF_DIR` | as above |
-| | `assembly_map.tsv` path | written inline in `main()`, not as a constant |
-
-Use absolute paths, because gffread runs in Docker with `GFF_DIR` mounted. If you
-use `data/proteome` as `OUT_DIR`, step 1 overwrites the committed `.faa` files.
+in the file names (see `docs/proteome-cypome.md`).
 
 ## Try it on one genome first
 
-Steps 1 and 2 take `--only`:
+Every step takes `--only`:
 
 ```bash
 python3 proteome-build/build_proteome.py --only DROSOPHILA_MELANOGASTER
 python3 proteome-build/hmmsearch_cyp.py  --only DROSOPHILA_MELANOGASTER
+python3 proteome-build/make_cyp_gff.py   --only DROSOPHILA_MELANOGASTER
 ```
 
-With `--only`, the summaries are written as `summary.only.tsv` (and
-`all_*.only.tsv`), so the full-run files are left alone.
+With `--only`, the summaries in `shared/` are written as `*.only.tsv`, so the full-run files are left alone.
 
 ## Steps
 
@@ -71,11 +61,11 @@ cd proteome-build
 python3 build_proteome.py --jobs 8
 ```
 
-- Reads: `assembly_map.tsv`, the GFFs, the assemblies (unzipped to a temp folder inside `OUT_DIR`).
+- Reads: `shared/assembly_map.tsv`, and each genome's `genome/` folder (the assembly is unzipped to a temp folder inside `proteome/`).
 - Runs: `gffread -y -S` in Docker. Nothing is filtered. Broken models are kept and counted.
-- Writes: `<STEM>.faa` per genome, header `>mRNA-ID gene=<Parent> stem=<STEM> line_no=<GFF line>`, and `summary.tsv`.
+- Writes: `<STEM>/proteome/<STEM>.faa`, header `>mRNA-ID gene=<Parent> stem=<STEM> line_no=<GFF line>`, and `shared/proteome-summary.tsv`.
 - Time: 14 min with 8 jobs.
-- You can skip this step: the result is already committed in `data/proteome/` (git-LFS, `git lfs pull`).
+- You can skip this step: the 2026-11-15 result is already in `/fly-data/<STEM>/proteome/`.
 
 **2. Search for CYPs**
 
@@ -84,11 +74,11 @@ python3 hmmsearch_cyp.py --jobs 6 --cpu 2
 ```
 
 - Runs: `hmmsearch --cut_ga` (Pfam's gathering threshold, 22.8 bits). A protein is a hit if it passes.
-- Writes, under `OUT`:
+- Writes, in `<STEM>/cypome/`:
   - `hmmer/<STEM>.tbl`, `.domtbl`: the raw HMMER tables
-  - `proteins/<STEM>.tsv`, `.faa`: every protein that hit
-  - `genes/<STEM>.tsv`: one row per CYP gene, its best-scoring isoform
-  - `summary.tsv`, `all_proteins.tsv`, `all_genes.tsv`
+  - `proteins.tsv`, `<STEM>.faa`: every protein that hit
+  - `genes.tsv`: one row per CYP gene, its best-scoring isoform
+- and in `shared/`: `cypome-summary.tsv`, `cypome-all_proteins.tsv`, `cypome-all_genes.tsv`
 - Time: 2.3 min.
 
 **3. One GFF of CYP genes per genome**
@@ -97,9 +87,9 @@ python3 hmmsearch_cyp.py --jobs 6 --cpu 2
 python3 make_cyp_gff.py
 ```
 
-- Reads `genes/<STEM>.tsv` and the original GFFs.
-- Writes `<BASE>/gff/<STEM>.gff`: each CYP gene line and every feature below it, copied verbatim.
-- Time: not recorded. It reads each of the 301 GFFs twice.
+- Reads `cypome/genes.tsv` and `genome/<STEM>_final.gff`.
+- Writes `cypome/<STEM>.gff`: each CYP gene line and every feature below it, copied verbatim.
+- Time: about 40 min for all 301. It reads each GFF twice.
 
 That is the cypome. Steps 4 to 6 are optional.
 
@@ -123,20 +113,18 @@ Score any CYP GFF for melanogaster against FlyBase's 87 P450s (gene group FBgg00
 The script is in the `cyp-extraction` repo:
 
 ```bash
-python3 ../cyp-extraction/validation/validate_dmel.py <OUT_BASE>/gff/DROSOPHILA_MELANOGASTER.gff
+python3 ../cyp-extraction/validation/validate_dmel.py /fly-data/DROSOPHILA_MELANOGASTER/cypome/DROSOPHILA_MELANOGASTER.gff
 ```
 
 It reports recall, precision, F1, split and merged genes, missed CYPs, false positives, and
 recall per clan. It writes `<name>.dmel_validation.tsv` and `<name>.dmel_validation_summary.tsv`
 next to the input GFF. It reads the reference GFF from `/bioinformatics/annotations/gffs/`.
-To use the repo copy, set `DMEL_GFF=data/inputs/annotations/gffs/DROSOPHILA_MELANOGASTER_final.gff`.
+To use the `/fly-data` copy, set `DMEL_GFF=/fly-data/DROSOPHILA_MELANOGASTER/genome/DROSOPHILA_MELANOGASTER_final.gff`.
 
 ## Where things live
 
 | | |
 |---|---|
 | `proteome-build/` | steps 1 to 4 |
-| `data/inputs/` | input copy (git-ignored) |
-| `data/proteome/` | committed proteome: `.faa` (LFS), `assembly_map.tsv`, `summary.tsv`, logs |
-| `data/cypome/via-proteome/` | the last run's outputs: `hmmer-output/`, `gff/` (copy of `/bioinformatics/cypome/via-proteome/`) |
+| `/fly-data/` | all the data: genome, proteome, cypome per species, and `shared/` |
 | `docs/proteome-cypome.md` | the record of the 2026-11-15 run |
