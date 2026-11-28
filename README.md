@@ -20,7 +20,7 @@ scores 265.5 bits against PF00067.
 
 The scripts read and write `/fly-data` on mother's internal SSD, one folder per genome.
 It was copied from the T7 drive (`/mnt/t7/bioinformatics`, the reference copy, backed up to Box).
-The repo holds the scripts, docs and the all-genome tables (`results/`).
+The repo holds the scripts and every table and log (`results/`); the data is only in `/fly-data`.
 
 ```
 /fly-data/
@@ -35,8 +35,10 @@ The repo holds the scripts, docs and the all-genome tables (`results/`).
                    <STEM>.gff                                      step 3
 ```
 
-No script makes `assembly_map.tsv`. It was built once by matching species names
-in the file names (see `docs/proteome-cypome.md`).
+No script makes `assembly_map.tsv`. It was built once (2026-11-15) by matching species names
+in the file names; all 301 GFFs matched. The genomes are the T7's `2_unmasked_datasets/` (all
+uppercase, no Ns). Three species have two assemblies (NCBI and nanopore): busckii, gunungcola and
+willistoni; their GFFs use the NCBI ones. Every mRNA's sequence name was checked to exist in its assembly.
 
 ## Try it on one genome first
 
@@ -98,10 +100,14 @@ the load into the hetzner server database are in the `cyp-extraction` repo (`cyp
 
 ## Outputs (proteome 2026-11-15, CYP search 2026-11-28)
 
-- 6,420,648 proteins from 6,420,678 mRNAs with CDS. 30 are missing: their CDS is shorter than one codon.
+- 6,653,979 mRNAs, 6,420,678 with a CDS: 6,420,648 proteins. 30 are missing: their CDS is shorter than one codon.
+  Flagged but kept: 43,448 with an internal stop, 58,726 without a start M.
 - 31,125 proteins hit, from 27,718 genes: 92.1 per genome (range 67 to 171).
 - 25,672 genes cover at least 80% of the model. 1,047 cover less than half (fragments).
-- Full record: `docs/proteome-cypome.md`.
+- The domain rule (2026-11-28) dropped 12 genes (12 proteins) in 11 species, all fragments (97-247 aa)
+  or weak non-P450s. Only those 11 GFFs were rebuilt; the other 290 are unchanged.
+- For comparison: the annotation + pure-HOG route found 27,086 genes (90.0 per genome); an earlier
+  proteome catalogue had 27,631.
 
 ## Validation
 
@@ -123,6 +129,4 @@ To use the `/fly-data` copy, set `DMEL_GFF=/fly-data/DROSOPHILA_MELANOGASTER/gen
 |---|---|
 | `proteome-build/` | steps 1 to 3 |
 | `/fly-data/` | all the data: genome, proteome, cypome per species, and `shared/` (inputs) |
-| `results/` | all-genome summaries and logs |
-| `cypome/<STEM>/` | a committed copy of each species' `/fly-data/<STEM>/cypome/` (the 2026-11-28 run) |
-| `docs/proteome-cypome.md` | the record of the run |
+| `results/` | all-genome tables, raw HMMER tables and logs |
