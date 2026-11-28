@@ -3,9 +3,9 @@
 
 Files only -- no database:
   genes   intermediate_artifacts/cypome-all_genes.tsv.zst (this repo; one row per CYP gene, from hmmsearch_cyp.py)
-  GFFs    /fly-data/<STEM>/genome/<STEM>_final.gff  (name from /fly-data/shared/assembly_map.tsv)
+  GFFs    <genome_dir>/<gff>  (genome_dir in config.toml, gff from the assembly map)
 Output:
-  /fly-data/<STEM>/cypome/<STEM>.gff
+  <species_dir>/cypome/<STEM>.gff  (species_dir in config.toml)
 
 For each CYP gene: its gene line and every feature below it (all its mRNAs,
 exons, CDS, UTRs ...), copied verbatim, in the source file's order.
@@ -17,10 +17,10 @@ import csv
 import os
 import subprocess
 
-FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
-SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
-GENES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "intermediate_artifacts",
-                     "cypome-all_genes.tsv.zst")
+import config               # config.toml: where the inputs, outputs and tools are
+
+INTERMEDIATES = config.INTERMEDIATES
+GENES = f"{INTERMEDIATES}/cypome-all_genes.tsv.zst"
 
 
 def attrs(col9):
@@ -36,17 +36,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", nargs="*")
     a_only = ap.parse_args().only
-    gffs = {r["stem"]: r["gff"] for r in csv.DictReader(open(f"{SHARED}/assembly_map.tsv"), delimiter="\t")}
+    gffs = {s: gff for s, gff, _ in config.assembly_map()}
     genes = {}
-    text = subprocess.run(["zstd", "-dc", GENES], capture_output=True, text=True, check=True).stdout
+    text = subprocess.run([config.ZSTD, "-dc", GENES], capture_output=True, text=True, check=True).stdout
     for r in csv.DictReader(text.splitlines(), delimiter="\t"):
         genes.setdefault(r["stem"], set()).add(r["gene_id"])
     tot_genes = tot_lines = n_gffs = 0
     problems = []
     for stem in sorted(s for s in genes if not a_only or s in a_only):
-        cdir = f"{FLY}/{stem}/cypome"
+        cdir = f"{config.species_dir(stem)}/cypome"
         want = genes[stem]
-        path = f"{FLY}/{stem}/genome/{gffs[stem]}"
+        path = f"{config.genome_dir(stem)}/{gffs[stem]}"
         # pass 1: every feature ID's parents, so descendants are found whatever the line order
         kids = {}
         with open(path) as f:
@@ -86,7 +86,7 @@ def main():
         tot_genes += len(found)
         tot_lines += len(out)
         n_gffs += 1
-    print(f"{n_gffs} GFFs, {tot_genes:,} genes, {tot_lines:,} lines -> {FLY}/<STEM>/cypome/")
+    print(f"{n_gffs} GFFs, {tot_genes:,} genes, {tot_lines:,} lines -> {config.species_dir("<STEM>")}/cypome/")
     print("\n".join(problems) or "every CYP gene found as a gene line")
 
 

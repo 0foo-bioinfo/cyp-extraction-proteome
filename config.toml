@@ -1,0 +1,29 @@
+# Settings for every script in this repo. Relative paths are relative to this repo.
+# Set these, then run:  python3 run_all.py
+
+[inputs]
+# one row per genome: stem, gff, assembly (the two file names inside genome_dir)
+assembly_map = "intermediate_artifacts/assembly_map.tsv"
+# folder holding each genome's assembly (.fna.gz) and GFF; {stem} is replaced by the genome's stem
+genome_dir = "/fly-data/{stem}/genome"
+# Pfam P450 model
+hmm = "intermediate_artifacts/PF00067.hmm"
+# gffread image: the FROM line of this file (docker run pulls it)
+gffread_dockerfile = "intermediate_artifacts/docker/gffread/Dockerfile"
+
+[outputs]
+# per genome: proteome/<stem>.faa and cypome/<stem>.gff, .faa are written here
+species_dir = "/fly-data/{stem}"
+# tables, raw HMMER output and logs
+intermediate_artifacts = "intermediate_artifacts"
+
+[tools]
+# commands, or full paths to them
+docker = "docker"
+hmmsearch = "hmmsearch"
+zstd = "zstd"
+
+[run]
+proteome_jobs = 8      # genomes translated at once
+hmmsearch_jobs = 6     # genomes searched at once
+hmmsearch_cpu = 2      # threads per hmmsearch

@@ -2,12 +2,12 @@
 """Build the proteome: one protein per mRNA (all isoforms), one FASTA per genome.
 
 Files only -- no database:
-  GFFs        /fly-data/<STEM>/genome/<STEM>_final.gff
-  assemblies  /fly-data/<STEM>/genome/<...>.fna.gz   (unmasked: all uppercase)
-  map         /fly-data/shared/assembly_map.tsv  (stem -> gff, assembly; every mRNA
+  GFFs        <genome_dir>/<gff>     (genome_dir in config.toml, names from the assembly map)
+  assemblies  <genome_dir>/<assembly>.fna.gz   (not hard-masked)
+  map         intermediate_artifacts/assembly_map.tsv (this repo; stem -> gff, assembly; every mRNA
               seqid of each GFF was checked to exist in its assembly)
 Output:
-  /fly-data/<STEM>/proteome/<STEM>.faa
+  <species_dir>/proteome/<STEM>.faa
       >rna-XM_034632315.1 gene=gene-LOC117... stem=AMIOTA_COMMUNIS line_no=345
       first word = the mRNA's ID; gene = its Parent; line_no = its line in the GFF
   intermediate_artifacts/proteome-summary.tsv (this repo)   per genome: mRNAs, with CDS, proteins written, flags
@@ -33,10 +33,10 @@ import tempfile
 import time
 from multiprocessing import Pool
 
-FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
-SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
-INTERMEDIATES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "intermediate_artifacts")  # all-genome tables, in this repo
-IMAGE = "quay.io/biocontainers/gffread:0.12.7--hdcf5f25_4"
+import config               # config.toml: where the inputs, outputs and tools are
+
+INTERMEDIATES = config.INTERMEDIATES
+IMAGE = config.gffread_image()   # the FROM line of the gffread Dockerfile; docker run pulls it
 WRAP = 60
 
 
@@ -83,7 +83,7 @@ def read_fasta(path):
 def build(job):
     stem, gff, asm = job
     t0 = time.time()
-    gdir, pdir = f"{FLY}/{stem}/genome", f"{FLY}/{stem}/proteome"
+    gdir, pdir = config.genome_dir(stem), f"{config.species_dir(stem)}/proteome"
     os.makedirs(pdir, exist_ok=True)
     out_path = f"{pdir}/{stem}.faa"
     tmp = tempfile.mkdtemp(prefix=f"prot_{stem}_", dir=pdir)
@@ -93,7 +93,7 @@ def build(job):
             shutil.copyfileobj(src, dst, 16 << 20)
         raw = f"{tmp}/raw.faa"
         r = subprocess.run(
-            ["docker", "run", "--rm", "-v", f"{tmp}:/w", "-v", f"{gdir}:/gff:ro", IMAGE,
+            [config.DOCKER, "run", "--rm", "-v", f"{tmp}:/w", "-v", f"{gdir}:/gff:ro", IMAGE,
              "gffread", "-y", "/w/raw.faa", "-S", "-g", "/w/genome.fa", f"/gff/{gff}"],
             capture_output=True, text=True)
         if r.returncode:
@@ -128,15 +128,14 @@ def build(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--jobs", type=int, default=8)
+    ap.add_argument("--jobs", type=int, default=config.RUN["proteome_jobs"])
     ap.add_argument("--only", nargs="*")
     a = ap.parse_args()
-    jobs = [(r["stem"], r["gff"], r["assembly"])
-            for r in csv.DictReader(open(f"{SHARED}/assembly_map.tsv"), delimiter="\t")]
+    jobs = config.assembly_map()
     if a.only:
         jobs = [j for j in jobs if j[0] in a.only]
     # biggest assemblies first, so the pool does not end on one long job
-    jobs.sort(key=lambda j: -os.path.getsize(f"{FLY}/{j[0]}/genome/{j[2]}"))
+    jobs.sort(key=lambda j: -os.path.getsize(f"{config.genome_dir(j[0])}/{j[2]}"))
     results, t0 = [], time.time()
     with Pool(a.jobs) as pool:
         for i, res in enumerate(pool.imap_unordered(build, jobs), 1):

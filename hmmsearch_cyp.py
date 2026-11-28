@@ -2,10 +2,10 @@
 """CYPs from the proteome: hmmsearch PF00067 (Cytochrome P450) over every genome.
 
 Files only -- no database:
-  model      /fly-data/shared/PF00067.hmm   (Pfam PF00067.28, 462 positions)
-  proteome   /fly-data/<STEM>/proteome/<STEM>.faa  (one protein per mRNA, all isoforms;
+  model      intermediate_artifacts/PF00067.hmm (this repo)   (Pfam PF00067.28, 462 positions)
+  proteome   <species_dir>/proteome/<STEM>.faa  (one protein per mRNA, all isoforms;
              header: >mRNA-ID gene=... stem=... line_no=...)
-Output, per genome in /fly-data/<STEM>/cypome/:
+Output, per genome in <species_dir>/cypome/ (species_dir in config.toml):
   <STEM>.faa                        the sequences of the proteins that passed
 and in intermediate_artifacts/ (this repo):
   hmmer/<STEM>.domtbl, <STEM>.tbl   raw HMMER tables (--domtblout, --tblout)
@@ -38,10 +38,10 @@ import subprocess
 import time
 from multiprocessing import Pool
 
-FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
-SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
-INTERMEDIATES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "intermediate_artifacts")  # all-genome tables, in this repo
-HMM = f"{SHARED}/PF00067.hmm"
+import config               # config.toml: where the inputs, outputs and tools are
+
+INTERMEDIATES = config.INTERMEDIATES
+HMM = config.HMM
 HMM_LEN = 462
 DOM_GA = 22.8                # PF00067's domain gathering threshold (GA line of the .hmm)
 
@@ -79,7 +79,7 @@ def read_table(path):
     """Rows of a results table (.tsv or .tsv.zst); none if it does not exist yet."""
     if not os.path.exists(path):
         return []
-    text = subprocess.run(["zstd", "-dc", path], capture_output=True, text=True, check=True).stdout \
+    text = subprocess.run([config.ZSTD, "-dc", path], capture_output=True, text=True, check=True).stdout \
         if path.endswith(".zst") else open(path).read()
     return list(csv.DictReader(text.splitlines(), delimiter="\t"))
 
@@ -87,12 +87,12 @@ def read_table(path):
 def search(job):
     stem, cpu = job
     t0 = time.time()
-    cdir = f"{FLY}/{stem}/cypome"
+    cdir = f"{config.species_dir(stem)}/cypome"
     os.makedirs(cdir, exist_ok=True)
     os.makedirs(f"{INTERMEDIATES}/hmmer", exist_ok=True)
-    faa = f"{FLY}/{stem}/proteome/{stem}.faa"
+    faa = f"{config.species_dir(stem)}/proteome/{stem}.faa"
     dom, tbl = f"{INTERMEDIATES}/hmmer/{stem}.domtbl", f"{INTERMEDIATES}/hmmer/{stem}.tbl"
-    r = subprocess.run(["hmmsearch", "--cut_ga", "--cpu", str(cpu), "--noali",
+    r = subprocess.run([config.HMMSEARCH, "--cut_ga", "--cpu", str(cpu), "--noali",
                         "--domtblout", dom, "--tblout", tbl, "-o", os.devnull, HMM, faa],
                        capture_output=True, text=True)
     if r.returncode:
@@ -162,14 +162,15 @@ def search(job):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--jobs", type=int, default=6)
-    ap.add_argument("--cpu", type=int, default=2)
+    ap.add_argument("--jobs", type=int, default=config.RUN["hmmsearch_jobs"])
+    ap.add_argument("--cpu", type=int, default=config.RUN["hmmsearch_cpu"])
     ap.add_argument("--only", nargs="*")
     a = ap.parse_args()
-    stems = sorted(s for s in os.listdir(FLY) if os.path.isfile(f"{FLY}/{s}/proteome/{s}.faa"))
+    stems = sorted(s for s, _, _ in config.assembly_map()
+                   if os.path.isfile(f"{config.species_dir(s)}/proteome/{s}.faa"))
     if a.only:
         stems = [s for s in stems if s in a.only]
-    stems.sort(key=lambda s: -os.path.getsize(f"{FLY}/{s}/proteome/{s}.faa"))
+    stems.sort(key=lambda s: -os.path.getsize(f"{config.species_dir(s)}/proteome/{s}.faa"))
     summ, allp, allg, t0 = [], [], [], time.time()
     with Pool(a.jobs) as pool:
         for i, (s, p, g) in enumerate(pool.imap_unordered(search, [(s, a.cpu) for s in stems]), 1):
@@ -193,7 +194,7 @@ def main():
             w = csv.DictWriter(f, cols_, delimiter="\t")
             w.writeheader()
             w.writerows(sorted(rows, key=lambda r: (r["stem"], int(r["line_no"] or 0))))
-        subprocess.run(["zstd", "-q", "-f", "--rm", "-19", path[:-4]], check=True)
+        subprocess.run([config.ZSTD, "-q", "-f", "--rm", "-19", path[:-4]], check=True)
     print(f"done: {len(done)} genomes, {n_run:,} proteins searched, "
           f"{np_run:,} protein hits, {ng:,} CYP genes = {ng / max(len(done), 1):.1f} per genome; "
           f"{(time.time() - t0) / 60:.1f} min")
