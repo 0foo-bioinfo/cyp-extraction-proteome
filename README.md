@@ -20,7 +20,7 @@ scores 265.5 bits against PF00067.
 
 The scripts read and write `/fly-data` on mother's internal SSD, one folder per genome.
 It was copied from the T7 drive (`/mnt/t7/bioinformatics`, the reference copy, backed up to Box).
-The repo holds the scripts and every table and log (`results/`); the data is only in `/fly-data`.
+The repo holds the scripts and the intermediate artifacts, every table and log (`intermediate_artifacts/`); the data is only in `/fly-data`.
 
 ```
 /fly-data/
@@ -45,25 +45,24 @@ willistoni; their GFFs use the NCBI ones. Every mRNA's sequence name was checked
 Every step takes `--only`:
 
 ```bash
-python3 proteome-build/build_proteome.py --only DROSOPHILA_MELANOGASTER
-python3 proteome-build/hmmsearch_cyp.py  --only DROSOPHILA_MELANOGASTER
-python3 proteome-build/make_cyp_gff.py   --only DROSOPHILA_MELANOGASTER
+python3 build_proteome.py --only DROSOPHILA_MELANOGASTER
+python3 hmmsearch_cyp.py  --only DROSOPHILA_MELANOGASTER
+python3 make_cyp_gff.py   --only DROSOPHILA_MELANOGASTER
 ```
 
-With `--only`, only that genome's rows in the `results/` tables are replaced.
+With `--only`, only that genome's rows in the `intermediate_artifacts/` tables are replaced.
 
 ## Steps
 
 **1. Build the proteome**: one protein per mRNA, every isoform.
 
 ```bash
-cd proteome-build
 python3 build_proteome.py --jobs 8
 ```
 
 - Reads: `shared/assembly_map.tsv`, and each genome's `genome/` folder (the assembly is unzipped to a temp folder inside `proteome/`).
 - Runs: `gffread -y -S` in Docker. Nothing is filtered. Broken models are kept and counted.
-- Writes: `<STEM>/proteome/<STEM>.faa`, header `>mRNA-ID gene=<Parent> stem=<STEM> line_no=<GFF line>`, and `results/proteome-summary.tsv`.
+- Writes: `<STEM>/proteome/<STEM>.faa`, header `>mRNA-ID gene=<Parent> stem=<STEM> line_no=<GFF line>`, and `intermediate_artifacts/proteome-summary.tsv`.
 - Time: 14 min with 8 jobs.
 - You can skip this step: the 2026-11-15 result is already in `/fly-data/<STEM>/proteome/`.
 
@@ -76,7 +75,7 @@ python3 hmmsearch_cyp.py --jobs 6 --cpu 2
 - Runs: `hmmsearch --cut_ga` (Pfam's gathering threshold, 22.8 bits). A protein is a hit if its whole-sequence score passes
   and at least one domain passes on its own (domain score >= 22.8; added 2026-11-28, dropped 12 genes, all fragments or weak non-P450s).
 - Writes `<STEM>/cypome/<STEM>.faa`: every protein that hit.
-- and in `results/` (this repo):
+- and in `intermediate_artifacts/` (this repo):
   - `hmmer/<STEM>.tbl`, `.domtbl`: the raw HMMER tables
   - `cypome-all_proteins.tsv.zst`: one row per protein that hit, every genome
   - `cypome-all_genes.tsv.zst`: one row per CYP gene (its best-scoring isoform), every genome
@@ -89,7 +88,7 @@ python3 hmmsearch_cyp.py --jobs 6 --cpu 2
 python3 make_cyp_gff.py
 ```
 
-- Reads `results/cypome-all_genes.tsv.zst` and `genome/<STEM>_final.gff`.
+- Reads `intermediate_artifacts/cypome-all_genes.tsv.zst` and `genome/<STEM>_final.gff`.
 - Writes `cypome/<STEM>.gff`: each CYP gene line and every feature below it, copied verbatim.
 - Time: about 40 min for all 301. It reads each GFF twice.
 
@@ -127,6 +126,6 @@ To use the `/fly-data` copy, set `DMEL_GFF=/fly-data/DROSOPHILA_MELANOGASTER/gen
 
 | | |
 |---|---|
-| `proteome-build/` | steps 1 to 3 |
+| `build_proteome.py`, `hmmsearch_cyp.py`, `make_cyp_gff.py` | steps 1 to 3 |
 | `/fly-data/` | all the data: genome, proteome, cypome per species, and `shared/` (inputs) |
-| `results/` | all-genome tables, raw HMMER tables and logs |
+| `intermediate_artifacts/` | intermediate artifacts of the run: all-genome tables, raw HMMER tables, logs |

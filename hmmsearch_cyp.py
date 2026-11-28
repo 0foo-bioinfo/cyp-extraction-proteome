@@ -7,7 +7,7 @@ Files only -- no database:
              header: >mRNA-ID gene=... stem=... line_no=...)
 Output, per genome in /fly-data/<STEM>/cypome/:
   <STEM>.faa                        the sequences of the proteins that passed
-and in results/ (this repo):
+and in intermediate_artifacts/ (this repo):
   hmmer/<STEM>.domtbl, <STEM>.tbl   raw HMMER tables (--domtblout, --tblout)
   cypome-summary.tsv                per genome: proteins searched, hits, CYP genes
   cypome-all_proteins.tsv.zst       one row per protein (mRNA) that passed, every genome
@@ -40,7 +40,7 @@ from multiprocessing import Pool
 
 FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
 SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
-RESULTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results")  # all-genome tables, in this repo
+INTERMEDIATES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "intermediate_artifacts")  # all-genome tables, in this repo
 HMM = f"{SHARED}/PF00067.hmm"
 HMM_LEN = 462
 DOM_GA = 22.8                # PF00067's domain gathering threshold (GA line of the .hmm)
@@ -89,9 +89,9 @@ def search(job):
     t0 = time.time()
     cdir = f"{FLY}/{stem}/cypome"
     os.makedirs(cdir, exist_ok=True)
-    os.makedirs(f"{RESULTS}/hmmer", exist_ok=True)
+    os.makedirs(f"{INTERMEDIATES}/hmmer", exist_ok=True)
     faa = f"{FLY}/{stem}/proteome/{stem}.faa"
-    dom, tbl = f"{RESULTS}/hmmer/{stem}.domtbl", f"{RESULTS}/hmmer/{stem}.tbl"
+    dom, tbl = f"{INTERMEDIATES}/hmmer/{stem}.domtbl", f"{INTERMEDIATES}/hmmer/{stem}.tbl"
     r = subprocess.run(["hmmsearch", "--cut_ga", "--cpu", str(cpu), "--noali",
                         "--domtblout", dom, "--tblout", tbl, "-o", os.devnull, HMM, faa],
                        capture_output=True, text=True)
@@ -181,13 +181,13 @@ def main():
     n_run, np_run = sum(s["proteins_searched"] for s in summ), len(allp)
     ng = sum(s["cyp_genes"] for s in summ)
     cols = ["stem", "proteins_searched", "protein_hits", "cyp_genes", "genes_cov_ge_0.8", "seconds"]
-    summ += [r for r in read_table(f"{RESULTS}/cypome-summary.tsv") if r["stem"] not in done]
-    with open(f"{RESULTS}/cypome-summary.tsv", "w") as f:
+    summ += [r for r in read_table(f"{INTERMEDIATES}/cypome-summary.tsv") if r["stem"] not in done]
+    with open(f"{INTERMEDIATES}/cypome-summary.tsv", "w") as f:
         f.write("\t".join(cols) + "\n")
         for s in sorted(summ, key=lambda s: s["stem"]):
             f.write("\t".join(str(s[c]) for c in cols) + "\n")
     for name, rows, cols_ in (("all_proteins", allp, PROT_COLS), ("all_genes", allg, GENE_COLS)):
-        path = f"{RESULTS}/cypome-{name}.tsv.zst"
+        path = f"{INTERMEDIATES}/cypome-{name}.tsv.zst"
         rows += [r for r in read_table(path) if r["stem"] not in done]
         with open(path[:-4], "w") as f:
             w = csv.DictWriter(f, cols_, delimiter="\t")

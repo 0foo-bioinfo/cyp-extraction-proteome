@@ -2,7 +2,7 @@
 """One GFF per genome of the CYP genes found by hmmsearch (the proteome route).
 
 Files only -- no database:
-  genes   results/cypome-all_genes.tsv.zst (this repo; one row per CYP gene, from hmmsearch_cyp.py)
+  genes   intermediate_artifacts/cypome-all_genes.tsv.zst (this repo; one row per CYP gene, from hmmsearch_cyp.py)
   GFFs    /fly-data/<STEM>/genome/<STEM>_final.gff  (name from /fly-data/shared/assembly_map.tsv)
 Output:
   /fly-data/<STEM>/cypome/<STEM>.gff
@@ -19,7 +19,7 @@ import subprocess
 
 FLY = "/fly-data"            # one folder per genome: /fly-data/<STEM>/{genome,proteome,cypome}/
 SHARED = f"{FLY}/shared"     # inputs: assembly_map.tsv, PF00067.hmm
-GENES = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results",
+GENES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "intermediate_artifacts",
                      "cypome-all_genes.tsv.zst")
 
 
